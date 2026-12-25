@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="VEBBEWEB — jasa pembuatan website profesional untuk bisnis." name="description"/>
+<meta content="#090909" name="theme-color"/>
+<meta content="index, follow" name="robots"/>
+<title>Konsultasi | VEBBEWEB</title>
+<link href="assets/style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+    --consult-gold: #d4af37;
+    --consult-light: #f5dc85;
+    --consult-ease: cubic-bezier(.2,.8,.2,1);
+}
+
+/* PAGE HERO */
+.pagehero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+/* CONTACT BOX */
+.contactbox {
+    border: 1px solid rgba(212,175,55,.2);
+    border-radius: 16px;
+}
+
+/* FORM */
+#consultForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#consultForm label {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#consultForm .field {
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+#consultForm .field:focus {
+    outline: none;
+    border-color: var(--consult-gold);
+    box-shadow: 0 0 0 3px rgba(212,175,55,.10);
+}
+
+#consultForm textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+#consultForm button {
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+/* LANGUAGE + PREVIEW: mengikuti pola navbar FAQ */
+.vbw-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 8px;
+}
+
+.vbw-language-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.vbw-language,
+.vbw-preview-open {
+    min-height: 40px;
+    border: 1px solid rgba(212,175,101,.48);
+    border-radius: 9px;
+    background: #111;
+    color: #f0d99b;
+    padding: 0 12px;
+    font: 700 12px "DM Sans",sans-serif;
+    cursor: pointer;
+}
+
+.vbw-language { min-width: 58px; }
+
+.vbw-preview-open {
+    letter-spacing: .2px;
+    transition: transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+
+.vbw-preview-open:hover {
+    transform: translateY(-2px);
+    background: #292116;
+    box-shadow: 0 7px 18px rgba(212,175,101,.16);
+}
+
+/* PREVIEW MODAL */
+.vbw-preview-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0,0,0,.88);
+    backdrop-filter: blur(9px);
+}
+
+.vbw-preview-overlay.is-open { display: flex; }
+
+.vbw-preview-panel {
+    width: min(100%,1360px);
+    height: min(94vh,900px);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid rgba(212,175,101,.35);
+    border-radius: 18px;
+    background: #111;
+    box-shadow: 0 25px 90px rgba(0,0,0,.55);
+}
+
+.vbw-preview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #fff;
+}
+
+.vbw-preview-title {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: .3px;
+}
+
+.vbw-preview-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.vbw-device,
+.vbw-preview-close {
+    border: 1px solid rgba(212,175,101,.35);
+    border-radius: 9px;
+    background: #191919;
+    color: #eee;
+    padding: 9px 13px;
+    font: 700 12px "DM Sans",sans-serif;
+    cursor: pointer;
+}
+
+.vbw-device[aria-pressed="true"] {
+    background: #d4af65;
+    color: #111;
+    border-color: #d4af65;
+}
+
+.vbw-preview-close {
+    font-size: 18px;
+    line-height: 1;
+    padding: 7px 11px;
+}
+
+.vbw-preview-stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 12px;
+    background: repeating-linear-gradient(45deg,#191919,#191919 10px,#161616 10px,#161616 20px);
+}
+
+.vbw-preview-frame {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    flex: none;
+    transform-origin: center center;
+    translate: -50% -50%;
+    border: 7px solid #292929;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 12px 40px rgba(0,0,0,.45);
+    overflow: hidden;
+}
+
+.vbw-preview-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #fff;
+}
+
+.vbw-preview-caption {
+    text-align: center;
+    color: rgba(255,255,255,.58);
+    font-size: 11px;
+}
+
+.vbw-language:focus-visible,
+.vbw-preview-open:focus-visible,
+.vbw-device:focus-visible,
+.vbw-preview-close:focus-visible {
+    outline: 2px solid #f0d99b;
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+    .vbw-tools { margin-left: 8px; }
+    .vbw-preview-open,.vbw-language { min-height: 38px; }
+}
+
+@media(max-width:760px) {
+    .split { gap: 25px; }
+    .contactbox { padding: 24px 20px; }
+}
+
+@media(max-width:600px) {
+    .vbw-preview-overlay { padding: 8px; }
+    .vbw-preview-panel { height: 96vh; padding: 10px; border-radius: 13px; }
+    .vbw-preview-top { align-items: flex-start; flex-direction: column; }
+    .vbw-preview-actions { width: 100%; }
+    .vbw-device { flex: 1; }
+    .vbw-preview-close { position: absolute; right: 18px; top: 16px; }
+}
+
+@media(max-width:480px) {
+    .pagehero h1 { letter-spacing: -.5px; }
+    #consultForm label { font-size: 12px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    #consultForm .field { transition: none; }
+    .vbw-preview-open { transition: none; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<div class="wrap nav">
+<a aria-label="VEBBEWEB Beranda" class="brand" href="index.html">
+<img alt="VEBBEWEB" height="60" src="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png" width="180"/>
+</a>
+<button aria-controls="main-navigation" aria-expanded="false" aria-label="Buka menu" class="menu" type="button">☰</button>
+<nav aria-label="Navigasi utama" class="links" id="main-navigation">
+<a data-vbw-en="Home" data-vbw-id="Beranda" href="index.html">Beranda</a>
+<div class="nav-dropdown">
+<button aria-expanded="false" aria-haspopup="true" class="nav-drop-toggle" type="button">
+<span data-vbw-en="Services" data-vbw-id="Layanan">Layanan</span><span aria-hidden="true" class="nav-drop-arrow">⌄</span>
+</button>
+<div class="nav-dropdown-menu" role="menu"><a data-vbw-en="Website Categories" data-vbw-id="Kategori Website" href="layanan.html#kategori-website" role="menuitem">Kategori Website</a><a data-vbw-en="Website Examples" data-vbw-id="Contoh Website" href="contoh-website.html" role="menuitem">Contoh Website</a></div>
+</div>
+<a data-vbw-en="Packages" data-vbw-id="Paket" href="paket.html">Paket</a>
+<a data-vbw-en="Features" data-vbw-id="Fitur" href="fitur.html">Fitur</a>
+<a data-vbw-en="Domain &amp; Hosting" data-vbw-id="Domain &amp; Hosting" href="domain-hosting.html">Domain &amp; Hosting</a>
+<a data-vbw-en="How It Works" data-vbw-id="Cara Kerja" href="cara-kerja.html">Cara Kerja</a>
+<a data-vbw-en="FAQ" data-vbw-id="FAQ" href="faq.html">FAQ</a>
+<a data-vbw-en="Articles" data-vbw-id="Artikel" href="artikel.html">Artikel</a>
+<a data-vbw-en="Price Estimate" data-vbw-id="Estimasi Harga" href="estimasi-harga.html">Estimasi Harga</a>
+</nav>
+<!-- Urutan sama seperti FAQ dan Artikel: Bahasa + Preview setelah menu -->
+<div class="vbw-tools">
+<label class="vbw-language-label" for="vbwLanguage">Bahasa</label>
+<select aria-label="Pilih bahasa" class="vbw-language" id="vbwLanguage">
+<option selected="" value="id">ID</option>
+<option value="en">EN</option>
+</select>
+<button class="vbw-preview-open" id="vbwPreviewOpen" type="button">Preview</button>
+</div>
+</div>
+</header>
+<main>
+<section class="pagehero">
+<div class="wrap">
+<div class="eyebrow" data-vbw-en="LET'S TALK" data-vbw-id="LET'S TALK">LET'S TALK</div>
+<h1 data-vbw-en="Tell us about the website&lt;br&gt;you need." data-vbw-id="Ceritakan website&lt;br&gt;yang Anda butuhkan.">Ceritakan website<br/>yang Anda butuhkan.</h1>
+<p class="muted" data-vbw-en="Share a few details. We'll help you choose a suitable website package and structure." data-vbw-id="Isi informasi singkat. Kami akan bantu arahkan ke paket dan struktur website yang sesuai.">
+Isi informasi singkat. Kami akan bantu arahkan ke paket dan struktur website yang sesuai.
+</p>
+</div>
+</section>
+<section class="section">
+<div class="wrap split">
+<div>
+<div class="eyebrow" data-vbw-en="CONSULTATION" data-vbw-id="CONSULTATION">CONSULTATION</div>
+<h2 data-vbw-en="Start a conversation with VEBBEWEB." data-vbw-id="Mulai percakapan dengan VEBBEWEB.">Mulai percakapan dengan VEBBEWEB.</h2>
+<p class="muted" data-vbw-en="You don't need to have every detail figured out. Just tell us about your business and website goals." data-vbw-id="Tidak harus sudah tahu semua detail. Ceritakan saja jenis usaha dan tujuan website Anda.">
+Tidak harus sudah tahu semua detail. Ceritakan saja jenis usaha dan tujuan website Anda.
+</p>
+<p><b>Build • Create • Grow</b></p>
+</div>
+<div class="contactbox">
+<form id="consultForm">
+<label data-vbw-en="Name" data-vbw-id="Nama" for="nama">Nama</label>
+<input autocomplete="name" class="field" data-vbw-placeholder-en="Your name" data-vbw-placeholder-id="Nama Anda" id="nama" name="nama" placeholder="Nama Anda" required="" type="text"/>
+<label data-vbw-en="Business type" data-vbw-id="Jenis bisnis" for="bisnis">Jenis bisnis</label>
+<input class="field" data-vbw-placeholder-en="e.g. restaurant, rental, travel" data-vbw-placeholder-id="Contoh: restoran, rental, travel" id="bisnis" name="bisnis" placeholder="Contoh: restoran, rental, travel" required="" type="text"/>
+<label data-vbw-en="Website requirements" data-vbw-id="Kebutuhan website" for="kebutuhan">Kebutuhan website</label>
+<textarea class="field" data-vbw-placeholder-en="Tell us briefly about what you need..." data-vbw-placeholder-id="Ceritakan secara singkat..." id="kebutuhan" name="kebutuhan" placeholder="Ceritakan secara singkat..." rows="4"></textarea>
+<button class="btn" data-vbw-en="Send Consultation via WhatsApp" data-vbw-id="Kirim Konsultasi via WhatsApp" type="submit">
+Kirim Konsultasi via WhatsApp
+</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap footerrow">
+<div>
+<img alt="VEBBEWEB" height="55" loading="lazy" src="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png" style="width:155px;height:55px;object-fit:contain;object-position:left" width="155"/>
+<p>Build • Create • Grow</p>
+</div>
+<div>
+<b>VEBBEWEB</b>
+<p>Website Development Studio</p>
+<p>© 2026 VEBBEWEB. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<!-- PREVIEW MODAL: pola sama dengan halaman FAQ/Artikel -->
+<div aria-hidden="true" class="vbw-preview-overlay" id="vbwPreviewOverlay">
+<section aria-label="Pratinjau tampilan responsif" aria-modal="true" class="vbw-preview-panel" role="dialog">
+<div class="vbw-preview-top">
+<div class="vbw-preview-title" id="vbwPreviewTitle">Pratinjau tampilan responsif</div>
+<div class="vbw-preview-actions">
+<button aria-pressed="false" class="vbw-device" data-device="mobile" type="button">HP</button>
+<button aria-pressed="false" class="vbw-device" data-device="tablet" type="button">Tablet</button>
+<button aria-pressed="true" class="vbw-device" data-device="desktop" type="button">Desktop</button>
+<button aria-label="Tutup preview" class="vbw-preview-close" id="vbwPreviewClose" type="button">×</button>
+</div>
+</div>
+<div class="vbw-preview-stage" id="vbwPreviewStage">
+<div class="vbw-preview-frame" id="vbwPreviewFrame">
+<iframe id="vbwPreviewIframe" title="Pratinjau halaman Konsultasi VEBBEWEB"></iframe>
+</div>
+</div>
+<div class="vbw-preview-caption" id="vbwPreviewCaption">Desktop · 1200 px</div>
+</section>
+</div>
+<!-- SHARED SITE SCRIPT -->
+<script defer="" src="assets/script.js"></script>
+<script>
+(() => {
+    "use strict";
+
+    const languageSelect = document.getElementById("vbwLanguage");
+    const languageItems = document.querySelectorAll("[data-vbw-id][data-vbw-en]");
+    const placeholderItems = document.querySelectorAll("[data-vbw-placeholder-id][data-vbw-placeholder-en]");
+    const previewOverlay = document.getElementById("vbwPreviewOverlay");
+    const previewStage = document.getElementById("vbwPreviewStage");
+    const previewFrame = document.getElementById("vbwPreviewFrame");
+    const previewIframe = document.getElementById("vbwPreviewIframe");
+    const previewCaption = document.getElementById("vbwPreviewCaption");
+    const previewTitle = document.getElementById("vbwPreviewTitle");
+
+    let currentDevice = "desktop";
+    let previousFocus = null;
+    const deviceWidths = { mobile: 390, tablet: 768, desktop: 1200 };
+
+    function setLanguage(language) {
+        const english = language === "en";
+
+        languageItems.forEach(element => {
+            element.innerHTML = english ? element.dataset.vbwEn : element.dataset.vbwId;
+        });
+
+        placeholderItems.forEach(element => {
+            element.placeholder = english
+                ? element.dataset.vbwPlaceholderEn
+                : element.dataset.vbwPlaceholderId;
+        });
+
+        document.documentElement.lang = english ? "en" : "id";
+        document.title = english ? "Consultation | VEBBEWEB" : "Konsultasi | VEBBEWEB";
+
+        if (languageSelect) languageSelect.value = english ? "en" : "id";
+        if (previewTitle) {
+            previewTitle.textContent = english
+                ? "Responsive Website Preview"
+                : "Pratinjau tampilan responsif";
+        }
+
+        updatePreviewCaption();
+    }
+
+    function updatePreviewCaption() {
+        if (!previewCaption) return;
+
+        const english = languageSelect?.value === "en";
+        const names = english
+            ? { mobile: "Mobile", tablet: "Tablet", desktop: "Desktop" }
+            : { mobile: "HP", tablet: "Tablet", desktop: "Desktop" };
+
+        previewCaption.textContent = `${names[currentDevice]} · ${deviceWidths[currentDevice]} px`;
+    }
+
+    function resizePreview(device) {
+        if (!deviceWidths[device] || !previewStage || !previewFrame) return;
+
+        currentDevice = device;
+
+        const width = deviceWidths[device];
+        const availableWidth = Math.max(220, previewStage.clientWidth - 36);
+        const availableHeight = Math.max(240, previewStage.clientHeight - 30);
+        const scale = Math.min(availableWidth / width, availableHeight / 820, 1);
+
+        previewFrame.style.width = width + "px";
+        previewFrame.style.height = "820px";
+        previewFrame.style.transform = `scale(${scale})`;
+
+        document.querySelectorAll(".vbw-device").forEach(button => {
+            button.setAttribute("aria-pressed", String(button.dataset.device === device));
+        });
+
+        updatePreviewCaption();
+    }
+
+    function sendLanguageToFrame() {
+        try {
+            previewIframe?.contentWindow?.postMessage({
+                type: "vbw-language-change",
+                language: languageSelect?.value || "id"
+            }, window.location.origin);
+        } catch (_) {}
+    }
+
+    function openPreview() {
+        if (!previewOverlay) return;
+
+        previousFocus = document.activeElement;
+        previewOverlay.classList.add("is-open");
+        previewOverlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        if (!previewIframe.dataset.loaded) {
+            const previewUrl = new URL(window.location.href);
+            previewUrl.searchParams.set("vbw-preview-frame", "1");
+            previewIframe.src = previewUrl.href;
+            previewIframe.dataset.loaded = "1";
+            previewIframe.addEventListener("load", sendLanguageToFrame, { once: true });
+        } else {
+            sendLanguageToFrame();
+        }
+
+        requestAnimationFrame(() => {
+            resizePreview(currentDevice);
+            document.getElementById("vbwPreviewClose")?.focus();
+        });
+    }
+
+    function closePreview() {
+        if (!previewOverlay?.classList.contains("is-open")) return;
+
+        previewOverlay.classList.remove("is-open");
+        previewOverlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        previousFocus?.focus?.();
+    }
+
+    document.getElementById("vbwPreviewOpen")?.addEventListener("click", openPreview);
+    document.getElementById("vbwPreviewClose")?.addEventListener("click", closePreview);
+
+    previewOverlay?.addEventListener("click", event => {
+        if (event.target === previewOverlay) closePreview();
+    });
+
+    document.querySelectorAll(".vbw-device").forEach(button => {
+        button.addEventListener("click", () => resizePreview(button.dataset.device));
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") closePreview();
+    });
+
+    window.addEventListener("resize", () => {
+        if (previewOverlay?.classList.contains("is-open")) {
+            resizePreview(currentDevice);
+        }
+    });
+
+    languageSelect?.addEventListener("change", () => {
+        setLanguage(languageSelect.value);
+        sendLanguageToFrame();
+    });
+
+    const isPreviewFrame = new URLSearchParams(window.location.search).has("vbw-preview-frame");
+
+    if (isPreviewFrame) {
+        document.documentElement.classList.add("vbw-in-preview-frame");
+        document.querySelector(".vbw-tools")?.remove();
+        document.querySelector(".navcta")?.remove();
+        previewOverlay?.remove();
+    }
+
+    setLanguage("id");
+
+    window.addEventListener("message", event => {
+        if (event.origin !== window.location.origin) return;
+        if (event.source !== window.parent) return;
+
+        if (event.data?.type === "vbw-language-change") {
+            setLanguage(event.data.language === "en" ? "en" : "id");
+        }
+    });
+
+    /* Form WhatsApp */
+    const consultForm = document.getElementById("consultForm");
+
+    if (consultForm) {
+        consultForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const formData = new FormData(consultForm);
+            const nama = String(formData.get("nama") || "").trim();
+            const bisnis = String(formData.get("bisnis") || "").trim();
+            const kebutuhan = String(formData.get("kebutuhan") || "").trim();
+            const english = languageSelect?.value === "en";
+
+            if (!nama || !bisnis) {
+                alert(english
+                    ? "Please enter your name and business type."
+                    : "Mohon lengkapi nama dan jenis bisnis terlebih dahulu.");
+                return;
+            }
+
+            /*
+             * GANTI NOMOR INI DENGAN NOMOR WHATSAPP VEBBEWEB.
+             * Gunakan kode negara tanpa tanda +, spasi, atau strip.
+             * Contoh format Indonesia: 6281234567890
+             */
+            const whatsappNumber = "628XXXXXXXXXX";
+
+            if (!/^[0-9]{10,15}$/.test(whatsappNumber)) {
+                alert(english
+                    ? "The WhatsApp number has not been configured. Replace 628XXXXXXXXXX with the actual VEBBEWEB WhatsApp number."
+                    : "Nomor WhatsApp belum diatur. Silakan ganti 628XXXXXXXXXX dengan nomor WhatsApp VEBBEWEB yang sebenarnya.");
+                return;
+            }
+
+            const message = english
+                ? `Hello VEBBEWEB.\n\nName: ${nama}\nBusiness type: ${bisnis}\nWebsite requirements: ${kebutuhan || "Not decided yet"}`
+                : `Halo VEBBEWEB.\n\nNama: ${nama}\nJenis bisnis: ${bisnis}\nKebutuhan website: ${kebutuhan || "Belum ditentukan"}`;
+
+            const whatsappURL = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+
+            window.open(whatsappURL, "_blank", "noopener,noreferrer");
+        });
+    }
+})();
+</script>
+</body>
+</html>

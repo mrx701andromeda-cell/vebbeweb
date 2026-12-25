@@ -1,0 +1,2832 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* =========================================
+   VEBBEWEB — GLOBAL STYLE SYSTEM
+========================================= */
+
+:root {
+    --black: #090a09;
+    --ink: #151713;
+    --gold: #c9a45c;
+    --gold2: #e2c27e;
+    --white: #fff;
+    --paper: #f7f6f2;
+    --muted: #aaa99f;
+    --line: #e8e4da;
+
+    --ease: cubic-bezier(.22,.61,.36,1);
+    --speed: .25s;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+::selection {
+    background: var(--gold);
+    color: var(--black);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--gold2);
+    outline-offset: 4px;
+}
+
+.wrap {
+    width: min(1160px, calc(100% - 44px));
+    margin: auto;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.topbar {
+    background: var(--black);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #292820;
+    transition:
+        background-color .3s ease,
+        border-color .3s ease;
+}
+
+.nav {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand img {
+    width: 174px;
+    height: 58px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.links {
+    display: flex;
+    gap: 27px;
+    align-items: center;
+    color: #eee;
+    font-size: 14px;
+}
+
+.links a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 0;
+    color: #eee;
+    font-weight: 600;
+    transition: color var(--speed) ease;
+}
+
+/* GARIS EMAS SAAT HOVER */
+
+.links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .3s var(--ease);
+}
+
+.links a:hover {
+    color: var(--gold2);
+}
+
+.links a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* HALAMAN AKTIF */
+
+.links a.active {
+    color: #fff !important;
+}
+
+/* TOMBOL NAVIGASI */
+
+.navcta,
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border-radius: 4px;
+    background: var(--gold);
+    color: #111;
+    font-weight: 700;
+    border: 1px solid var(--gold);
+    transition:
+        color .25s ease,
+        background-color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .18s ease;
+}
+
+.navcta:hover {
+    background: var(--gold2);
+    color: var(--black);
+    box-shadow: 0 5px 20px rgba(212,175,55,.18);
+}
+
+.navcta:active {
+    transform: scale(.97);
+}
+
+/* MENU MOBILE */
+
+.menu {
+    display: none;
+    background: rgba(212,175,55,.08);
+    border: 1px solid rgba(212,175,55,.35);
+    border-radius: 9px;
+    color: var(--gold2);
+    padding: 8px 12px;
+    transition:
+        color .25s ease,
+        background-color .25s ease,
+        border-color .25s ease,
+        transform .18s ease;
+}
+
+.menu:hover {
+    background: var(--gold);
+    color: var(--black);
+    border-color: var(--gold);
+}
+
+.menu:active {
+    transform: scale(.94);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    background: var(--black);
+    color: white;
+    padding: 92px 0 100px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    width: 600px;
+    height: 600px;
+    border: 1px solid #69542d;
+    border-radius: 50%;
+    right: -160px;
+    top: -240px;
+    box-shadow:
+        0 0 0 55px #c9a45c08,
+        0 0 0 110px #c9a45c06;
+    pointer-events: none;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 480px;
+    height: 480px;
+    top: -180px;
+    right: -100px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(212,175,55,.13),
+        transparent 70%
+    );
+    pointer-events: none;
+    animation: glowMove 8s ease-in-out infinite alternate;
+}
+
+.hero h1 {
+    font: 800 clamp(42px, 7vw, 76px)/1.04 Manrope, sans-serif;
+    max-width: 800px;
+    margin: 23px 0;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 em {
+    font-style: normal;
+    color: var(--gold2);
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #c7c6bf;
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--gold2);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.hero-note {
+    margin-top: 54px;
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   HERO PROFILE
+========================================= */
+
+.about-hero {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 24px;
+    border: 1px solid rgba(212,175,55,.3);
+    border-radius: 16px;
+    background: rgba(255,255,255,.035);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 20px 55px rgba(0,0,0,.2);
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.about-hero:hover {
+    border-color: rgba(212,175,55,.75);
+    box-shadow: 0 25px 65px rgba(212,175,55,.1);
+}
+
+.about-photo {
+    width: 145px;
+    height: 180px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #1b1b1b;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: filter .3s ease;
+}
+
+.about-hero:hover .about-photo img {
+    filter: brightness(1.06);
+}
+
+.about-info {
+    min-width: 0;
+}
+
+.about-info .about-label {
+    display: block;
+    color: #c9a64b;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.about-info h2 {
+    font-size: 23px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.about-info p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+    opacity: .8;
+}
+
+/* =========================================
+   SECTION
+========================================= */
+
+.section {
+    padding: 82px 0;
+}
+
+.section.dark {
+    background: var(--black);
+    color: white;
+}
+
+.section-head {
+    max-width: 730px;
+    margin-bottom: 38px;
+}
+
+.section h2 {
+    font: 800 clamp(32px, 5vw, 52px)/1.12 Manrope, sans-serif;
+    margin: 12px 0 16px;
+}
+
+.section-head h2 {
+    text-wrap: balance;
+}
+
+.section-head p,
+.muted {
+    color: #77796f;
+    line-height: 1.8;
+}
+
+.section-head p {
+    text-wrap: pretty;
+}
+
+.dark .section-head p {
+    color: #b5b4ac;
+}
+
+/* =========================================
+   GRID AND CARDS
+========================================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tile,
+.service,
+.step,
+.package {
+    background: white;
+    border: 1px solid var(--line);
+    padding: 27px;
+    border-radius: 8px;
+}
+
+.tile {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transform-style: preserve-3d;
+    transition:
+        border-color .25s ease,
+        background-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+.tile:hover {
+    border-color: rgba(212,175,55,.65);
+    box-shadow:
+        0 20px 40px rgba(0,0,0,.2),
+        0 0 25px rgba(212,175,55,.06);
+    transform: translateY(-4px);
+}
+
+.tile small,
+.kicker {
+    color: #9c7a3d;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.tile h3,
+.service h3 {
+    font: 700 22px Manrope;
+    margin: 14px 0 8px;
+    transition: color .25s ease;
+}
+
+.tile:hover h3 {
+    color: #9c7a3d;
+}
+
+.tile p,
+.service p {
+    color: #77796f;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.service {
+    background: #141511;
+    border-color: #333127;
+    color: white;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+.service:hover {
+    border-color: rgba(212,175,55,.65);
+    box-shadow: 0 15px 35px rgba(0,0,0,.2);
+    transform: translateY(-4px);
+}
+
+.service p {
+    color: #b9b8b0;
+}
+
+.service .num {
+    font: 700 13px Manrope;
+    color: var(--gold2);
+}
+
+/* =========================================
+   SPLIT AND VISUAL
+========================================= */
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.visual {
+    background: linear-gradient(135deg, #27251d, #090a09);
+    min-height: 370px;
+    border: 1px solid #51452c;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    align-items: end;
+}
+
+.visual-card {
+    background: #f6f3eb;
+    color: #181914;
+    padding: 28px;
+    width: 85%;
+    box-shadow: 20px 20px 0 #c9a45c;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.visual-card:hover {
+    box-shadow: 0 25px 55px rgba(212,175,55,.13);
+}
+
+.visual-card b {
+    font: 800 30px Manrope;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.benefits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.benefit {
+    border-top: 1px solid #ded9cd;
+    padding: 17px 0;
+    transition:
+        border-color .25s ease,
+        background-color .25s ease;
+}
+
+.benefit:hover {
+    border-color: rgba(212,175,55,.5);
+}
+
+.benefit b {
+    display: block;
+    margin-bottom: 7px;
+    transition: color .25s ease;
+}
+
+.benefit:hover b {
+    color: var(--gold);
+}
+
+.benefit span {
+    font-size: 14px;
+    color: #77796f;
+    line-height: 1.6;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #080908;
+    color: white;
+    padding: 45px 0;
+}
+
+.footerrow {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+.footer p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.footer a {
+    transition: color .25s ease;
+}
+
+.footer a:hover {
+    color: var(--gold2);
+}
+
+/* =========================================
+   PAGE HERO
+========================================= */
+
+.pagehero {
+    background: var(--black);
+    color: white;
+    padding: 65px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.pagehero h1 {
+    font: 800 clamp(38px, 6vw, 60px) Manrope;
+    margin: 12px 0;
+}
+
+/* =========================================
+   PACKAGE
+========================================= */
+
+.package {
+    padding: 27px;
+    position: relative;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+.package:hover {
+    border-color: rgba(212,175,55,.65);
+    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+}
+
+.package.featured {
+    border: 2px solid var(--gold);
+    transform: translateY(-8px);
+}
+
+.package h3 {
+    font: 800 27px Manrope;
+    margin: 12px 0;
+}
+
+.package .desc {
+    min-height: 68px;
+    color: #77796f;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.price-row {
+    border-top: 1px solid var(--line);
+    padding: 17px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+}
+
+.price-row strong {
+    font: 800 20px Manrope;
+}
+
+.price-row small {
+    display: block;
+    color: #77796f;
+    margin-top: 5px;
+}
+
+.package ul {
+    padding-left: 18px;
+    color: #5f6259;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.package-actions {
+    display: grid;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+/* =========================================
+   CATEGORY
+========================================= */
+
+.category {
+    border: 1px solid var(--line);
+    background: white;
+    padding: 22px;
+    border-radius: 7px;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+.category:hover {
+    border-color: rgba(212,175,55,.6);
+    box-shadow: 0 12px 28px rgba(0,0,0,.07);
+    transform: translateY(-3px);
+}
+
+.category h3 {
+    margin: 0 0 8px;
+    font: 700 19px Manrope;
+}
+
+.category p {
+    color: #77796f;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.category-links {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+}
+
+.category-links a {
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid #d9c79e;
+    padding: 8px 10px;
+    border-radius: 3px;
+    transition:
+        color .25s ease,
+        background-color .25s ease,
+        border-color .25s ease;
+}
+
+.category-links a:hover {
+    background: var(--gold);
+    color: var(--black);
+    border-color: var(--gold);
+}
+
+/* =========================================
+   STEPS
+========================================= */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.step {
+    background: #fff;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+.step:hover {
+    border-color: rgba(212,175,55,.6);
+    box-shadow: 0 12px 28px rgba(0,0,0,.07);
+    transform: translateY(-4px);
+}
+
+.step b {
+    font: 800 28px Manrope;
+    color: var(--gold);
+}
+
+.step h3 {
+    font: 700 18px Manrope;
+}
+
+.step p {
+    color: #77796f;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   CONTACT FORM
+========================================= */
+
+.contactbox {
+    background: #11120f;
+    color: white;
+    border: 1px solid #5a492b;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.contactbox p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+.formrow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.field {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9d5ca;
+    border-radius: 4px;
+    font: inherit;
+    margin: 6px 0 12px;
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.field:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,164,92,.15);
+    outline: none;
+}
+
+.notice {
+    font-size: 12px;
+    color: #77796f;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* =========================================
+   PACKAGE CATALOGUE
+========================================= */
+
+.tier-legend {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.tier-legend span {
+    padding: 10px 14px;
+    border: 1px solid #5b4b2b;
+    border-radius: 30px;
+    color: #f0d99f;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.category-stack {
+    display: grid;
+    gap: 28px;
+}
+
+.category-showcase {
+    background: #fff;
+    border: 1px solid #e4dfd2;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 34px #17140d0a;
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+.category-showcase:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px #17140d18;
+    border-color: rgba(212,175,55,.5);
+}
+
+.category-intro {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 32px;
+    padding: 28px;
+    align-items: center;
+}
+
+.thumb-art {
+    min-height: 220px;
+    border-radius: 10px;
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+    background:
+        radial-gradient(circle at 80% 20%, #d8b86c 0, transparent 34%),
+        linear-gradient(135deg, #111, #343024);
+    position: relative;
+    overflow: hidden;
+}
+
+.thumb-art::after {
+    content: '';
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    border: 1px solid #e5c77c66;
+    border-radius: 50%;
+    right: -55px;
+    bottom: -90px;
+    box-shadow:
+        0 0 0 24px #e5c77c12,
+        0 0 0 50px #e5c77c0c;
+}
+
+.thumb-art span {
+    font-size: 35px;
+}
+
+.thumb-art small,
+.thumb-art i {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #e6ca8b;
+    font-style: normal;
+}
+
+.thumb-art b {
+    font: 800 25px Manrope;
+    max-width: 230px;
+}
+
+.art-restaurant {
+    background: linear-gradient(135deg, #26160f, #8b4d2c);
+}
+
+.art-accommodation,
+.art-villa {
+    background: linear-gradient(135deg, #17251e, #637b62);
+}
+
+.art-rental {
+    background: linear-gradient(135deg, #101c2a, #4b647e);
+}
+
+.art-travel {
+    background: linear-gradient(135deg, #0e2630, #387d82);
+}
+
+.art-property,
+.art-kos {
+    background: linear-gradient(135deg, #20202a, #786d63);
+}
+
+.art-catalog {
+    background: linear-gradient(135deg, #34231a, #a57b49);
+}
+
+.art-portfolio {
+    background: linear-gradient(135deg, #211b30, #65577b);
+}
+
+.category-copy h2 {
+    font: 800 29px Manrope;
+    margin: 8px 0;
+}
+
+.category-copy > p {
+    color: #77796f;
+    line-height: 1.65;
+    margin: 8px 0;
+}
+
+.category-detail {
+    font-size: 13px;
+}
+
+/* =========================================
+   PACKAGE LEVEL SWITCH
+========================================= */
+
+.level-switch {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.level-tab {
+    border: 1px solid #d8d2c4;
+    background: #fff;
+    padding: 10px 17px;
+    border-radius: 5px;
+    font-weight: 800;
+    transition:
+        color .25s ease,
+        background-color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .18s ease;
+}
+
+.level-tab:hover {
+    border-color: var(--gold);
+    transform: translateY(-2px);
+}
+
+.level-tab:active {
+    transform: scale(.97);
+}
+
+.level-tab.active {
+    background: #171812;
+    color: #f1d18b;
+    border-color: #b28d4c;
+    box-shadow: 0 5px 16px #17181225;
+}
+
+.level-tab[data-level="silver"].active {
+    background: linear-gradient(135deg, #fff, #c5c9cf, #edf0f3);
+    color: #202329;
+    border-color: #aeb8c3;
+}
+
+.level-tab[data-level="gold"].active {
+    background: linear-gradient(135deg, #f5df9b, #c9a45c, #e9c875);
+    color: #17140d;
+    border-color: #c9a45c;
+}
+
+.level-tab[data-level="platinum"].active {
+    background: linear-gradient(135deg, #fff, #e9edf1, #bfc7d0, #fff);
+    color: #171b22;
+    border-color: #aeb8c3;
+}
+
+/* =========================================
+   TIER PANELS
+========================================= */
+
+.tier-panels {
+    padding: 0 28px 28px;
+}
+
+.tier-panel {
+    display: none;
+    border-radius: 10px;
+    padding: 24px;
+    border: 1px solid #e4dfd2;
+}
+
+.tier-panel.is-active {
+    display: block;
+}
+
+.tier-panel.silver {
+    background: #f5f6f7;
+    border-color: #bfc5cc;
+}
+
+.tier-panel.gold {
+    background: #fcfaf4;
+    border-color: #c7a45f;
+}
+
+.tier-panel.platinum {
+    background: linear-gradient(135deg, #fff, #f0f2f5, #e5e9ee);
+    border-color: #aeb8c3;
+}
+
+.tier-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: start;
+}
+
+.tier-name {
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #9b7839;
+}
+
+.tier-panel h3 {
+    font: 800 24px Manrope;
+    margin: 5px 0;
+}
+
+.tier-panel p {
+    color: #73746e;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+.tier-index {
+    font: 700 12px Manrope;
+    color: #a4a095;
+}
+
+/* =========================================
+   FEATURE LIST
+========================================= */
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 24px;
+    padding: 18px 0 18px 20px;
+    margin: 8px 0;
+    color: #4e5149;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   PRICE OPTIONS
+========================================= */
+
+.price-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.price-choice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #e5dfd1;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.price-choice b,
+.price-choice small,
+.price-choice strong {
+    display: block;
+}
+
+.price-choice b {
+    font-size: 13px;
+}
+
+.price-choice small {
+    font-size: 11px;
+    color: #888;
+    margin: 4px 0;
+}
+
+.price-choice strong {
+    font: 800 20px Manrope;
+    color: #161711;
+}
+
+.choose-btn {
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 11px 13px;
+}
+
+/* =========================================
+   DEMO BUTTON
+========================================= */
+
+.demo-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 14px;
+    padding: 15px 18px;
+    background: #171812;
+    color: #f1d18b;
+    border-radius: 6px;
+    font-weight: 800;
+}
+
+.demo-button span {
+    font-size: 20px;
+}
+
+/* =========================================
+   SILVER BUTTONS
+========================================= */
+
+.tier-panel.silver .choose-btn,
+.tier-panel.silver .demo-button {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #d8dce1,
+        #b8bec6,
+        #f8f9fa
+    );
+    color: #202329;
+    border: 1px solid #aeb8c3;
+    box-shadow: 0 4px 0 #929ba5;
+}
+
+/* =========================================
+   GOLD BUTTONS
+========================================= */
+
+.tier-panel.gold .choose-btn,
+.tier-panel.gold .demo-button {
+    background: linear-gradient(
+        135deg,
+        #f5df9b,
+        #c9a45c,
+        #e9c875,
+        #b58a3d
+    );
+    color: #17140d;
+    border: 1px solid #c9a45c;
+    box-shadow: 0 4px 0 #98732e;
+}
+
+/* =========================================
+   PLATINUM BUTTONS
+========================================= */
+
+.tier-panel.platinum .choose-btn,
+.tier-panel.platinum .demo-button {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #e9edf1,
+        #bfc7d0,
+        #f9fafb,
+        #d5dbe2
+    );
+    color: #171b22;
+    border: 1px solid #aeb8c3;
+    box-shadow:
+        0 4px 0 #929eaa,
+        0 7px 18px rgba(120, 135, 150, .2);
+}
+
+/* =========================================
+   SERVICE LIST
+========================================= */
+
+.service-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 45px;
+}
+
+.service-line {
+    display: flex;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid #ded9cd;
+}
+
+.service-line > span {
+    font: 800 14px Manrope;
+    color: #a78342;
+    padding-top: 5px;
+}
+
+.service-line h2 {
+    font: 800 21px Manrope;
+    margin: 0 0 7px;
+}
+
+.service-line p {
+    margin: 0;
+    color: #77796f;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   GLOBAL BUTTON EFFECTS
+========================================= */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 22px rgba(212,175,55,.15);
+}
+
+.btn:active {
+    transform: scale(.97);
+    box-shadow: none;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--gold2);
+    border-color: var(--gold);
+}
+
+.btn-outline:hover {
+    color: var(--black);
+    background: var(--gold);
+    border-color: var(--gold);
+}
+
+/* Tombol khusus paket tetap mempertahankan warna masing-masing */
+
+.choose-btn,
+.demo-button {
+    transition:
+        filter .25s ease,
+        transform .18s ease,
+        box-shadow .25s ease;
+}
+
+.choose-btn:hover,
+.demo-button:hover {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+.choose-btn:active,
+.demo-button:active {
+    transform: scale(.97);
+}
+
+/* =========================================
+   PAGE TRANSITION
+========================================= */
+
+#vbw-page-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: var(--black);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+        opacity .22s ease,
+        visibility .22s ease;
+}
+
+#vbw-page-transition.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+
+/* =========================================
+   PAGE ENTRY ANIMATIONS
+========================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes revealLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes revealRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes glowMove {
+    from {
+        transform: translate(0,0) scale(1);
+    }
+
+    to {
+        transform: translate(-35px,45px) scale(1.15);
+    }
+}
+
+/* Animasi area utama setiap halaman */
+
+.hero .hero-content,
+.pagehero .wrap {
+    animation: revealLeft .8s var(--ease) both;
+}
+
+.hero .about-hero {
+    animation: revealRight .8s .15s var(--ease) both;
+}
+
+.hero-content .eyebrow {
+    animation: fadeUp .7s .1s both;
+}
+
+.hero-content p {
+    animation: fadeUp .7s .2s both;
+}
+
+.hero-content .actions {
+    animation: fadeUp .7s .3s both;
+}
+
+.hero-note {
+    animation: fadeUp .7s .4s both;
+}
+
+/* Animasi elemen halaman selain hero */
+
+main > .section .section-head,
+main > .section .service-list,
+main > .section .steps,
+main > .section .category-stack,
+main > .section .grid,
+main > .section .contactbox {
+    animation: fadeUp .7s var(--ease) both;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media(max-width: 800px) {
+
+    .links {
+        display: none;
+        position: absolute;
+        top: 81px;
+        left: 0;
+        right: 0;
+        background: #0a0b09;
+        padding: 20px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        border-top: 1px solid #333;
+        gap: 10px;
+    }
+
+    .links.open {
+        display: flex;
+    }
+
+    .links a {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    .links a::after {
+        bottom: 5px;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .navcta {
+        display: none;
+    }
+
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .split {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .package.featured {
+        transform: none;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .section {
+        padding: 62px 0;
+    }
+
+    .category-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 18px;
+    }
+
+    .thumb-art {
+        min-height: 180px;
+    }
+
+    .price-options {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    .service-list {
+        grid-template-columns: 1fr;
+    }
+
+    .tier-panels {
+        padding: 0 15px 18px;
+    }
+
+    .price-choice {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .choose-btn {
+        width: 100%;
+    }
+
+    .tier-heading h3 {
+        font-size: 21px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media(max-width: 520px) {
+
+    .wrap {
+        width: min(100% - 30px, 1160px);
+    }
+
+    .grid,
+    .steps,
+    .benefits,
+    .formrow {
+        grid-template-columns: 1fr;
+    }
+
+    .nav {
+        height: 72px;
+    }
+
+    .links {
+        top: 71px;
+    }
+
+    .brand img {
+        width: 145px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        letter-spacing: -.7px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .about-hero {
+        gap: 15px;
+        padding: 16px;
+    }
+
+    .about-photo {
+        width: 105px;
+        height: 145px;
+    }
+
+    .about-info h2 {
+        font-size: 18px;
+    }
+
+    .about-info p {
+        font-size: 12px;
+    }
+
+    .footerrow {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    #vbw-page-transition {
+        transition: none !important;
+    }
+}
+
+
+/* =========================================
+   VEBBEWEB — FINAL STYLE OVERRIDES
+   SILVER, GOLD, NAVIGATION & GLOBAL BUTTONS
+========================================= */
+
+/* =========================================
+   1. NAVIGATION ACTIVE GOLD LINE
+========================================= */
+
+.links a {
+    position: relative;
+    transition:
+        color .25s ease,
+        opacity .25s ease;
+}
+
+.links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s var(--ease);
+}
+
+/* Garis tetap terlihat pada halaman aktif */
+.links a.active {
+    color: var(--gold2) !important;
+}
+
+.links a.active::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Hover menu */
+.links a:hover {
+    color: var(--gold2);
+}
+
+.links a:hover::after {
+    transform: scaleX(1);
+}
+
+/* Menu aktif tidak hilang saat pointer meninggalkan */
+.links a.active:hover::after {
+    transform: scaleX(1);
+}
+
+/* =========================================
+   2. SILVER PACKAGE FULL COLOR
+========================================= */
+
+.vbw-package-card.silver,
+.vbw-package-card[data-package="silver"],
+.package.silver {
+    background: #c4c9d0 !important;
+    background-image: none !important;
+    border-color: #929ba5 !important;
+    color: #202329 !important;
+}
+
+.vbw-package-card.silver *,
+.vbw-package-card[data-package="silver"] *,
+.package.silver * {
+    color: #202329;
+}
+
+/* Tombol Silver mengikuti warna paket */
+.vbw-package-card.silver .btn,
+.vbw-package-card.silver button,
+.vbw-package-card.silver a[class*="btn"],
+.vbw-package-card[data-package="silver"] .btn,
+.vbw-package-card[data-package="silver"] button,
+.vbw-package-card[data-package="silver"] a[class*="btn"],
+.package.silver .btn,
+.package.silver button {
+    background: #aeb5be !important;
+    background-image: none !important;
+    color: #202329 !important;
+    border: 1px solid #89939f !important;
+    box-shadow: none !important;
+}
+
+/* =========================================
+   3. GOLD PACKAGE FULL COLOR
+========================================= */
+
+.vbw-package-card.gold,
+.vbw-package-card[data-package="gold"],
+.package.gold {
+    background: #d4af37 !important;
+    background-image: none !important;
+    border-color: #b38c25 !important;
+    color: #211a0b !important;
+}
+
+.vbw-package-card.gold *,
+.vbw-package-card[data-package="gold"] *,
+.package.gold * {
+    color: #211a0b;
+}
+
+/* Tombol Gold mengikuti warna paket */
+.vbw-package-card.gold .btn,
+.vbw-package-card.gold button,
+.vbw-package-card.gold a[class*="btn"],
+.vbw-package-card[data-package="gold"] .btn,
+.vbw-package-card[data-package="gold"] button,
+.vbw-package-card[data-package="gold"] a[class*="btn"],
+.package.gold .btn,
+.package.gold button {
+    background: #c49b2e !important;
+    background-image: none !important;
+    color: #211a0b !important;
+    border: 1px solid #a98020 !important;
+    box-shadow: none !important;
+}
+
+/* =========================================
+   4. GLOBAL BUTTON EFFECTS
+========================================= */
+
+.btn,
+.navcta,
+button,
+.level-tab,
+.choose-btn,
+.demo-button,
+.category-links a,
+a.btn {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    transition:
+        transform .22s var(--ease),
+        background-color .22s ease,
+        border-color .22s ease,
+        color .22s ease,
+        box-shadow .22s ease,
+        filter .22s ease;
+}
+
+/* Hover seluruh tombol */
+.btn:hover,
+.navcta:hover,
+button:hover,
+.level-tab:hover,
+.choose-btn:hover,
+.demo-button:hover,
+.category-links a:hover {
+    transform: translateY(-2px);
+}
+
+/* Klik seluruh tombol */
+.btn:active,
+.navcta:active,
+button:active,
+.level-tab:active,
+.choose-btn:active,
+.demo-button:active,
+.category-links a:active {
+    transform: scale(.97);
+    box-shadow: none;
+}
+
+/* Hilangkan efek hover pada perangkat sentuh */
+@media (hover: none) {
+    .btn:hover,
+    .navcta:hover,
+    button:hover,
+    .level-tab:hover,
+    .choose-btn:hover,
+    .demo-button:hover,
+    .category-links a:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   5. SILVER & GOLD BUTTON HOVER
+========================================= */
+
+.vbw-package-card.silver .btn:hover,
+.vbw-package-card.silver button:hover,
+.vbw-package-card[data-package="silver"] .btn:hover,
+.vbw-package-card[data-package="silver"] button:hover,
+.package.silver .btn:hover,
+.package.silver button:hover {
+    filter: brightness(.96);
+}
+
+.vbw-package-card.gold .btn:hover,
+.vbw-package-card.gold button:hover,
+.vbw-package-card[data-package="gold"] .btn:hover,
+.vbw-package-card[data-package="gold"] button:hover,
+.package.gold .btn:hover,
+.package.gold button:hover {
+    filter: brightness(.96);
+}
+
+/* =========================================
+   6. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .links a,
+    .links a::after,
+    .btn,
+    .navcta,
+    button,
+    .level-tab,
+    .choose-btn,
+    .demo-button,
+    .category-links a {
+        transition: none !important;
+    }
+}
+
+
+/* =========================================
+   MODERN BUTTON STYLE - VEBBEWEB
+========================================= */
+
+/* Dasar semua tombol */
+.btn,
+.navcta,
+.choose-btn,
+.demo-button,
+.level-tab,
+.category-links a,
+button {
+    border-radius: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition:
+        background-color .25s ease,
+        color .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease,
+        filter .25s ease;
+    cursor: pointer;
+}
+
+/* Efek hover */
+.btn:hover,
+.navcta:hover,
+.choose-btn:hover,
+.demo-button:hover,
+.level-tab:hover,
+.category-links a:hover,
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.06);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .18);
+}
+
+/* Efek saat ditekan */
+.btn:active,
+.navcta:active,
+.choose-btn:active,
+.demo-button:active,
+.level-tab:active,
+.category-links a:active,
+button:active {
+    transform: translateY(0) scale(.97);
+    box-shadow: 0 3px 9px rgba(0, 0, 0, .15);
+}
+
+/* Fokus keyboard */
+.btn:focus-visible,
+.navcta:focus-visible,
+.choose-btn:focus-visible,
+.demo-button:focus-visible,
+.level-tab:focus-visible,
+button:focus-visible {
+    outline: 3px solid rgba(212, 175, 55, .55);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   SILVER BUTTON
+========================================= */
+
+.tier-panel.silver .choose-btn,
+.tier-panel.silver .demo-button,
+.vbw-package-card.silver .choose-btn,
+.vbw-package-card.silver .demo-button {
+    background: #c5cbd3 !important;
+    background-image: none !important;
+    color: #171717 !important;
+    border: 1px solid #aeb5bf !important;
+    box-shadow: 0 4px 12px rgba(110, 120, 135, .2);
+}
+
+.tier-panel.silver .choose-btn:hover,
+.tier-panel.silver .demo-button:hover,
+.vbw-package-card.silver .choose-btn:hover,
+.vbw-package-card.silver .demo-button:hover {
+    background: #d8dde4 !important;
+    color: #111 !important;
+}
+
+/* =========================================
+   GOLD BUTTON
+========================================= */
+
+.tier-panel.gold .choose-btn,
+.tier-panel.gold .demo-button,
+.vbw-package-card.gold .choose-btn,
+.vbw-package-card.gold .demo-button {
+    background: #d4af37 !important;
+    background-image: none !important;
+    color: #171717 !important;
+    border: 1px solid #bd982b !important;
+    box-shadow: 0 4px 12px rgba(180, 140, 25, .2);
+}
+
+.tier-panel.gold .choose-btn:hover,
+.tier-panel.gold .demo-button:hover,
+.vbw-package-card.gold .choose-btn:hover,
+.vbw-package-card.gold .demo-button:hover {
+    background: #e3c45c !important;
+    color: #111 !important;
+}
+
+/* =========================================
+   PLATINUM - INFORMASI DOMAIN GRATIS
+========================================= */
+
+.tier-panel.platinum .domain-info,
+.tier-panel.platinum .domain-badge,
+.tier-panel.platinum .feature-badge,
+.vbw-package-card.platinum .domain-info,
+.vbw-package-card.platinum .domain-badge,
+.vbw-package-card.platinum .feature-badge {
+    background: #d9dce1 !important;
+    background-image: none !important;
+    color: #171717 !important;
+    border-color: #b9bec7 !important;
+}
+
+/* Tulisan di dalam informasi Platinum */
+.tier-panel.platinum .domain-info *,
+.tier-panel.platinum .domain-badge *,
+.tier-panel.platinum .feature-badge *,
+.vbw-package-card.platinum .domain-info *,
+.vbw-package-card.platinum .domain-badge *,
+.vbw-package-card.platinum .feature-badge * {
+    color: #171717 !important;
+}
+
+/* Kurangi animasi jika pengguna memilih gerakan minimal */
+@media (prefers-reduced-motion: reduce) {
+    .btn,
+    .navcta,
+    .choose-btn,
+    .demo-button,
+    .level-tab,
+    .category-links a,
+    button {
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================
+   VEBBEWEB - MODERN 3D BUTTON SYSTEM
+========================================== */
+
+:root {
+    --button-depth: 0 5px 0 rgba(0, 0, 0, .16);
+    --button-shadow: 0 8px 18px rgba(0, 0, 0, .13);
+    --button-transition: .25s cubic-bezier(.2, .8, .2, 1);
+}
+
+/* Semua tombol utama dan tombol interaktif */
+button,
+.btn,
+.navcta,
+.choose-btn,
+.demo-button,
+input[type="submit"],
+input[type="button"],
+a.btn,
+a.navcta,
+.category-links a {
+    position: relative;
+    border-radius: 12px;
+    font-weight: 700;
+    transition:
+        transform var(--button-transition),
+        box-shadow var(--button-transition),
+        filter var(--button-transition),
+        background-color var(--button-transition);
+    box-shadow: var(--button-depth), var(--button-shadow);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Efek tombol terangkat */
+button:hover,
+.btn:hover,
+.navcta:hover,
+.choose-btn:hover,
+.demo-button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+a.btn:hover,
+a.navcta:hover,
+.category-links a:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.06);
+    box-shadow:
+        0 8px 0 rgba(0, 0, 0, .12),
+        0 13px 24px rgba(0, 0, 0, .17);
+}
+
+/* Efek tombol ditekan */
+button:active,
+.btn:active,
+.navcta:active,
+.choose-btn:active,
+.demo-button:active,
+input[type="submit"]:active,
+input[type="button"]:active,
+a.btn:active,
+a.navcta:active,
+.category-links a:active {
+    transform: translateY(3px);
+    box-shadow:
+        0 2px 0 rgba(0, 0, 0, .13),
+        0 3px 8px rgba(0, 0, 0, .12);
+}
+
+/* Fokus keyboard */
+button:focus-visible,
+.btn:focus-visible,
+.navcta:focus-visible,
+.choose-btn:focus-visible,
+.demo-button:focus-visible,
+a.btn:focus-visible,
+a.navcta:focus-visible {
+    outline: 3px solid rgba(212, 175, 55, .55);
+    outline-offset: 3px;
+}
+
+/* ==========================================
+   TOMBOL SILVER
+========================================== */
+
+.tier-panel.silver .choose-btn,
+.tier-panel.silver .demo-button,
+.vbw-package-card.silver .choose-btn,
+.vbw-package-card.silver .demo-button {
+    background: #c5cbd3 !important;
+    background-image: none !important;
+    color: #171717 !important;
+    border: 1px solid #aeb5bf !important;
+}
+
+/* ==========================================
+   TOMBOL GOLD
+========================================== */
+
+.tier-panel.gold .choose-btn,
+.tier-panel.gold .demo-button,
+.vbw-package-card.gold .choose-btn,
+.vbw-package-card.gold .demo-button {
+    background: #d4af37 !important;
+    background-image: none !important;
+    color: #171717 !important;
+    border: 1px solid #bd982b !important;
+}
+
+/* ==========================================
+   INFORMASI FITUR PAKET PLATINUM
+========================================== */
+
+/* Kotak informasi fitur */
+.vbw-package-card.platinum .package-features,
+.vbw-package-card.platinum .features,
+.vbw-package-card.platinum .feature-list,
+.vbw-package-card.platinum .package-info,
+.vbw-package-card.platinum .package-details,
+.vbw-package-card.platinum .feature-box,
+.tier-panel.platinum .package-features,
+.tier-panel.platinum .features,
+.tier-panel.platinum .feature-list,
+.tier-panel.platinum .package-info,
+.tier-panel.platinum .package-details,
+.tier-panel.platinum .feature-box {
+    background: #d9dce1 !important;
+    background-image: none !important;
+    border-color: #b9bec7 !important;
+    color: #171717 !important;
+}
+
+/* Seluruh tulisan dalam kotak fitur Platinum */
+.vbw-package-card.platinum .package-features *,
+.vbw-package-card.platinum .features *,
+.vbw-package-card.platinum .feature-list *,
+.vbw-package-card.platinum .package-info *,
+.vbw-package-card.platinum .package-details *,
+.vbw-package-card.platinum .feature-box *,
+.tier-panel.platinum .package-features *,
+.tier-panel.platinum .features *,
+.tier-panel.platinum .feature-list *,
+.tier-panel.platinum .package-info *,
+.tier-panel.platinum .package-details *,
+.tier-panel.platinum .feature-box * {
+    color: #171717 !important;
+}
+
+/* Informasi Domain Gratis Platinum */
+.vbw-package-card.platinum .domain-info,
+.vbw-package-card.platinum .domain-badge,
+.tier-panel.platinum .domain-info,
+.tier-panel.platinum .domain-badge {
+    background: #d9dce1 !important;
+    color: #171717 !important;
+    border-color: #b9bec7 !important;
+}
+
+/* ==========================================
+   AKSESIBILITAS DAN GERAKAN
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    button,
+    .btn,
+    .navcta,
+    .choose-btn,
+    .demo-button,
+    a.btn,
+    a.navcta {
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================
+   FIX PLATINUM PACKAGE BODY
+========================================== */
+
+/* Latar belakang seluruh isi kartu Platinum */
+.vbw-package-card.platinum .vbw-package-body,
+.vbw-package-card.platinum .vbw-package-body * {
+    background-color: #d9dce1 !important;
+    background-image: none !important;
+}
+
+/* Semua tulisan di dalam body menjadi hitam */
+.vbw-package-card.platinum .vbw-package-body,
+.vbw-package-card.platinum .vbw-package-body p,
+.vbw-package-card.platinum .vbw-package-body span,
+.vbw-package-card.platinum .vbw-package-body li,
+.vbw-package-card.platinum .vbw-package-body strong,
+.vbw-package-card.platinum .vbw-package-body h1,
+.vbw-package-card.platinum .vbw-package-body h2,
+.vbw-package-card.platinum .vbw-package-body h3,
+.vbw-package-card.platinum .vbw-package-body h4,
+.vbw-package-card.platinum .vbw-package-body div {
+    color: #171717 !important;
+}
+
+/* Garis pemisah di dalam body */
+.vbw-package-card.platinum .vbw-package-body hr,
+.vbw-package-card.platinum .vbw-package-body li {
+    border-color: #b9bec7 !important;
+}
+
+/* Ikon di dalam body */
+.vbw-package-card.platinum .vbw-package-body svg,
+.vbw-package-card.platinum .vbw-package-body i {
+    color: #171717 !important;
+    fill: currentColor;
+}
+
+
+/* ==========================================
+   VEBBEWEB - HERO BERANDA
+   TULISAN KIRI, FOTO KANAN
+========================================== */
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(380px, 0.9fr);
+    align-items: center;
+    gap: 55px;
+    width: 100%;
+}
+
+.hero-content {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.hero .about-hero {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+    max-width: 540px;
+    margin-left: auto;
+    padding: 22px;
+}
+
+.hero .about-photo {
+    width: 210px;
+    height: 280px;
+    flex: 0 0 210px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.hero .about-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero .about-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero .about-info h2 {
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.hero .about-info p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero .about-hero {
+        max-width: 600px;
+        margin-left: 0;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+    .hero-layout {
+        gap: 28px;
+    }
+
+    .hero .about-hero {
+        gap: 14px;
+        padding: 15px;
+    }
+
+    .hero .about-photo {
+        width: 125px;
+        height: 175px;
+        flex-basis: 125px;
+    }
+
+    .hero .about-info h2 {
+        font-size: 17px;
+    }
+
+    .hero .about-info p {
+        font-size: 11px;
+        line-height: 1.65;
+    }
+}
+
+
+/* ==========================================
+   VEBBEWEB - FINAL BUTTON EFFECTS
+   3D + SHINE + COLOR SWAP
+   Mempertahankan efek tombol lama
+========================================== */
+
+/* ------------------------------------------
+   1. DASAR EFEK KILAU
+------------------------------------------ */
+
+.btn,
+.navcta,
+.choose-btn,
+.demo-button,
+.category-links a,
+a[href*="wa.me"],
+a[href*="whatsapp"],
+.whatsapp-btn,
+.btn-whatsapp {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Lapisan kilau */
+.btn::after,
+.navcta::after,
+.choose-btn::after,
+.demo-button::after,
+.category-links a::after,
+a[href*="wa.me"]::after,
+a[href*="whatsapp"]::after,
+.whatsapp-btn::after,
+.btn-whatsapp::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -80%;
+    width: 45%;
+    height: 200%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, .12),
+        rgba(255, 255, 255, .65),
+        rgba(255, 255, 255, .12),
+        transparent
+    );
+    transform: skewX(-25deg);
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Kilau bergerak saat diarahkan */
+.btn:hover::after,
+.navcta:hover::after,
+.choose-btn:hover::after,
+.demo-button:hover::after,
+.category-links a:hover::after,
+a[href*="wa.me"]:hover::after,
+a[href*="whatsapp"]:hover::after,
+.whatsapp-btn:hover::after,
+.btn-whatsapp:hover::after {
+    animation: vbwButtonShine .8s ease forwards;
+}
+
+@keyframes vbwButtonShine {
+    from {
+        left: -80%;
+    }
+
+    to {
+        left: 140%;
+    }
+}
+
+/* ------------------------------------------
+   2. EFEK 3D TETAP DIPERTAHANKAN
+------------------------------------------ */
+
+.btn,
+.navcta,
+.choose-btn,
+.demo-button,
+.category-links a,
+a[href*="wa.me"],
+a[href*="whatsapp"],
+.whatsapp-btn,
+.btn-whatsapp {
+    box-shadow:
+        0 5px 0 rgba(0, 0, 0, .16),
+        0 8px 18px rgba(0, 0, 0, .13);
+
+    transition:
+        transform .25s cubic-bezier(.2, .8, .2, 1),
+        box-shadow .25s ease,
+        background-color .25s ease,
+        color .25s ease,
+        border-color .25s ease,
+        filter .25s ease;
+}
+
+/* Tombol tetap terangkat saat hover */
+.btn:hover,
+.navcta:hover,
+.choose-btn:hover,
+.demo-button:hover,
+.category-links a:hover,
+a[href*="wa.me"]:hover,
+a[href*="whatsapp"]:hover,
+.whatsapp-btn:hover,
+.btn-whatsapp:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 8px 0 rgba(0, 0, 0, .12),
+        0 13px 24px rgba(0, 0, 0, .17);
+}
+
+/* Tombol terasa tertekan saat diklik */
+.btn:active,
+.navcta:active,
+.choose-btn:active,
+.demo-button:active,
+.category-links a:active,
+a[href*="wa.me"]:active,
+a[href*="whatsapp"]:active,
+.whatsapp-btn:active,
+.btn-whatsapp:active {
+    transform: translateY(3px);
+    box-shadow:
+        0 2px 0 rgba(0, 0, 0, .13),
+        0 3px 8px rgba(0, 0, 0, .12);
+}
+
+/* ------------------------------------------
+   3. BERANDA
+   JELAJAHI PAKET DAN LIHAT LAYANAN
+------------------------------------------ */
+
+/* Jelajahi Paket: warna bertukar saat hover */
+.hero .actions .btn:not(.btn-outline):hover {
+    background: transparent;
+    color: var(--gold2);
+    border-color: var(--gold);
+}
+
+/* Lihat Layanan tetap bertukar menjadi emas */
+.hero .actions .btn-outline:hover {
+    background: var(--gold);
+    color: var(--black);
+    border-color: var(--gold);
+}
+
+/* Efek ketika tombol ditekan */
+.hero .actions .btn:not(.btn-outline):active {
+    background: transparent;
+    color: var(--gold2);
+    border-color: var(--gold);
+}
+
+.hero .actions .btn-outline:active {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* ------------------------------------------
+   4. TOMBOL KONSULTASI NAVIGASI ATAS
+------------------------------------------ */
+
+.navcta {
+    border-bottom: 3px solid #98732e;
+}
+
+.navcta:hover {
+    background: var(--gold2);
+    color: var(--black);
+    box-shadow:
+        0 8px 0 #98732e,
+        0 13px 24px rgba(212, 175, 55, .2);
+}
+
+/* ------------------------------------------
+   5. SILVER - LIHAT DEMO DAN KONSULTASI
+------------------------------------------ */
+
+.tier-panel.silver .choose-btn,
+.tier-panel.silver .demo-button,
+.vbw-package-card.silver .choose-btn,
+.vbw-package-card.silver .demo-button {
+    border-bottom: 3px solid #89939f !important;
+    box-shadow:
+        0 5px 0 #89939f,
+        0 8px 18px rgba(80, 90, 105, .15);
+}
+
+/* Bertukar warna saat diarahkan */
+.tier-panel.silver .choose-btn:hover,
+.tier-panel.silver .demo-button:hover,
+.vbw-package-card.silver .choose-btn:hover,
+.vbw-package-card.silver .demo-button:hover {
+    background: #343a42 !important;
+    color: #f0f2f5 !important;
+    border-color: #343a42 !important;
+}
+
+/* ------------------------------------------
+   6. GOLD - LIHAT DEMO DAN KONSULTASI
+------------------------------------------ */
+
+.tier-panel.gold .choose-btn,
+.tier-panel.gold .demo-button,
+.vbw-package-card.gold .choose-btn,
+.vbw-package-card.gold .demo-button {
+    border-bottom: 3px solid #98732e !important;
+    box-shadow:
+        0 5px 0 #98732e,
+        0 8px 18px rgba(180, 140, 25, .18);
+}
+
+/* Bertukar warna saat diarahkan */
+.tier-panel.gold .choose-btn:hover,
+.tier-panel.gold .demo-button:hover,
+.vbw-package-card.gold .choose-btn:hover,
+.vbw-package-card.gold .demo-button:hover {
+    background: #30240d !important;
+    color: #f5df9b !important;
+    border-color: #30240d !important;
+}
+
+/* ------------------------------------------
+   7. PLATINUM - LIHAT DEMO DAN KONSULTASI
+------------------------------------------ */
+
+.tier-panel.platinum .choose-btn,
+.tier-panel.platinum .demo-button,
+.vbw-package-card.platinum .choose-btn,
+.vbw-package-card.platinum .demo-button {
+    border-bottom: 3px solid #929eaa !important;
+    box-shadow:
+        0 5px 0 #929eaa,
+        0 8px 18px rgba(120, 135, 150, .18);
+}
+
+/* Bertukar warna saat diarahkan */
+.tier-panel.platinum .choose-btn:hover,
+.tier-panel.platinum .demo-button:hover,
+.vbw-package-card.platinum .choose-btn:hover,
+.vbw-package-card.platinum .demo-button:hover {
+    background: #303943 !important;
+    color: #f1f3f6 !important;
+    border-color: #303943 !important;
+}
+
+/* ------------------------------------------
+   8. TOMBOL WHATSAPP DAN KONSULTASI
+------------------------------------------ */
+
+.contactbox .btn:hover,
+.contactbox a[href*="wa.me"]:hover,
+.contactbox a[href*="whatsapp"]:hover,
+a[href*="wa.me"]:hover,
+a[href*="whatsapp"]:hover,
+.whatsapp-btn:hover,
+.btn-whatsapp:hover {
+    filter: brightness(1.08);
+}
+
+/* ------------------------------------------
+   9. AKSESIBILITAS
+------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+    .btn::after,
+    .navcta::after,
+    .choose-btn::after,
+    .demo-button::after,
+    .category-links a::after,
+    a[href*="wa.me"]::after,
+    a[href*="whatsapp"]::after,
+    .whatsapp-btn::after,
+    .btn-whatsapp::after {
+        animation: none !important;
+    }
+}
+
+
+/* ==========================================
+   VEBBEWEB - FIX EFEK 3D TOMBOL
+   1. CEK PAKET SILVER, GOLD, PLATINUM
+   2. KIRIM KONSULTASI VIA WHATSAPP
+========================================== */
+
+
+/* ==========================================
+   1. TOMBOL CEK PAKET
+========================================== */
+
+.tier-panel .choose-btn,
+.vbw-package-card .choose-btn {
+    position: relative;
+    transform: translateY(0);
+    box-shadow:
+        0 5px 0 rgba(0, 0, 0, .22),
+        0 8px 16px rgba(0, 0, 0, .12) !important;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background-color .25s ease,
+        color .25s ease !important;
+}
+
+.tier-panel .choose-btn:hover,
+.vbw-package-card .choose-btn:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 8px 0 rgba(0, 0, 0, .18),
+        0 13px 22px rgba(0, 0, 0, .16) !important;
+}
+
+.tier-panel .choose-btn:active,
+.vbw-package-card .choose-btn:active {
+    transform: translateY(3px) !important;
+
+    box-shadow:
+        0 2px 0 rgba(0, 0, 0, .18),
+        0 3px 7px rgba(0, 0, 0, .12) !important;
+}
+
+
+/* ==========================================
+   2. TOMBOL WHATSAPP KONSULTASI
+========================================== */
+
+.contactbox a[href*="wa.me"],
+.contactbox a[href*="whatsapp"],
+.contact-form a[href*="wa.me"],
+.contact-form a[href*="whatsapp"],
+.consultation-form a[href*="wa.me"],
+.consultation-form a[href*="whatsapp"] {
+    position: relative;
+    transform: translateY(0);
+
+    box-shadow:
+        0 5px 0 rgba(0, 0, 0, .22),
+        0 8px 16px rgba(0, 0, 0, .12) !important;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        filter .25s ease !important;
+}
+
+.contactbox a[href*="wa.me"]:hover,
+.contactbox a[href*="whatsapp"]:hover,
+.contact-form a[href*="wa.me"]:hover,
+.contact-form a[href*="whatsapp"]:hover,
+.consultation-form a[href*="wa.me"]:hover,
+.consultation-form a[href*="whatsapp"]:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 8px 0 rgba(0, 0, 0, .18),
+        0 13px 22px rgba(0, 0, 0, .16) !important;
+}
+
+.contactbox a[href*="wa.me"]:active,
+.contactbox a[href*="whatsapp"]:active,
+.contact-form a[href*="wa.me"]:active,
+.contact-form a[href*="whatsapp"]:active,
+.consultation-form a[href*="wa.me"]:active,
+.consultation-form a[href*="whatsapp"]:active {
+    transform: translateY(3px) !important;
+
+    box-shadow:
+        0 2px 0 rgba(0, 0, 0, .18),
+        0 3px 7px rgba(0, 0, 0, .12) !important;
+}
+
+
+/* =========================================
+   HERO BERANDA — DARK BUILDING BACKGROUND
+   VEBBEWEB.COM
+   HANYA MENGGANTI LATAR BELAKANG
+========================================= */
+
+.hero {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 10, 9, .94) 0%,
+            rgba(9, 10, 9, .84) 38%,
+            rgba(9, 10, 9, .65) 68%,
+            rgba(9, 10, 9, .48) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(9, 10, 9, .45),
+            transparent 70%
+        ),
+        url("images/hero-building-dark.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 92px 0 100px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* TABLET */
+@media (max-width: 800px) {
+    .hero {
+        background-position: 58% center;
+        padding: 70px 0;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+    .hero {
+        background-position: 60% center;
+    }
+}
+
+
+
+/* VEBBEWEB: dropdown layanan dan kontak WhatsApp global */
+.nav-dropdown{position:relative;display:flex;align-items:center}
+.nav-drop-toggle{display:inline-flex;align-items:center;gap:6px;padding:10px 0;border:0;background:transparent;color:#eee;font:600 14px inherit;cursor:pointer}
+.nav-drop-toggle:hover,.nav-dropdown.open .nav-drop-toggle{color:var(--gold2,#f0d99b)}
+.nav-drop-arrow{font-size:13px;transition:transform .2s ease}
+.nav-dropdown.open .nav-drop-arrow{transform:rotate(180deg)}
+.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 14px);left:-16px;z-index:1200;min-width:220px;padding:9px;border:1px solid rgba(212,175,101,.28);border-radius:12px;background:#10100e;box-shadow:0 18px 42px rgba(0,0,0,.32)}
+.nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu,.nav-dropdown.open .nav-dropdown-menu{display:grid}
+.nav-dropdown-menu a{display:block;width:100%;padding:11px 12px!important;border-radius:7px;color:#eee!important;font-size:12px!important;text-decoration:none;white-space:nowrap}
+.nav-dropdown-menu a::after{display:none!important}
+.nav-dropdown-menu a:hover{background:rgba(212,175,101,.12);color:#f0d99b!important}
+.vbw-floating-contact{position:fixed;right:22px;bottom:22px;z-index:13000;width:60px;height:60px;display:grid;place-items:center;border:0;border-radius:50%;background:#169b59;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.28);font-size:28px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.vbw-floating-contact:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.34)}
+.vbw-contact-overlay{position:fixed;inset:0;z-index:13001;display:none;align-items:flex-end;justify-content:flex-end;padding:22px;background:rgba(0,0,0,.48)}
+.vbw-contact-overlay.open{display:flex}
+.vbw-contact-card{width:min(360px,100%);padding:20px;border:1px solid rgba(212,175,101,.35);border-radius:18px;background:#111;color:#fff;box-shadow:0 20px 70px rgba(0,0,0,.4)}
+.vbw-contact-card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.vbw-contact-card h2{margin:0;color:#f0d99b;font-size:18px}
+.vbw-contact-card p{margin:0 0 15px;color:#c9c5bc;font-size:12px;line-height:1.6}
+.vbw-contact-close{width:34px;height:34px;border:1px solid rgba(255,255,255,.2);border-radius:50%;background:#202020;color:#fff;font-size:22px;cursor:pointer}
+.vbw-contact-choice{width:100%;display:flex;align-items:center;gap:11px;margin-top:9px;padding:13px 14px;border:1px solid rgba(212,175,101,.32);border-radius:11px;background:#1c1c19;color:#fff;text-align:left;text-decoration:none;cursor:pointer}
+.vbw-contact-choice:hover{background:rgba(212,175,101,.13);border-color:#d4af65}
+.vbw-contact-choice b{display:block;font-size:13px;color:#f3e2b9}
+.vbw-contact-choice small{display:block;margin-top:3px;color:#bcb8ae;font-size:11px;line-height:1.4}
+.vbw-estimator-cta{display:flex;justify-content:center;margin:22px 0 8px;padding:16px;border:1px solid rgba(180,150,90,.28);border-radius:12px;background:#fbf8f0}
+.vbw-estimator-cta a{width:100%;max-width:340px;text-align:center}
+@media(max-width:1050px){.nav{gap:13px}.links{gap:13px;font-size:12px}.links>a,.nav-drop-toggle{font-size:12px}.brand img{width:142px}}
+@media(max-width:800px){.nav-dropdown{display:block;width:100%}.nav-drop-toggle{width:100%;justify-content:space-between;padding:12px 0;font-size:14px}.nav-dropdown-menu{position:static;min-width:0;margin:0 0 6px 10px;padding:5px;border:0;border-left:1px solid rgba(212,175,101,.35);border-radius:0;background:transparent;box-shadow:none}.nav-dropdown-menu a{padding:10px 12px!important}.vbw-contact-overlay{padding:12px}.vbw-contact-card{width:100%}.vbw-floating-contact{right:15px;bottom:15px;width:56px;height:56px}}
+
+.vbw-catalogs.is-examples #vbwModalEstimateAction{display:none!important}
+
+
+/* NAVBAR KOMPAK UNTUK MENU TAMBAHAN */
+@media (max-width: 950px){
+  .nav{position:relative;gap:14px}
+  .menu{display:block;flex:0 0 auto}
+  .links{display:none;position:absolute;top:81px;left:0;right:0;z-index:1100;background:#0a0b09;padding:18px 22px;flex-direction:column;align-items:stretch;border-top:1px solid #333;gap:8px;max-height:calc(100vh - 92px);overflow-y:auto}
+  .links.open{display:flex}
+  .links>a{width:100%;padding:11px 0;font-size:13px}
+  .nav-dropdown{width:100%}
+  .nav-drop-toggle{width:100%;justify-content:space-between;padding:11px 0;font-size:13px}
+  .nav-dropdown-menu{position:static;min-width:0;margin:0 0 5px 10px;padding:5px;border:0;border-left:1px solid rgba(212,175,101,.35);border-radius:0;background:transparent;box-shadow:none}
+  .nav-dropdown-menu a{padding:9px 12px!important}
+  .brand img{width:140px}
+}
+
+
+/* =====================================================
+   VEBBEWEB — FIX EFEK 3D TOMBOL PAKET (DEFAULT STATE)
+   Mengatasi aturan lama box-shadow:none !important.
+   Warna, background, border, dan fungsi tombol dipertahankan.
+===================================================== */
+
+html body .vbw-package-card:is(.silver, .gold, .platinum) .vbw-package-actions :is(.btn, button, a[class*="btn"], input[type="button"], input[type="submit"]) {
+    position: relative !important;
+    transform: translateY(-2px) !important;
+    box-shadow:
+        0 5px 0 rgba(0, 0, 0, .32),
+        0 8px 14px rgba(0, 0, 0, .20) !important;
+    transition:
+        transform .22s ease,
+        box-shadow .22s ease,
+        filter .22s ease !important;
+}
+
+html body .vbw-package-card:is(.silver, .gold, .platinum) .vbw-package-actions :is(.btn, button, a[class*="btn"], input[type="button"], input[type="submit"]):hover {
+    transform: translateY(-4px) !important;
+    box-shadow:
+        0 7px 0 rgba(0, 0, 0, .32),
+        0 12px 18px rgba(0, 0, 0, .22) !important;
+    filter: brightness(1.04);
+}
+
+html body .vbw-package-card:is(.silver, .gold, .platinum) .vbw-package-actions :is(.btn, button, a[class*="btn"], input[type="button"], input[type="submit"]):active {
+    transform: translateY(2px) !important;
+    box-shadow:
+        0 1px 0 rgba(0, 0, 0, .24),
+        0 2px 5px rgba(0, 0, 0, .16) !important;
+    filter: brightness(.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html body .vbw-package-card:is(.silver, .gold, .platinum) .vbw-package-actions :is(.btn, button, a[class*="btn"], input[type="button"], input[type="submit"]) {
+        transition: none !important;
+    }
+}
+

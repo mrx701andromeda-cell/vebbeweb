@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Jelajahi contoh website VEBBEWEB berdasarkan kategori, jenis paket, dan level." name="description"/>
+<meta content="#090909" name="theme-color"/>
+<title>Contoh Website | VEBBEWEB</title>
+<link href="assets/style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<style>
+
+/* =====================================
+   PAGE HERO
+===================================== */
+
+.pagehero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.pagehero .eyebrow {
+    animation: serviceRise .65s .05s both;
+}
+
+.pagehero h1 {
+    animation: serviceRise .7s .13s both;
+    letter-spacing: -1px;
+}
+
+.pagehero p {
+    animation: serviceRise .7s .21s both;
+}
+
+/* =====================================
+   SERVICE LIST
+===================================== */
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.service-line {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    min-width: 0;
+    padding: 27px 25px;
+
+    border: 1px solid rgba(212,175,55,.17);
+    border-radius: 15px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.045),
+        rgba(255,255,255,.015)
+    );
+
+    overflow: hidden;
+
+    animation: serviceRise .6s backwards;
+
+    transition:
+        transform .3s cubic-bezier(.2,.8,.2,1),
+        border-color .3s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+/* ANIMATION DELAY */
+
+.service-line:nth-child(1) { animation-delay: .04s; }
+.service-line:nth-child(2) { animation-delay: .08s; }
+.service-line:nth-child(3) { animation-delay: .12s; }
+.service-line:nth-child(4) { animation-delay: .16s; }
+.service-line:nth-child(5) { animation-delay: .20s; }
+.service-line:nth-child(6) { animation-delay: .24s; }
+.service-line:nth-child(7) { animation-delay: .28s; }
+.service-line:nth-child(8) { animation-delay: .32s; }
+.service-line:nth-child(9) { animation-delay: .36s; }
+.service-line:nth-child(10) { animation-delay: .40s; }
+.service-line:nth-child(11) { animation-delay: .44s; }
+.service-line:nth-child(12) { animation-delay: .48s; }
+
+/* CARD HOVER */
+
+.service-line:hover {
+    transform: translateY(-4px);
+    border-color: rgba(212,175,55,.5);
+
+    background: linear-gradient(
+        145deg,
+        rgba(212,175,55,.075),
+        rgba(255,255,255,.025)
+    );
+
+    box-shadow: 0 10px 22px rgba(0,0,0,.18);
+}
+
+/* SERVICE NUMBER */
+
+.service-line > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 43px;
+    height: 43px;
+
+    border: 1px solid rgba(212,175,55,.4);
+    border-radius: 11px;
+
+    color: #f5dc85;
+    font-size: 13px;
+    font-weight: 800;
+
+    background: rgba(212,175,55,.08);
+}
+
+/* SERVICE CONTENT */
+
+.service-line div {
+    min-width: 0;
+}
+
+.service-line h2 {
+    margin: 3px 0 9px;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.service-line p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: .72;
+}
+
+/* =====================================
+   BOTTOM CTA
+===================================== */
+
+.service-cta {
+    margin-top: 55px;
+    padding: 35px;
+
+    text-align: center;
+
+    border: 1px solid rgba(212,175,55,.28);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(212,175,55,.09),
+        rgba(255,255,255,.025)
+    );
+}
+
+.service-cta h2 {
+    margin-top: 0;
+}
+
+.service-cta p {
+    opacity: .75;
+    line-height: 1.8;
+}
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+@keyframes serviceRise {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:760px) {
+    .service-list {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .service-line {
+        padding: 23px 20px;
+    }
+
+    .service-cta {
+        padding: 27px 20px;
+    }
+}
+
+@media(max-width:480px) {
+    .service-line {
+        gap: 15px;
+        padding: 19px 16px;
+    }
+
+    .service-line > span {
+        width: 37px;
+        height: 37px;
+        font-size: 12px;
+    }
+
+    .service-line h2 {
+        font-size: 16px;
+    }
+
+    .service-line p {
+        font-size: 12px;
+    }
+
+    .pagehero h1 {
+        letter-spacing: -.5px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media(prefers-reduced-motion: reduce) {
+    .service-line,
+    .pagehero .eyebrow,
+    .pagehero h1,
+    .pagehero p {
+        animation: none !important;
+    }
+}
+
+/* LANGUAGE + RESPONSIVE DEVICE PREVIEW */
+
+.vbw-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 8px;
+}
+
+.vbw-language-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.vbw-language,
+.vbw-preview-open {
+    min-height: 40px;
+    border: 1px solid rgba(212,175,101,.48);
+    border-radius: 9px;
+    background: #111;
+    color: #f0d99b;
+    padding: 0 12px;
+    font: 700 12px "DM Sans",sans-serif;
+    cursor: pointer;
+}
+
+.vbw-language {
+    min-width: 58px;
+}
+
+.vbw-preview-open {
+    letter-spacing: .2px;
+    transition: transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+
+.vbw-preview-open:hover {
+    transform: translateY(-2px);
+    background: #292116;
+    box-shadow: 0 7px 18px rgba(212,175,101,.16);
+}
+
+.vbw-preview-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0,0,0,.88);
+    backdrop-filter: blur(9px);
+}
+
+.vbw-preview-overlay.is-open {
+    display: flex;
+}
+
+.vbw-preview-panel {
+    width: min(100%,1360px);
+    height: min(94vh,900px);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid rgba(212,175,101,.35);
+    border-radius: 18px;
+    background: #111;
+    box-shadow: 0 25px 90px rgba(0,0,0,.55);
+}
+
+.vbw-preview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #fff;
+}
+
+.vbw-preview-title {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: .3px;
+}
+
+.vbw-preview-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.vbw-device,
+.vbw-preview-close {
+    border: 1px solid rgba(212,175,101,.35);
+    border-radius: 9px;
+    background: #191919;
+    color: #eee;
+    padding: 9px 13px;
+    font: 700 12px "DM Sans",sans-serif;
+    cursor: pointer;
+}
+
+.vbw-device[aria-pressed="true"] {
+    background: #d4af65;
+    color: #111;
+    border-color: #d4af65;
+}
+
+.vbw-preview-close {
+    font-size: 18px;
+    line-height: 1;
+    padding: 7px 11px;
+}
+
+.vbw-preview-stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 12px;
+
+    background: repeating-linear-gradient(
+        45deg,
+        #191919,
+        #191919 10px,
+        #161616 10px,
+        #161616 20px
+    );
+}
+
+.vbw-preview-frame {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    flex: none;
+    transform-origin: center center;
+    translate: -50% -50%;
+    border: 7px solid #292929;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 12px 40px rgba(0,0,0,.45);
+    overflow: hidden;
+}
+
+.vbw-preview-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #fff;
+}
+
+.vbw-preview-caption {
+    text-align: center;
+    color: rgba(255,255,255,.58);
+    font-size: 11px;
+}
+
+.vbw-language:focus-visible,
+.vbw-preview-open:focus-visible,
+.vbw-device:focus-visible,
+.vbw-preview-close:focus-visible {
+    outline: 2px solid #f0d99b;
+    outline-offset: 3px;
+}
+
+.vbw-in-preview-frame .topbar {
+    position: relative;
+}
+
+@media(max-width:900px) {
+    .vbw-tools {
+        margin: 10px 0 0;
+    }
+
+    .vbw-preview-open,
+    .vbw-language {
+        min-height: 38px;
+    }
+}
+
+@media(max-width:600px) {
+    .vbw-preview-overlay {
+        padding: 8px;
+    }
+
+    .vbw-preview-panel {
+        height: 96vh;
+        padding: 10px;
+        border-radius: 13px;
+    }
+
+    .vbw-preview-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .vbw-preview-actions {
+        width: 100%;
+    }
+
+    .vbw-device {
+        flex: 1;
+    }
+
+    .vbw-preview-close {
+        position: absolute;
+        right: 18px;
+        top: 16px;
+    }
+}
+
+
+</style>
+<style id="vbw-service-route-cards">.service-route-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.service-route-card{padding:25px;border:1px solid rgba(212,175,55,.25);border-radius:16px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015));display:flex;flex-direction:column;align-items:flex-start;gap:10px}.service-route-card>span{color:#e4c77f;font-size:10px;letter-spacing:1.5px;font-weight:800}.service-route-card h3{margin:4px 0}.service-route-card p{font-size:13px;line-height:1.75;opacity:.76;flex:1}.service-route-card .btn{margin-top:8px}@media(max-width:850px){.service-route-grid{grid-template-columns:1fr}}</style>
+<style id="vbw-integrated-generator-style">
+.website-generator-section{padding:58px 0;background:linear-gradient(145deg,#111 0%,#1b1710 100%);color:#f7f4ed}
+.website-generator-section .wrap{max-width:1600px}
+.website-generator-panel{max-width:none;margin:0 auto;padding:clamp(20px,4vw,34px);border:1px solid rgba(211,174,102,.32);border-radius:22px;background:linear-gradient(145deg,#1d1d1d,#111);box-shadow:0 20px 65px #0005}
+.website-generator-panel h2{margin:0 0 8px;color:#f7f4ed}.website-generator-panel>p{margin:0 0 24px;color:#bbb;line-height:1.7}
+.vbw-generator-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vbw-generator-field label{display:block;margin:0 0 8px;color:#d8bd82;font-size:13px;font-weight:700}
+.vbw-generator-field select{width:100%;min-height:48px;padding:10px 12px;border:1px solid #51452e;border-radius:10px;background:#101010;color:#fff;font:inherit}
+.vbw-generator-actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.vbw-generator-show{border:0;border-radius:9px;padding:13px 22px;background:linear-gradient(120deg,#b88d48,#e4ca8b);color:#17130c;font-weight:800;cursor:pointer}
+.vbw-generator-preview{position:relative;margin-top:24px;border:1px solid rgba(211,174,102,.16);border-radius:16px;overflow:hidden;background:#0d0d0d;isolation:isolate;animation:vbwNanoBreathe 10s ease-in-out infinite}
+.vbw-generator-preview::before{content:"";position:absolute;inset:0;z-index:5;padding:1px;border-radius:inherit;pointer-events:none;background:conic-gradient(from var(--vbw-nano-angle),transparent 0deg,transparent 236deg,rgba(228,199,127,.05) 262deg,rgba(228,199,127,.42) 312deg,rgba(255,238,200,.7) 338deg,transparent 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude;animation:vbwNanoOrbit 22s linear infinite}
+@property --vbw-nano-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes vbwNanoOrbit{to{--vbw-nano-angle:360deg}}
+@keyframes vbwNanoBreathe{0%,100%{box-shadow:0 0 0 1px rgba(211,174,102,.03),0 18px 60px rgba(0,0,0,.45),0 0 26px rgba(211,174,102,.035)}50%{box-shadow:0 0 0 1px rgba(211,174,102,.07),0 18px 60px rgba(0,0,0,.45),0 0 46px rgba(211,174,102,.09)}}
+.vbw-generator-preview-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 16px;background:linear-gradient(180deg,#1a1a1a,#141414);border-bottom:1px solid rgba(211,174,102,.12);color:#e9e5dc;flex-wrap:wrap}
+.vbw-generator-preview-head strong{font-size:12.5px;font-weight:600;letter-spacing:.4px}
+.vbw-generator-device{display:flex;gap:4px;padding:3px;border:1px solid rgba(211,174,102,.16);border-radius:9px;background:rgba(0,0,0,.25)}
+.vbw-generator-device button{border:0;border-radius:6px;background:transparent;color:#b9b3a6;padding:5px 13px;font-size:12px;font-weight:600;letter-spacing:.3px;cursor:pointer;transition:background-color .25s,color .25s}
+.vbw-generator-device button:hover{color:#f1e3bd}
+.vbw-generator-device button.active{background:rgba(211,174,102,.9);color:#17130c}
+.vbw-generator-stage{position:relative;display:flex;justify-content:center;align-items:flex-start;height:min(84vh,940px);min-height:540px;padding:16px;background:radial-gradient(ellipse at 50% 0%,#1b1b1b 0%,#0d0d0d 70%);overflow:hidden}
+.vbw-generator-viewport{position:relative;flex:none;display:none;transition:width .35s ease,height .35s ease}
+.vbw-generator-viewport iframe{position:absolute;top:0;left:0;display:block;border:0;border-radius:6px;background:#fff;transform-origin:top left;max-width:none;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+@media(prefers-reduced-motion:reduce){.vbw-generator-preview,.vbw-generator-preview::before{animation:none}.vbw-generator-viewport{transition:none}}
+.vbw-generator-placeholder{margin:auto;max-width:520px;padding:35px 20px;color:#aaa;text-align:center;line-height:1.7}
+.service-example-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;white-space:nowrap}
+.service-line{position:relative}.service-line .service-example-btn{margin-left:0}
+@media(max-width:760px){.vbw-generator-grid{grid-template-columns:1fr}.vbw-generator-preview-head{align-items:flex-start}.vbw-generator-stage{min-height:460px;height:72vh;padding:8px}}
+</style>
+<style id="vbw-full-preview">
+.pagehero{padding:28px 0 16px!important;min-height:0!important}
+.pagehero h1{margin:6px 0!important}
+#website-generator{padding:8px 0 20px!important;margin:0!important}
+#website-generator>.wrap{width:calc(100% - 20px)!important;max-width:none!important;margin:0 auto!important}
+#website-generator .website-generator-panel{padding:10px!important;margin:0!important;border-radius:14px}
+#website-generator .website-generator-panel>.eyebrow,#website-generator .website-generator-panel>h2,#website-generator .website-generator-panel>p{display:none}
+#website-generator .vbw-generator-grid{margin:0!important;gap:8px}
+#website-generator .vbw-generator-field{margin:0}
+#website-generator .vbw-generator-field label{display:block;margin:0 0 4px;font-size:12px}
+#website-generator .vbw-step button{width:36px;height:36px}
+#website-generator .vbw-step{padding:3px}
+#website-generator .vbw-generator-preview{margin-top:8px}
+#website-generator .vbw-generator-stage{min-height:0;padding:6px}
+@media(max-width:760px){#website-generator>.wrap{width:calc(100% - 8px)!important}#website-generator .website-generator-panel{padding:6px!important}#website-generator .vbw-generator-field label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#website-generator .vbw-generator-grid{gap:4px}}
+#vbwToTop{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:90;padding:10px 14px;border:1px solid rgba(211,174,102,.6);border-radius:999px;background:#141414;color:#e2c583;font:600 13px/1 'DM Sans',sans-serif;cursor:pointer;display:none}
+#vbwToTop.is-visible{display:block}
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header class="topbar">
+<div class="wrap nav">
+<a aria-label="VEBBEWEB Beranda" class="brand" href="index.html">
+<img alt="VEBBEWEB" src="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png"/>
+</a>
+<button aria-controls="main-navigation" aria-expanded="false" aria-label="Buka menu" class="menu" type="button">☰</button>
+<nav aria-label="Navigasi utama" class="links" id="main-navigation">
+<a data-vbw-en="Home" data-vbw-id="Beranda" href="index.html">Beranda</a>
+<div class="nav-dropdown">
+<button aria-expanded="false" aria-haspopup="true" class="nav-drop-toggle" type="button">
+<span data-vbw-en="Services" data-vbw-id="Layanan">Layanan</span><span aria-hidden="true" class="nav-drop-arrow">⌄</span>
+</button>
+<div class="nav-dropdown-menu" role="menu"><a data-vbw-en="Website Categories" data-vbw-id="Kategori Website" href="layanan.html#kategori-website" role="menuitem">Kategori Website</a><a data-vbw-en="Website Examples" data-vbw-id="Contoh Website" href="contoh-website.html" role="menuitem">Contoh Website</a></div>
+</div>
+<a data-vbw-en="Packages" data-vbw-id="Paket" href="paket.html">Paket</a>
+<a data-vbw-en="Features" data-vbw-id="Fitur" href="fitur.html">Fitur</a>
+<a data-vbw-en="Domain &amp; Hosting" data-vbw-id="Domain &amp; Hosting" href="domain-hosting.html">Domain &amp; Hosting</a>
+<a data-vbw-en="How It Works" data-vbw-id="Cara Kerja" href="cara-kerja.html">Cara Kerja</a>
+<a data-vbw-en="FAQ" data-vbw-id="FAQ" href="faq.html">FAQ</a>
+<a data-vbw-en="Articles" data-vbw-id="Artikel" href="artikel.html">Artikel</a>
+<a data-vbw-en="Price Estimate" data-vbw-id="Estimasi Harga" href="estimasi-harga.html">Estimasi Harga</a>
+</nav>
+<div class="vbw-tools">
+<label class="vbw-language-label" for="vbwLanguage">Bahasa</label>
+<select aria-label="Pilih bahasa" class="vbw-language" id="vbwLanguage">
+<option value="id">ID</option>
+<option value="en">EN</option>
+</select>
+<button class="vbw-preview-open" id="vbwPreviewOpen" type="button">Preview</button>
+</div>
+</div>
+</header>
+<main>
+<section class="pagehero"><div class="wrap"><div class="eyebrow"><span data-vbw-en="WEBSITE EXAMPLES" data-vbw-id="CONTOH WEBSITE">CONTOH WEBSITE</span></div><h1><span data-vbw-en="Explore Website Examples" data-vbw-id="Jelajahi Contoh Website">Jelajahi Contoh Website</span></h1><p><span data-vbw-en="Choose a website category, package type, and level. Preview the selected demo directly on this page." data-vbw-id="Pilih kategori website, jenis paket, dan level. Lihat demo langsung di halaman ini.">Pilih kategori website, jenis paket, dan level. Lihat demo langsung di halaman ini.</span></p></div></section>
+<section class="website-generator-section" id="website-generator">
+<div class="wrap">
+<div class="website-generator-panel">
+<div class="eyebrow">CONTOH PAKET WEBSITE</div>
+<style>.vbw-step{display:flex;align-items:center;gap:6px;padding:5px;border:1px solid rgba(211,174,102,.28);border-radius:12px;background:#101010;touch-action:pan-y;user-select:none;cursor:grab}
+.vbw-step button{flex:none;width:44px;height:44px;border:0;border-radius:8px;background:rgba(211,174,102,.12);color:#e2c583;font-size:24px;line-height:1;cursor:pointer}
+.vbw-step button:hover{background:rgba(211,174,102,.9);color:#17130c}
+.vbw-step button:focus-visible{outline:2px solid #e2c583;outline-offset:2px}
+.vbw-step output{flex:1;min-width:0;text-align:center;color:#fff;line-height:1.35}
+.vbw-step.is-locked{opacity:.5}
+.vbw-step.is-locked button{pointer-events:none}
+</style>
+<h2>Jelajahi Contoh Website</h2>
+<p>Pilih jenis website, level paket, dan kategori. Website contoh akan langsung tampil di area generator ini tanpa membuka tab demo terpisah.</p>
+<div class="vbw-generator-grid">
+<div class="vbw-generator-field"><label for="vbwSiteType">Jenis Website</label><select id="vbwSiteType"><option value="landingpage">Landingpage — Single Page</option><option value="bisnisweb">Bisnis Web — Multipage</option><option value="signatureweb">Signature Web — Multipage</option><option value="enterprise">Enterprise — Web + Sistem</option></select></div>
+<div class="vbw-generator-field"><label for="vbwSiteLevel">Level Paket</label><select id="vbwSiteLevel"><option value="basic">Basic</option><option value="proficient">Proficient</option><option value="profesional">Profesional</option></select></div>
+<div class="vbw-generator-field"><label for="vbwSiteCategory">Kategori Website</label><select id="vbwSiteCategory">
+<option value="profil-perusahaan">01 — Profil Perusahaan</option><option value="restoran-kafe">02 — Restoran &amp; Kafe</option><option value="hotel-akomodasi">03 — Hotel &amp; Akomodasi</option><option value="rental-motor-mobil">04 — Rental Motor / Mobil</option><option value="travel-wisata">05 — Travel &amp; Wisata</option><option value="villa">06 — Villa</option><option value="properti">07 — Properti</option><option value="rumah-kos">08 — Rumah Kos</option><option value="katalog-produk">09 — Katalog Produk</option><option value="portofolio-pribadi">10 — Portofolio Pribadi</option><option value="laundry-perawatan-pakaian">11 — Laundry &amp; Perawatan Pakaian</option><option value="spa-relaksasi">12 — Spa &amp; Relaksasi</option>
+</select></div></div>
+<div class="vbw-generator-preview"><div class="vbw-generator-preview-head"><strong id="vbwGeneratorTitle">Preview Website</strong><div class="vbw-generator-device"><button aria-pressed="true" class="active" data-vbw-size="desktop" type="button">Desktop</button><button aria-pressed="false" data-vbw-size="tablet" type="button">Tablet</button><button aria-pressed="false" data-vbw-size="mobile" type="button">HP</button></div></div><div class="vbw-generator-stage" id="vbwGeneratorStage"><div class="vbw-generator-placeholder" id="vbwGeneratorPlaceholder">Memuat contoh website…</div><div class="vbw-generator-viewport" id="vbwGeneratorViewport"><iframe id="vbwGeneratorFrame" loading="lazy" title="Preview website pilihan"></iframe></div></div></div>
+</div></div></section>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="wrap footerrow">
+<div>
+<img alt="VEBBEWEB" src="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png" style="width:155px;height:55px;object-fit:contain;object-position:left"/>
+<p>
+<span data-vbw-en="Build • Create • Grow" data-vbw-id="Bangun • Ciptakan • Berkembang">Bangun • Ciptakan • Berkembang</span>
+</p>
+</div>
+<div>
+<b>VEBBEWEB</b>
+<p>
+<span data-vbw-en="Website Development Studio" data-vbw-id="Studio Pengembangan Website">Studio Pengembangan Website</span>
+</p>
+<p>
+<span data-vbw-en="© 2026 VEBBEWEB. All rights reserved." data-vbw-id="© 2026 VEBBEWEB. Hak cipta dilindungi.">© 2026 VEBBEWEB. Hak cipta dilindungi.</span>
+</p>
+</div>
+</div>
+</footer>
+<!-- RESPONSIVE DEVICE PREVIEW -->
+<div aria-hidden="true" class="vbw-preview-overlay" id="vbwPreviewOverlay">
+<section aria-label="Pratinjau tampilan responsif" aria-modal="true" class="vbw-preview-panel" role="dialog">
+<div class="vbw-preview-top">
+<div class="vbw-preview-title" id="vbwPreviewTitle">Pratinjau tampilan responsif</div>
+<div class="vbw-preview-actions">
+<button aria-pressed="false" class="vbw-device" data-device="mobile" type="button">HP</button>
+<button aria-pressed="false" class="vbw-device" data-device="tablet" type="button">Tablet</button>
+<button aria-pressed="true" class="vbw-device" data-device="desktop" type="button">Desktop</button>
+<button aria-label="Tutup preview" class="vbw-preview-close" id="vbwPreviewClose" type="button">×</button>
+</div>
+</div>
+<div class="vbw-preview-stage" id="vbwPreviewStage">
+<div class="vbw-preview-frame" id="vbwPreviewFrame">
+<iframe id="vbwPreviewIframe" title="Pratinjau halaman Layanan VEBBEWEB"></iframe>
+</div>
+</div>
+<div class="vbw-preview-caption" id="vbwPreviewCaption">Desktop · 1200 px</div>
+</section>
+</div>
+<!-- SHARED JAVASCRIPT -->
+<script defer="" src="assets/script.js"></script>
+<script>
+(() => {
+  "use strict";
+
+  const languageSelect = document.getElementById("vbwLanguage");
+  const languageItems = document.querySelectorAll("[data-vbw-id][data-vbw-en]");
+
+  const previewOverlay = document.getElementById("vbwPreviewOverlay");
+  const previewStage = document.getElementById("vbwPreviewStage");
+  const previewFrame = document.getElementById("vbwPreviewFrame");
+  const previewIframe = document.getElementById("vbwPreviewIframe");
+  const previewCaption = document.getElementById("vbwPreviewCaption");
+  const previewTitle = document.getElementById("vbwPreviewTitle");
+
+  let currentDevice = "desktop";
+
+  const deviceWidths = {
+    mobile: 390,
+    tablet: 768,
+    desktop: 1200
+  };
+
+  function setLanguage(language) {
+    const english = language === "en";
+
+    languageItems.forEach((element) => {
+      element.textContent = english
+        ? element.dataset.vbwEn
+        : element.dataset.vbwId;
+    });
+
+    document.documentElement.lang = english ? "en" : "id";
+
+    document.title = english
+      ? "Services | VEBBEWEB"
+      : "Layanan | VEBBEWEB";
+
+    if (languageSelect) {
+      languageSelect.value = english ? "en" : "id";
+    }
+
+    if (previewTitle) {
+      previewTitle.textContent = english
+        ? "Responsive Website Preview"
+        : "Pratinjau tampilan responsif";
+    }
+
+    updatePreviewCaption();
+  }
+
+  function updatePreviewCaption() {
+    if (!previewCaption) return;
+
+    const english = languageSelect?.value === "en";
+
+    const names = english
+      ? {
+          mobile: "Mobile",
+          tablet: "Tablet",
+          desktop: "Desktop"
+        }
+      : {
+          mobile: "HP",
+          tablet: "Tablet",
+          desktop: "Desktop"
+        };
+
+    previewCaption.textContent =
+      `${names[currentDevice]} · ${deviceWidths[currentDevice]} px`;
+  }
+
+  function resizePreview(device) {
+    if (!deviceWidths[device] || !previewStage || !previewFrame) {
+      return;
+    }
+
+    currentDevice = device;
+
+    const width = deviceWidths[device];
+
+    const availableWidth = Math.max(
+      220,
+      previewStage.clientWidth - 36
+    );
+
+    const availableHeight = Math.max(
+      240,
+      previewStage.clientHeight - 30
+    );
+
+    const scale = Math.min(
+      availableWidth / width,
+      availableHeight / 820,
+      1
+    );
+
+    previewFrame.style.width = width + "px";
+    previewFrame.style.height = "820px";
+    previewFrame.style.transform = `scale(${scale})`;
+
+    document.querySelectorAll(".vbw-device").forEach(button => {
+      button.setAttribute(
+        "aria-pressed",
+        String(button.dataset.device === device)
+      );
+    });
+
+    updatePreviewCaption();
+  }
+
+  function openPreview() {
+    if (!previewOverlay) return;
+
+    previewOverlay.classList.add("is-open");
+    previewOverlay.setAttribute("aria-hidden", "false");
+
+    document.body.style.overflow = "hidden";
+
+    if (!previewIframe.dataset.loaded) {
+      const previewUrl = new URL(window.location.href);
+
+      previewUrl.searchParams.set("vbw-preview-frame", "1");
+
+      previewIframe.src = previewUrl.href;
+      previewIframe.dataset.loaded = "1";
+
+      previewIframe.addEventListener("load", () => {
+        try {
+          previewIframe.contentWindow.postMessage({
+            type: "vbw-language-change",
+            language: languageSelect?.value || "id"
+          }, "*");
+        } catch (_) {}
+      });
+
+    } else {
+      try {
+        previewIframe.contentWindow.postMessage({
+          type: "vbw-language-change",
+          language: languageSelect?.value || "id"
+        }, "*");
+      } catch (_) {}
+    }
+
+    requestAnimationFrame(() => {
+      resizePreview(currentDevice);
+    });
+  }
+
+  function closePreview() {
+    previewOverlay?.classList.remove("is-open");
+
+    previewOverlay?.setAttribute("aria-hidden", "true");
+
+    document.body.style.overflow = "";
+  }
+
+  document.getElementById("vbwPreviewOpen")
+    ?.addEventListener("click", openPreview);
+
+  document.getElementById("vbwPreviewClose")
+    ?.addEventListener("click", closePreview);
+
+  previewOverlay?.addEventListener("click", event => {
+    if (event.target === previewOverlay) {
+      closePreview();
+    }
+  });
+
+  document.querySelectorAll(".vbw-device").forEach(button => {
+    button.addEventListener("click", () => {
+      resizePreview(button.dataset.device);
+    });
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      closePreview();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (previewOverlay?.classList.contains("is-open")) {
+      resizePreview(currentDevice);
+    }
+  });
+
+  languageSelect?.addEventListener("change", () => {
+    setLanguage(languageSelect.value);
+
+    try {
+      previewIframe?.contentWindow?.postMessage({
+        type: "vbw-language-change",
+        language: languageSelect.value
+      }, "*");
+    } catch (_) {}
+  });
+
+  const isPreviewFrame = new URLSearchParams(
+    window.location.search
+  ).has("vbw-preview-frame");
+
+  if (isPreviewFrame) {
+    document.documentElement.classList.add("vbw-in-preview-frame");
+
+    document.querySelector(".vbw-tools")?.remove();
+    document.querySelector(".navcta")?.remove();
+
+    previewOverlay?.remove();
+  }
+
+  // Bahasa Indonesia sebagai bahasa default
+  setLanguage("id");
+
+  window.addEventListener("message", event => {
+    if (event.data?.type === "vbw-language-change") {
+      setLanguage(event.data.language);
+    }
+  });
+
+})();
+</script>
+<script id="vbw-integrated-generator-script">
+(()=>{
+ const type=document.getElementById('vbwSiteType'),level=document.getElementById('vbwSiteLevel'),category=document.getElementById('vbwSiteCategory');
+ const frame=document.getElementById('vbwGeneratorFrame'),viewport=document.getElementById('vbwGeneratorViewport'),stage=document.getElementById('vbwGeneratorStage'),placeholder=document.getElementById('vbwGeneratorPlaceholder'),title=document.getElementById('vbwGeneratorTitle');
+ if(!type||!level||!category||!frame||!stage)return;
+ const names={'profil-perusahaan':'Profil Perusahaan','restoran-kafe':'Restoran & Kafe','hotel-akomodasi':'Hotel & Akomodasi','rental-motor-mobil':'Rental Motor / Mobil','travel-wisata':'Travel & Wisata','villa':'Villa','properti':'Properti','rumah-kos':'Rumah Kos','katalog-produk':'Katalog Produk','portofolio-pribadi':'Portofolio Pribadi','laundry-perawatan-pakaian':'Laundry & Perawatan Pakaian','spa-relaksasi':'Spa & Relaksasi'};
+ const typeNames={landingpage:'Landingpage',bisnisweb:'Bisnis Web',signatureweb:'Signature Web',enterprise:'Enterprise'};
+ const params=new URLSearchParams(location.search);
+ if(params.get('kategori')&&names[params.get('kategori')])category.value=params.get('kategori');
+ if(['landingpage','bisnisweb','signatureweb','enterprise'].includes(params.get('jenis')))type.value=params.get('jenis');
+ if(type.value==='enterprise')level.value='profesional';
+ type.addEventListener('change',()=>{if(type.value==='enterprise'){level.value='profesional';level.disabled=true;}else{level.disabled=false;}});
+ if(['basic','proficient','profesional'].includes(params.get('level')))level.value=params.get('level');
+ if(type.value==='enterprise'){level.value='profesional';level.disabled=true;}
+ function show(){const url='DEMO/'+category.value+'/'+type.value+'/'+level.value+'/index.html';frame.src=url;viewport.style.display='block';placeholder.style.display='none';layout();title.textContent=names[category.value]+' · '+typeNames[type.value]+' · '+level.options[level.selectedIndex].text;}
+  document.querySelectorAll('[data-vbw-category]').forEach(btn=>btn.addEventListener('click',()=>{category.value=btn.dataset.vbwCategory;document.getElementById('website-generator')?.scrollIntoView({behavior:'smooth',block:'start'});}));
+ // Lebar logis tiap perangkat. Iframe selalu dirender pada lebar aslinya lalu diskalakan agar muat,
+ // sehingga mode Desktop benar-benar menampilkan layout desktop (bukan lebar kotak preview).
+ const deviceWidth={desktop:1440,tablet:820,mobile:390};let currentDevice='desktop';
+ function headerHeight(){const h=document.querySelector('header');return h&&['sticky','fixed'].includes(getComputedStyle(h).position)?h.offsetHeight:0;}
+ const grid=document.querySelector('.vbw-generator-grid');
+ // Tinggi preview = sisa layar di bawah header dan pilihan, jadi kotaknya pas satu layar.
+ function fitScreen(){const used=stage.getBoundingClientRect().top-grid.getBoundingClientRect().top;const screen=Math.max(360,window.innerHeight-headerHeight()-used-18);stage.style.height=screen+'px';}
+ function layout(){fitScreen();const cs=getComputedStyle(stage);const pw=stage.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);const ph=stage.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);if(pw<=0||ph<=0)return;const lw=currentDevice==='desktop'?Math.max(1200,Math.floor(pw)):deviceWidth[currentDevice];const sc=Math.min(1,pw/lw);viewport.style.width=Math.round(lw*sc)+'px';viewport.style.height=Math.round(ph)+'px';frame.style.width=lw+'px';frame.style.height=Math.round(ph/sc)+'px';frame.style.transform='scale('+sc+')';}
+ function setDevice(device){currentDevice=device;stage.classList.remove('tablet','mobile');if(device!=='desktop')stage.classList.add(device);layout();document.querySelectorAll('[data-vbw-size]').forEach(b=>{b.classList.toggle('active',b.dataset.vbwSize===device);b.setAttribute('aria-pressed',String(b.dataset.vbwSize===device));});}
+ document.querySelectorAll('[data-vbw-size]').forEach(btn=>btn.addEventListener('click',()=>setDevice(btn.dataset.vbwSize)));
+ function detectDevice(){if(window.matchMedia('(max-width: 600px)').matches)return 'mobile';if(window.matchMedia('(max-width: 1024px)').matches)return 'tablet';return 'desktop';}
+ let detectedDevice=detectDevice();setDevice(detectedDevice);
+ if('ResizeObserver' in window)new ResizeObserver(layout).observe(stage);
+ window.addEventListener('resize',()=>{layout();const next=detectDevice();if(next!==detectedDevice){detectedDevice=next;setDevice(next);}});
+ const steps=[type,level,category].map(select=>{const box=document.createElement('div');box.className='vbw-step';const name=select.labels[0].textContent;box.innerHTML='<button type="button" aria-label="'+name+' sebelumnya">‹</button><output aria-live="polite"></output><button type="button" aria-label="'+name+' berikutnya">›</button>';select.after(box);select.hidden=true;select.style.display='none';
+  const move=d=>{if(select.disabled)return;select.selectedIndex=(select.selectedIndex+d+select.length)%select.length;select.dispatchEvent(new Event('change'));};
+  const [prev,next]=box.querySelectorAll('button');prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+  let x=null;box.addEventListener('pointerdown',e=>{x=e.target.closest('button')?null:e.clientX;if(x!==null)box.setPointerCapture(e.pointerId);});box.addEventListener('pointerup',e=>{if(x!==null&&Math.abs(e.clientX-x)>35)move(e.clientX<x?1:-1);x=null;});box.addEventListener('pointercancel',()=>x=null);
+  return ()=>{box.querySelector('output').textContent=select.options[select.selectedIndex].text;box.classList.toggle('is-locked',select.disabled);};});
+ const sync=()=>steps.forEach(f=>f());
+ [type,level,category].forEach(el=>el.addEventListener('change',()=>{sync();show();}));
+ document.querySelectorAll('[data-vbw-category]').forEach(btn=>btn.addEventListener('click',()=>{sync();show();}));
+ sync();
+ // Langsung tampilkan contoh awal saat halaman generator dibuka.
+ show();
+ const toTop=document.createElement('button');toTop.id='vbwToTop';toTop.type='button';toTop.textContent='↑ Ke atas';document.body.appendChild(toTop);
+ const smooth=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+ function goPreview(){layout();window.scrollTo({top:grid.getBoundingClientRect().top+window.scrollY-headerHeight()-8,behavior:smooth()});}
+ toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:smooth()}));
+ window.addEventListener('scroll',()=>toTop.classList.toggle('is-visible',window.scrollY>150),{passive:true});
+ // Klik menu "Contoh Website" saat sudah di halaman ini: cukup turun ke preview.
+ const page=location.pathname.split('/').pop();
+ document.querySelectorAll('a[href]').forEach(a=>{const href=a.getAttribute('href');if(page&&(href===page||href===page+'#website-generator'))a.addEventListener('click',e=>{e.preventDefault();a.blur();goPreview();});});
+ if('scrollRestoration' in history)history.scrollRestoration='manual';
+ const start=()=>setTimeout(goPreview,350);
+ if(document.readyState==='complete')start();else window.addEventListener('load',start);
+})();
+</script>
+<style id="vbw-showcase-style">
+#website-generator .website-generator-panel{--accent:#d9b66a}
+#website-generator .website-generator-panel[data-level=basic]{--accent:#c3cad3}
+#website-generator .website-generator-panel[data-level=profesional]{--accent:#a9c6e8}
+#website-generator .website-generator-panel[data-type=enterprise]{--accent:#e0ab45}
+/* Pilihan: satu kartu per langkah */
+#website-generator .vbw-generator-field{padding:8px;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:rgba(255,255,255,.03)}
+#website-generator .vbw-generator-field label{color:var(--accent);text-align:center}
+#website-generator .vbw-step{border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+#website-generator .vbw-step button{color:var(--accent)}
+#website-generator .vbw-step button:hover{color:#17130c;background:var(--accent)}
+#website-generator .vbw-step output{font-weight:700;font-size:14px}
+#website-generator .vbw-step output::after{content:attr(data-count);display:block;font-size:10px;font-weight:500;color:#8f897d}
+/* Preview bergaya jendela browser */
+#website-generator .vbw-generator-preview{margin-top:12px;border-color:color-mix(in srgb,var(--accent) 45%,transparent);box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 34px color-mix(in srgb,var(--accent) 16%,transparent)}
+#website-generator .vbw-generator-preview-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:10px 14px}
+#website-generator .vbw-generator-preview-head::before{content:"";flex:none;width:11px;height:11px;margin-right:40px;border-radius:50%;background:#ff5f57;box-shadow:20px 0 #febc2e,40px 0 #28c840}
+#website-generator .vbw-generator-preview-head strong{flex:1;min-width:180px;padding:8px 16px;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:#0b0b0b;text-align:center}
+#website-generator .vbw-generator-device button.active{background:var(--accent)}
+.vbw-open-demo{padding:8px 14px;border:1px solid var(--accent);border-radius:9px;color:var(--accent);font-size:12px;font-weight:700;text-decoration:none}
+.vbw-open-demo:hover{background:var(--accent);color:#17130c}
+@media(max-width:760px){
+ #website-generator .vbw-generator-field{padding:3px;border:0}
+ #website-generator .vbw-generator-preview-head::before{display:none}
+ #website-generator .vbw-generator-preview-head strong{flex-basis:100%}
+}
+</style>
+<script id="vbw-showcase-script">
+(() => {
+  const panel = document.querySelector('#website-generator .website-generator-panel');
+  const head = panel?.querySelector('.vbw-generator-preview-head');
+  const selects = ['vbwSiteType', 'vbwSiteLevel', 'vbwSiteCategory'].map(id => document.getElementById(id));
+  if (!head || selects.some(s => !s)) return;
+  const link = document.createElement('a');
+  link.className = 'vbw-open-demo';
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.textContent = 'Buka layar penuh';
+  head.appendChild(link);
+  function update() {
+    const [type, level] = selects;
+    panel.dataset.type = type.value;
+    panel.dataset.level = level.value;
+    selects.forEach(select => {
+      const output = select.nextElementSibling?.querySelector('output');
+      if (output) output.dataset.count = (select.selectedIndex + 1) + ' / ' + select.length;
+    });
+    link.href = document.getElementById('vbwGeneratorFrame').getAttribute('src') || '#';
+  }
+  selects.forEach(s => s.addEventListener('change', update));
+  document.querySelectorAll('[data-vbw-category]').forEach(b => b.addEventListener('click', update));
+  update();
+})();
+</script>
+<style id="vbw-fullscreen-style">
+.vbw-full{position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;background:#0d0d0d}
+.vbw-full[hidden]{display:none}
+.vbw-full button{align-self:flex-start;margin:8px;padding:10px 18px;border:1px solid #d9b66a;border-radius:999px;background:#141414;color:#f0d99b;font:700 13px/1 'DM Sans',sans-serif;cursor:pointer}
+.vbw-full iframe{flex:1;width:100%;border:0;background:#fff}
+</style>
+<script id="vbw-fullscreen-script">
+(() => {
+  const link = document.querySelector('.vbw-open-demo');
+  if (!link) return;
+  const box = document.createElement('div');
+  box.className = 'vbw-full';
+  box.hidden = true;
+  box.innerHTML = '<button type="button">← Kembali</button>';
+  document.body.appendChild(box);
+  let frame = null;
+  const hide = () => {
+    if (box.hidden) return;
+    box.hidden = true;
+    frame.remove();
+    document.body.style.overflow = '';
+    link.focus({ preventScroll: true });
+  };
+  const close = () => { const pushed = history.state?.vbwFull; hide(); if (pushed) history.back(); };
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    /* iframe dibuat baru agar tidak menambah riwayat browser */
+    frame = document.createElement('iframe');
+    frame.title = 'Contoh website layar penuh';
+    frame.src = link.getAttribute('href');
+    box.appendChild(frame);
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    history.pushState({ vbwFull: true }, '');
+    box.querySelector('button').focus();
+  });
+  box.querySelector('button').addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+  window.addEventListener('popstate', hide);
+})();
+</script>
+</body>
+</html>
