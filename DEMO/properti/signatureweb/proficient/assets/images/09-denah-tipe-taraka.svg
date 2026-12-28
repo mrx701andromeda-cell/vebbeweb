@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+  <defs>
+    <pattern id="g9" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#DFD7C8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="780" fill="#EFE9DE"/>
+  <rect x="40" y="40" width="1120" height="700" fill="url(#g9)" stroke="#252C20" stroke-width="1.2"/>
+  <text x="72" y="88" font-family="sans-serif" font-size="11" letter-spacing="2.4" fill="#6E6659">DENAH ARSITEKTUR — UNIT 02 / TOWNHOUSE TARAKA 148</text>
+  <text x="72" y="122" font-family="sans-serif" font-weight="700" font-size="28" fill="#252C20">LT 112 m² · LB 148 m² · 3 KT + Inner Courtyard</text>
+  <line x1="72" y1="138" x2="1128" y2="138" stroke="#3D4635" stroke-width="1.5"/>
+
+  <g transform="translate(110,195)">
+    <text x="0" y="-14" font-family="sans-serif" font-weight="700" font-size="14" fill="#252C20">LANTAI DASAR</text>
+    <rect x="0" y="0" width="340" height="445" fill="#F8F4ED" stroke="#252C20" stroke-width="5"/>
+    <rect x="0" y="0" width="340" height="90" fill="#DCE3DF" stroke="#3D4635" stroke-width="1.5"/>
+    <text x="170" y="50" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#3D4635">TAMAN BELAKANG &amp; RESAPAN</text>
+    <rect x="0" y="90" width="215" height="120" fill="#EFE9DE" stroke="#252C20" stroke-width="2"/>
+    <text x="107" y="155" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#252C20">RUANG MAKAN</text>
+    <rect x="215" y="90" width="125" height="120" fill="#E3DACB" stroke="#252C20" stroke-width="2"/>
+    <text x="277" y="155" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#252C20">DAPUR</text>
+    <rect x="0" y="210" width="110" height="92" fill="#E8ECE6" stroke="#3D4635" stroke-width="1.5"/>
+    <text x="55" y="260" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#3D4635">COURTYARD</text>
+    <rect x="110" y="210" width="230" height="115" fill="#F8F4ED" stroke="#252C20" stroke-width="2"/>
+    <text x="225" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#252C20">RUANG KELUARGA</text>
+    <rect x="0" y="325" width="340" height="120" fill="#E3DACB" stroke="#252C20" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="170" y="390" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#5D5549">TERAS &amp; CARPORT (7.0 x 16.0 m)</text>
+  </g>
+
+  <g transform="translate(530,195)">
+    <text x="0" y="-14" font-family="sans-serif" font-weight="700" font-size="14" fill="#B35638">LANTAI ATAS</text>
+    <rect x="0" y="0" width="340" height="445" fill="#F8F4ED" stroke="#252C20" stroke-width="5"/>
+    <rect x="0" y="0" width="340" height="150" fill="#F4EFE6" stroke="#252C20" stroke-width="2"/>
+    <text x="170" y="75" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#252C20">KAMAR UTAMA</text>
+    <text x="170" y="94" text-anchor="middle" font-family="monospace" font-size="10" fill="#7D7466">5.2 x 4.0 m + EN-SUITE</text>
+    <rect x="0" y="150" width="110" height="120" fill="none" stroke="#B35638" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="55" y="214" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B35638">VOID</text>
+    <rect x="110" y="150" width="230" height="120" fill="#EFE9DE" stroke="#252C20" stroke-width="2"/>
+    <text x="225" y="214" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#252C20">KAMAR 2 + STUDIO</text>
+    <rect x="0" y="270" width="340" height="115" fill="#F4EFE6" stroke="#252C20" stroke-width="2"/>
+    <text x="170" y="330" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#252C20">KAMAR 3</text>
+    <rect x="0" y="385" width="340" height="60" fill="#B35638" fill-opacity="0.16" stroke="#B35638" stroke-width="1.5"/>
+    <text x="170" y="420" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B35638">BALKON KISI TERAKOTA</text>
+  </g>
+
+  <!-- Summary column -->
+  <g transform="translate(925,215)">
+    <rect width="195" height="390" fill="#252C20"/>
+    <text x="22" y="42" font-family="sans-serif" font-size="11" letter-spacing="2" fill="#D8CFC0">SPESIFIKASI</text>
+    <line x1="22" y1="56" x2="173" y2="56" stroke="#B35638" stroke-width="1.5"/>
+    <text x="22" y="96" font-family="sans-serif" font-size="11" fill="#A9B09E">Luas Tanah</text>
+    <text x="22" y="118" font-family="monospace" font-size="17" font-weight="700" fill="#F4EFE6">112 m²</text>
+    <text x="22" y="156" font-family="sans-serif" font-size="11" fill="#A9B09E">Luas Bangunan</text>
+    <text x="22" y="178" font-family="monospace" font-size="17" font-weight="700" fill="#F4EFE6">148 m²</text>
+    <text x="22" y="216" font-family="sans-serif" font-size="11" fill="#A9B09E">Ventilasi Silang</text>
+    <text x="22" y="238" font-family="monospace" font-size="14" font-weight="700" fill="#F4EFE6">3 Sisi Terbuka</text>
+    <text x="22" y="276" font-family="sans-serif" font-size="11" fill="#A9B09E">Orientasi</text>
+    <text x="22" y="298" font-family="monospace" font-size="14" font-weight="700" fill="#F4EFE6">Utara / Selatan</text>
+    <text x="22" y="346" font-family="monospace" font-size="10" fill="#C97052">SHEET A-03 · 1:100</text>
+  </g>
+</svg>

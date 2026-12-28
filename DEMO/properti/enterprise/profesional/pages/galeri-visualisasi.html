@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri & Visualisasi Proyek — Tumbuh Estate</title>
+  <meta name="description" content="Dokumentasi foto arsitektur, interior, masterplan, dan 3 video embed visualisasi kawasan Tumbuh Estate." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-tumbuhestate.com/pages/galeri-visualisasi.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tumbuh Estate" />
+  <meta property="og:title" content="Galeri & Visualisasi Proyek — Tumbuh Estate" />
+  <meta property="og:description" content="Dokumentasi foto arsitektur, interior, masterplan, dan 3 video embed visualisasi kawasan Tumbuh Estate." />
+  <meta property="og:url" content="https://contoh-tumbuhestate.com/pages/galeri-visualisasi.html" />
+  <meta property="og:image" content="https://contoh-tumbuhestate.com/assets/images/05-tumbuh-master-suite.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Galeri & Visualisasi Proyek — Tumbuh Estate" />
+  <meta name="twitter:description" content="Dokumentasi foto arsitektur, interior, masterplan, dan 3 video embed visualisasi kawasan Tumbuh Estate." />
+  <meta name="twitter:image" content="https://contoh-tumbuhestate.com/assets/images/05-tumbuh-master-suite.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('te_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Galeri Visualisasi Tumbuh Estate"
+}</script>
+</head>
+<body>
+  <div id="te-announcement"></div>
+  <header id="te-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="te-container pt-6 pb-2 text-xs text-muted font-mono-tabular">
+        <a href="../index.html" class="no-underline hover:text-accent" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-primary" data-i18n-id="Galeri & Visualisasi" data-i18n-en="Gallery & Renders">Galeri & Visualisasi</span>
+      </nav>
+    
+    <section class="te-container py-10 space-y-12">
+      <div class="max-w-2xl space-y-2"><div class="font-mono-tabular text-xs text-bronze">ARSIP VISUAL (6 FOTO UNIK / MAKS 30)</div><h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">Galeri &amp; Visualisasi</h1></div>
+      <div id="gv-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div class="pt-6 border-t border-hairline">
+        <div class="font-mono-tabular text-xs text-bronze mb-4">VIDEO VISUALISASI (MAKS 3 EMBED)</div>
+        <div id="gv-vids" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+  
+  </main>
+  <footer id="te-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var grid = document.getElementById('gv-grid');
+      grid.innerHTML = window.TE_DATA.images.map(function(i){ return '<figure class="plan-frame p-3 m-0 cursor-pointer" data-src="../assets/images/'+i.file+'" data-t="'+TE.esc(TE.t(i.title))+'" data-c="'+TE.esc(i.coords+' · '+i.id)+'"><div class="img-frame h-56"><img src="../assets/images/'+i.file+'" alt="'+TE.esc(TE.t(i.alt))+'" loading="lazy" /></div><figcaption class="pt-2.5 flex justify-between text-xs"><strong class="font-display text-lg text-primary">'+TE.esc(TE.t(i.title))+'</strong><span class="font-mono-tabular text-muted">'+i.id+'</span></figcaption></figure>'; }).join('');
+      grid.querySelectorAll('figure').forEach(function(fg){ fg.addEventListener('click', function(){ TE.openLightbox(fg.getAttribute('data-src'), fg.getAttribute('data-t'), fg.getAttribute('data-c')); }); });
+      document.getElementById('gv-vids').innerHTML = window.TE_DATA.videos.map(function(v){ return '<div class="surface-card overflow-hidden"><div class="aspect-video bg-black"><iframe src="'+v.embedUrl+'" title="'+TE.esc(TE.t(v.title))+'" class="w-full h-full border-0" loading="lazy" allowfullscreen></iframe></div><div class="p-4"><div class="font-mono-tabular text-[11px] text-bronze">'+v.provider+' · '+v.duration+'</div><div class="font-display text-lg font-semibold text-primary">'+TE.esc(TE.t(v.title))+'</div></div></div>'; }).join('');
+    });
+  </script>
+</body>
+</html>

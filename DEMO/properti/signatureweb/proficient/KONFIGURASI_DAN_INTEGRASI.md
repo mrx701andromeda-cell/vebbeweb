@@ -1,0 +1,20 @@
+# KONFIGURASI DAN INTEGRASI — SAGARA PROPERTI (D091)
+
+Tabel berikut membedakan secara jujur antara fitur yang sudah bekerja murni di frontend dan fitur yang memerlukan data, akun, atau layanan pihak ketiga.
+
+| Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi Aktual | Langkah Aktivasi | Cara Menguji |
+|---|---|---|---|---|---|
+| **Navigasi 10 Halaman & Mobile Drawer** | Sudah Bekerja (Frontend) | Tidak perlu | Semua file `.html`, `assets/js/main.js` | Langsung aktif | Klik setiap menu di desktop dan drawer mobile |
+| **Sistem Bilingual ID / EN + Persistensi** | Sudah Bekerja (Frontend) | Teks resmi ID/EN pelanggan | `assets/js/translations.js` (`window.SAGARA_I18N`), `localStorage['sagara_lang']` | Edit pasangan teks `id` dan `en` | Klik `EN`, reload halaman, pindah ke halaman lain |
+| **Katalog Properti (Filter & Sortir)** | Sudah Bekerja (Frontend) | Data listing aktual pelanggan | `assets/js/translations.js` (`window.SAGARA_PROPERTIES`) | Perbarui array objek properti (kode, harga, luas, lokasi, foto) | Buka `pages/katalog.html`, uji filter kategori & lokasi |
+| **Detail Properti Dinamis (`?id=...`)** | Sudah Bekerja (Frontend) | Spesifikasi aktual tiap unit | `pages/detail-properti.html`, `assets/js/translations.js` | Sesuaikan `specs` dan `images` per unit | Klik unit di katalog dan ganti tab |
+| **Galeri 14 Aset & Lightbox** | Sudah Bekerja (Frontend) | Maks. 14 file foto/gambar resmi | `assets/images/` & `assets/js/translations.js` (`window.SAGARA_GALLERY`) | Ganti file gambar (pertahankan nama atau sesuaikan path) | Buka `pages/galeri.html`, klik gambar, tekan `ArrowRight` & `Escape` |
+| **Simulator KPR Anuitas** | Sudah Bekerja (Frontend Demo) | Rentang bunga/tenor aktual mitra bank | `pages/skema-pembelian.html`, `assets/js/main.js` (`calculateMortgage`) | Sesuaikan nilai awal `value`, `min`, `max` input | Ubah harga/DP/tenor dan pastikan cicilan berubah |
+| **Tautan WhatsApp (Floating & CTA)** | Frontend Only — Butuh Nomor Asli | Nomor WhatsApp bisnis format `628xxx` | `assets/js/translations.js` (`whatsappNumber`) & atribut `href` fallback di HTML | Ganti `6281234567890` dengan nomor WA aktif | Klik tombol WA dan periksa nomor + pesan otomatis |
+| **Google Maps Embed** | Frontend Only — Butuh Koordinat Asli | Koordinat / tautan lokasi bisnis asli | `pages/lokasi-akses.html` (`<iframe src="...">` & anchor `href`) + `assets/js/translations.js` | Ganti `-6.8588,107.6305` dengan koordinat resmi | Muat `pages/lokasi-akses.html` saat terkoneksi internet |
+| **Formulir Jadwal Kunjungan** | **Frontend Only (BELUM MENGIRIM KE SERVER)** | Endpoint layanan form (mis. Formspree, EmailJS, Web3Forms) atau backend khusus | `pages/lokasi-akses.html` (`#visit-form`), `assets/js/main.js` (`initDemoForm`) | Hubungkan `action` form / `fetch()` ke layanan penerima email atau gunakan handoff WhatsApp yang tersedia | Submit kosong (uji validasi), submit valid (uji ringkasan & tombol WA) |
+| **Media Sosial** | Placeholder URL | Username/URL resmi IG, YouTube, LinkedIn | `assets/js/translations.js` (`socials`) & footer `index.html` | Ganti URL `_demo` dengan akun resmi | Klik tautan sosial di footer |
+| **Domain, SSL/HTTPS & Hosting** | Membutuhkan Layanan Eksternal | Akun hosting & domain final | `sitemap.xml`, `robots.txt`, tag canonical/OG/JSON-LD di 10 file HTML | Ganti semua `GANTI_DENGAN_DOMAIN_FINAL` lalu aktifkan HTTPS | Cek URL canonical & akses `https://domainanda/sitemap.xml` |
+| **Google Search Console** | Tidak Terhubung | Akun Google pemilik domain | Tidak ada di file frontend | Verifikasi domain di Search Console lalu kirim `sitemap.xml` | Pantau status *Coverage / Indexing* |
+| **Google Analytics / GTM / Meta Pixel** | Tidak Digunakan | Opsional jika pelanggan memiliki ID pengukuran | Tidak ada script tracking di website ini | Tambahkan snippet resmi di `<head>` bila diminta | Uji lewat ekstensi Tag Assistant / DebugView |
+| **Database, CMS, Login, Booking Otomatis, Payment Gateway** | Tidak Termasuk dalam Paket | Memerlukan pengembangan backend terpisah | Tidak tersedia | Di luar cakupan paket Signature Web Proficient | — |

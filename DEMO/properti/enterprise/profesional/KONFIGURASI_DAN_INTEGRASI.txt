@@ -1,0 +1,31 @@
+==============================================================================
+KONFIGURASI PRODUKSI & INTEGRASI SUPABASE — TUMBUH ESTATE
+==============================================================================
+
+1. LANGKAH MENYALAKAN DATABASE & AUTH ASLI (SUPABASE)
+   a. Buat proyek baru di https://supabase.com
+   b. Buka SQL Editor dan jalankan secara berurutan:
+      1) database/schema.sql
+      2) database/policies.sql
+      3) database/seed.sql
+   c. Buat user admin di menu Authentication > Users (email & password kuat).
+   d. Masukkan UUID user tersebut ke tabel `public.admin_profiles` dengan role
+      'super_admin' atau 'admin':
+      INSERT INTO public.admin_profiles (id, full_name, role)
+      VALUES ('UUID_USER_DARI_AUTH', 'Nama Admin', 'super_admin');
+
+2. KONFIGURASI FRONTEND
+   - Salin `assets/js/config.example.js` menjadi `assets/js/config.js`.
+   - Isi `SUPABASE_URL` dan `SUPABASE_ANON_KEY` (HANYA kunci anon/publik!).
+   - JANGAN PERNAH menaruh `service_role` key atau secret key apa pun di kode
+     HTML/JS yang dikirim ke browser pengunjung.
+
+3. KEAMANAN FORMULIR PROSPEK & ANTI-BENTROK
+   - Policy `leads` dikonfigurasi INSERT-ONLY untuk pengunjung anonim; tidak ada
+     pengunjung luar yang bisa membaca daftar prospek.
+   - Constraint `UNIQUE (property_id, visit_date, visit_time)` di schema.sql
+     mencegah bentrok jadwal survei ganda secara otomatis di sisi database.
+
+4. ANALITIK & PELACAKAN
+   - Isi token Google Search Console, GA4 Measurement ID, atau Meta Pixel ID
+     di file konfigurasi produksi dan pasang snippet resmi sebelum publikasi.

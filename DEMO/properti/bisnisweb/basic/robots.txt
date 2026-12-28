@@ -1,0 +1,5 @@
+# Ganti https://www.titikhuni.example dengan domain final Anda sebelum publikasi.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.titikhuni.example/sitemap.xml

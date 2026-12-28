@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Titik Huni — Hunian &amp; Properti Terkurasi Bergaya Arsitektural</title>
+    <meta
+      name="description"
+      content="Titik Huni menghadirkan rumah tapak, apartemen berdensitas rendah, kavling siap bangun, dan ruang komersial berdesain batu kapur, hutan tropis, dan tembaga redup."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.titikhuni.example/index.html" />
+    <meta property="og:site_name" content="Titik Huni" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Titik Huni — Hunian &amp; Properti Terkurasi Bergaya Arsitektural" />
+    <meta
+      property="og:description"
+      content="Kurasi rumah tapak, apartemen berdensitas rendah, tanah kavling, dan paviliun komersial di kawasan hijau pilihan."
+    />
+    <meta property="og:url" content="https://www.titikhuni.example/index.html" />
+    <meta property="og:image" content="https://www.titikhuni.example/assets/images/01-hero-residence.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Titik Huni — Hunian &amp; Properti Terkurasi Bergaya Arsitektural" />
+    <meta
+      name="twitter:description"
+      content="Kurasi rumah tapak, apartemen berdensitas rendah, tanah kavling, dan paviliun komersial di kawasan hijau pilihan."
+    />
+    <meta name="twitter:image" content="https://www.titikhuni.example/assets/images/01-hero-residence.jpg" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Titik Huni",
+        "url": "https://www.titikhuni.example/",
+        "image": "https://www.titikhuni.example/assets/images/01-hero-residence.jpg",
+        "telephone": "+62-813-9876-5432",
+        "email": "halo@titikhuni.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Dharmawangsa Raya No. 22",
+          "addressLocality": "Jakarta Selatan",
+          "postalCode": "12160",
+          "addressCountry": "ID"
+        },
+        "openingHours": "Mo-Sa 09:00-17:30"
+      }
+    </script>
+  </head>
+  <body data-page="index" data-root-prefix="">
+    <a class="skip-link" href="#main-content" data-i18n="common.skip">Lewati ke konten utama</a>
+
+    <header class="site-header site-header--hero" id="site-header">
+      <div class="header-inner">
+        <a class="brand-link" href="index.html" aria-label="Titik Huni">
+          <svg class="brand-monogram" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+            <rect width="64" height="64" fill="#1D2E26" />
+            <rect x="5" y="5" width="54" height="54" fill="none" stroke="#9A6A4B" stroke-width="2" />
+            <path d="M16 22H34V26.5H27.25V44H22.75V26.5H16V22Z" fill="#F1EFE9" />
+            <path d="M36 22H40.5V30.75H47.5V22H52V44H47.5V35.25H40.5V44H36V22Z" fill="#F1EFE9" />
+            <rect x="16" y="47.5" width="36" height="2" fill="#9A6A4B" />
+          </svg>
+          <span class="brand-wordmark">Titik Huni</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Navigasi utama">
+          <a href="index.html" aria-current="page" data-i18n="nav.home">Beranda</a>
+          <a href="pages/profil.html" data-i18n="nav.profile">Profil</a>
+          <a href="pages/katalog.html" data-i18n="nav.catalog">Katalog</a>
+          <a href="pages/proyek-kawasan.html" data-i18n="nav.projects">Proyek</a>
+          <a href="pages/tipe-unit-denah.html" data-i18n="nav.units">Tipe Unit</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+            <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+            <span data-i18n="nav.menu">Menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="mobile-drawer" id="mobile-drawer" aria-hidden="true" aria-label="Menu navigasi">
+      <div class="drawer-top">
+        <span class="brand-wordmark">Titik Huni</span>
+        <button type="button" class="drawer-close" id="drawer-close" data-i18n="nav.close">Tutup</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Navigasi seluler">
+        <a href="index.html" aria-current="page" data-i18n="nav.home">Beranda</a>
+        <a href="pages/profil.html" data-i18n="nav.profile">Profil</a>
+        <a href="pages/katalog.html" data-i18n="nav.catalog">Katalog</a>
+        <a href="pages/proyek-kawasan.html" data-i18n="nav.projects">Proyek</a>
+        <a href="pages/tipe-unit-denah.html" data-i18n="nav.units">Tipe Unit</a>
+        <a href="pages/detail-properti.html" data-i18n="footer.detailLink">Detail Properti</a>
+      </nav>
+      <div class="drawer-meta">
+        <p>Jl. Dharmawangsa Raya No. 22, Jakarta Selatan (Demo)</p>
+        <p>+62 813-9876-5432 (Demo)</p>
+        <p data-i18n="nav.drawerNote">Data properti, harga, nomor telepon, dan legalitas pada situs ini bersifat demo ilustratif.</p>
+      </div>
+    </aside>
+
+    <main id="main-content">
+      <!-- Full-Bleed Architectural Opening -->
+      <section class="hero-bleed">
+        <div class="hero-bleed__media">
+          <img
+            src="assets/images/01-hero-residence.jpg"
+            alt="Fasad rumah modern batu kapur dengan kisi tembaga redup dan kolam refleksi di tengah pepohonan hijau Titik Huni"
+            width="1376"
+            height="768"
+          />
+        </div>
+        <div class="hero-bleed__scrim" aria-hidden="true"></div>
+        <div class="hero-bleed__content">
+          <div class="container hero-grid">
+            <div>
+              <span class="eyebrow eyebrow--light" data-i18n="home.eyebrow">Properti &amp; Pengembangan Kawasan · D043</span>
+              <h1 class="hero-title" data-i18n="home.title">Ruang tinggal yang dirancang untuk bertahan lintas waktu.</h1>
+              <p class="hero-subtitle" data-i18n="home.subtitle">
+                Kurasi rumah tapak, apartemen berdensitas rendah, kavling siap bangun, dan ruang usaha bernuansa batu kapur alami serta lanskap hijau yang tenang.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn--light" href="pages/katalog.html" data-i18n="home.heroCta1">Jelajahi Katalog</a>
+                <a class="btn btn--outline-light" href="pages/tipe-unit-denah.html" data-i18n="home.heroCta2">Tipe Unit &amp; Denah</a>
+              </div>
+            </div>
+            <div class="hero-side-note">
+              <div>
+                <span class="hero-metric__val" data-i18n="home.metric1Val">03</span>
+                <span class="hero-metric__label" data-i18n="home.metric1Label">Kawasan Terkurasi (Demo)</span>
+              </div>
+              <div>
+                <span class="hero-metric__val" data-i18n="home.metric2Val">06</span>
+                <span class="hero-metric__label" data-i18n="home.metric2Label">Listing Pilihan (Demo)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Centered Narrow Reading Column Manifesto -->
+      <section class="section section--paper">
+        <div class="container">
+          <div class="reading-column">
+            <span class="eyebrow" data-i18n="home.manifestoEyebrow">Filosofi Ruang</span>
+            <h2 data-i18n="home.manifestoTitle">Arsitektur tenang yang menempatkan cahaya, proporsi, dan kejelasan legalitas sebagai fondasi.</h2>
+            <p class="lead" style="margin-top:1.35rem;" data-i18n="home.manifestoBody">
+              Titik Huni tidak sekadar menawarkan bangunan baru. Setiap proyek direncanakan dengan bukaan silang alami, komposisi ruang hijau yang lapang, material bernada jujur, dan pendampingan pembelian yang transparan dari survei hingga serah terima.
+            </p>
+          </div>
+          <div class="manifesto-stats">
+            <div>
+              <div class="stat-item__num" data-i18n="home.stat1Num">12+</div>
+              <div class="stat-item__label" data-i18n="home.stat1Label">Tahun pengalaman kurasi &amp; pengembangan kawasan (demo)</div>
+            </div>
+            <div>
+              <div class="stat-item__num" data-i18n="home.stat2Num">40%</div>
+              <div class="stat-item__label" data-i18n="home.stat2Label">Proporsi target area terbuka hijau pada masterplan (demo)</div>
+            </div>
+            <div>
+              <div class="stat-item__num" data-i18n="home.stat3Num">180+</div>
+              <div class="stat-item__label" data-i18n="home.stat3Label">Keluarga terlayani di kawasan mitra (demo)</div>
+            </div>
+            <div>
+              <div class="stat-item__num" data-i18n="home.stat4Num">04</div>
+              <div class="stat-item__label" data-i18n="home.stat4Label">Kategori aset: rumah, apartemen, tanah, dan komersial</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Property Types Index (4 quiet hairline cells) -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow" data-i18n="home.typesEyebrow">Kategori Properti</span>
+              <h2 data-i18n="home.typesTitle">Pilihan aset sesuai kebutuhan hidup dan investasi.</h2>
+            </div>
+            <p data-i18n="home.typesLead">Mulai dari hunian utama berhalaman pribadi hingga ruang usaha berdesain tenang di koridor berkembang.</p>
+          </div>
+          <div class="category-grid">
+            <a class="category-card" href="pages/katalog.html">
+              <div>
+                <div class="category-card__num">01</div>
+                <svg class="category-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <path d="M3 10.5L12 3l9 7.5V21H3V10.5z" />
+                  <path d="M9 21v-6h6v6" />
+                </svg>
+                <h3 data-i18n="home.type1Title">Rumah Tapak</h3>
+                <p data-i18n="home.type1Desc">Townhouse dan residensi dua lantai dengan taman dalam, pencahayaan silang, dan privasi terjaga.</p>
+              </div>
+              <span class="link-arrow" data-i18n="common.viewDetail">Lihat Detail →</span>
+            </a>
+            <a class="category-card" href="pages/katalog.html">
+              <div>
+                <div class="category-card__num">02</div>
+                <svg class="category-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <rect x="4" y="3" width="16" height="18" />
+                  <path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3" />
+                </svg>
+                <h3 data-i18n="home.type2Title">Apartemen</h3>
+                <p data-i18n="home.type2Desc">Hunian vertikal berdensitas rendah dengan balkon hijau dan akses praktis ke pusat kota.</p>
+              </div>
+              <span class="link-arrow" data-i18n="common.viewDetail">Lihat Detail →</span>
+            </a>
+            <a class="category-card" href="pages/katalog.html">
+              <div>
+                <div class="category-card__num">03</div>
+                <svg class="category-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <path d="M3 17l6-4 6 3 6-5" />
+                  <path d="M3 20h18M4 12V6l4-2 4 2v6" />
+                </svg>
+                <h3 data-i18n="home.type3Title">Tanah Kavling</h3>
+                <p data-i18n="home.type3Desc">Bidang tanah siap bangun berinfrastruktur rapi lengkap dengan panduan ketinggian bangunan.</p>
+              </div>
+              <span class="link-arrow" data-i18n="common.viewDetail">Lihat Detail →</span>
+            </a>
+            <a class="category-card" href="pages/katalog.html">
+              <div>
+                <div class="category-card__num">04</div>
+                <svg class="category-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                  <path d="M3 9h18v12H3V9z" />
+                  <path d="M3 9l2-5h14l2 5M8 13v4M16 13v4" />
+                </svg>
+                <h3 data-i18n="home.type4Title">Komersial</h3>
+                <p data-i18n="home.type4Desc">Paviliun tiga lantai berkonsep galeri pejalan kaki untuk studio, klinik, kafe, atau kantor.</p>
+              </div>
+              <span class="link-arrow" data-i18n="common.viewDetail">Lihat Detail →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Listings (Rendered by JS from TITIK_PROPERTIES) -->
+      <section class="section section--paper divider-top">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow" data-i18n="home.featuredEyebrow">Listing Pilihan</span>
+              <h2 data-i18n="home.featuredTitle">Properti unggulan saat ini.</h2>
+            </div>
+            <a class="link-arrow" href="pages/katalog.html" data-i18n="common.viewAll">Lihat Semua Katalog →</a>
+          </div>
+          <div class="listing-grid" id="featured-listings-grid"></div>
+        </div>
+      </section>
+
+      <!-- Alternating Architectural Image-Text Bands -->
+      <section class="section">
+        <div class="container">
+          <article class="band-split">
+            <div class="band-split__media">
+              <div class="media-frame media-frame--4x3">
+                <img
+                  src="assets/images/07-courtyard-louvers.jpg"
+                  alt="Detail koridor masuk berbahan batu kapur dan kisi tembaga vertikal di tepi kolam refleksi"
+                  width="960"
+                  height="720"
+                  loading="lazy"
+                />
+              </div>
+              <div class="media-caption">
+                <span data-i18n="home.editorial1Cap">Fasad &amp; Koridor Masuk · Loka Residence (Demo)</span>
+                <span>01</span>
+              </div>
+            </div>
+            <div class="band-split__body">
+              <span class="eyebrow" data-i18n="home.editorialEyebrow">Material &amp; Komposisi</span>
+              <h2 data-i18n="home.editorial1Title">Batu kapur asah, kayu gelap, dan kisi tembaga redup.</h2>
+              <p style="margin-top:1.15rem;" data-i18n="home.editorial1Body">
+                Kami memilih palet material yang menua dengan indah di iklim tropis. Permukaan batu kapur meredam panas matahari siang, sementara kisi tembaga vertikal menghadirkan privasi sekaligus permainan bayangan sepanjang hari.
+              </p>
+              <div style="margin-top:1.75rem;">
+                <a class="link-arrow" href="pages/tipe-unit-denah.html" data-i18n="home.heroCta2">Tipe Unit &amp; Denah</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="band-split band-split--reverse">
+            <div class="band-split__media">
+              <div class="media-frame media-frame--16x10">
+                <img
+                  src="assets/images/05-masterplan-district.jpg"
+                  alt="Tampak lanskap kawasan hijau dengan kolam retensi dan jalur pejalan kaki teduh"
+                  width="1376"
+                  height="768"
+                  loading="lazy"
+                />
+              </div>
+              <div class="media-caption">
+                <span data-i18n="home.editorial2Cap">Konsep Masterplan · Sena Valley Residences (Demo)</span>
+                <span>02</span>
+              </div>
+            </div>
+            <div class="band-split__body">
+              <span class="eyebrow" data-i18n="proyek.eyebrow">Proyek &amp; Kawasan</span>
+              <h2 data-i18n="home.editorial2Title">Kawasan hijau sebagai halaman bersama.</h2>
+              <p style="margin-top:1.15rem;" data-i18n="home.editorial2Body">
+                Jaringan jalan internal yang teduh, trotoar batu alam, serta kolam retensi air hujan menjadikan kawasan tetap sejuk dan nyaman dijelajahi dengan berjalan kaki setiap pagi maupun sore.
+              </p>
+              <div style="margin-top:1.75rem;">
+                <a class="link-arrow" href="pages/proyek-kawasan.html" data-i18n="home.editorialLink">Pelajari Proyek &amp; Kawasan</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Advantages Section (Deep Forest Ground) -->
+      <section class="section section--forest">
+        <div class="container">
+          <div class="section-header" style="border-bottom-color:var(--border-dark);">
+            <div>
+              <span class="eyebrow eyebrow--light" data-i18n="home.advEyebrow">Keunggulan Titik Huni</span>
+              <h2 data-i18n="home.advTitle">Standar kerja yang terukur dari perencanaan hingga serah terima.</h2>
+            </div>
+          </div>
+          <div class="advantages-grid">
+            <div class="advantage-item">
+              <span class="advantage-item__num">01</span>
+              <h3 data-i18n="home.adv1Title">Legalitas &amp; Dokumen Terbuka</h3>
+              <p data-i18n="home.adv1Body">
+                Setiap properti dilengkapi ringkasan status sertifikat, IMB/PBG, serta simulasi skema pembayaran yang dapat ditinjau sebelum pemesanan (status demo diganti saat publikasi).
+              </p>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-item__num">02</span>
+              <h3 data-i18n="home.adv2Title">Densitas Rendah &amp; Teratur</h3>
+              <p data-i18n="home.adv2Body">
+                Kami membatasi jumlah unit per klaster dan menjaga ritme fasad agar suasana lingkungan tetap tenang serta nilai properti terlindungi dalam jangka panjang.
+              </p>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-item__num">03</span>
+              <h3 data-i18n="home.adv3Title">Pendampingan Kunjungan Privat</h3>
+              <p data-i18n="home.adv3Body">
+                Tim konsultan menemani peninjauan langsung lokasi, menjelaskan skema KPR maupun pembayaran bertahap, hingga mendampingi proses notaris bersama pembeli.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Consultation CTA -->
+      <section class="section section--paper">
+        <div class="container">
+          <div class="cta-band">
+            <span class="eyebrow" data-i18n="home.ctaEyebrow">Konsultasi Privat</span>
+            <h2 data-i18n="home.ctaTitle">Diskusikan kebutuhan hunian atau rencana investasi Anda.</h2>
+            <p class="lead" data-i18n="home.ctaBody">
+              Jadwalkan kunjungan galeri pemasaran atau tinjau spesifikasi lengkap setiap unit secara langsung bersama konsultan Titik Huni.
+            </p>
+            <div class="hero-actions" style="justify-content:center;">
+              <a class="btn btn--primary" href="pages/detail-properti.html" data-i18n="common.consultCta">Jadwalkan Kunjungan</a>
+              <a
+                class="btn btn--outline"
+                href="https://wa.me/6281398765432?text=Halo%20Titik%20Huni%2C%20saya%20ingin%20berkonsultasi%20mengenai%20properti%20(Demo)."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="common.whatsappBtn"
+                >Konsultasi WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand-link" href="index.html">
+              <svg class="brand-monogram" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+                <rect width="64" height="64" fill="#1D2E26" />
+                <rect x="5" y="5" width="54" height="54" fill="none" stroke="#9A6A4B" stroke-width="2" />
+                <path d="M16 22H34V26.5H27.25V44H22.75V26.5H16V22Z" fill="#F1EFE9" />
+                <path d="M36 22H40.5V30.75H47.5V22H52V44H47.5V35.25H40.5V44H36V22Z" fill="#F1EFE9" />
+                <rect x="16" y="47.5" width="36" height="2" fill="#9A6A4B" />
+              </svg>
+              <span class="brand-wordmark" style="color:var(--limestone);">Titik Huni</span>
+            </a>
+            <p data-i18n="footer.tagline">
+              Pengembangan hunian dan kurasi properti yang mengutamakan ketenangan ruang, kejelasan legalitas, serta nilai jangka panjang.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer.colNav">Navigasi</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav.home">Beranda</a></li>
+              <li><a href="pages/profil.html" data-i18n="nav.profile">Profil</a></li>
+              <li><a href="pages/katalog.html" data-i18n="nav.catalog">Katalog</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer.colPages">Eksplorasi</h4>
+            <ul class="footer-links">
+              <li><a href="pages/detail-properti.html" data-i18n="footer.detailLink">Detail Properti</a></li>
+              <li><a href="pages/proyek-kawasan.html" data-i18n="nav.projects">Proyek</a></li>
+              <li><a href="pages/tipe-unit-denah.html" data-i18n="nav.units">Tipe Unit</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer.colContact">Galeri Pemasaran (Demo)</h4>
+            <ul class="footer-links">
+              <li><span>Jl. Dharmawangsa Raya No. 22, Jakarta Selatan 12160</span></li>
+              <li><a href="tel:+6281398765432">+62 813-9876-5432 (Demo)</a></li>
+              <li><a href="mailto:halo@titikhuni.example">halo@titikhuni.example</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span data-i18n="footer.rights">Titik Huni. Seluruh data &amp; harga adalah demo ilustratif untuk paket Business Web Basic.</span>
+          <span data-i18n="footer.privacy">Konsep Arsitektur: Hutan Tua · Batu Kapur · Tembaga Redup</span>
+        </div>
+      </div>
+    </footer>
+
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas" data-i18n-aria="common.backTop">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

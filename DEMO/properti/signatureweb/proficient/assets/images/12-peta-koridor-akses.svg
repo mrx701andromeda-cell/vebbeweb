@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <pattern id="g12" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DFD7C8" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="#F6F2EB"/>
+  <rect x="40" y="40" width="1120" height="640" fill="url(#g12)" stroke="#252C20" stroke-width="1.2"/>
+  <text x="72" y="88" font-family="sans-serif" font-size="11" letter-spacing="2.4" fill="#7D7466">DIAGRAM KORIDOR &amp; AKSES — RADIAL CONNECTIVITY</text>
+  <text x="72" y="122" font-family="sans-serif" font-weight="700" font-size="28" fill="#252C20">Konektivitas 5–30 Menit dari Sagara Hills</text>
+  <line x1="72" y1="138" x2="580" y2="138" stroke="#B35638" stroke-width="1.5"/>
+
+  <!-- Concentric Time Rings -->
+  <g transform="translate(600,390)">
+    <circle r="245" fill="none" stroke="#C5B9A7" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle r="165" fill="none" stroke="#9F9584" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle r="85" fill="#B35638" fill-opacity="0.09" stroke="#B35638" stroke-width="1.2"/>
+
+    <!-- Major arterial lines -->
+    <path d="M -450 -140 L -180 -60 L 0 0 L 220 40 L 450 100" fill="none" stroke="#252C20" stroke-width="4"/>
+    <path d="M -260 220 L 0 0 L 180 -210" fill="none" stroke="#3D4635" stroke-width="3"/>
+    <path d="M 0 0 L -40 -225" fill="none" stroke="#B35638" stroke-width="2" stroke-dasharray="5 4"/>
+
+    <!-- Time labels -->
+    <text x="85" y="-6" font-family="monospace" font-size="10" fill="#B35638">5–10 MNT</text>
+    <text x="165" y="-6" font-family="monospace" font-size="10" fill="#5D5549">15 MNT</text>
+    <text x="245" y="-6" font-family="monospace" font-size="10" fill="#5D5549">30 MNT</text>
+
+    <!-- Center Pin: Sagara Hills -->
+    <circle r="18" fill="#B35638"/>
+    <circle r="7" fill="#F6F2EB"/>
+    <rect x="-78" y="24" width="156" height="28" fill="#252C20"/>
+    <text x="0" y="42" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" letter-spacing="1.2" fill="#F4EFE6">SAGARA HILLS</text>
+
+    <!-- Nodes -->
+    <g transform="translate(-170,-58)">
+      <circle r="8" fill="#252C20"/>
+      <text x="-14" y="-12" text-anchor="end" font-family="sans-serif" font-weight="700" font-size="12" fill="#252C20">Gerbang Tol Selatan</text>
+      <text x="-14" y="4" text-anchor="end" font-family="monospace" font-size="10" fill="#7D7466">± 3.2 km · 8 mnt</text>
+    </g>
+    <g transform="translate(178,-205)">
+      <circle r="8" fill="#3D4635"/>
+      <text x="14" y="0" font-family="sans-serif" font-weight="700" font-size="12" fill="#252C20">Stasiun Transit / LRT</text>
+      <text x="14" y="16" font-family="monospace" font-size="10" fill="#7D7466">± 6.8 km · 14 mnt</text>
+    </g>
+    <g transform="translate(220,40)">
+      <circle r="8" fill="#252C20"/>
+      <text x="14" y="4" font-family="sans-serif" font-weight="700" font-size="12" fill="#252C20">RS Pusat &amp; Klinik</text>
+      <text x="14" y="20" font-family="monospace" font-size="10" fill="#7D7466">± 5.4 km · 12 mnt</text>
+    </g>
+    <g transform="translate(-250,210)">
+      <circle r="8" fill="#3D4635"/>
+      <text x="-14" y="0" text-anchor="end" font-family="sans-serif" font-weight="700" font-size="12" fill="#252C20">Sekolah Internasional</text>
+      <text x="-14" y="16" text-anchor="end" font-family="monospace" font-size="10" fill="#7D7466">± 7.1 km · 15 mnt</text>
+    </g>
+    <g transform="translate(-40,-215)">
+      <circle r="8" fill="#B35638"/>
+      <text x="-14" y="4" text-anchor="end" font-family="sans-serif" font-weight="700" font-size="12" fill="#252C20">Distrik Bisnis &amp; Kuliner</text>
+      <text x="-14" y="20" text-anchor="end" font-family="monospace" font-size="10" fill="#7D7466">± 11 km · 25 mnt</text>
+    </g>
+    <g transform="translate(410,92)">
+      <circle r="8" fill="#252C20"/>
+      <text x="-14" y="-14" text-anchor="end" font-family="sans-serif" font-weight="700" font-size="12" fill="#252C20">Akses Bandara</text>
+      <text x="-14" y="2" text-anchor="end" font-family="monospace" font-size="10" fill="#7D7466">± 26 km · 35 mnt</text>
+    </g>
+  </g>
+  <text x="72" y="654" font-family="monospace" font-size="10" fill="#7D7466">DIAGRAM SKEMATIS ILUSTRATIF — JARAK &amp; WAKTU TEMPUH BERSIFAT CONTOH DEMO.</text>
+</svg>

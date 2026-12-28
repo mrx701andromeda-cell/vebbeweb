@@ -1,0 +1,20 @@
+==============================================================================
+CHECKLIST WAJIB SEBELUM PUBLIKASI (GO-LIVE) — TUMBUH ESTATE
+==============================================================================
+
+[ ] Semua teks berlabel "(Contoh)" / "(DEMO)" sudah diganti data asli.
+[ ] Harga unit, luas tanah/bangunan, sertifikat (SHM/HGB/Strata Title), dan
+    status ketersediaan sudah diverifikasi tim legal & pemasaran.
+[ ] Nomor WhatsApp, telepon, email, dan alamat galeri sudah mengarah ke kontak
+    resmi perusahaan.
+[ ] Domain `https://contoh-tumbuhestate.com` di semua tag canonical, OG,
+    `sitemap.xml`, dan `robots.txt` sudah diganti domain asli.
+[ ] Brosur PDF contoh sudah diganti tautan PDF asli yang dapat diunduh.
+[ ] Foto tambahan (jika ada) sudah dikompresi WebP agar kecepatan muat tinggi.
+[ ] Jika menggunakan Supabase: schema.sql, policies.sql, dan seed.sql sudah
+    dijalankan, RLS aktif, dan TIDAK ADA service_role key di frontend.
+[ ] Akun demo `admin@tumbuhestate.com / demo1234` sudah diganti dengan Supabase
+    Auth menggunakan kata sandi kuat.
+[ ] Uji tampilan desktop, tablet, dan ponsel serta pastikan tombol "Admin" di
+    header mudah diakses dan bekerja lancar.
+[ ] Daftarkan `sitemap.xml` ke Google Search Console setelah domain aktif.

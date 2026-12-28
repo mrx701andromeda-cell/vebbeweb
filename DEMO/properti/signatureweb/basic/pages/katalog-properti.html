@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Properti — Akar Hunian</title>
+  <meta name="description" content="Telusuri katalog rumah tapak, apartemen, tanah kavling, dan ruang komersial Akar Hunian lengkap dengan filter tipe, lokasi, dan pengurutan harga.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://akarhunian.example/pages/katalog-properti.html">
+  <meta property="og:title" content="Katalog Properti — Akar Hunian">
+  <meta property="og:description" content="Filter properti berdasarkan kategori rumah, apartemen, tanah, atau komersial serta lokasi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akarhunian.example/pages/katalog-properti.html">
+  <meta property="og:image" content="https://akarhunian.example/assets/images/03-katalog-rumah-cempaka.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Katalog Properti — Akar Hunian">
+  <meta name="twitter:description" content="Indeks listing properti dengan filter interaktif dan perbandingan harga.">
+  <meta name="twitter:image" content="https://akarhunian.example/assets/images/03-katalog-rumah-cempaka.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip_content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-mark" aria-label="Akar Hunian">
+        <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><rect width="64" height="64" fill="#141412"/><rect x="6" y="6" width="52" height="52" fill="none" stroke="#9A7A3A" stroke-width="1.5"/><path d="M16 44 L32 16 L48 44" fill="none" stroke="#F5F1E8" stroke-width="2.5" stroke-linecap="square"/><line x1="22" y1="34" x2="42" y2="34" stroke="#9A7A3A" stroke-width="2"/><line x1="32" y1="34" x2="32" y2="48" stroke="#F5F1E8" stroke-width="1.75"/><line x1="16" y1="48" x2="48" y2="48" stroke="#9A7A3A" stroke-width="1.25"/></svg>
+        <span>Akar Hunian</span>
+      </a>
+      <nav class="nav-primary" aria-label="Navigasi utama">
+        <a href="profil-developer.html" class="nav-link" data-i18n="nav_profil">Profil</a>
+        <a href="katalog-properti.html" class="nav-link is-active" data-i18n="nav_katalog">Katalog</a>
+        <a href="proyek-kawasan.html" class="nav-link" data-i18n="nav_proyek">Proyek</a>
+        <a href="tipe-unit-denah.html" class="nav-link" data-i18n="nav_denah">Denah</a>
+        <a href="fasilitas-lingkungan.html" class="nav-link" data-i18n="nav_fasilitas">Fasilitas</a>
+        <a href="skema-pembelian.html" class="nav-link" data-i18n="nav_pembelian">Pembelian</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="lang_label" aria-label="Pengalih bahasa">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="../index.html#konsultasi" class="btn btn--primary btn--compact header-cta" data-i18n="nav_cta">Konsultasi</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="menu_open_aria" aria-label="Buka menu navigasi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-label="Menu seluler">
+    <nav class="mobile-drawer-inner">
+      <a href="../index.html" class="mobile-nav-link"><span data-i18n="nav_home_mobile">Beranda</span><span class="mobile-nav-num">01</span></a>
+      <a href="profil-developer.html" class="mobile-nav-link"><span data-i18n="nav_profil">Profil</span><span class="mobile-nav-num">02</span></a>
+      <a href="katalog-properti.html" class="mobile-nav-link is-active"><span data-i18n="nav_katalog">Katalog</span><span class="mobile-nav-num">03</span></a>
+      <a href="detail-properti.html" class="mobile-nav-link"><span data-i18n="nav_detail_mobile">Detail Properti</span><span class="mobile-nav-num">04</span></a>
+      <a href="proyek-kawasan.html" class="mobile-nav-link"><span data-i18n="nav_proyek">Proyek</span><span class="mobile-nav-num">05</span></a>
+      <a href="tipe-unit-denah.html" class="mobile-nav-link"><span data-i18n="nav_denah">Denah</span><span class="mobile-nav-num">06</span></a>
+      <a href="fasilitas-lingkungan.html" class="mobile-nav-link"><span data-i18n="nav_fasilitas">Fasilitas</span><span class="mobile-nav-num">07</span></a>
+      <a href="skema-pembelian.html" class="mobile-nav-link"><span data-i18n="nav_pembelian">Pembelian</span><span class="mobile-nav-num">08</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section class="page-mast">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html" data-i18n="nav_home_mobile">Beranda</a>
+          <span>/</span>
+          <span data-i18n="katalog_bc">Katalog Properti</span>
+        </nav>
+        <div class="page-mast-grid">
+          <div>
+            <p class="kicker" data-i18n="katalog_kicker">Indeks Listing · 6 Dossier</p>
+            <h1 class="display-xl" data-i18n="katalog_title">Katalog rumah, apartemen, tanah, dan komersial.</h1>
+          </div>
+          <p class="lead" data-i18n="katalog_lead">Gunakan filter tipe, lokasi, dan kata kunci untuk menemukan unit yang sesuai. Empat unit pertama dilengkapi foto utama; dua dossier terakhir berupa catatan teks sesuai kuota foto paket.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter tipe properti">
+            <button type="button" class="filter-tab is-active" data-cat-filter="all" data-i18n="filter_all">Semua Tipe</button>
+            <button type="button" class="filter-tab" data-cat-filter="rumah" data-i18n="filter_rumah">Rumah</button>
+            <button type="button" class="filter-tab" data-cat-filter="apartemen" data-i18n="filter_apartemen">Apartemen</button>
+            <button type="button" class="filter-tab" data-cat-filter="tanah" data-i18n="filter_tanah">Tanah</button>
+            <button type="button" class="filter-tab" data-cat-filter="komersial" data-i18n="filter_komersial">Komersial</button>
+          </div>
+          <div class="filter-controls">
+            <input type="search" id="catalog-search" class="field-input" data-i18n-placeholder="filter_search_ph" placeholder="Cari nama unit atau lokasi...">
+            <select id="catalog-location" class="field-select" aria-label="Filter lokasi">
+              <option value="all" data-i18n="filter_loc_all">Semua Lokasi</option>
+              <option value="jakarta-selatan">Jakarta Selatan</option>
+              <option value="jakarta-pusat">Jakarta Pusat</option>
+              <option value="tangerang-selatan">Tangerang Selatan</option>
+              <option value="bogor-selatan">Bogor Selatan</option>
+            </select>
+            <select id="catalog-sort" class="field-select" aria-label="Urutan harga">
+              <option value="default" data-i18n="filter_sort_default">Urutan: Kurasi</option>
+              <option value="asc" data-i18n="filter_sort_asc">Harga: Terendah</option>
+              <option value="desc" data-i18n="filter_sort_desc">Harga: Tertinggi</option>
+            </select>
+            <button type="button" id="catalog-reset" class="btn btn--outline" data-i18n="filter_reset">Reset</button>
+          </div>
+          <p id="catalog-count" class="meta-line tabular mb-0">Menampilkan 6 properti</p>
+        </div>
+
+        <div id="catalog-grid" class="prop-grid">
+          <!-- Card 1 — PLATE 03 -->
+          <article class="prop-card" data-prop-card="rumah-cempaka" data-category="rumah" data-location="jakarta-selatan" data-price="3450000000" data-order="0">
+            <figure class="plate" style="border:0; border-bottom:1px solid #c8c0ad;">
+              <button type="button" class="plate-trigger" data-lightbox-trigger data-lb-src="../assets/images/03-katalog-rumah-cempaka.jpg" data-lb-caption="PLATE 03 — Rumah Cempaka 144, Jakarta Selatan">
+                <div class="plate-media plate-media--4x3">
+                  <img src="../assets/images/03-katalog-rumah-cempaka.jpg" alt="Fasad rumah modern dua lantai Rumah Cempaka 144 dengan material beton, travertine, dan balkon kayu jati" width="1280" height="960" loading="lazy">
+                </div>
+              </button>
+            </figure>
+            <div class="prop-card-body">
+              <div class="meta-line"><span class="plate-code">PLATE 03</span><span class="meta-sep">·</span><span class="js-card-type">Rumah Tapak</span><span class="meta-sep">·</span><span class="js-card-loc">Jakarta Selatan</span></div>
+              <h2 class="prop-card-title js-card-title">Rumah Cempaka 144</h2>
+              <p class="prose js-card-sum">Hunian dua lantai dengan fasad beton ekspos dan travertine hangat, balkon menjorok berlapis kayu jati, serta carport teduh untuk dua mobil.</p>
+              <div class="prop-spec-strip tabular">
+                <span><strong data-i18n="katalog_land_lbl">LT</strong> 144 m²</span>
+                <span><strong data-i18n="katalog_build_lbl">LB</strong> 178 m²</span>
+                <span class="status-text js-card-status">Tersedia (Contoh)</span>
+              </div>
+              <div class="prop-card-foot">
+                <span class="prop-price tabular">Rp 3,45 M</span>
+                <a href="detail-properti.html?id=rumah-cempaka" class="link-arrow" data-i18n="katalog_detail_btn">Detail &amp; Spesifikasi</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 — PLATE 04 -->
+          <article class="prop-card" data-prop-card="apartemen-senja" data-category="apartemen" data-location="jakarta-pusat" data-price="2680000000" data-order="1">
+            <figure class="plate" style="border:0; border-bottom:1px solid #c8c0ad;">
+              <button type="button" class="plate-trigger" data-lightbox-trigger data-lb-src="../assets/images/04-katalog-apartemen-senja.jpg" data-lb-caption="PLATE 04 — Unit Apartemen Senja 112, Jakarta Pusat">
+                <div class="plate-media plate-media--4x3">
+                  <img src="../assets/images/04-katalog-apartemen-senja.jpg" alt="Interior ruang keluarga Apartemen Senja 112 dengan jendela hitam tinggi dan dinding ivory hangat" width="1280" height="960" loading="lazy">
+                </div>
+              </button>
+            </figure>
+            <div class="prop-card-body">
+              <div class="meta-line"><span class="plate-code">PLATE 04</span><span class="meta-sep">·</span><span class="js-card-type">Apartemen</span><span class="meta-sep">·</span><span class="js-card-loc">Jakarta Pusat</span></div>
+              <h2 class="prop-card-title js-card-title">Unit Apartemen Senja 112</h2>
+              <p class="prose js-card-sum">Unit sudut berlapis dinding plester kapur ivory hangat, jendela tinggi lantai-ke-plafon, dan lantai kayu oak pola herringbone.</p>
+              <div class="prop-spec-strip tabular">
+                <span><strong data-i18n="katalog_build_lbl">LB</strong> 112 m²</span>
+                <span>2 KT / 2 KM</span>
+                <span class="status-text js-card-status">Tersedia (Contoh)</span>
+              </div>
+              <div class="prop-card-foot">
+                <span class="prop-price tabular">Rp 2,68 M</span>
+                <a href="detail-properti.html?id=apartemen-senja" class="link-arrow" data-i18n="katalog_detail_btn">Detail &amp; Spesifikasi</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 — PLATE 05 -->
+          <article class="prop-card" data-prop-card="kavling-bukit" data-category="tanah" data-location="bogor-selatan" data-price="1890000000" data-order="2">
+            <figure class="plate" style="border:0; border-bottom:1px solid #c8c0ad;">
+              <button type="button" class="plate-trigger" data-lightbox-trigger data-lb-src="../assets/images/05-katalog-kavling-bukit.jpg" data-lb-caption="PLATE 05 — Kavling Bukit Asri 420, Bogor Selatan">
+                <div class="plate-media plate-media--4x3">
+                  <img src="../assets/images/05-katalog-kavling-bukit.jpg" alt="Hamparan lahan Kavling Bukit Asri 420 saat matahari pagi di kawasan perbukitan hijau" width="1200" height="800" loading="lazy">
+                </div>
+              </button>
+            </figure>
+            <div class="prop-card-body">
+              <div class="meta-line"><span class="plate-code">PLATE 05</span><span class="meta-sep">·</span><span class="js-card-type">Tanah Kavling</span><span class="meta-sep">·</span><span class="js-card-loc">Bogor Selatan</span></div>
+              <h2 class="prop-card-title js-card-title">Kavling Bukit Asri 420</h2>
+              <p class="prose js-card-sum">Lahan matang berkontur landai di dataran sejuk selatan Bogor dengan orientasi matahari terbit terbuka untuk hunian privat.</p>
+              <div class="prop-spec-strip tabular">
+                <span><strong data-i18n="katalog_land_lbl">LT</strong> 420 m²</span>
+                <span>14 × 30 m</span>
+                <span class="status-text js-card-status">Terbatas (Contoh)</span>
+              </div>
+              <div class="prop-card-foot">
+                <span class="prop-price tabular">Rp 1,89 M</span>
+                <a href="detail-properti.html?id=kavling-bukit" class="link-arrow" data-i18n="katalog_detail_btn">Detail &amp; Spesifikasi</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 — PLATE 06 -->
+          <article class="prop-card" data-prop-card="komersial-atelier" data-category="komersial" data-location="jakarta-pusat" data-price="5900000000" data-order="3">
+            <figure class="plate" style="border:0; border-bottom:1px solid #c8c0ad;">
+              <button type="button" class="plate-trigger" data-lightbox-trigger data-lb-src="../assets/images/06-katalog-komersial-atelier.jpg" data-lb-caption="PLATE 06 — Ruang Komersial Atelier 240, Jakarta Pusat">
+                <div class="plate-media plate-media--4x3">
+                  <img src="../assets/images/06-katalog-komersial-atelier.jpg" alt="Fasad gedung komersial kaca dan baja hitam modern di kawasan bisnis tempat Ruang Komersial Atelier 240" width="1200" height="800" loading="lazy">
+                </div>
+              </button>
+            </figure>
+            <div class="prop-card-body">
+              <div class="meta-line"><span class="plate-code">PLATE 06</span><span class="meta-sep">·</span><span class="js-card-type">Komersial</span><span class="meta-sep">·</span><span class="js-card-loc">Jakarta Pusat</span></div>
+              <h2 class="prop-card-title js-card-title">Ruang Komersial Atelier 240</h2>
+              <p class="prose js-card-sum">Ruang kantor dan galeri modern berstruktur baja hitam dan kaca berlapis di koridor distrik bisnis utama Jakarta Pusat.</p>
+              <div class="prop-spec-strip tabular">
+                <span><strong data-i18n="katalog_build_lbl">LB</strong> 240 m²</span>
+                <span>10.600 VA</span>
+                <span class="status-text js-card-status">Tersedia (Contoh)</span>
+              </div>
+              <div class="prop-card-foot">
+                <span class="prop-price tabular">Rp 5,90 M</span>
+                <a href="detail-properti.html?id=komersial-atelier" class="link-arrow" data-i18n="katalog_detail_btn">Detail &amp; Spesifikasi</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 — Text-only Dossier 07 (keeps total static <img> strictly at 10) -->
+          <article class="prop-card prop-card--text-only" data-prop-card="rumah-kemuning" data-category="rumah" data-location="tangerang-selatan" data-price="2150000000" data-order="4">
+            <div class="prop-card-body">
+              <div class="meta-line"><span class="plate-code">DOSSIER 07</span><span class="meta-sep">·</span><span class="js-card-type">Rumah Tapak</span><span class="meta-sep">·</span><span class="js-card-loc">Tangerang Selatan</span></div>
+              <h2 class="prop-card-title js-card-title">Townhouse Kemuning 96</h2>
+              <p class="prose js-card-sum">Dossier unit kompak 3 kamar untuk keluarga muda di kawasan tenang Bintaro–Pondok Aren dengan akses taman lingkungan.</p>
+              <p class="meta-line" data-i18n="katalog_no_photo">Dossier teks · tanpa foto tambahan (batas 10 foto paket)</p>
+              <div class="prop-spec-strip tabular">
+                <span><strong data-i18n="katalog_land_lbl">LT</strong> 96 m²</span>
+                <span><strong data-i18n="katalog_build_lbl">LB</strong> 118 m²</span>
+                <span class="status-text status-text--reserved js-card-status">Dipesan (Contoh)</span>
+              </div>
+              <div class="prop-card-foot">
+                <span class="prop-price tabular">Rp 2,15 M</span>
+                <a href="detail-properti.html?id=rumah-kemuning" class="link-arrow" data-i18n="katalog_detail_btn">Detail &amp; Spesifikasi</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 — Text-only Dossier 08 -->
+          <article class="prop-card prop-card--text-only" data-prop-card="tanah-darmaga" data-category="tanah" data-location="bogor-selatan" data-price="1320000000" data-order="5">
+            <div class="prop-card-body">
+              <div class="meta-line"><span class="plate-code">DOSSIER 08</span><span class="meta-sep">·</span><span class="js-card-type">Tanah Kavling</span><span class="meta-sep">·</span><span class="js-card-loc">Bogor Selatan</span></div>
+              <h2 class="prop-card-title js-card-title">Kavling Sudut Darmaga 300</h2>
+              <p class="prose js-card-sum">Dossier kavling sudut (hook) dua sisi jalan lingkungan untuk pengembangan rumah berorientasi dua fasad.</p>
+              <p class="meta-line" data-i18n="katalog_no_photo">Dossier teks · tanpa foto tambahan (batas 10 foto paket)</p>
+              <div class="prop-spec-strip tabular">
+                <span><strong data-i18n="katalog_land_lbl">LT</strong> 300 m²</span>
+                <span>12 × 25 m</span>
+                <span class="status-text js-card-status">Tersedia (Contoh)</span>
+              </div>
+              <div class="prop-card-foot">
+                <span class="prop-price tabular">Rp 1,32 M</span>
+                <a href="detail-properti.html?id=tanah-darmaga" class="link-arrow" data-i18n="katalog_detail_btn">Detail &amp; Spesifikasi</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p id="catalog-empty" class="notice-box mt-28" style="display:none;" data-i18n="katalog_empty">Tidak ada properti yang cocok dengan filter saat ini. Klik Reset untuk melihat seluruh listing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="footer-brand"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" fill="#24231f"/><rect x="6" y="6" width="52" height="52" fill="none" stroke="#c8a660" stroke-width="1.5"/><path d="M16 44 L32 16 L48 44" fill="none" stroke="#F5F1E8" stroke-width="2.5" stroke-linecap="square"/><line x1="22" y1="34" x2="42" y2="34" stroke="#c8a660" stroke-width="2"/><line x1="32" y1="34" x2="32" y2="48" stroke="#F5F1E8" stroke-width="1.75"/></svg><span>Akar Hunian</span></a>
+          <p class="footer-text" data-i18n="footer_desc">Kurasi hunian, ruang kerja, dan kavling berdesain presisi di koridor Jakarta, Tangerang Selatan, dan Bogor. Seluruh konten &amp; angka pada halaman ini merupakan data demo.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_col_pages">Navigasi Utama</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="footer_link_home">Beranda Properti</a></li>
+            <li><a href="profil-developer.html" data-i18n="footer_link_profil">Profil Developer</a></li>
+            <li><a href="katalog-properti.html" data-i18n="footer_link_katalog">Katalog Properti</a></li>
+            <li><a href="detail-properti.html" data-i18n="footer_link_detail">Detail Properti</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_col_explore">Eksplorasi</h3>
+          <ul class="footer-links">
+            <li><a href="proyek-kawasan.html" data-i18n="footer_link_proyek">Proyek &amp; Kawasan</a></li>
+            <li><a href="tipe-unit-denah.html" data-i18n="footer_link_denah">Tipe Unit &amp; Denah</a></li>
+            <li><a href="fasilitas-lingkungan.html" data-i18n="footer_link_fasilitas">Fasilitas &amp; Lingkungan</a></li>
+            <li><a href="skema-pembelian.html" data-i18n="footer_link_pembelian">Skema Pembelian</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_col_contact">Galeri &amp; Kontak (Demo)</h3>
+          <p class="footer-text">Jl. Wijaya Timur No. 24, Kebayoran Baru, Jakarta Selatan 12170</p>
+          <p class="footer-text tabular">+62 812-0000-0790<br>halo@akarhunian.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_copyright">© 2026 Akar Hunian. Demo portofolio properti.</span>
+        <span data-i18n="footer_disclaimer">Data contoh · Bukan penawaran legal atau harga final</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fab-stack">
+    <button type="button" class="fab-top" data-i18n-aria="back_top_aria" aria-label="Kembali ke atas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    <a data-wa-general href="https://wa.me/6281200000790" target="_blank" rel="noopener noreferrer" class="fab-wa" data-i18n-aria="wa_fab_aria" aria-label="Hubungi Akar Hunian melalui WhatsApp"><img src="../assets/icons/whatsapp.svg" alt="" width="18" height="18" style="filter: brightness(0) invert(83%) sepia(24%) saturate(650%) hue-rotate(8deg) brightness(94%) contrast(88%);"><span class="fab-wa-label" data-i18n="wa_fab">WhatsApp</span></a>
+  </div>
+
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

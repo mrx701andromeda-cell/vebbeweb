@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Unit & Spesifikasi Bangunan — Tumbuh Estate</title>
+  <meta name="description" content="Rincian lengkap spesifikasi material, luas tanah/bangunan, sertifikat, harga indikatif, dan status ketersediaan unit properti." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-tumbuhestate.com/pages/detail-properti.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tumbuh Estate" />
+  <meta property="og:title" content="Detail Unit & Spesifikasi Bangunan — Tumbuh Estate" />
+  <meta property="og:description" content="Rincian lengkap spesifikasi material, luas tanah/bangunan, sertifikat, harga indikatif, dan status ketersediaan unit properti." />
+  <meta property="og:url" content="https://contoh-tumbuhestate.com/pages/detail-properti.html" />
+  <meta property="og:image" content="https://contoh-tumbuhestate.com/assets/images/02-tumbuh-living-courtyard.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Detail Unit & Spesifikasi Bangunan — Tumbuh Estate" />
+  <meta name="twitter:description" content="Rincian lengkap spesifikasi material, luas tanah/bangunan, sertifikat, harga indikatif, dan status ketersediaan unit properti." />
+  <meta name="twitter:image" content="https://contoh-tumbuhestate.com/assets/images/02-tumbuh-living-courtyard.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('te_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Residence",
+  "name": "Unit Hunian Tumbuh Estate"
+}</script>
+</head>
+<body>
+  <div id="te-announcement"></div>
+  <header id="te-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="te-container pt-6 pb-2 text-xs text-muted font-mono-tabular">
+        <a href="../index.html" class="no-underline hover:text-accent" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-primary" data-i18n-id="Detail Properti" data-i18n-en="Property Detail">Detail Properti</span>
+      </nav>
+    <section class="te-container py-10 space-y-8"><div class="flex flex-wrap gap-2" id="dp-switcher"></div><div id="dp-root"></div></section>
+  </main>
+  <footer id="te-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      function render(){
+        var id = new URLSearchParams(window.location.search).get('id');
+        var list = window.TE_DATA.properties;
+        var p = list.find(function(x){ return x.id === id; }) || list[0];
+        document.getElementById('dp-switcher').innerHTML = list.map(function(x){ return '<a href="detail-properti.html?id='+x.id+'" class="filter-tab no-underline '+(x.id===p.id?'is-active':'')+'">'+x.code+'</a>'; }).join('');
+        document.getElementById('dp-root').innerHTML = '<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">' +
+          '<div class="lg:col-span-7 space-y-6">' +
+            '<div class="flex items-center gap-3 font-mono-tabular text-xs"><span class="text-bronze">'+p.code+' · '+TE.esc(p.coords)+'</span><span>·</span><span class="font-semibold '+TE.statusClass(p.status)+'">'+TE.statusBadgeText(p.status)+'</span></div>' +
+            '<h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">'+TE.esc(TE.t(p.title))+'</h1>' +
+            '<div class="plan-frame p-3"><div class="img-frame h-[320px] lg:h-[400px]"><img src="../assets/images/'+p.image+'" alt="'+TE.esc(TE.t(p.title))+'" /></div></div>' +
+            '<p class="text-secondary leading-relaxed m-0">'+TE.esc(TE.t(p.summary))+'</p>' +
+            '<div class="surface-card p-6"><h2 class="font-display text-2xl font-semibold text-primary mt-0 mb-3">Spesifikasi Utama</h2><ul class="text-sm text-secondary space-y-2 pl-5 m-0">'+TE.t(p.specs).map(function(s){ return '<li>'+TE.esc(s)+'</li>'; }).join('')+'</ul></div>' +
+          '</div>' +
+          '<aside class="lg:col-span-5 lg:sticky lg:top-24 space-y-6">' +
+            '<div class="plan-frame p-6 space-y-4">' +
+              '<div class="text-xs font-mono-tabular text-bronze">HARGA INDIKATIF (CONTOH)</div>' +
+              '<div class="font-display text-3xl font-semibold text-primary tabular-nums">'+TE.formatIDR(p.price)+'</div>' +
+              '<div class="grid grid-cols-2 gap-3 text-xs border-y border-hairline py-4 font-mono-tabular">' +
+                '<div><div class="text-muted">Luas Tanah</div><div class="text-primary font-semibold">'+p.landArea+' m²</div></div>' +
+                '<div><div class="text-muted">Luas Bangunan</div><div class="text-primary font-semibold">'+p.buildingArea+' m²</div></div>' +
+                '<div><div class="text-muted">KT / KM</div><div class="text-primary font-semibold">'+p.bedrooms+' / '+p.bathrooms+'</div></div>' +
+                '<div><div class="text-muted">Sertifikat</div><div class="text-primary font-semibold">'+TE.esc(p.certificate)+'</div></div>' +
+              '</div>' +
+              '<div class="flex flex-col gap-2.5">' +
+                '<a href="jadwalkan-survei-kontak.html?unit='+p.id+'" class="btn-primary w-full">Jadwalkan Survei Unit Ini</a>' +
+                '<a href="skema-pembelian.html?price='+p.price+'" class="btn-outline w-full">Hitung Simulasi KPR</a>' +
+              '</div>' +
+            '</div>' +
+          '</aside>' +
+        '</div>';
+      }
+      document.addEventListener('DOMContentLoaded', render);
+      document.addEventListener('te:langchange', render);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Admin CRM — Tumbuh Estate</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="drafting-grid min-h-screen flex flex-col">
+  <!-- Top Bar -->
+  <header class="border-b border-hairline bg-[var(--bg-surface)]/95 backdrop-blur">
+    <div class="te-container py-4 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../assets/icons/logo-mark.svg" alt="Tumbuh Estate" class="w-8 h-8" />
+        <div>
+          <span class="font-display font-semibold text-base tracking-tight block leading-none">Tumbuh Estate</span>
+          <span class="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-muted">Sistem CRM &amp; Admin CMS</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-2">
+        <a href="panduan.html" class="px-3 py-1.5 text-xs font-medium border border-hairline rounded hover:border-[var(--accent-bronze)] transition-colors">
+          Panduan Admin
+        </a>
+        <a href="../index.html" class="px-3 py-1.5 text-xs font-medium border border-hairline rounded hover:border-[var(--accent-moss)] transition-colors">
+          ← Kembali ke Web
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center p-5 py-12">
+    <div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-12 border border-hairline bg-[var(--bg-surface)] shadow-[var(--shadow-plan)] overflow-hidden">
+      <!-- Left Architectural Overview -->
+      <div class="md:col-span-5 bg-[#173329] text-[#F4F5F2] p-8 flex flex-col justify-between relative overflow-hidden">
+        <div>
+          <div class="font-mono-tabular text-[11px] uppercase tracking-[0.18em] text-[#C9A679] mb-4">Panel Pengelola · v1.0</div>
+          <h1 class="font-display text-3xl leading-tight mb-4">Kelola Unit, Prospek &amp; Jadwal Survei.</h1>
+          <p class="text-sm text-[#D5DBD4] leading-relaxed">
+            Ruang kerja internal untuk memantau pipeline pembeli, memperbarui status ketersediaan unit secara instan, dan menjaga jadwal kunjungan agar tidak bentrok.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-white/15 space-y-3 text-xs">
+          <div class="flex items-start gap-2.5">
+            <span class="font-mono-tabular text-[#C9A679]">01</span>
+            <span class="text-[#EAECE6]">CRM Prospek &amp; Ekspor CSV otomatis</span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="font-mono-tabular text-[#C9A679]">02</span>
+            <span class="text-[#EAECE6]">Status Unit Live (Tersedia / Dipesan / Terjual)</span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="font-mono-tabular text-[#C9A679]">03</span>
+            <span class="text-[#EAECE6]">Kompresor Foto WebP &amp; Panduan Penggunaan Lengkap</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Login Form -->
+      <div class="md:col-span-7 p-8 md:p-10 flex flex-col justify-center">
+        <div class="mb-6">
+          <h2 class="font-display text-2xl font-semibold mb-1.5">Masuk Panel Admin</h2>
+          <p class="text-sm text-secondary">Masukkan kredensial demo untuk mencoba seluruh fitur CMS &amp; CRM.</p>
+        </div>
+
+        <div id="login-error" class="hidden mb-4 p-3 border border-[var(--danger)] bg-[var(--danger)]/10 text-[var(--danger)] text-xs rounded"></div>
+
+        <form id="te-login-form" class="space-y-4">
+          <div>
+            <label for="admin-email" class="block text-xs font-semibold uppercase tracking-wider text-muted mb-1.5">Email Admin</label>
+            <input id="admin-email" type="email" required value="admin@tumbuhestate.com" autocomplete="username"
+              class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline rounded focus:border-[var(--accent-moss)] focus:outline-none" />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-1.5">
+              <label for="admin-password" class="block text-xs font-semibold uppercase tracking-wider text-muted">Kata Sandi</label>
+              <button type="button" id="toggle-pw" class="text-[11px] font-mono-tabular text-accent hover:underline">Tampilkan</button>
+            </div>
+            <input id="admin-password" type="password" required value="demo1234" autocomplete="current-password"
+              class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline rounded focus:border-[var(--accent-moss)] focus:outline-none" />
+          </div>
+
+          <button type="submit" class="w-full py-3 bg-[var(--accent-moss)] hover:bg-[var(--accent-moss-hover)] text-[#F4F5F2] text-sm font-semibold rounded transition-colors cursor-pointer">
+            Masuk ke Dashboard Admin
+          </button>
+        </form>
+
+        <!-- Demo Credentials Notice -->
+        <div class="mt-6 p-4 border border-[var(--accent-bronze)]/40 bg-[var(--accent-bronze-soft)] rounded text-xs space-y-1.5">
+          <div class="font-semibold text-[var(--accent-bronze)] uppercase tracking-wider text-[11px]">Akun Demo Lokal (Browser)</div>
+          <div class="font-mono-tabular text-primary">
+            Email: <strong>admin@tumbuhestate.com</strong><br />
+            Sandi: <strong>demo1234</strong>
+          </div>
+          <p class="text-muted leading-relaxed pt-1">
+            Catatan jujur: Mode ini berjalan menggunakan penyimpanan browser (<code class="font-mono-tabular">localStorage</code>) untuk keperluan demo, dengan sesi otomatis berakhir dalam 30 menit. Untuk produksi multi-pengguna, hubungkan Supabase Auth &amp; skrip SQL di folder <code class="font-mono-tabular">database/</code>.
+          </p>
+        </div>
+
+        <div class="mt-5 flex items-center justify-between text-xs text-muted">
+          <a href="panduan.html" class="text-accent hover:underline font-medium">Baca Panduan Penggunaan →</a>
+          <button type="button" id="login-theme-toggle" class="hover:text-primary cursor-pointer">Ganti Tema</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/config.example.js"></script>
+  <script>
+    (function () {
+      const SESSION_KEY = "te_admin_session";
+      const TIMEOUT_MS = ((window.TE_CONFIG && window.TE_CONFIG.SESSION_TIMEOUT_MINUTES) || 30) * 60 * 1000;
+
+      // Redirect if valid session exists
+      try {
+        const s = JSON.parse(localStorage.getItem(SESSION_KEY) || "null");
+        if (s && s.expiresAt && Date.now() < s.expiresAt) {
+          window.location.href = "dashboard.html";
+          return;
+        }
+      } catch (e) {}
+
+      const pwInput = document.getElementById("admin-password");
+      const togglePw = document.getElementById("toggle-pw");
+      togglePw.addEventListener("click", function () {
+        const isPw = pwInput.type === "password";
+        pwInput.type = isPw ? "text" : "password";
+        togglePw.textContent = isPw ? "Sembunyikan" : "Tampilkan";
+      });
+
+      document.getElementById("login-theme-toggle").addEventListener("click", function () {
+        const dark = document.documentElement.classList.toggle("dark");
+        try { localStorage.setItem("te_theme", dark ? "dark" : "light"); } catch (e) {}
+      });
+
+      document.getElementById("te-login-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const email = document.getElementById("admin-email").value.trim().toLowerCase();
+        const pw = pwInput.value;
+        const err = document.getElementById("login-error");
+
+        if (email === "admin@tumbuhestate.com" && pw === "demo1234") {
+          err.classList.add("hidden");
+          const session = {
+            email: email,
+            role: "Admin Pemasaran (Demo)",
+            loginAt: Date.now(),
+            expiresAt: Date.now() + TIMEOUT_MS
+          };
+          localStorage.setItem(SESSION_KEY, JSON.stringify(session));
+          window.location.href = "dashboard.html";
+        } else {
+          err.textContent = "Email atau kata sandi demo tidak cocok. Gunakan admin@tumbuhestate.com dan demo1234.";
+          err.classList.remove("hidden");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

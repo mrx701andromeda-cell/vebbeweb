@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fasilitas Kawasan & Lingkungan Hijau — Tumbuh Estate</title>
+  <meta name="description" content="Fasilitas penghuni Tumbuh Estate: ruang terbuka hijau 42%, clubhouse kolam basal 25 m, plaza komersial, serta jaringan utilitas bawah tanah." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-tumbuhestate.com/pages/fasilitas-lingkungan.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tumbuh Estate" />
+  <meta property="og:title" content="Fasilitas Kawasan & Lingkungan Hijau — Tumbuh Estate" />
+  <meta property="og:description" content="Fasilitas penghuni Tumbuh Estate: ruang terbuka hijau 42%, clubhouse kolam basal 25 m, plaza komersial, serta jaringan utilitas bawah tanah." />
+  <meta property="og:url" content="https://contoh-tumbuhestate.com/pages/fasilitas-lingkungan.html" />
+  <meta property="og:image" content="https://contoh-tumbuhestate.com/assets/images/06-tumbuh-clubhouse-twilight.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fasilitas Kawasan & Lingkungan Hijau — Tumbuh Estate" />
+  <meta name="twitter:description" content="Fasilitas penghuni Tumbuh Estate: ruang terbuka hijau 42%, clubhouse kolam basal 25 m, plaza komersial, serta jaringan utilitas bawah tanah." />
+  <meta name="twitter:image" content="https://contoh-tumbuhestate.com/assets/images/06-tumbuh-clubhouse-twilight.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('te_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Tumbuh Estate",
+  "url": "https://contoh-tumbuhestate.com",
+  "description": "Pengembang dan kurator properti arsitektural hijau di Indonesia: rumah tapak, apartemen rendah, kavling, dan ruang komersial butik.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Boulevard Hijau Kav. 08 (Contoh)",
+    "addressLocality": "Serpong, Tangerang Selatan",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="te-announcement"></div>
+  <header id="te-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="te-container pt-6 pb-2 text-xs text-muted font-mono-tabular">
+        <a href="../index.html" class="no-underline hover:text-accent" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-primary" data-i18n-id="Fasilitas & Lingkungan" data-i18n-en="Amenities & Parks">Fasilitas & Lingkungan</span>
+      </nav>
+    <section class="te-container py-10 space-y-10"><div class="max-w-2xl space-y-2"><div class="font-mono-tabular text-xs text-bronze">EKOSISTEM KAWASAN</div><h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">Fasilitas &amp; Lingkungan</h1></div><div id="fac-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8"></div></section>
+  </main>
+  <footer id="te-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', function(){ document.getElementById('fac-grid').innerHTML = window.TE_DATA.facilities.map(function(f){ return '<article class="plan-frame overflow-hidden flex flex-col"><div class="img-frame h-56"><img src="../assets/images/'+f.image+'" alt="'+TE.esc(TE.t(f.title))+'" loading="lazy" /></div><div class="p-6 space-y-2"><div class="font-mono-tabular text-xs text-bronze">'+f.metric+'</div><h2 class="font-display text-2xl font-semibold text-primary m-0">'+TE.esc(TE.t(f.title))+'</h2><p class="text-sm text-secondary m-0">'+TE.esc(TE.t(f.desc))+'</p></div></article>'; }).join(''); });</script>
+</body>
+</html>

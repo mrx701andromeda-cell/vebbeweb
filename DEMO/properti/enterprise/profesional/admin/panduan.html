@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Penggunaan Admin CMS &amp; CRM — Tumbuh Estate</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="min-h-screen bg-[var(--bg-canvas)] text-[var(--ink-primary)]">
+  <header class="sticky top-0 z-30 border-b border-hairline bg-[var(--bg-surface)]/95 backdrop-blur">
+    <div class="te-container py-4 flex flex-wrap items-center justify-between gap-3">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../assets/icons/logo-mark.svg" alt="Tumbuh Estate" class="w-8 h-8" />
+        <div>
+          <span class="font-display font-semibold text-base leading-none block">Tumbuh Estate</span>
+          <span class="font-mono-tabular text-[10px] uppercase tracking-[0.15em] text-bronze">Buku Panduan Admin CRM &amp; CMS</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-2">
+        <a href="login.html" class="px-3.5 py-1.5 text-xs font-semibold bg-[var(--accent-moss)] text-[#F4F5F2] rounded hover:bg-[var(--accent-moss-hover)]">Masuk Dashboard</a>
+        <a href="../index.html" class="px-3.5 py-1.5 text-xs font-medium border border-hairline rounded hover:border-[var(--accent-moss)]">Kembali ke Web</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="te-container py-10 lg:py-14 max-w-4xl space-y-10">
+    <!-- Hero -->
+    <section class="drafting-grid border border-hairline bg-[var(--bg-surface)] p-7 lg:p-10 space-y-4">
+      <div class="font-mono-tabular text-xs uppercase tracking-[0.18em] text-bronze">Dokumentasi Pengguna Non-Teknis</div>
+      <h1 class="font-display text-3xl lg:text-4xl font-semibold leading-tight">Panduan Lengkap Bagian Dalam Panel Admin</h1>
+      <p class="text-secondary text-sm lg:text-base max-w-2xl leading-relaxed">
+        Halaman ini menjelaskan fungsi setiap menu di dalam panel admin <strong>Tumbuh Estate</strong> dengan bahasa sederhana, supaya tim pemasaran dan pemilik proyek bisa mengelola prospek, harga, status unit, jadwal survei, hingga SEO tanpa perlu menyentuh kode.
+      </p>
+      <div class="pt-2 flex flex-wrap gap-3 text-xs font-mono-tabular">
+        <div class="px-3 py-1.5 border border-hairline bg-[var(--bg-canvas)]">Login Demo: <strong>admin@tumbuhestate.com</strong></div>
+        <div class="px-3 py-1.5 border border-hairline bg-[var(--bg-canvas)]">Sandi Demo: <strong>demo1234</strong></div>
+        <div class="px-3 py-1.5 border border-hairline bg-[var(--bg-canvas)]">Batas Foto: <strong>Maks 30 Foto Unik</strong></div>
+      </div>
+    </section>
+
+    <!-- Penjelasan Tiap Menu -->
+    <section class="space-y-5">
+      <h2 class="font-display text-2xl font-semibold">Apa Saja Bagian di Dalam Dashboard &amp; Kegunaannya?</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">01 · OPERASIONAL</div>
+          <h3 class="font-display text-lg font-semibold">Ringkasan &amp; Pipeline</h3>
+          <p class="text-sm text-secondary">Menampilkan jumlah prospek baru, jadwal survei mendatang, unit tersedia, dan unit terjual dalam satu layar. Dilengkapi grafik corong tahapan (<em>Calon Pembeli → Survei → Negosiasi → Dipesan → Terjual</em>).</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Evaluasi cepat harian pimpinan dan tim marketing setiap pagi.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">02 · OPERASIONAL</div>
+          <h3 class="font-display text-lg font-semibold">CRM Prospek / Leads</h3>
+          <p class="text-sm text-secondary">Mencatat seluruh calon pembeli yang masuk dari formulir website atau input manual tim. Anda dapat mencari nama/kode kunjungan, mengubah status tahapan, menghubungi via WhatsApp sekali klik, dan mengunduh daftar ke file <strong>CSV / Excel</strong>.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Memastikan tidak ada calon pembeli yang terlewat di-follow up.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">03 · OPERASIONAL</div>
+          <h3 class="font-display text-lg font-semibold">Unit &amp; Status Live</h3>
+          <p class="text-sm text-secondary">Mengubah status unit secara langsung antara <strong>Tersedia</strong>, <strong>Dipesan</strong>, atau <strong>Terjual</strong>, serta memperbarui harga indikatif, luas tanah/bangunan, jumlah kamar, dan sertifikat. Perubahan langsung tampil di Katalog &amp; Detail website.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Mencegah salah informasi harga atau menawarkan unit yang sudah laku.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">04 · OPERASIONAL</div>
+          <h3 class="font-display text-lg font-semibold">Jadwal Survei</h3>
+          <p class="text-sm text-secondary">Menampilkan daftar kunjungan lokasi berdasarkan tanggal dan jam. Sistem dilengkapi <strong>proteksi anti-bentrok</strong> agar dua tamu tidak terjadwal pada unit, tanggal, dan jam yang sama.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Membantu marketing lapangan mengatur tur privat dengan rapi.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">05 · KONTEN</div>
+          <h3 class="font-display text-lg font-semibold">Brosur PDF</h3>
+          <p class="text-sm text-secondary">Mengelola daftar brosur masterplan, lembar spesifikasi denah, dan panduan skema KPR. Admin bisa menambah tautan PDF baru (misalnya dari Google Drive/Supabase Storage) atau menghapus brosur lama.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Menjaga materi unduhan pembeli selalu versi terbaru.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">06 · MEDIA</div>
+          <h3 class="font-display text-lg font-semibold">Galeri &amp; Kompres WebP</h3>
+          <p class="text-sm text-secondary">Memantau jumlah foto unik (batas paket: <strong>30 foto</strong>, saat ini <strong>6 foto contoh</strong>) dan 3 slot video embed. Tersedia alat <strong>Kompres WebP otomatis</strong> langsung di browser untuk mengecilkan ukuran foto sebelum diunggah ke hosting.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Menjaga website tetap tajam namun ringan &amp; cepat untuk skor SEO tinggi.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">07 · KONTEN</div>
+          <h3 class="font-display text-lg font-semibold">Pengumuman, Artikel &amp; FAQ</h3>
+          <p class="text-sm text-secondary">Mengaktifkan/mengubah pita pengumuman di bagian paling atas website (misalnya promo tahap baru), menambah artikel edukasi properti untuk SEO organik, serta menyunting daftar FAQ &amp; legalitas.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Menyampaikan info promo cepat &amp; memperkuat peringkat pencarian Google.</p>
+        </article>
+
+        <article class="surface-card p-5 space-y-2">
+          <div class="font-mono-tabular text-xs text-bronze">08 · SISTEM</div>
+          <h3 class="font-display text-lg font-semibold">Pengaturan, SEO, Backup &amp; Sampah</h3>
+          <p class="text-sm text-secondary">Ubah nomor WhatsApp utama, email, alamat galeri, dan jam operasional. Cek ringkasan kesiapan SEO (meta, canonical, sitemap, schema JSON-LD). Tersedia <strong>Log Aktivitas</strong>, <strong>Tempat Sampah (Pulihkan Data)</strong>, <strong>Backup/Restore JSON</strong>, dan tombol <strong>Reset Demo</strong>.</p>
+          <p class="text-xs text-muted"><strong>Kegunaan:</strong> Keamanan operasional agar perubahan yang tidak sengaja tetap bisa dikembalikan.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Alur Harian -->
+    <section class="surface-card p-6 lg:p-8 space-y-4">
+      <h2 class="font-display text-2xl font-semibold">SOP Singkat Tim Pemasaran Harian</h2>
+      <ol class="space-y-3 text-sm text-secondary list-decimal list-inside">
+        <li><strong>Pagi (09.00):</strong> Buka menu <em>Ringkasan</em> dan <em>Jadwal Survei</em> untuk mengecek tamu yang akan datang hari ini dan mengirim pengingat WhatsApp.</li>
+        <li><strong>Saat Ada Prospek Baru:</strong> Masuk ke <em>CRM Prospek</em>, ubah tahapan menjadi <em>Survei</em> atau <em>Negosiasi</em> setelah menghubungi calon pembeli.</li>
+        <li><strong>Saat Unit Laku / Dipesan:</strong> Segera buka menu <em>Unit &amp; Status Live</em> dan ubah status menjadi <em>Dipesan</em> (setelah booking fee diterima manual) atau <em>Terjual</em> agar katalog web selalu akurat.</li>
+        <li><strong>Seminggu Sekali:</strong> Klik <em>Backup JSON</em> di menu <em>Log, Backup &amp; Sampah</em> sebagai arsip aman dan ekspor prospek CSV untuk laporan manajemen.</li>
+        <li><strong>Saat Mau Publikasi Online (Live):</strong> Ikuti file <code class="font-mono-tabular">CHECKLIST_SEBELUM_PUBLIKASI.txt</code> dan jalankan 3 file SQL di folder <code class="font-mono-tabular">database/</code> ke proyek Supabase Anda.</li>
+      </ol>
+    </section>
+
+    <!-- Perbedaan Demo vs Produksi -->
+    <section class="border border-[var(--accent-bronze)]/50 bg-[var(--accent-bronze-soft)] p-6 space-y-2 text-sm">
+      <h2 class="font-display text-lg font-semibold text-[var(--accent-bronze)]">Catatan Penting: Mode Demo vs Mode Produksi</h2>
+      <p class="text-secondary leading-relaxed">
+        Saat dibuka tanpa koneksi backend, seluruh perubahan yang Anda buat di panel admin tersimpan aman di browser Anda sendiri (<code class="font-mono-tabular">localStorage</code>) — sehingga pengunjung lain di perangkat berbeda belum melihat perubahan tersebut. Ketika situs sudah diunggah dan dihubungkan ke Supabase menggunakan skrip <code class="font-mono-tabular">database/schema.sql</code>, <code class="font-mono-tabular">policies.sql</code>, dan <code class="font-mono-tabular">seed.sql</code>, semua data prospek, status unit, dan jadwal survei tersinkronisasi secara terpusat dengan keamanan login &amp; Row-Level Security (RLS).
+      </p>
+    </section>
+  </main>
+</body>
+</html>

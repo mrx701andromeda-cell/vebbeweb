@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skema Pembelian & Simulasi KPR — Ruang Milik</title>
+  <meta name="description" content="Informasi contoh skema tunai keras, tunai bertahap, dan KPR lengkap dengan kalkulator simulasi cicilan frontend dan daftar biaya.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://DOMAIN-DEMO-RUANGMILIK.example/pages/skema-pembelian.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ruang Milik">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Skema Pembelian & Simulasi KPR — Ruang Milik">
+  <meta property="og:description" content="Informasi contoh skema tunai keras, tunai bertahap, dan KPR lengkap dengan kalkulator simulasi cicilan frontend dan daftar biaya.">
+  <meta property="og:url" content="https://DOMAIN-DEMO-RUANGMILIK.example/pages/skema-pembelian.html">
+  <meta property="og:image" content="https://DOMAIN-DEMO-RUANGMILIK.example/assets/images/hero-courtyard-house.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skema Pembelian & Simulasi KPR — Ruang Milik">
+  <meta name="twitter:description" content="Informasi contoh skema tunai keras, tunai bertahap, dan KPR lengkap dengan kalkulator simulasi cicilan frontend dan daftar biaya.">
+  <meta name="twitter:image" content="https://DOMAIN-DEMO-RUANGMILIK.example/assets/images/hero-courtyard-house.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="skema">
+<a href="#main-content" class="skip-link" data-i18n="common.skip">Lewati ke konten utama</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="brand-link" aria-label="Ruang Milik">
+      <img src="../assets/icons/logo-mark.svg" alt="" width="32" height="32">
+      <span class="brand-wordmark">Ruang Milik</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="../index.html" class="nav-link" data-i18n="nav.home">Beranda</a>
+      <a href="profil.html" class="nav-link" data-i18n="nav.profile">Profil</a>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.properties">Properti</span>
+          <span class="nav-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="dropdown-panel" role="menu">
+          <a href="katalog-properti.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.catalog">Katalog Properti</span><span>→</span></a>
+          <a href="detail-properti.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.detail">Detail Properti</span><span>→</span></a>
+          <a href="tipe-unit.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.unitTypes">Tipe Unit & Denah</span><span>→</span></a>
+          <a href="galeri-visualisasi.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.gallery">Galeri & Visualisasi</span><span>→</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.explore">Kawasan</span>
+          <span class="nav-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="dropdown-panel" role="menu">
+          <a href="proyek-kawasan.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.projects">Proyek & Kawasan</span><span>→</span></a>
+          <a href="fasilitas-lingkungan.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.facilities">Fasilitas & Lingkungan</span><span>→</span></a>
+          <a href="lokasi-akses.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.location">Lokasi & Akses</span><span>→</span></a>
+          <a href="portofolio-proyek.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.portfolio">Portofolio Proyek</span><span>→</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger active" aria-expanded="false" aria-haspopup="true">
+          <span data-i18n="nav.info">Panduan</span>
+          <span class="nav-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="dropdown-panel" role="menu">
+          <a href="skema-pembelian.html" class="dropdown-link active" role="menuitem"><span data-i18n="nav.scheme">Skema Pembelian</span><span>→</span></a>
+          <a href="panduan-pembeli.html" class="dropdown-link" role="menuitem"><span data-i18n="nav.guide">Panduan Pembeli</span><span>→</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+        <button type="button" class="lang-btn active" data-lang-btn="id" aria-pressed="true">ID</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="panduan-pembeli.html#form-survei" class="btn btn-primary btn-sm header-cta-desktop" data-i18n="common.surveyBtn">Jadwalkan Survei</a>
+      <button type="button" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-backdrop"></div>
+<aside class="mobile-drawer" aria-label="Menu seluler">
+  <div class="drawer-head">
+    <span class="brand-wordmark">Ruang Milik</span>
+    <button type="button" class="drawer-close" aria-label="Tutup menu">×</button>
+  </div>
+  <div class="drawer-body">
+    <a href="../index.html" class="drawer-link"><span data-i18n="nav.home">Beranda</span><span>01</span></a>
+    <a href="profil.html" class="drawer-link"><span data-i18n="nav.profile">Profil</span><span>02</span></a>
+    <div class="drawer-group-label" data-i18n="nav.properties">Properti</div>
+    <a href="katalog-properti.html" class="drawer-link"><span data-i18n="nav.catalog">Katalog Properti</span><span>03</span></a>
+    <a href="detail-properti.html" class="drawer-link"><span data-i18n="nav.detail">Detail Properti</span><span>04</span></a>
+    <a href="tipe-unit.html" class="drawer-link"><span data-i18n="nav.unitTypes">Tipe Unit & Denah</span><span>06</span></a>
+    <a href="galeri-visualisasi.html" class="drawer-link"><span data-i18n="nav.gallery">Galeri & Visualisasi</span><span>09</span></a>
+    <div class="drawer-group-label" data-i18n="nav.explore">Kawasan</div>
+    <a href="proyek-kawasan.html" class="drawer-link"><span data-i18n="nav.projects">Proyek & Kawasan</span><span>05</span></a>
+    <a href="fasilitas-lingkungan.html" class="drawer-link"><span data-i18n="nav.facilities">Fasilitas & Lingkungan</span><span>07</span></a>
+    <a href="lokasi-akses.html" class="drawer-link"><span data-i18n="nav.location">Lokasi & Akses</span><span>10</span></a>
+    <a href="portofolio-proyek.html" class="drawer-link"><span data-i18n="nav.portfolio">Portofolio Proyek</span><span>11</span></a>
+    <div class="drawer-group-label" data-i18n="nav.info">Panduan</div>
+    <a href="skema-pembelian.html" class="drawer-link active"><span data-i18n="nav.scheme">Skema Pembelian</span><span>08</span></a>
+    <a href="panduan-pembeli.html" class="drawer-link"><span data-i18n="nav.guide">Panduan Pembeli</span><span>12</span></a>
+    <a href="panduan-pembeli.html#form-survei" class="btn btn-primary" style="margin-top:16px;" data-i18n="common.surveyBtn">Jadwalkan Survei</a>
+  </div>
+</aside>
+<main id="main-content">
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-i18n="common.home">Beranda</a>
+      <span aria-hidden="true">/</span>
+      <span data-i18n="nav.scheme">Skema Pembelian</span>
+    </nav>
+    <div class="page-hero-grid">
+      <div class="page-num-block" aria-hidden="true">08</div>
+      <div>
+        <div class="kicker" data-i18n="sch.kicker">Pembiayaan & Simulasi Demo</div>
+        <h1 class="page-hero-title" data-i18n="sch.title">Skema Pembelian</h1>
+        <p class="page-hero-lead" data-i18n="sch.lead">Bandingkan opsi tunai keras, tunai bertahap, dan KPR serta hitung estimasi cicilan bulanan secara cepat di sisi browser.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" data-tab-scope>
+  <div class="container">
+    <div class="tab-row" data-tabs role="tablist" style="margin-bottom:24px;">
+      <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab-target="sch-1" data-i18n="sch.tab1">Tunai Keras</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="sch-2" data-i18n="sch.tab2">Tunai Bertahap</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="sch-3" data-i18n="sch.tab3">Skema KPR</button>
+    </div>
+    <div id="sch-1" class="tab-panel active"><div class="panel"><h2 class="panel-title" data-i18n="sch.t1Title">Tunai Keras (Hard Cash)</h2><p class="panel-text" data-i18n="sch.t1Desc">Pelunasan penuh dalam jangka waktu singkat setelah tanda jadi. Cocok untuk pembeli yang menginginkan proses akad cepat dan potensi penyesuaian harga sesuai kebijakan penjual.</p></div></div>
+    <div id="sch-2" class="tab-panel"><div class="panel"><h2 class="panel-title" data-i18n="sch.t2Title">Tunai Bertahap (Installment)</h2><p class="panel-text" data-i18n="sch.t2Desc">Pembayaran langsung ke pengembang dalam beberapa termin bulanan tanpa bunga bank sesuai kesepakatan tertulis (misal 12–24 kali termin).</p></div></div>
+    <div id="sch-3" class="tab-panel"><div class="panel"><h2 class="panel-title" data-i18n="sch.t3Title">Kredit Pemilikan Properti (KPR)</h2><p class="panel-text" data-i18n="sch.t3Desc">Skema pembiayaan bersama bank rekanan dengan uang muka mulai contoh 15–20%. Persetujuan akhir dan suku bunga mengikuti hasil analisis kredit bank terkait.</p></div></div>
+
+    <div class="split-2 reveal" style="margin-top:44px;align-items:stretch;">
+      <div class="panel">
+        <div class="kicker" data-i18n="sch.calcKicker">Kalkulator Frontend (Hanya Estimasi Demo)</div>
+        <h2 class="panel-title" style="margin-bottom:20px;" data-i18n="sch.calcTitle">Simulasi cicilan KPR indikatif</h2>
+        <div class="form-grid">
+          <div class="form-full">
+            <label for="calc-price" class="form-label" data-i18n="sch.cPrice">Harga Properti (Rp)</label>
+            <input id="calc-price" type="number" class="input-field tabular-nums" value="2450000000" min="100000000" step="50000000">
+          </div>
+          <div>
+            <label for="calc-dp" class="form-label" data-i18n="sch.cDp">Uang Muka / DP (%)</label>
+            <input id="calc-dp" type="number" class="input-field tabular-nums" value="20" min="0" max="80" step="5">
+          </div>
+          <div>
+            <label for="calc-rate" class="form-label" data-i18n="sch.cRate">Bunga Tahunan Asumsi (%)</label>
+            <input id="calc-rate" type="number" class="input-field tabular-nums" value="7.5" min="0" max="20" step="0.25">
+          </div>
+          <div class="form-full">
+            <label for="calc-term" class="form-label" data-i18n="sch.cTerm">Tenor Pinjaman (Tahun)</label>
+            <input id="calc-term" type="number" class="input-field tabular-nums" value="15" min="1" max="30" step="1">
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-output" style="display:flex;flex-direction:column;justify-content:center;">
+        <div class="kicker" style="color:#c7d4be;" data-i18n="sch.resLbl">Estimasi Cicilan / Bulan</div>
+        <div id="calc-monthly" class="calc-output-big">Rp 0</div>
+        <div class="calc-row"><span data-i18n="sch.resLoan">Pokok Pinjaman</span><strong id="calc-loan">Rp 0</strong></div>
+        <div class="calc-row"><span data-i18n="sch.resDp">Nominal Uang Muka</span><strong id="calc-dp-amount">Rp 0</strong></div>
+        <p style="margin:16px 0 0;font-size:0.82rem;color:rgba(246,242,232,0.72);" data-i18n="sch.resNote">Catatan: Perhitungan ini adalah simulasi bunga anuitas sederhana di sisi browser dan bukan penawaran resmi bank.</p>
+      </div>
+    </div>
+
+    <div class="panel reveal" style="margin-top:36px;">
+      <h2 class="panel-title" style="margin-bottom:14px;" data-i18n="sch.costTitle">Komponen Biaya Tambahan yang Perlu Disiapkan</h2>
+      <ul class="rule-list">
+        <li><span class="li-idx">01</span><span data-i18n="sch.cost1">BPHTB (Bea Perolehan Hak atas Tanah dan Bangunan) sesuai regulasi daerah.</span></li>
+        <li><span class="li-idx">02</span><span data-i18n="sch.cost2">Biaya akta jual beli (AJB), balik nama sertifikat, dan jasa notaris/PPAT.</span></li>
+        <li><span class="li-idx">03</span><span data-i18n="sch.cost3">Biaya provisi, administrasi, dan asuransi jiwa/kebakaran bila menggunakan KPR.</span></li>
+        <li><span class="li-idx">04</span><span data-i18n="sch.cost4">IPL / biaya pengelolaan lingkungan kawasan setelah serah terima unit.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section-tight section-paper">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2 class="cta-band-title" data-i18n="common.ctaTitle">Siap meninjau lokasi secara langsung?</h2>
+        <p class="cta-band-desc" data-i18n="common.ctaDesc">Sampaikan jenis properti, perkiraan waktu kunjungan, atau pertanyaan dokumen. Tim Ruang Milik siap mengatur jadwal survei Anda.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;">
+        <a href="panduan-pembeli.html#form-survei" class="btn btn-light" data-i18n="common.ctaBtn1">Jadwalkan via Form</a>
+        <a href="https://wa.me/6281300001030" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-wa-default data-i18n="common.ctaBtn2">Chat WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="../assets/icons/logo-mark.svg" alt="" width="30" height="30">
+          <span>Ruang Milik</span>
+        </div>
+        <p class="footer-desc" data-i18n="footer.desc">Pengembang dan kurator properti residensial, apartemen butik, kavling, serta ruang komersial berarsitektur jujur dan tenang.</p>
+        <div class="social-row">
+          <a href="https://instagram.com/ruangmilik.demo" target="_blank" rel="noopener noreferrer" class="social-link">Instagram</a>
+          <a href="https://youtube.com/@ruangmilikdemo" target="_blank" rel="noopener noreferrer" class="social-link">YouTube</a>
+          <a href="https://linkedin.com/company/ruangmilik-demo" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+        </div>
+      </div>
+      <div>
+        <h2 class="footer-head" data-i18n="footer.col1">Navigasi Properti</h2>
+        <ul class="footer-links">
+          <li><a href="../index.html" data-i18n="nav.home">Beranda</a></li>
+          <li><a href="profil.html" data-i18n="nav.profile">Profil</a></li>
+          <li><a href="katalog-properti.html" data-i18n="nav.catalog">Katalog Properti</a></li>
+          <li><a href="detail-properti.html" data-i18n="nav.detail">Detail Properti</a></li>
+          <li><a href="tipe-unit.html" data-i18n="nav.unitTypes">Tipe Unit & Denah</a></li>
+          <li><a href="galeri-visualisasi.html" data-i18n="nav.gallery">Galeri & Visualisasi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head" data-i18n="footer.col2">Kawasan & Panduan</h2>
+        <ul class="footer-links">
+          <li><a href="proyek-kawasan.html" data-i18n="nav.projects">Proyek & Kawasan</a></li>
+          <li><a href="fasilitas-lingkungan.html" data-i18n="nav.facilities">Fasilitas & Lingkungan</a></li>
+          <li><a href="skema-pembelian.html" data-i18n="nav.scheme">Skema Pembelian</a></li>
+          <li><a href="lokasi-akses.html" data-i18n="nav.location">Lokasi & Akses</a></li>
+          <li><a href="portofolio-proyek.html" data-i18n="nav.portfolio">Portofolio Proyek</a></li>
+          <li><a href="panduan-pembeli.html" data-i18n="nav.guide">Panduan Pembeli</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-head" data-i18n="footer.col3">Kantor Pemasaran (Demo)</h2>
+        <ul class="footer-links">
+          <li data-i18n="footer.address">Jl. Raya Palagan No. 103 (Contoh Demo), Sleman, Yogyakarta 55581</li>
+          <li data-i18n="footer.hours">Senin – Minggu, 09.00 – 18.00 WIB</li>
+          <li><a href="https://wa.me/6281300001030" target="_blank" rel="noopener noreferrer" data-wa-default>+62 813-0000-1030</a></li>
+          <li><a href="mailto:halo@ruangmilik.example">halo@ruangmilik.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Ruang Milik. Website demo properti — seluruh data, harga, dan dokumen wajib disesuaikan sebelum publikasi.</span>
+      <span data-i18n="common.demoBadge">Data Demo — Verifikasi Sebelum Publikasi</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="back-to-top" aria-label="Kembali ke atas" data-i18n="common.backTop">↑</button>
+<a href="https://wa.me/6281300001030" target="_blank" rel="noopener noreferrer" class="float-wa" data-wa-default aria-label="Konsultasi WhatsApp">
+  <span data-i18n="common.waFloat">Konsultasi WA</span>
+</a>
+
+<script src="../assets/js/translations.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

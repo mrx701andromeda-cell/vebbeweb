@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti GANTI_DENGAN_DOMAIN_FINAL dengan domain final setelah publikasi.
+Sitemap: https://GANTI_DENGAN_DOMAIN_FINAL/sitemap.xml

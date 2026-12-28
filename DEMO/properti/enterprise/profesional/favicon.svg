@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#234A3B"/>
+  <!-- Architectural square floorplan -->
+  <rect x="14" y="16" width="36" height="34" stroke="#F4F5F2" stroke-width="2.2" fill="none"/>
+  <path d="M14 26h14M36 26h14M26 50V34h12v16" stroke="#F4F5F2" stroke-width="1.6" stroke-opacity="0.5"/>
+  <!-- Sprout forming T -->
+  <path d="M32 50V19" stroke="#C9A679" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 22C25 22 20 18 19 11c7 0 12 4 13 11Z" fill="#F4F5F2"/>
+  <path d="M32 22c7 0 12-4 13-11-7 0-12 4-13 11Z" fill="#C9A679"/>
+</svg>

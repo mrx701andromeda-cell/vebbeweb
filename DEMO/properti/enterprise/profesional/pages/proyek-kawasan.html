@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyek & Kawasan Masterplan — Tumbuh Estate</title>
+  <meta name="description" content="Daftar proyek aktif, konsep kawasan hijau, jumlah unit, dan progres pembangunan setiap distrik di Tumbuh Estate." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-tumbuhestate.com/pages/proyek-kawasan.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tumbuh Estate" />
+  <meta property="og:title" content="Proyek & Kawasan Masterplan — Tumbuh Estate" />
+  <meta property="og:description" content="Daftar proyek aktif, konsep kawasan hijau, jumlah unit, dan progres pembangunan setiap distrik di Tumbuh Estate." />
+  <meta property="og:url" content="https://contoh-tumbuhestate.com/pages/proyek-kawasan.html" />
+  <meta property="og:image" content="https://contoh-tumbuhestate.com/assets/images/03-tumbuh-estate-aerial.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Proyek & Kawasan Masterplan — Tumbuh Estate" />
+  <meta name="twitter:description" content="Daftar proyek aktif, konsep kawasan hijau, jumlah unit, dan progres pembangunan setiap distrik di Tumbuh Estate." />
+  <meta name="twitter:image" content="https://contoh-tumbuhestate.com/assets/images/03-tumbuh-estate-aerial.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('te_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Tumbuh Estate",
+  "url": "https://contoh-tumbuhestate.com",
+  "description": "Pengembang dan kurator properti arsitektural hijau di Indonesia: rumah tapak, apartemen rendah, kavling, dan ruang komersial butik.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Boulevard Hijau Kav. 08 (Contoh)",
+    "addressLocality": "Serpong, Tangerang Selatan",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="te-announcement"></div>
+  <header id="te-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="te-container pt-6 pb-2 text-xs text-muted font-mono-tabular">
+        <a href="../index.html" class="no-underline hover:text-accent" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-primary" data-i18n-id="Proyek & Kawasan" data-i18n-en="Projects & Districts">Proyek & Kawasan</span>
+      </nav>
+    <section class="te-container py-10 space-y-10"><div class="max-w-2xl space-y-2"><div class="font-mono-tabular text-xs text-bronze">MASTERPLAN</div><h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">Proyek &amp; Kawasan</h1><p class="text-secondary m-0">Pantau konsep dan progres pengembangan tiap distrik (angka contoh).</p></div><div id="prj-grid" class="grid grid-cols-1 gap-8"></div></section>
+  </main>
+  <footer id="te-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', function(){ document.getElementById('prj-grid').innerHTML = window.TE_DATA.projects.map(function(pr){ return '<article class="plan-frame grid grid-cols-1 lg:grid-cols-12 overflow-hidden"><div class="img-frame lg:col-span-5 min-h-[240px]"><img src="../assets/images/'+pr.image+'" alt="'+TE.esc(TE.t(pr.name))+'" loading="lazy" /></div><div class="p-7 lg:col-span-7 flex flex-col justify-center gap-3"><div class="font-mono-tabular text-xs text-bronze">'+TE.esc(TE.t(pr.phase))+' · '+pr.area+' · '+pr.units+'</div><h2 class="font-display text-3xl font-semibold text-primary m-0">'+TE.esc(TE.t(pr.name))+'</h2><p class="text-sm text-secondary m-0">'+TE.esc(TE.t(pr.desc))+'</p><div class="pt-3"><div class="flex justify-between text-xs font-mono-tabular mb-1"><span>Progres (Contoh)</span><span>'+pr.progress+'%</span></div><div class="h-2 bg-black/10 dark:bg-white/15 rounded-sm overflow-hidden"><div style="width:'+pr.progress+'%" class="h-full bg-[#234A3B] dark:bg-[#5FA686]"></div></div></div></div></article>'; }).join(''); });</script>
+</body>
+</html>

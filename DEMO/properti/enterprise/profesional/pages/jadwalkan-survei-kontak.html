@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jadwalkan Survei & Kontak — Tumbuh Estate</title>
+  <meta name="description" content="Formulir permintaan survei lokasi dengan pencegahan jadwal ganda, kode kunjungan unik, pelacak status prospek, dan konfirmasi WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-tumbuhestate.com/pages/jadwalkan-survei-kontak.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tumbuh Estate" />
+  <meta property="og:title" content="Jadwalkan Survei & Kontak — Tumbuh Estate" />
+  <meta property="og:description" content="Formulir permintaan survei lokasi dengan pencegahan jadwal ganda, kode kunjungan unik, pelacak status prospek, dan konfirmasi WhatsApp." />
+  <meta property="og:url" content="https://contoh-tumbuhestate.com/pages/jadwalkan-survei-kontak.html" />
+  <meta property="og:image" content="https://contoh-tumbuhestate.com/assets/images/06-tumbuh-clubhouse-twilight.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jadwalkan Survei & Kontak — Tumbuh Estate" />
+  <meta name="twitter:description" content="Formulir permintaan survei lokasi dengan pencegahan jadwal ganda, kode kunjungan unik, pelacak status prospek, dan konfirmasi WhatsApp." />
+  <meta name="twitter:image" content="https://contoh-tumbuhestate.com/assets/images/06-tumbuh-clubhouse-twilight.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('te_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Tumbuh Estate",
+  "url": "https://contoh-tumbuhestate.com",
+  "description": "Pengembang dan kurator properti arsitektural hijau di Indonesia: rumah tapak, apartemen rendah, kavling, dan ruang komersial butik.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Boulevard Hijau Kav. 08 (Contoh)",
+    "addressLocality": "Serpong, Tangerang Selatan",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="te-announcement"></div>
+  <header id="te-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="te-container pt-6 pb-2 text-xs text-muted font-mono-tabular">
+        <a href="../index.html" class="no-underline hover:text-accent" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-primary" data-i18n-id="Jadwalkan Survei & Kontak" data-i18n-en="Schedule Visit">Jadwalkan Survei & Kontak</span>
+      </nav>
+    
+    <section class="te-container py-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7 space-y-6">
+        <div><div class="font-mono-tabular text-xs text-bronze">FORMULIR SURVEI (MODE DEMO)</div><h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">Jadwalkan Survei &amp; Kontak</h1></div>
+        <form id="survey-form" class="surface-card p-6 lg:p-8 space-y-4" novalidate>
+          <input type="text" id="sf-hp" class="hidden" tabindex="-1" autocomplete="off" />
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label class="te-label">Unit / Properti Diminati</label><select id="sf-unit" class="te-select"></select></div>
+            <div><label class="te-label">Rencana Skema</label><select id="sf-scheme" class="te-select"><option>KPR</option><option>Tunai Bertahap</option><option>Tunai Keras</option></select></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label class="te-label">Tanggal Survei</label><input id="sf-date" type="date" class="te-input font-mono-tabular" required /></div>
+            <div><label class="te-label">Sesi Jam</label><select id="sf-time" class="te-select font-mono-tabular"><option>09:30</option><option>11:00</option><option>14:00</option><option>16:00</option></select></div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label class="te-label">Nama Lengkap</label><input id="sf-name" class="te-input" required placeholder="Contoh: Raka Santoso" /></div>
+            <div><label class="te-label">WhatsApp</label><input id="sf-phone" class="te-input font-mono-tabular" required placeholder="0812xxxxxxxx" /></div>
+          </div>
+          <div><label class="te-label">Email</label><input id="sf-email" type="email" class="te-input" required placeholder="nama@email.com" /></div>
+          <div><label class="te-label">Pertanyaan / Catatan</label><textarea id="sf-notes" rows="3" class="te-textarea" placeholder="Preferensi hadap bangunan, kebutuhan KPR..."></textarea></div>
+          <div class="max-w-[200px]"><label id="sf-cap-l" class="te-label">Anti-Spam</label><input id="sf-cap" type="number" class="te-input font-mono-tabular" required /></div>
+          <div id="sf-fb" class="hidden text-sm p-4 rounded-sm border"></div>
+          <button type="submit" class="btn-primary w-full">Simpan Jadwal &amp; Terbitkan Kode</button>
+        </form>
+      </div>
+      <aside class="lg:col-span-5 space-y-6">
+        <div class="plan-frame p-6 space-y-4">
+          <div class="font-mono-tabular text-xs text-bronze">CEK STATUS PROSPEK / SURVEI</div>
+          <h2 class="font-display text-2xl font-semibold text-primary m-0">Lacak Kode Kunjungan</h2>
+          <p class="text-xs text-muted m-0">Contoh kode demo: <code>TE-2026-3101</code>, <code>TE-2026-3103</code>.</p>
+          <form id="te-lk-form" class="flex gap-2"><input id="te-lk-code" class="te-input font-mono-tabular uppercase" placeholder="TE-2026-3101" /><button type="submit" class="btn-outline shrink-0">Cek</button></form>
+          <div id="te-lk-res" class="text-sm"></div>
+        </div>
+      </aside>
+    </section>
+  
+  </main>
+  <footer id="te-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      var a = Math.floor(Math.random()*5)+2, b = Math.floor(Math.random()*5)+1;
+      function showStatus(code){
+        var c = (code||'').trim().toUpperCase();
+        var item = (window.TE_DATA.leads||[]).find(function(x){ return x.code.toUpperCase() === c; });
+        var out = document.getElementById('te-lk-res');
+        if (!item) { out.innerHTML = '<div class="text-xs text-[#9B2C2C]">Kode tidak ditemukan.</div>'; return; }
+        var stages = ['calon','survei','negosiasi','dipesan','terjual'];
+        var labels = { calon:'Calon', survei:'Survei', negosiasi:'Nego', dipesan:'Dipesan', terjual:'Terjual' };
+        var idx = stages.indexOf(item.stage);
+        out.innerHTML = '<div class="border-t border-hairline pt-3 space-y-2"><div class="font-mono-tabular text-xs text-bronze">'+item.code+'</div><div class="font-semibold text-primary">'+TE.esc(item.propertyTitle)+'</div><div class="text-xs text-muted">'+TE.esc(item.visitDate)+' · '+item.visitTime+'</div><div class="grid grid-cols-5 gap-1 pt-2">'+stages.map(function(s,i){ return '<div class="text-center"><div class="h-1.5 rounded-full '+(i<=idx?'bg-[#234A3B] dark:bg-[#5FA686]':'bg-black/10 dark:bg-white/15')+'"></div><div class="text-[10px] mt-1 '+(i<=idx?'text-primary font-semibold':'text-muted')+'">'+labels[s]+'</div></div>'; }).join('')+'</div></div>';
+      }
+      document.addEventListener('DOMContentLoaded', function(){
+        document.getElementById('sf-cap-l').textContent = 'Anti-Spam: ' + a + ' + ' + b + ' = ?';
+        var u = new URLSearchParams(window.location.search).get('unit');
+        document.getElementById('sf-unit').innerHTML = window.TE_DATA.properties.map(function(p){ return '<option value="'+p.id+'" '+(u===p.id?'selected':'')+'>'+TE.esc(TE.t(p.title))+'</option>'; }).join('');
+        var dEl = document.getElementById('sf-date'); dEl.min = new Date().toISOString().slice(0,10); dEl.value = new Date(Date.now()+86400000*3).toISOString().slice(0,10);
+
+        document.getElementById('survey-form').addEventListener('submit', function(e){
+          e.preventDefault();
+          if (document.getElementById('sf-hp').value) return;
+          var fb = document.getElementById('sf-fb');
+          if (Number(document.getElementById('sf-cap').value) !== a+b) { fb.className='text-sm p-3 border border-[#9B2C2C] text-[#9B2C2C]'; fb.textContent='Jawaban anti-spam belum tepat.'; fb.classList.remove('hidden'); return; }
+          var propId = document.getElementById('sf-unit').value;
+          var date = dEl.value, time = document.getElementById('sf-time').value;
+          var name = document.getElementById('sf-name').value.trim(), phone = document.getElementById('sf-phone').value.trim(), email = document.getElementById('sf-email').value.trim();
+          if (!name || !phone || !email) { fb.className='text-sm p-3 border border-[#9B2C2C] text-[#9B2C2C]'; fb.textContent='Lengkapi nama, WhatsApp, dan email.'; fb.classList.remove('hidden'); return; }
+          var dup = (window.TE_DATA.leads||[]).some(function(x){ return x.propertyId===propId && x.visitDate===date && x.visitTime===time; });
+          if (dup) { fb.className='text-sm p-3 border border-[#92600A] text-[#92600A]'; fb.textContent='Pencegahan jadwal ganda: slot survei pada tanggal & jam tersebut sudah terisi. Silakan pilih sesi lain.'; fb.classList.remove('hidden'); return; }
+          var prop = window.TE_DATA.properties.find(function(x){ return x.id===propId; });
+          var code = 'TE-2026-' + Math.floor(1000 + Math.random()*8999);
+          var next = window.TE_STORE.load();
+          next.leads.unshift({ code:code, name:name, phone:phone, email:email, propertyId:propId, propertyTitle:TE.t(prop.title), visitDate:date, visitTime:time, stage:'survei', scheme:document.getElementById('sf-scheme').value, notes:document.getElementById('sf-notes').value.trim(), createdAt:new Date().toISOString() });
+          next.activityLog.unshift({ time:new Date().toISOString().slice(0,16).replace('T',' '), text:'Jadwal survei baru: '+code+' — '+name });
+          window.TE_STORE.save(next);
+          var wa = next.meta.whatsapp || '6281234567890';
+          var txt = encodeURIComponent('Halo Tumbuh Estate, saya menjadwalkan survei kode '+code+' untuk '+TE.t(prop.title)+' pada '+date+' jam '+time+'.');
+          fb.className='text-sm p-4 border border-[#1D6344] bg-[#1D6344]/5 text-primary';
+          fb.innerHTML='<strong>Jadwal DEMO tersimpan!</strong> Kode: <span class="font-mono-tabular font-semibold">'+code+'</span><div class="mt-2"><a href="https://wa.me/'+wa+'?text='+txt+'" target="_blank" rel="noopener noreferrer" class="underline text-accent font-semibold">Konfirmasi via WhatsApp →</a></div>';
+          fb.classList.remove('hidden');
+          document.getElementById('te-lk-code').value = code; showStatus(code);
+        });
+        document.getElementById('te-lk-form').addEventListener('submit', function(e){ e.preventDefault(); showStatus(document.getElementById('te-lk-code').value); });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Properti & Filter Unit — Tumbuh Estate</title>
+  <meta name="description" content="Cari rumah tapak, apartemen, tanah kavling, dan paviliun komersial berdasarkan lokasi, harga, luas tanah, serta bandingkan hingga 3 unit." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-tumbuhestate.com/pages/katalog-properti.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tumbuh Estate" />
+  <meta property="og:title" content="Katalog Properti & Filter Unit — Tumbuh Estate" />
+  <meta property="og:description" content="Cari rumah tapak, apartemen, tanah kavling, dan paviliun komersial berdasarkan lokasi, harga, luas tanah, serta bandingkan hingga 3 unit." />
+  <meta property="og:url" content="https://contoh-tumbuhestate.com/pages/katalog-properti.html" />
+  <meta property="og:image" content="https://contoh-tumbuhestate.com/assets/images/01-tumbuh-residence-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Katalog Properti & Filter Unit — Tumbuh Estate" />
+  <meta name="twitter:description" content="Cari rumah tapak, apartemen, tanah kavling, dan paviliun komersial berdasarkan lokasi, harga, luas tanah, serta bandingkan hingga 3 unit." />
+  <meta name="twitter:image" content="https://contoh-tumbuhestate.com/assets/images/01-tumbuh-residence-hero.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('te_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('te_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Tumbuh Estate",
+  "url": "https://contoh-tumbuhestate.com",
+  "description": "Pengembang dan kurator properti arsitektural hijau di Indonesia: rumah tapak, apartemen rendah, kavling, dan ruang komersial butik.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Boulevard Hijau Kav. 08 (Contoh)",
+    "addressLocality": "Serpong, Tangerang Selatan",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="te-announcement"></div>
+  <header id="te-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="te-container pt-6 pb-2 text-xs text-muted font-mono-tabular">
+        <a href="../index.html" class="no-underline hover:text-accent" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-primary" data-i18n-id="Katalog Properti" data-i18n-en="Property Catalog">Katalog Properti</span>
+      </nav>
+    
+    <section class="te-container py-10 space-y-8">
+      <div class="max-w-2xl space-y-2">
+        <div class="font-mono-tabular text-xs text-bronze">KATALOG LISTING</div>
+        <h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">Katalog Properti</h1>
+        <p class="text-secondary m-0">Saring unit berdasarkan tipe, lokasi, harga indikatif, atau luas tanah. Klik <em>Bandingkan</em> untuk mengevaluasi hingga 3 unit berdampingan.</p>
+      </div>
+      <div class="surface-card p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+        <div><label class="te-label">Tipe</label><select id="cat-type" class="te-select"><option value="">Semua</option><option value="rumah">Rumah Tapak</option><option value="apartemen">Apartemen</option><option value="komersial">Komersial</option><option value="tanah">Tanah Kavling</option></select></div>
+        <div><label class="te-label">Lokasi</label><select id="cat-loc" class="te-select"><option value="">Semua</option><option value="Serpong Selatan">Serpong Selatan</option><option value="Taman Barat">Taman Barat</option><option value="Koridor Utara">Koridor Utara</option><option value="Danau Selatan">Danau Selatan</option></select></div>
+        <div><label class="te-label">Harga Maks.</label><select id="cat-max" class="te-select"><option value="">Semua</option><option value="2000000000">≤ Rp 2 M</option><option value="3500000000">≤ Rp 3,5 M</option><option value="5000000000">≤ Rp 5 M</option></select></div>
+        <div><label class="te-label">Status</label><select id="cat-status" class="te-select"><option value="">Semua</option><option value="tersedia">Tersedia</option><option value="dipesan">Dipesan</option><option value="terjual">Terjual</option></select></div>
+        <button type="button" id="cat-reset" class="btn-outline w-full">Reset</button>
+      </div>
+      <div id="cat-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </section>
+  
+  </main>
+  <footer id="te-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      function readQ(){
+        var p = new URLSearchParams(window.location.search);
+        if (p.get('type')) document.getElementById('cat-type').value = p.get('type');
+        if (p.get('loc')) document.getElementById('cat-loc').value = p.get('loc');
+        if (p.get('max')) document.getElementById('cat-max').value = p.get('max');
+      }
+      function render(){
+        var ty = document.getElementById('cat-type').value;
+        var loc = document.getElementById('cat-loc').value;
+        var mx = Number(document.getElementById('cat-max').value || 0);
+        var st = document.getElementById('cat-status').value;
+        var favs = TE.getList('te_favorites');
+        var cmps = TE.getList('te_compare');
+        var items = window.TE_DATA.properties.filter(function(p){
+          if (ty && p.type !== ty) return false;
+          if (loc && p.location !== loc) return false;
+          if (mx > 0 && p.price > mx) return false;
+          if (st && p.status !== st) return false;
+          return true;
+        });
+        var grid = document.getElementById('cat-grid');
+        if (!items.length) { grid.innerHTML = '<div class="col-span-full surface-card p-10 text-center text-muted">Tidak ada properti sesuai filter.</div>'; return; }
+        grid.innerHTML = items.map(function(p){
+          var f = favs.includes(p.id), c = cmps.includes(p.id);
+          return '<article class="plan-frame flex flex-col">' +
+            '<div class="img-frame h-56"><img src="../assets/images/' + p.image + '" alt="' + TE.esc(TE.t(p.title)) + '" loading="lazy" /></div>' +
+            '<div class="p-6 flex-1 flex flex-col gap-2">' +
+              '<div class="flex justify-between text-xs font-mono-tabular"><span class="text-bronze">' + TE.esc(p.code) + ' · ' + TE.esc(TE.t(p.typeLabel)) + '</span><span class="font-semibold ' + TE.statusClass(p.status) + '">' + TE.statusBadgeText(p.status) + '</span></div>' +
+              '<h2 class="font-display text-2xl font-semibold text-primary m-0">' + TE.esc(TE.t(p.title)) + '</h2>' +
+              '<div class="text-xs font-mono-tabular text-muted">LT ' + p.landArea + ' m² · LB ' + p.buildingArea + ' m² · ' + TE.esc(p.location) + '</div>' +
+              '<div class="flex gap-3 pt-2 text-xs"><button type="button" class="underline bg-transparent border-0 p-0 cursor-pointer ' + (f?'text-accent font-semibold':'text-muted') + '" data-fav="'+p.id+'">'+(f?'Disimpan ♥':'Favorit')+'</button><span>·</span><button type="button" class="underline bg-transparent border-0 p-0 cursor-pointer ' + (c?'text-accent font-semibold':'text-muted') + '" data-cmp="'+p.id+'">'+(c?'Dibandingkan ✓':'Bandingkan')+'</button></div>' +
+              '<div class="mt-auto pt-4 border-t border-hairline flex justify-between items-center"><span class="font-mono-tabular text-sm font-semibold text-primary">' + TE.formatIDR(p.price) + '</span><a href="detail-properti.html?id=' + p.id + '" class="btn-primary !py-1.5 !px-3 !text-xs">Detail</a></div>' +
+            '</div></article>';
+        }).join('');
+        grid.querySelectorAll('[data-fav]').forEach(function(b){ b.addEventListener('click', function(){ TE.toggleFavorite(b.getAttribute('data-fav')); render(); }); });
+        grid.querySelectorAll('[data-cmp]').forEach(function(b){ b.addEventListener('click', function(){ TE.toggleCompare(b.getAttribute('data-cmp')); render(); }); });
+      }
+      document.addEventListener('DOMContentLoaded', function(){
+        readQ();
+        ['cat-type','cat-loc','cat-max','cat-status'].forEach(function(i){ document.getElementById(i).addEventListener('change', render); });
+        document.getElementById('cat-reset').addEventListener('click', function(){ ['cat-type','cat-loc','cat-max','cat-status'].forEach(function(i){ document.getElementById(i).value=''; }); render(); });
+        render();
+      });
+      document.addEventListener('te:langchange', render);
+      document.addEventListener('te:comparechange', render);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Loka Properti">
+  <rect width="64" height="64" rx="12" fill="#0A1A2A"/>
+  <path d="M18 50V30a14 14 0 0 1 28 0v20" fill="none" stroke="#DCE9F5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M26 50V32a6 6 0 0 1 12 0v18" fill="none" stroke="#9FC0DE" stroke-width="4" stroke-linecap="round"/>
+</svg>
