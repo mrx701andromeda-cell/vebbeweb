@@ -1328,7 +1328,12 @@ body .vbw-package-card:has(.vbw-popular) .vbw-package-price-options::after,body 
 <span data-vbw-en="Packages" data-vbw-id="Paket">Paket</span><span aria-hidden="true" class="nav-drop-arrow">⌄</span>
 </button>
 <div class="nav-dropdown-menu" role="menu">
-<a data-paket-nav="menu" data-vbw-en="All Package Choices" data-vbw-id="Semua Pilihan Paket" href="paket.html" role="menuitem">Semua Pilihan Paket</a>
+<a data-vbw-en="All Package Choices" data-vbw-id="Semua Pilihan Paket" href="paket.html" role="menuitem">Semua Pilihan Paket</a>
+<a data-vbw-en="Landing Page Package (Static Web)" data-vbw-id="Paket Landing Page (Web Statis)" href="paket.html?jenis=landing" role="menuitem">Paket Landing Page (Web Statis)</a>
+<a data-vbw-en="Business Web Package (Static Web)" data-vbw-id="Paket Bisnis Web (Web Statis)" href="paket.html?jenis=business" role="menuitem">Paket Bisnis Web (Web Statis)</a>
+<a data-vbw-en="Signature Web Package (Static Web)" data-vbw-id="Paket Signature Web (Web Statis)" href="paket.html?jenis=signature" role="menuitem">Paket Signature Web (Web Statis)</a>
+<a data-vbw-en="Enterprise Package (Web + System)" data-vbw-id="Paket Enterprise (Web + Sistem)" href="paket.html?jenis=enterprise" role="menuitem">Paket Enterprise (Web + Sistem)</a>
+<a data-vbw-en="Custom Package" data-vbw-id="Paket Custom" href="paket.html?jenis=custom" role="menuitem">Paket Custom</a>
 </div>
 </div>
 <a data-vbw-en="Features" data-vbw-id="Fitur" href="fitur.html">Fitur</a>
@@ -3485,7 +3490,7 @@ body .vbw-package-card:has(.vbw-popular) .vbw-package-price-options::after,body 
    sw.innerHTML="<i></i><span>ID</span><span>EN</span>";
    sel.after(sw);
    var paint=function(){sw.setAttribute("aria-checked",String(sel.value==="en"))};
-   var apply=function(v){sel.value=v;sel.dispatchEvent(new Event("change",{bubbles:true}));paint()};
+   var apply=function(v){sel.value=v;sel.dispatchEvent(new Event("change",{bubbles:true}));document.querySelectorAll("header nav [data-vbw-id][data-vbw-en]").forEach(function(el){el.textContent=el.getAttribute("data-vbw-"+v)});paint()};
    sw.onclick=function(){var v=sel.value==="en"?"id":"en";try{localStorage.setItem(KEY,v)}catch(e){}apply(v)};
    var restore=function(){var v=get();if(v==="en"||v==="id")apply(v);else paint()};
    setTimeout(restore,0);
