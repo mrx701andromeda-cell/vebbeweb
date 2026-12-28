@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bara &amp; Biji Monogram">
+  <rect width="64" height="64" fill="#14261E"/>
+  <path d="M12 52V28C12 16.954 20.954 8 32 8s20 8.954 20 20v24H12z" fill="none" stroke="#B56E45" stroke-width="2.5"/>
+  <line x1="20" y1="52" x2="44" y2="52" stroke="#EFECE4" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="1" fill="#EFECE4">B&amp;B</text>
+</svg>

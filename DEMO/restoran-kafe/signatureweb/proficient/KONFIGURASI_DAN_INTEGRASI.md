@@ -1,0 +1,15 @@
+# KONFIGURASI DAN INTEGRASI — Sambal Sore (D086)
+
+| Nama Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi | Langkah Aktivasi | Cara Menguji |
+|---|---|---|---|---|---|
+| Switcher Bilingual (ID / EN) | **Sudah Bekerja (Frontend)** | Tidak perlu akun eksternal | `assets/js/translations.js`, `assets/js/main.js` | Aktif otomatis; default `id`, tersimpan di `localStorage` | Klik `ID / EN` di header, pindah halaman, reload browser |
+| Galeri Lightbox (14 Foto) | **Sudah Bekerja (Frontend)** | Maksimal 14 file foto di `assets/images/` | `pages/suasana-area.html`, `assets/js/main.js` | Aktif otomatis dengan atribut `data-lightbox-src` | Klik salah satu foto, tekan panah kiri/kanan dan `ESC` |
+| Filter Kategori & Tab Menu | **Sudah Bekerja (Frontend)** | Tidak perlu | `index.html`, `menu-makanan.html`, `menu-minuman.html`, `paket-promo.html`, `suasana-area.html` | Aktif otomatis | Klik tombol filter/tab dan periksa jumlah kartu tampil |
+| Kalkulator Tambahan Detail Menu | **Sudah Bekerja (Frontend-only)** | Harga dasar & harga add-on | `pages/detail-menu.html`, `assets/js/translations.js` (`SAMBAL_SORE_DISHES`) | Aktif otomatis; hanya estimasi tampilan | Centang opsi tambahan dan cek perubahan total harga |
+| WhatsApp CTA & Draft Reservasi/Catering | **Sudah Bekerja (Tautan `wa.me`)** | Nomor WA bisnis aktif (tanpa `+` atau spasi) | `WA_NUMBER` di `assets/js/main.js` & atribut `href` di 10 HTML | Ganti `6281200000860` dengan nomor resmi | Klik tombol WA atau submit form lalu klik tombol kirim WA |
+| Peta Lokasi (OpenStreetMap + Google Maps Link) | **Sudah Bekerja (Iframe Gratis)** | Koordinat lokasi restoran | `index.html`, `pages/reservasi.html` | Ganti `src` iframe & `href` Google Maps | Buka halaman dan pastikan lokasi pin sesuai |
+| Reservasi & Catering Database Otomatis | **Belum Aktif (Butuh Eksternal)** | Formspree / EmailJS / Backend API / Booking SaaS | `pages/reservasi.html`, `pages/catering-acara.html`, `assets/js/main.js` | Hubungkan `fetch()` form submit ke endpoint pilihan di luar paket statis | Kirim uji coba dan pastikan email/dashboard menerima data |
+| Payment Gateway & E-Commerce | **Tidak Digunakan** | Akun payment gateway (Midtrans/Xendit) | — | Di luar cakupan paket Signature Web Proficient | — |
+| Google Fonts (`Archivo`, `Plus Jakarta Sans`, `IBM Plex Mono`) | **Aktif (CDN Publik)** | Koneksi internet pengunjung | `<link href="https://fonts.googleapis.com/...">` di 10 HTML | Opsional: unduh font ke `assets/fonts/` untuk mode offline penuh | Cek tab Network browser atau tampilan tipografi |
+| Google Analytics 4 / Tag Manager / Meta Pixel | **Tidak Digunakan** | Measurement ID resmi pemilik | Tambahkan sebelum `</head>` jika diperlukan | Tempel snippet resmi setelah domain live & persetujuan privasi | Verifikasi lewat Realtime dashboard masing-masing |
+| Google Search Console | **Membutuhkan Akun Pemilik** | Akun Google & akses DNS/root hosting | `sitemap.xml`, `robots.txt`, domain final | Verifikasi properti & submit `sitemap.xml` setelah deploy | Cek status indexing di panel Search Console |

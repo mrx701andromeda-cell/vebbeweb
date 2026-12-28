@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id" data-base="../" data-page="testimoni">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimoni &amp; Ulasan Tamu Temu Rasa Jakarta</title>
+  <meta name="description" content="Baca cerita dan ulasan tamu Temu Rasa tentang cita rasa hidangan Nusantara, layanan hangat, dan suasana makan tenang. Bagikan pengalaman Anda." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="canonical" href="https://temurasa-demo.example/pages/testimoni.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+  <div id="site-announcement"></div>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="breadcrumb-sep">/</span><span>Testimoni</span></nav>
+        <span class="kicker">Suara Tamu</span>
+        <h1 class="mt-2">Testimoni &amp; Pengalaman</h1>
+        <p class="lead mt-3">Seluruh ulasan contoh diberi label (Contoh). Kiriman ulasan baru akan masuk antrean moderasi di Panel Admin sebelum tampil di publik.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-3 mb-4" id="testimonials-list"></div>
+        <div class="admin-panel mt-6" style="max-width:680px;padding:36px;">
+          <h2 style="font-size:1.85rem;">Bagikan pengalaman bersantap Anda</h2>
+          <form id="review-form" class="mt-4" style="display:flex;flex-direction:column;gap:16px;">
+            <div class="grid-2" style="gap:16px;">
+              <div class="field"><label for="rev-name">Nama Anda *</label><input id="rev-name" class="input" required /></div>
+              <div class="field"><label for="rev-role">Profesi / Kota</label><input id="rev-role" class="input" placeholder="Contoh: Jakarta Selatan" /></div>
+            </div>
+            <div class="field"><label for="rev-rating">Penilaian</label>
+              <select id="rev-rating" class="select">
+                <option value="5">5 Bintang — Sangat Memuaskan</option>
+                <option value="4">4 Bintang — Baik</option>
+                <option value="3">3 Bintang — Cukup</option>
+              </select>
+            </div>
+            <div class="field"><label for="rev-text">Ulasan Anda *</label><textarea id="rev-text" class="textarea" required></textarea></div>
+            <button type="submit" class="btn btn-primary">Kirim untuk Moderasi</button>
+            <div id="rev-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/logic.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

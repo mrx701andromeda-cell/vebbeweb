@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorai Pesisir &amp; Kopi — Dapur Pesisir Bara Kelapa &amp; Kafe Artisan Cipete</title>
+  <meta name="description" content="Restoran &amp; kafe spesialti di Jl. Cipete Raya No. 45, Jakarta Selatan. Tangkapan laut segar panggang bara kelapa, kopi sangrai pagi, dan roti panggang subuh." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://soraicipete.id/" />
+
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Sorai Pesisir &amp; Kopi — Jl. Cipete Raya No. 45, Jakarta Selatan" />
+  <meta property="og:description" content="Rasa pesisir segar panggang bara kayu keras dan seduhan kopi artisan setiap hari mulai pukul 07.00 WIB di Cipete." />
+  <meta property="og:url" content="https://soraicipete.id/" />
+  <meta property="og:image" content="assets/images/sorai-coastal-hall.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/transitions.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Sorai Pesisir & Kopi",
+    "servesCuisine": ["Indonesian Coastal", "Seafood Grill", "Specialty Coffee", "Artisan Bakery"],
+    "priceRange": "Rp 40.000 - Rp 390.000",
+    "telephone": "+62-813-8899-4510",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Cipete Raya No. 45, Cilandak",
+      "addressLocality": "Jakarta Selatan",
+      "addressRegion": "DKI Jakarta",
+      "postalCode": "12410",
+      "addressCountry": "ID"
+    },
+    "openingHours": "Mo-Su 07:00-22:00"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-mark" aria-label="Sorai Home">
+        <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#102437"/>
+          <circle cx="32" cy="32" r="22" stroke="#C47F17" stroke-width="1.8"/>
+          <path d="M18 35C22.5 28 27.5 28 32 35C36.5 42 41.5 42 46 35" stroke="#F4F6F5" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="32" cy="21" r="2.6" fill="#F0B95B"/>
+        </svg>
+        <span>Sorai</span>
+      </a>
+
+      <!-- Sticky Navigation: 7 Single-Page Anchor Links -->
+      <nav class="primary-nav" aria-label="Navigasi Halaman">
+        <a href="#tentang" class="nav-link" data-i18n="nav.about">Tentang</a>
+        <a href="#menu" class="nav-link" data-i18n="nav.menu">Menu</a>
+        <a href="#keunggulan" class="nav-link" data-i18n="nav.advantages">Keunggulan</a>
+        <a href="#galeri" class="nav-link" data-i18n="nav.gallery">Galeri</a>
+        <a href="#paket" class="nav-link" data-i18n="nav.packages">Paket</a>
+        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#kontak" class="btn btn-ochre header-cta" data-i18n="nav.reserve">Reservasi Meja</a>
+        <button type="button" class="mobile-toggle" id="mobileMenuOpen" aria-label="Buka Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <div>
+        <div class="mobile-drawer-head">
+          <span class="font-display" style="font-size: 1.45rem; font-weight: 700;" data-i18n="nav.menuTitle">Navigasi Halaman</span>
+          <button type="button" class="mobile-toggle" style="display:inline-flex;" id="mobileMenuClose" aria-label="Tutup Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="mobile-nav-list">
+          <a href="#tentang" class="mobile-nav-link" data-i18n="nav.about">Tentang</a>
+          <a href="#menu" class="mobile-nav-link" data-i18n="nav.menu">Menu</a>
+          <a href="#keunggulan" class="mobile-nav-link" data-i18n="nav.advantages">Keunggulan</a>
+          <a href="#galeri" class="mobile-nav-link" data-i18n="nav.gallery">Galeri</a>
+          <a href="#paket" class="mobile-nav-link" data-i18n="nav.packages">Paket</a>
+          <a href="#faq" class="mobile-nav-link" data-i18n="nav.faq">FAQ</a>
+          <a href="#kontak" class="mobile-nav-link" data-i18n="nav.contact">Kontak</a>
+        </div>
+      </div>
+      <div class="mobile-drawer-foot">
+        <div class="lang-switch" style="align-self: flex-start;">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+        </div>
+        <a href="#" class="btn btn-primary" data-wa-link data-i18n="common.reserveWa">Reservasi via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero-coastal">
+      <div class="container">
+        <div class="hero-coastal-grid">
+          <div class="hero-coastal-copy">
+            <span class="kicker" data-i18n="hero.kicker">Dapur Pesisir Bara Kelapa &amp; Kafe Artisan · Cipete</span>
+            <h1 data-i18n="hero.title">Rasa Pesisir Segar &amp; Kopi Sangrai Pagi di Cipete</h1>
+            <p data-i18n="hero.lead">Menghidangkan tangkapan laut harian yang dibakar di atas bara kayu keras serta seduhan kopi spesialti dan roti panggang pagi di ruang terang Jalan Cipete Raya.</p>
+            <div class="hero-cta-row">
+              <a href="#" class="btn btn-ochre" data-wa-link data-i18n="hero.ctaMain">Pesan Meja via WhatsApp</a>
+              <a href="#menu" class="btn btn-outline-light" data-i18n="hero.ctaMenu">Jelajahi Sajian Kami</a>
+            </div>
+          </div>
+
+          <div class="hero-coastal-media img-frame">
+            <img src="assets/images/sorai-coastal-hall.jpg" alt="Ruang makan terang bernuansa biru maritim Sorai Pesisir &amp; Kopi di Jl. Cipete Raya" referrerpolicy="no-referrer" />
+          </div>
+        </div>
+
+        <div class="hero-facts-strip">
+          <div>
+            <div class="hero-fact-label" data-i18n="common.addressLabel">Lokasi Cipete</div>
+            <div class="hero-fact-val">Jl. Cipete Raya No. 45, Jaksel</div>
+          </div>
+          <div>
+            <div class="hero-fact-label" data-i18n="common.hoursLabel">Jam Buka</div>
+            <div class="hero-fact-val tabular-nums" data-i18n="common.hoursVal">Setiap Hari, 07.00 – 22.00 WIB</div>
+          </div>
+          <div>
+            <div class="hero-fact-label" data-i18n="common.capacityLabel">Kapasitas Ruang</div>
+            <div class="hero-fact-val" data-i18n="common.capacityVal">84 Kursi (Indoor AC &amp; Teras Taman)</div>
+          </div>
+          <div>
+            <div class="hero-fact-label" data-i18n="common.standardLabel">Standar Dapur</div>
+            <div class="hero-fact-val" data-i18n="common.standardVal">100% Bebas Babi &amp; Bebas Alkohol</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Tentang Bisnis -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="about-split" data-reveal>
+          <div class="about-media img-frame">
+            <img src="assets/images/sorai-artisan-table.jpg" loading="lazy" alt="Meja roti pagi brioche kapulaga, croissant garam laut, dan bar kopi Sorai" referrerpolicy="no-referrer" />
+          </div>
+          <div>
+            <span class="kicker" data-i18n="about.kicker">Tentang Sorai Pesisir &amp; Kopi</span>
+            <h2 style="margin-bottom: 1.15rem;" data-i18n="about.title">Pertemuan Dapur Pesisir Nusantara &amp; Kafe Pagi yang Hangat</h2>
+            <p style="margin-bottom: 1rem;" data-i18n="about.p1">Berdiri sejak 2022 di Jalan Cipete Raya No. 45, Sorai menghadirkan ruang bersantap terang bernuansa biru maritim dan kayu ek yang cocok untuk sarapan pagi, rapat santai, hingga makan malam keluarga.</p>
+            <p data-i18n="about.p2">Hasil laut kami dipasok setiap subuh dari nelayan pantai utara dan timur Indonesia, lalu diolah tanpa MSG berlebih bersama roti sourdough panggang segar dan kopi Arabika Jawa Barat.</p>
+
+            <div class="about-highlights">
+              <div>
+                <div class="about-stat-val tabular-nums">84</div>
+                <div class="about-stat-label" data-i18n="about.s1Label">Kursi Indoor &amp; Teras</div>
+              </div>
+              <div>
+                <div class="about-stat-val tabular-nums">05.30</div>
+                <div class="about-stat-label" data-i18n="about.s2Label">Asal Hasil Laut Segar</div>
+              </div>
+              <div>
+                <div class="about-stat-val tabular-nums">100%</div>
+                <div class="about-stat-label" data-i18n="about.s3Label">Bebas Babi &amp; Alkohol</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Layanan / Produk (Menu) -->
+    <section id="menu" class="section section-mist">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="kicker" data-i18n="menu.kicker">Menu &amp; Layanan</span>
+            <h2 data-i18n="menu.title">Hidangan Panggangan Laut, Kopi Bar &amp; Pastri Harian</h2>
+            <p data-i18n="menu.lead">Pilih kategori untuk melihat sajian utama dapur kami dan daftar minuman pendamping dengan harga transparan.</p>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter Menu Sorai">
+            <button type="button" class="filter-btn is-active" data-menu-filter="all" data-i18n="menu.tabAll">Semua Menu</button>
+            <button type="button" class="filter-btn" data-menu-filter="seafood" data-i18n="menu.tabSeafood">Panggangan Laut</button>
+            <button type="button" class="filter-btn" data-menu-filter="coffee" data-i18n="menu.tabCoffee">Kopi &amp; Minuman</button>
+            <button type="button" class="filter-btn" data-menu-filter="bakery" data-i18n="menu.tabBakery">Roti &amp; Kue</button>
+          </div>
+        </div>
+
+        <div class="menu-photo-grid">
+          <article class="menu-card" data-menu-cat="seafood" data-reveal>
+            <div class="menu-card-thumb img-frame">
+              <img src="assets/images/sorai-charcoal-prawns.jpg" loading="lazy" alt="Udang Raja Bakar Mentega Kunyit Sitrus" referrerpolicy="no-referrer" />
+            </div>
+            <div class="menu-card-body">
+              <div>
+                <div class="meta-line">
+                  <span data-id="Panggangan Laut" data-en="Coastal Grill">Panggangan Laut</span>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Bebas Gluten" data-en="Gluten-Free">Bebas Gluten</span>
+                </div>
+                <div class="menu-title-row" style="margin-top: 0.35rem;">
+                  <h3 data-id="Udang Raja Bakar Kunyit Limau" data-en="Turmeric Lime Charcoal Prawns">Udang Raja Bakar Kunyit Limau</h3>
+                  <span class="price-tag">Rp 175.000</span>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 0.45rem;" data-id="Udang raja tangkapan subuh dioles mentega kunyit aromatik, jeruk nipis bakar, dan taburan ketumbar kebun." data-en="Wild morning-caught king prawns brushed with turmeric citrus butter, charred lime halves, and fresh herbs.">Udang raja tangkapan subuh dioles mentega kunyit aromatik, jeruk nipis bakar, dan taburan ketumbar kebun.</p>
+              </div>
+              <a href="#kontak" class="kicker" style="margin-bottom: 0;" data-id="Pesan Meja →" data-en="Book Table →">Pesan Meja →</a>
+            </div>
+          </article>
+
+          <article class="menu-card" data-menu-cat="seafood" data-reveal>
+            <div class="menu-card-thumb img-frame">
+              <img src="assets/images/sorai-seabass-plate.jpg" loading="lazy" alt="Filet Kakap Barramundi Kulit Renyah dengan Saus Kunyit Adas" referrerpolicy="no-referrer" />
+            </div>
+            <div class="menu-card-body">
+              <div>
+                <div class="meta-line">
+                  <span data-id="Panggangan Laut" data-en="Coastal Grill">Panggangan Laut</span>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Menu Andalan" data-en="Chef Special">Menu Andalan</span>
+                </div>
+                <div class="menu-title-row" style="margin-top: 0.35rem;">
+                  <h3 data-id="Kakap Putih Kulit Renyah &amp; Emulsi Kunyit" data-en="Crispy Barramundi &amp; Saffron Herb Sauce">Kakap Putih Kulit Renyah &amp; Emulsi Kunyit</h3>
+                  <span class="price-tag">Rp 188.000</span>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 0.45rem;" data-id="Filet barramundi segar panggang pan hingga kulit garing, adas panggang, dan saus krim rempah ringan." data-en="Pan-seared wild barramundi fillet over roasted fennel bulb and silky saffron herb emulsion.">Filet barramundi segar panggang pan hingga kulit garing, adas panggang, dan saus krim rempah ringan.</p>
+              </div>
+              <a href="#kontak" class="kicker" style="margin-bottom: 0;" data-id="Pesan Meja →" data-en="Book Table →">Pesan Meja →</a>
+            </div>
+          </article>
+
+          <article class="menu-card" data-menu-cat="coffee" data-reveal>
+            <div class="menu-card-thumb img-frame">
+              <img src="assets/images/sorai-iced-latte.jpg" loading="lazy" alt="Es Kopi Oat Aren dan Hojicha Tonic Dingin" referrerpolicy="no-referrer" />
+            </div>
+            <div class="menu-card-body">
+              <div>
+                <div class="meta-line">
+                  <span data-id="Kopi &amp; Minuman" data-en="Coffee &amp; Drinks">Kopi &amp; Minuman</span>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Pilihan Susu Oat" data-en="Oat Milk Ready">Pilihan Susu Oat</span>
+                </div>
+                <div class="menu-title-row" style="margin-top: 0.35rem;">
+                  <h3 data-id="Es Espresso Oat &amp; Hojicha Tonic" data-en="Iced Oat Espresso &amp; Hojicha Tonic">Es Espresso Oat &amp; Hojicha Tonic</h3>
+                  <span class="price-tag">Rp 48.000</span>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 0.45rem;" data-id="Espresso ganda biji Gayo-Priangan dengan susu oat krim, atau teh panggang hojicha berpadu tonik dingin." data-en="Double shot Gayo-Priangan espresso poured over silky oat milk, or cold-whisked hojicha over sparkling tonic.">Espresso ganda biji Gayo-Priangan dengan susu oat krim, atau teh panggang hojicha berpadu tonik dingin.</p>
+              </div>
+              <a href="#kontak" class="kicker" style="margin-bottom: 0;" data-id="Pesan Meja →" data-en="Book Table →">Pesan Meja →</a>
+            </div>
+          </article>
+
+          <article class="menu-card" data-menu-cat="bakery" data-reveal>
+            <div class="menu-card-thumb img-frame">
+              <img src="assets/images/sorai-artisan-table.jpg" loading="lazy" alt="Roti Kapulaga Pagi, Croissant Garam Laut, dan Kue Jeruk Minyak Zaitun" referrerpolicy="no-referrer" />
+            </div>
+            <div class="menu-card-body">
+              <div>
+                <div class="meta-line">
+                  <span data-id="Roti &amp; Kue" data-en="Bakery &amp; Sweets">Roti &amp; Kue</span>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Keluar Oven 07.00" data-en="Baked 07:00 Daily">Keluar Oven 07.00</span>
+                </div>
+                <div class="menu-title-row" style="margin-top: 0.35rem;">
+                  <h3 data-id="Brioche Kapulaga &amp; Kue Sitrus Zaitun" data-en="Cardamom Brioche &amp; Citrus Olive Cake">Brioche Kapulaga &amp; Kue Sitrus Zaitun</h3>
+                  <span class="price-tag">Rp 42.000</span>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 0.45rem;" data-id="Roti kepang kapulaga hangat, croissant garam laut berlapis renyah, serta kue lembut minyak zaitun jeruk." data-en="Braided cardamom morning buns, sea-salt laminated croissants, and moist Meyer lemon olive oil cake.">Roti kepang kapulaga hangat, croissant garam laut berlapis renyah, serta kue lembut minyak zaitun jeruk.</p>
+              </div>
+              <a href="#kontak" class="kicker" style="margin-bottom: 0;" data-id="Pesan Meja →" data-en="Book Table →">Pesan Meja →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-ledger-strip" data-reveal>
+          <div class="menu-ledger-row" data-menu-cat="seafood">
+            <div>
+              <h4 data-id="Cumi Bakar Sambal Dabu Sitrus" data-en="Charred Calamari &amp; Citrus Dabu">Cumi Bakar Sambal Dabu Sitrus</h4>
+              <div class="meta-line"><span data-id="Panggangan Laut · Tomat Hijau &amp; Kemangi" data-en="Coastal Grill · Green Tomato &amp; Basil">Panggangan Laut · Tomat Hijau &amp; Kemangi</span></div>
+            </div>
+            <span class="price-tag">Rp 115.000</span>
+          </div>
+
+          <div class="menu-ledger-row" data-menu-cat="coffee">
+            <div>
+              <h4 data-id="Kopi Seduh Manual V60 Bali Kintamani" data-en="Hand-Poured V60 Kintamani Filter">Kopi Seduh Manual V60 Bali Kintamani</h4>
+              <div class="meta-line"><span data-id="Kopi &amp; Minuman · Rasa Jeruk &amp; Bunga" data-en="Coffee &amp; Drinks · Citrus &amp; Floral Notes">Kopi &amp; Minuman · Rasa Jeruk &amp; Bunga</span></div>
+            </div>
+            <span class="price-tag">Rp 45.000</span>
+          </div>
+
+          <div class="menu-ledger-row" data-menu-cat="bakery">
+            <div>
+              <h4 data-id="Croissant Cokelat Kelapa Panggang" data-en="Toasted Coconut Dark-Cacao Croissant">Croissant Cokelat Kelapa Panggang</h4>
+              <div class="meta-line"><span data-id="Roti &amp; Kue · Mentega Prancis &amp; Kakao Jawa" data-en="Bakery &amp; Sweets · Javanese Dark Cacao">Roti &amp; Kue · Mentega Prancis &amp; Kakao Jawa</span></div>
+            </div>
+            <span class="price-tag">Rp 44.000</span>
+          </div>
+
+          <div class="menu-ledger-row" data-menu-cat="coffee">
+            <div>
+              <h4 data-id="Squash Asam Jawa &amp; Daun Mint Segar" data-en="Tamarind Garden Mint Cooler">Squash Asam Jawa &amp; Daun Mint Segar</h4>
+              <div class="meta-line"><span data-id="Kopi &amp; Minuman · Zero-Proof Bebas Alkohol" data-en="Coffee &amp; Drinks · 100% Alcohol-Free">Kopi &amp; Minuman · Zero-Proof Bebas Alkohol</span></div>
+            </div>
+            <span class="price-tag">Rp 40.000</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Keunggulan Bisnis -->
+    <section id="keunggulan" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="kicker" data-i18n="adv.kicker">Keunggulan Kami</span>
+            <h2 data-i18n="adv.title">Mengapa Tamu Memilih Sorai Setiap Hari</h2>
+            <p data-i18n="adv.lead">Kombinasi pasokan laut segar, ruang kerja dan makan yang tenang, serta layanan cepat untuk keluarga maupun pertemuan tim.</p>
+          </div>
+        </div>
+
+        <div class="bento-advantages">
+          <div class="adv-card is-wide-top" data-reveal>
+            <div class="adv-num tabular-nums">01</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;" data-i18n="adv.a1Title">Tangkapan Laut Harian Berantai Dingin</h3>
+              <p data-i18n="adv.a1Desc">Udang raja, kakap putih barramundi, dan cumi segar tiba setiap pagi dalam kotak es suhu terjaga sebelum masuk pemanggangan.</p>
+            </div>
+          </div>
+
+          <div class="adv-card is-narrow-top" data-reveal>
+            <div class="adv-num tabular-nums">02</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;" data-i18n="adv.a2Title">Kopi Spesialti &amp; Roti Panggang Subuh</h3>
+              <p data-i18n="adv.a2Desc">Bar kopi kami buka mulai pukul 07.00 WIB dengan brioche kapulaga hangat, croissant garam laut, dan espresso oat susu segar.</p>
+            </div>
+          </div>
+
+          <div class="adv-card" data-reveal>
+            <div class="adv-num tabular-nums">03</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;" data-i18n="adv.a3Title">Teras Taman Malam &amp; Ruang Bebas Bising</h3>
+              <p data-i18n="adv.a3Desc">Pilihan area indoor ber-AC dengan stopkontak kerja maupun teras terbuka bernuansa lentera hangat untuk makan malam santai.</p>
+            </div>
+          </div>
+
+          <div class="adv-card" data-reveal>
+            <div class="adv-num tabular-nums">04</div>
+            <div>
+              <h3 style="margin-bottom: 0.5rem;" data-i18n="adv.a4Title">Valet Gratis, Musala Bersih &amp; Akses Keluarga</h3>
+              <p data-i18n="adv.a4Desc">Parkir valet langsung di depan pintu utama Jalan Cipete Raya, dilengkapi jalur kursi roda, kursi bayi, dan musala ber-AC.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Galeri Interaktif + Lightbox -->
+    <section id="galeri" class="section section-mist">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="kicker" data-i18n="gal.kicker">Galeri Visual</span>
+            <h2 data-i18n="gal.title">Suasana Ruang, Hidangan Laut &amp; Seduhan Kopi</h2>
+            <p data-i18n="gal.lead">Klik foto mana saja untuk membuka pratinjau Lightbox layar penuh.</p>
+          </div>
+        </div>
+
+        <div id="galleryGrid" class="gallery-grid">
+          <button type="button" class="gallery-card" data-reveal>
+            <div class="gallery-card-media img-frame">
+              <img src="assets/images/sorai-coastal-hall.jpg" loading="lazy" alt="Ruang Makan Utama Sorai Cipete" referrerpolicy="no-referrer" />
+            </div>
+            <div class="gallery-card-caption">
+              <div class="meta-line" data-gallery-meta><span data-id="Ruang Indoor · Jalan Cipete Raya" data-en="Main Dining Hall · Jl. Cipete Raya">Ruang Indoor · Jalan Cipete Raya</span></div>
+              <h4 data-gallery-title data-id="Ruang Makan Utama Bernuansa Pesisir" data-en="Sunlit Coastal Dining Room">Ruang Makan Utama Bernuansa Pesisir</h4>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-reveal>
+            <div class="gallery-card-media img-frame">
+              <img src="assets/images/sorai-charcoal-prawns.jpg" loading="lazy" alt="Udang Raja Bakar Kunyit Limau" referrerpolicy="no-referrer" />
+            </div>
+            <div class="gallery-card-caption">
+              <div class="meta-line" data-gallery-meta><span data-id="Panggangan Bara · Hasil Laut Harian" data-en="Charcoal Grill · Morning Catch">Panggangan Bara · Hasil Laut Harian</span></div>
+              <h4 data-gallery-title data-id="Udang Raja Bakar Kunyit Limau" data-en="Turmeric Lime Charcoal Prawns">Udang Raja Bakar Kunyit Limau</h4>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-reveal>
+            <div class="gallery-card-media img-frame">
+              <img src="assets/images/sorai-seabass-plate.jpg" loading="lazy" alt="Kakap Putih Kulit Renyah dengan Saus Kunyit" referrerpolicy="no-referrer" />
+            </div>
+            <div class="gallery-card-caption">
+              <div class="meta-line" data-gallery-meta><span data-id="Hidangan Utama · Barramundi Segar" data-en="Signature Plate · Wild Barramundi">Hidangan Utama · Barramundi Segar</span></div>
+              <h4 data-gallery-title data-id="Kakap Putih Kulit Renyah" data-en="Crispy Barramundi &amp; Saffron Sauce">Kakap Putih Kulit Renyah</h4>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-reveal>
+            <div class="gallery-card-media img-frame">
+              <img src="assets/images/sorai-iced-latte.jpg" loading="lazy" alt="Es Kopi Oat dan Hojicha Tonic" referrerpolicy="no-referrer" />
+            </div>
+            <div class="gallery-card-caption">
+              <div class="meta-line" data-gallery-meta><span data-id="Bar Kopi · Espresso &amp; Teh Panggang" data-en="Coffee Bar · Specialty Cold Drinks">Bar Kopi · Espresso &amp; Teh Panggang</span></div>
+              <h4 data-gallery-title data-id="Es Espresso Oat &amp; Hojicha Tonic" data-en="Iced Oat Latte &amp; Hojicha Tonic">Es Espresso Oat &amp; Hojicha Tonic</h4>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-reveal>
+            <div class="gallery-card-media img-frame">
+              <img src="assets/images/sorai-artisan-table.jpg" loading="lazy" alt="Roti Panggang Subuh Brioche Kapulaga dan Croissant" referrerpolicy="no-referrer" />
+            </div>
+            <div class="gallery-card-caption">
+              <div class="meta-line" data-gallery-meta><span data-id="Roti Pagi · Keluar Oven 07.00 WIB" data-en="Morning Bakery · Baked Daily">Roti Pagi · Keluar Oven 07.00 WIB</span></div>
+              <h4 data-gallery-title data-id="Etalase Pastri Pagi Cipete" data-en="Fresh Morning Pastry Counter">Etalase Pastri Pagi Cipete</h4>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-card" data-reveal>
+            <div class="gallery-card-media img-frame">
+              <img src="assets/images/sorai-evening-patio.jpg" loading="lazy" alt="Teras Taman Malam dengan Lentera Hangat di Cipete" referrerpolicy="no-referrer" />
+            </div>
+            <div class="gallery-card-caption">
+              <div class="meta-line" data-gallery-meta><span data-id="Teras Taman · Suasana Makan Malam" data-en="Garden Patio · Evening Dining">Teras Taman · Suasana Makan Malam</span></div>
+              <h4 data-gallery-title data-id="Teras Taman Malam Sorai Cipete" data-en="Lantern-Lit Evening Terrace">Teras Taman Malam Sorai Cipete</h4>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Paket dan Harga -->
+    <section id="paket" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="kicker" data-i18n="pkg.kicker">Paket &amp; Harga</span>
+            <h2 data-i18n="pkg.title">Pilihan Paket Jamuan Pagi, Makan Malam &amp; Rapat</h2>
+            <p data-i18n="pkg.lead">Struktur harga jelas per tamu untuk arisan keluarga, pertemuan bisnis, maupun perayaan ulang tahun.</p>
+          </div>
+        </div>
+
+        <div class="pricing-grid" data-reveal>
+          <div class="pricing-card">
+            <span class="kicker" data-id="Pagi &amp; Akhir Pekan · Min. 6 Tamu" data-en="Morning Table · Min. 6 Guests">Pagi &amp; Akhir Pekan · Min. 6 Tamu</span>
+            <h3 data-id="Morning Coffee Gathering" data-en="Morning Coffee Gathering">Morning Coffee Gathering</h3>
+            <div class="pricing-amount tabular-nums">Rp 185.000</div>
+            <div class="pricing-unit" data-id="per tamu · area Indoor AC / Halaman" data-en="per guest · Indoor Hall or Patio">per tamu · area Indoor AC / Halaman</div>
+            <ul class="pricing-list">
+              <li><span class="pricing-check">✓</span><span data-id="2 Pastri pilihan pagi &amp; kue sitrus" data-en="2 Morning pastries &amp; citrus cake slice">2 Pastri pilihan pagi &amp; kue sitrus</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="1 Es Kopi Oat / Seduhan V60 / Teh" data-en="1 Oat Espresso, V60, or Craft Tea">1 Es Kopi Oat / Seduhan V60 / Teh</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="Reservasi meja 2,5 jam" data-en="2.5-hour reserved table block">Reservasi meja 2,5 jam</span></li>
+            </ul>
+            <a href="#" class="btn btn-outline" data-wa-link data-wa-msg-id="Halo Sorai Cipete, saya ingin menanyakan paket Morning Coffee Gathering." data-wa-msg-en="Hello Sorai Cipete, I would like to inquire about Morning Coffee Gathering." data-i18n="common.reserveWa">Reservasi via WhatsApp</a>
+          </div>
+
+          <div class="pricing-card is-featured">
+            <span class="kicker" data-id="Favorit Keluarga · Min. 8 Tamu" data-en="Most Popular · Min. 8 Guests">Favorit Keluarga · Min. 8 Tamu</span>
+            <h3 data-id="Coastal Sunset Table" data-en="Coastal Sunset Table">Coastal Sunset Table</h3>
+            <div class="pricing-amount tabular-nums">Rp 390.000</div>
+            <div class="pricing-unit" data-id="per tamu · 4 hidangan pesisir terkurasi" data-en="per guest · 4-course coastal dinner">per tamu · 4 hidangan pesisir terkurasi</div>
+            <ul class="pricing-list">
+              <li><span class="pricing-check">✓</span><span data-id="Pembuka Cumi Bakar Dabu untuk meja" data-en="Shared Charred Calamari Dabu starter">Pembuka Cumi Bakar Dabu untuk meja</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="Udang Raja Bakar atau Kakap Renyah" data-en="Choice of King Prawns or Barramundi">Udang Raja Bakar atau Kakap Renyah</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="Minuman Mint Asam Jawa &amp; Penutup" data-en="Tamarind Mint Cooler &amp; pastry dessert">Minuman Mint Asam Jawa &amp; Penutup</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="Teras Malam Lentera + Parkir Valet" data-en="Lantern Garden Patio + Valet service">Teras Malam Lentera + Parkir Valet</span></li>
+            </ul>
+            <a href="#" class="btn btn-ochre" data-wa-link data-wa-msg-id="Halo Sorai Cipete, saya tertarik memesan paket Coastal Sunset Table." data-wa-msg-en="Hello Sorai Cipete, I want to book the Coastal Sunset Table package." data-i18n="common.reserveWa">Reservasi via WhatsApp</a>
+          </div>
+
+          <div class="pricing-card">
+            <span class="kicker" data-id="Rapat &amp; Kantor · Min. 10 Tamu" data-en="Corporate &amp; Team · Min. 10 Guests">Rapat &amp; Kantor · Min. 10 Tamu</span>
+            <h3 data-id="Executive Lunch Table" data-en="Executive Lunch Table">Executive Lunch Table</h3>
+            <div class="pricing-amount tabular-nums">Rp 265.000</div>
+            <div class="pricing-unit" data-id="per tamu · sesi makan siang 3 jam" data-en="per guest · 3-hour lunch meeting">per tamu · sesi makan siang 3 jam</div>
+            <ul class="pricing-list">
+              <li><span class="pricing-check">✓</span><span data-id="1 Hidangan Panggangan Laut + Nasi Daun" data-en="1 Coastal Grill main + herb rice">1 Hidangan Panggangan Laut + Nasi Daun</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="Kopi seduh dan air mineral meja" data-en="Fresh brew coffee &amp; table water">Kopi seduh dan air mineral meja</span></li>
+              <li><span class="pricing-check">✓</span><span data-id="Wi-Fi cepat, stopkontak &amp; nota resmi" data-en="Fast Wi-Fi, outlets &amp; company receipt">Wi-Fi cepat, stopkontak &amp; nota resmi</span></li>
+            </ul>
+            <a href="#" class="btn btn-outline" data-wa-link data-wa-msg-id="Halo Sorai Cipete, saya ingin menjadwalkan Executive Lunch Table." data-wa-msg-en="Hello Sorai Cipete, I would like to book an Executive Lunch Table." data-i18n="common.reserveWa">Reservasi via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Testimoni Slider -->
+    <section id="testimoni" class="section section-mist">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="kicker" data-i18n="test.kicker">Kata Tamu Kami</span>
+            <h2 data-i18n="test.title">Ulasan Pengunjung di Cipete &amp; Jakarta Selatan</h2>
+          </div>
+        </div>
+
+        <div id="testimonialSlider" class="slider-shell" data-reveal>
+          <div class="slider-viewport">
+            <div class="slider-track">
+              <div class="slider-slide">
+                <blockquote class="testimonial-quote" data-id="“Udang raja bakar kunyit dan brioche kapulaganya konsisten enak. Kami memesan meja teras untuk makan malam ulang tahun ibu dan stafnya sangat sigap.”" data-en="“The turmeric charcoal prawns and morning cardamom buns are consistently outstanding. We booked a garden patio table for our family dinner and the hospitality felt effortless.”">
+                  “Udang raja bakar kunyit dan brioche kapulaganya konsisten enak. Kami memesan meja teras untuk makan malam ulang tahun ibu dan stafnya sangat sigap.”
+                </blockquote>
+                <div class="meta-line">
+                  <strong style="color: var(--text-primary);">Rina Kusumawati</strong>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Tamu Makan Malam Keluarga · Cipete" data-en="Family Dinner Guest · Cipete">Tamu Makan Malam Keluarga · Cipete</span>
+                </div>
+              </div>
+
+              <div class="slider-slide">
+                <blockquote class="testimonial-quote" data-id="“Saya sering datang jam 7.30 pagi sebelum ke kantor. Ruang makannya terang alami, es oat espresso-nya halus, dan Wi-Fi-nya stabil untuk meeting pagi.”" data-en="“I stop by at 7:30 AM before heading into meetings. The natural daylight, smooth iced oat espresso, and quiet indoor work tables make mornings effortless.”">
+                  “Saya sering datang jam 7.30 pagi sebelum ke kantor. Ruang makannya terang alami, es oat espresso-nya halus, dan Wi-Fi-nya stabil untuk meeting pagi.”
+                </blockquote>
+                <div class="meta-line">
+                  <strong style="color: var(--text-primary);">Bagas Wicaksono</strong>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Arsitek Produk · Kemang" data-en="Product Architect · Kemang">Arsitek Produk · Kemang</span>
+                </div>
+              </div>
+
+              <div class="slider-slide">
+                <blockquote class="testimonial-quote" data-id="“Kakap barramundi kulit renyah berpadu saus kunyit adas benar-benar terasa segar dan ringan di perut, cocok untuk jamuan makan siang tim kantor kami.”" data-en="“The crispy-skin barramundi with saffron herb sauce feels genuinely light and vibrant—ideal for our twelve-person executive lunch table.”">
+                  “Kakap barramundi kulit renyah berpadu saus kunyit adas benar-benar terasa segar dan ringan di perut, cocok untuk jamuan makan siang tim kantor kami.”
+                </blockquote>
+                <div class="meta-line">
+                  <strong style="color: var(--text-primary);">Amanda Larasati</strong>
+                  <span class="meta-sep">·</span>
+                  <span data-id="Direktur Operasional · Cilandak" data-en="Operations Lead · Cilandak">Direktur Operasional · Cilandak</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <div class="slider-dots" role="tablist" aria-label="Pilih Testimoni">
+              <button type="button" class="slider-dot is-active" aria-label="Testimoni 1" aria-current="true"></button>
+              <button type="button" class="slider-dot" aria-label="Testimoni 2"></button>
+              <button type="button" class="slider-dot" aria-label="Testimoni 3"></button>
+            </div>
+            <div class="slider-arrows">
+              <button type="button" id="sliderPrev" class="icon-circle-btn" aria-label="Testimoni sebelumnya">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+              <button type="button" id="sliderNext" class="icon-circle-btn" aria-label="Testimoni berikutnya">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ Accordion -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="faq-layout">
+          <div data-reveal>
+            <span class="kicker" data-i18n="faq.kicker">Pertanyaan Umum (FAQ)</span>
+            <h2 style="margin-bottom: 0.9rem;" data-i18n="faq.title">Informasi Jam Buka, Reservasi &amp; Kebutuhan Diet</h2>
+            <p data-i18n="faq.lead">Klik pertanyaan di bawah ini untuk melihat jawaban cepat sebelum berkunjung.</p>
+          </div>
+
+          <div class="accordion" id="faqAccordion" data-reveal>
+            <div class="accordion-item is-open">
+              <button type="button" class="accordion-trigger" aria-expanded="true">
+                <span data-id="Pukul berapa Sorai Pesisir &amp; Kopi buka setiap harinya?" data-en="What are Sorai Pesisir &amp; Kopi's daily operating hours?">Pukul berapa Sorai Pesisir &amp; Kopi buka setiap harinya?</span>
+                <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="accordion-panel"><div class="accordion-inner">
+                <p data-id="Kami buka setiap hari Senin hingga Minggu pukul 07.00 – 22.00 WIB. Kopi bar dan roti panggang pagi siap mulai pukul 07.00, sedangkan dapur makan siang &amp; malam melayani hingga 21.30 WIB." data-en="We open Monday to Sunday from 07:00 to 22:00 WIB. Specialty coffee and morning pastries start at 07:00, and full kitchen dining runs through 21:30 WIB.">Kami buka setiap hari Senin hingga Minggu pukul 07.00 – 22.00 WIB. Kopi bar dan roti panggang pagi siap mulai pukul 07.00, sedangkan dapur makan siang &amp; malam melayani hingga 21.30 WIB.</p>
+              </div></div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span data-id="Apakah semua makanan bebas daging babi dan bebas alkohol?" data-en="Are all dishes pork-free and all drinks alcohol-free?">Apakah semua makanan bebas daging babi dan bebas alkohol?</span>
+                <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="accordion-panel"><div class="accordion-inner">
+                <p data-id="Ya. Dapur Pesisir kami 100% bebas babi (No Pork No Lard) tanpa penggunaan mirin maupun sake dalam marinasi, dan seluruh minuman kopi maupun squash bersifat zero-proof." data-en="Yes. Our kitchen is 100% pork-free and lard-free with zero alcohol used in sauces or marinades, and all bar beverages are strictly zero-proof.">Ya. Dapur Pesisir kami 100% bebas babi (No Pork No Lard) tanpa penggunaan mirin maupun sake dalam marinasi, dan seluruh minuman kopi maupun squash bersifat zero-proof.</p>
+              </div></div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span data-id="Apakah tersedia parkir valet dan musala di Jalan Cipete Raya?" data-en="Are valet parking and an air-conditioned prayer room available?">Apakah tersedia parkir valet dan musala di Jalan Cipete Raya?</span>
+                <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="accordion-panel"><div class="accordion-inner">
+                <p data-id="Tentu. Parkir valet tersedia gratis di depan pintu masuk Jl. Cipete Raya No. 45, dan kami menyediakan musala bersih ber-AC dengan tempat wudu terpisah di lantai dasar." data-en="Yes. Complimentary valet parking operates right outside Jl. Cipete Raya No. 45, and a spotless air-conditioned prayer room with dedicated ablution area sits on the ground floor.">Tentu. Parkir valet tersedia gratis di depan pintu masuk Jl. Cipete Raya No. 45, dan kami menyediakan musala bersih ber-AC dengan tempat wudu terpisah di lantai dasar.</p>
+              </div></div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span data-id="Bagaimana prosedur pemesanan meja untuk acara keluarga atau rapat?" data-en="How do I book group seating for family dinners or team lunches?">Bagaimana prosedur pemesanan meja untuk acara keluarga atau rapat?</span>
+                <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="accordion-panel"><div class="accordion-inner">
+                <p data-id="Anda dapat mengisi formulir kontak di bagian bawah halaman ini atau langsung menghubungi WhatsApp +62 813-8899-4510. Tim kami mengonfirmasi ketersediaan area indoor maupun teras taman." data-en="Complete the inquiry form below or message our reception desk directly via WhatsApp at +62 813-8899-4510 to lock in indoor or garden patio seating.">Anda dapat mengisi formulir kontak di bagian bawah halaman ini atau langsung menghubungi WhatsApp +62 813-8899-4510. Tim kami mengonfirmasi ketersediaan area indoor maupun teras taman.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Kontak, Validated Form & Google Maps -->
+    <section id="kontak" class="section section-mist">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="kicker" data-i18n="contact.kicker">Kontak &amp; Lokasi</span>
+            <h2 data-i18n="contact.title">Hubungi Kami atau Pesan Meja di Cipete Raya</h2>
+            <p data-i18n="contact.lead">Isi formulir singkat di samping untuk validasi cepat, atau hubungi langsung resepsionis WhatsApp kami.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-directory" data-reveal>
+            <div class="contact-item">
+              <div class="contact-label" data-i18n="common.addressLabel">Lokasi Cipete</div>
+              <h3 style="margin-bottom: 0.3rem;">Sorai Pesisir &amp; Kopi</h3>
+              <p style="font-size: 0.94rem;" data-i18n="common.addressVal">Jl. Cipete Raya No. 45, Cilandak, Jakarta Selatan</p>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label" data-i18n="common.hoursLabel">Jam Buka</div>
+              <p class="tabular-nums" style="font-weight: 600; color: var(--text-primary);" data-i18n="common.hoursVal">Setiap Hari, 07.00 – 22.00 WIB</p>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label">WhatsApp &amp; Email</div>
+              <p class="tabular-nums" style="font-weight: 600; color: var(--text-primary);">+62 813-8899-4510</p>
+              <p style="font-size: 0.9rem; margin-top: 0.2rem;">halo@soraicipete.id</p>
+              <div style="margin-top: 0.9rem;">
+                <a href="#" class="btn btn-primary" data-wa-link data-i18n="common.reserveWa">Reservasi via WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-label" data-id="Media Sosial" data-en="Social Media">Media Sosial</div>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.5rem;">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Instagram · @sorai.cipete</a>
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">TikTok</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel" data-reveal>
+            <h3 data-i18n="contact.formTitle">Formulir Permintaan Reservasi &amp; Konsultasi</h3>
+            <p style="font-size: 0.92rem; margin-top: 0.45rem;" data-i18n="contact.formLead">Semua kolom akan divalidasi langsung di layar sebelum Anda kirim ke WhatsApp resmi kami.</p>
+
+            <form id="soraiContactForm" class="form-grid" novalidate>
+              <div>
+                <label class="form-label" for="cfName" data-i18n="contact.nameLabel">Nama Lengkap</label>
+                <input type="text" id="cfName" class="form-control" placeholder="Mis. Dimas Prasetyo" data-placeholder-id="Mis. Dimas Prasetyo" data-placeholder-en="e.g. Sarah Wijaya" required />
+                <div id="errName" class="field-error" aria-live="polite"></div>
+              </div>
+
+              <div>
+                <label class="form-label" for="cfContact" data-i18n="contact.phoneLabel">Nomor WhatsApp / Email Aktif</label>
+                <input type="text" id="cfContact" class="form-control" placeholder="Mis. 08123456789 atau email@domain.com" data-placeholder-id="Mis. 08123456789 atau email@domain.com" data-placeholder-en="e.g. +62 812... or email@domain.com" required />
+                <div id="errContact" class="field-error" aria-live="polite"></div>
+              </div>
+
+              <div class="form-row-2">
+                <div>
+                  <label class="form-label" for="cfDate" data-i18n="contact.dateLabel">Tanggal Kunjungan</label>
+                  <input type="date" id="cfDate" class="form-control tabular-nums" />
+                </div>
+                <div>
+                  <label class="form-label" for="cfGuests" data-i18n="contact.guestsLabel">Jumlah Tamu</label>
+                  <input type="number" id="cfGuests" min="1" max="50" value="4" class="form-control tabular-nums" />
+                </div>
+              </div>
+
+              <div>
+                <label class="form-label" for="cfMessage" data-i18n="contact.msgLabel">Pesan atau Catatan Meja</label>
+                <input type="text" id="cfMessage" class="form-control" placeholder="Mis. meja teras malam untuk 4 orang, bebas alergi kerang" data-placeholder-id="Mis. meja teras malam untuk 4 orang, bebas alergi kerang" data-placeholder-en="e.g. patio table for 4 guests, shellfish allergy note" required />
+                <div id="errMessage" class="field-error" aria-live="polite"></div>
+              </div>
+
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+                <button type="submit" class="btn btn-ochre" data-i18n="contact.submitBtn">Validasi &amp; Kirim Pesan</button>
+                <a id="cfWaSend" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display: none;" data-i18n="common.reserveWa">Reservasi via WhatsApp</a>
+              </div>
+              <div id="cfStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <div class="map-dock" data-reveal>
+          <div class="map-dock-panel">
+            <div>
+              <span class="kicker" style="color: var(--accent-ochre-soft);" data-id="Peta Jalan Cipete Raya" data-en="Cipete Raya Map">Peta Jalan Cipete Raya</span>
+              <h3 style="margin-bottom: 0.75rem;" data-id="Kunjungi Sorai Pesisir &amp; Kopi di Cipete" data-en="Visit Sorai Pesisir &amp; Kopi in Cipete">Kunjungi Sorai Pesisir &amp; Kopi di Cipete</h3>
+              <p data-id="Hanya 4 menit berjalan kaki dari Stasiun MRT Cipete Raya dan tersedia parkir valet langsung di gerbang depan." data-en="Just 4 minutes on foot from Cipete Raya MRT Station with complimentary valet right at the entrance.">Hanya 4 menit berjalan kaki dari Stasiun MRT Cipete Raya dan tersedia parkir valet langsung di gerbang depan.</p>
+            </div>
+            <a href="https://maps.google.com/?q=Jl.+Cipete+Raya+No.+45+Jakarta+Selatan" target="_blank" rel="noopener noreferrer" class="btn btn-ochre" data-i18n="common.openMaps">Buka di Google Maps</a>
+          </div>
+          <div class="map-dock-frame">
+            <iframe
+              title="Peta Lokasi Sorai Pesisir &amp; Kopi — Jl. Cipete Raya No. 45 Jakarta Selatan"
+              src="https://www.google.com/maps?q=Jalan+Cipete+Raya+No.+45,+Jakarta+Selatan&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#hero" class="footer-brand">
+            <svg class="brand-emblem" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#102437"/>
+              <circle cx="32" cy="32" r="22" stroke="#C47F17" stroke-width="1.8"/>
+              <path d="M18 35C22.5 28 27.5 28 32 35C36.5 42 41.5 42 46 35" stroke="#F4F6F5" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="32" cy="21" r="2.6" fill="#F0B95B"/>
+            </svg>
+            <span>Sorai</span>
+          </a>
+          <p data-i18n="footer.tagline">Dapur Pesisir Bara Kelapa &amp; Kafe Artisan di Jl. Cipete Raya No. 45, Jakarta Selatan.</p>
+          <div class="social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">Instagram · @sorai.cipete</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-link">TikTok</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title" data-i18n="footer.navTitle">Navigasi Halaman</div>
+          <div class="footer-links">
+            <a href="#tentang" data-i18n="nav.about">Tentang</a>
+            <a href="#menu" data-i18n="nav.menu">Menu</a>
+            <a href="#keunggulan" data-i18n="nav.advantages">Keunggulan</a>
+            <a href="#galeri" data-i18n="nav.gallery">Galeri</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title" data-i18n="nav.packages">Paket</div>
+          <div class="footer-links">
+            <a href="#paket" data-i18n="nav.packages">Paket</a>
+            <a href="#testimoni" data-id="Testimoni" data-en="Testimonials">Testimoni</a>
+            <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="#kontak" data-i18n="nav.contact">Kontak</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title" data-i18n="footer.visitTitle">Informasi Kunjungan</div>
+          <div class="footer-contact-list">
+            <div data-i18n="common.addressVal">Jl. Cipete Raya No. 45, Cilandak, Jakarta Selatan</div>
+            <div data-i18n="common.hoursVal">Setiap Hari, 07.00 – 22.00 WIB</div>
+            <div><a href="#" data-wa-link style="color: var(--accent-ochre-soft); font-weight: 600;">WhatsApp: +62 813-8899-4510</a></div>
+            <div><a href="https://maps.google.com/?q=Jl.+Cipete+Raya+No.+45+Jakarta+Selatan" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;" data-i18n="common.openMaps">Buka di Google Maps</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Sorai Pesisir &amp; Kopi. Hak cipta dilindungi.</span>
+        <span data-i18n="footer.note">Seluruh makanan 100% bebas babi (No Pork No Lard) dan seluruh minuman 100% bebas alkohol.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Lightbox Modal -->
+  <div id="galleryLightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Lightbox Galeri Foto">
+    <div class="lightbox-dialog">
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="assets/images/sorai-coastal-hall.jpg" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <div>
+          <div id="lightboxMeta" class="meta-line" style="color: var(--text-on-dark-muted);"></div>
+          <h3 id="lightboxTitle" style="color: #FFFFFF; margin-top: 0.25rem;"></h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" id="lightboxPrev" class="lightbox-btn" aria-label="Foto sebelumnya">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button type="button" id="lightboxNext" class="lightbox-btn" aria-label="Foto berikutnya">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <button type="button" id="lightboxClose" class="lightbox-btn" aria-label="Tutup Lightbox">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Back-to-Top & WhatsApp Buttons -->
+  <div class="floating-stack">
+    <button type="button" class="float-btn float-top" aria-label="Kembali ke atas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+    <a href="#" class="float-btn float-wa" data-wa-link aria-label="Reservasi via WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

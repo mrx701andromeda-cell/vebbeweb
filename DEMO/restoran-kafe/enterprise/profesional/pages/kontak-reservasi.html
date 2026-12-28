@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id" data-base="../" data-page="kontak">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak Restoran Senopati &amp; WhatsApp – Temu Rasa</title>
+  <meta name="description" content="Hubungi tim kontak restoran Senopati Temu Rasa melalui WhatsApp resmi, telepon, email, atau formulir pesan langsung untuk reservasi dan kerja sama." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="canonical" href="https://temurasa-demo.example/pages/kontak-reservasi.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+  <div id="site-announcement"></div>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="breadcrumb-sep">/</span><span>Kontak &amp; Reservasi</span></nav>
+        <span class="kicker">Hubungi Kami</span>
+        <h1 class="mt-2">Kontak &amp; Pesan</h1>
+        <p class="lead mt-3">Ada pertanyaan seputar alergi makanan, reservasi rombongan, atau kerja sama acara? Kirim pesan melalui formulir atau WhatsApp resmi kami.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="split-editorial">
+          <div class="admin-panel" style="padding:36px;">
+            <h2 class="mb-4" style="font-size:2rem;">Kirim pesan langsung</h2>
+            <form id="contact-form" style="display:flex;flex-direction:column;gap:16px;">
+              <input id="ct-hp" type="text" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="field"><label for="ct-name">Nama Lengkap *</label><input id="ct-name" class="input" required /></div>
+              <div class="field"><label for="ct-contact">WhatsApp atau Email *</label><input id="ct-contact" class="input" required /></div>
+              <div class="field"><label for="ct-subject">Subjek</label><input id="ct-subject" class="input" placeholder="Contoh: Reservasi grup 10 orang" /></div>
+              <div class="field"><label for="ct-message">Pesan Anda *</label><textarea id="ct-message" class="textarea" required></textarea></div>
+              <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+              <div id="ct-feedback"></div>
+            </form>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:20px;justify-content:center;">
+            <div class="bento-card">
+              <div class="font-mono text-xs text-brass">WhatsApp Resmi (Contoh)</div>
+              <div style="font-size:1.25rem;font-weight:600;margin-top:4px;">+62 812 3456 7890</div>
+              <a class="btn btn-primary btn-sm mt-3" style="align-self:flex-start;" target="_blank" rel="noopener" href="https://wa.me/6281234567890?text=Halo%20Temu%20Rasa">Chat WhatsApp</a>
+            </div>
+            <div class="bento-card">
+              <div class="font-mono text-xs text-brass">Telepon &amp; Email (Contoh)</div>
+              <div style="margin-top:6px;">+62 21 5550 1928</div>
+              <div class="text-sm text-secondary mt-1">halo@temurasa-demo.example</div>
+            </div>
+            <div class="bento-card">
+              <div class="font-mono text-xs text-brass">Alamat</div>
+              <p class="text-sm text-secondary mt-1">Jl. Gunawarman No. 48 (Alamat Contoh), Kebayoran Baru, Jakarta Selatan 12110</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/logic.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

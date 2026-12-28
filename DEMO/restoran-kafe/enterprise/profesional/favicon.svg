@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="29" fill="#1F4A3C" />
+  <circle cx="32" cy="32" r="25" stroke="#D9A45A" stroke-width="1.5" stroke-opacity="0.7" />
+  <!-- Two curved lines meeting to form a spoon and a flame -->
+  <path
+    d="M32 14C27.5 19 23 25 23 31.5C23 36.8 27 40.5 32 40.5C37 40.5 41 36.8 41 31.5C41 28 39.2 24.4 36.8 21.5C35.8 25 34.4 27 32 28.5C33.4 24.2 33.8 18.8 32 14Z"
+    stroke="#FAF9F6"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M32 40.5V50"
+    stroke="#D9A45A"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="32.5" r="2.2" fill="#D9A45A" />
+</svg>

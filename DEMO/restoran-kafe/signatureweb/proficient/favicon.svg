@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sambal Sore">
+  <rect width="64" height="64" fill="#242B20"/>
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#B84A2D" stroke-width="1.5"/>
+  <path d="M16 36 C16 47 23 51 32 51 C41 51 48 47 48 36 Z" fill="#B84A2D"/>
+  <rect x="14" y="33" width="36" height="4" fill="#F4EFE6"/>
+  <line x1="36" y1="33" x2="46" y2="17" stroke="#F4EFE6" stroke-width="4" stroke-linecap="square"/>
+  <circle cx="24" cy="24" r="3" fill="#B84A2D"/>
+  <line x1="16" y1="15" x2="32" y2="15" stroke="#8C9682" stroke-width="1"/>
+</svg>

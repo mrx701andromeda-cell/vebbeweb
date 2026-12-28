@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lauk Loka">
+  <rect width="64" height="64" fill="#0E0D0C"/>
+  <!-- Outer architectural diamond crest -->
+  <polygon points="32,7 57,32 32,57 7,32" fill="none" stroke="#C4A265" stroke-width="1.4"/>
+  <polygon points="32,12 52,32 32,52 12,32" fill="none" stroke="#C4A265" stroke-width="0.65" opacity="0.55"/>
+  <!-- Intertwined LL monogram in refined stroke -->
+  <path d="M23 22V39H33" fill="none" stroke="#FAF8F4" stroke-width="2" stroke-linecap="square"/>
+  <path d="M31 25V42H41" fill="none" stroke="#C4A265" stroke-width="2" stroke-linecap="square"/>
+  <!-- Crown spice-petal diamond accent -->
+  <polygon points="32,16 34,18.2 32,20.4 30,18.2" fill="#C4A265"/>
+</svg>

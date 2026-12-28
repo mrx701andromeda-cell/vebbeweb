@@ -1,0 +1,16 @@
+IMAGE ASSETS — SORE & SEDUH
+
+All nine restaurant/cafe photographs in this folder were generated specifically for this demo project using OpenAI image generation. They are original generated visual assets, not copied from Unsplash, Pexels, or another stock-photo provider.
+
+Files:
+- restaurant-interior.jpg
+- grilled-chicken.jpg
+- mushroom-pasta.jpg
+- iced-coffee.jpg
+- chocolate-cake.jpg
+- garden-salad.jpg
+- coffee-barista.jpg
+- brunch-table.jpg
+- golden-hour-dining.jpg
+
+No remote image CDN is required. Google Fonts and Google Maps are still external services.

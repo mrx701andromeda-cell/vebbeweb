@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id" data-base="../" data-page="menu-minuman">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Minuman &amp; Kopi Spesialti Jakarta – Temu Rasa</title>
+  <meta name="description" content="Nikmati kopi spesialti Jakarta sangrai segar, wedang rempah hangat, dan minuman pandan kelapa dingin yang diracik barista Temu Rasa setiap hari." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="canonical" href="https://temurasa-demo.example/pages/menu-minuman.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+  <div id="site-announcement"></div>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="breadcrumb-sep">/</span><span>Menu Minuman</span></nav>
+        <span class="kicker">Bar Kopi &amp; Rempah</span>
+        <h1 class="mt-2">Menu Minuman &amp; Kopi Spesialti</h1>
+        <p class="lead mt-3">Racikan espresso single-origin Toraja, seduh manual Aceh Gayo, hingga wedang rempah hangat berpadu madu hutan Sumbawa.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-tabs" id="menu-category-tabs" role="tablist" aria-label="Kategori minuman"></div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:20px 0 36px;">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="filter-toggle" id="filter-fav">Favorit Saya</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="menu-sort" class="text-xs text-muted">Urutkan</label>
+            <select id="menu-sort" class="select" style="width:auto;min-height:36px;padding:6px 12px;font-size:13px;">
+              <option value="no">Nomor Menu</option>
+              <option value="popular">Terpopuler</option>
+              <option value="low">Harga Terendah</option>
+              <option value="high">Harga Tertinggi</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-3" id="menu-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/logic.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

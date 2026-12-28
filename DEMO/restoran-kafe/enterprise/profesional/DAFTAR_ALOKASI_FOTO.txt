@@ -1,0 +1,52 @@
+DAFTAR ALOKASI FOTO UNIK — TEMU RASA (RESTORAN & KAFE)
+Total foto unik terpakai : 12 file
+Batas maksimal spesifikasi: 30 file foto unik (<= 30 terpenuhi)
+Catatan: Foto yang ditampilkan ulang di beberapa halaman tetap dihitung sebagai 1 foto unik.
+
+01. hero_temu_rasa_dining_1798179636523.jpg
+    Halaman : Beranda (Hero), Suasana & Area, Tentang Restoran, Galeri Kuliner
+    Isi     : Interior ruang makan utama Temu Rasa bernuansa kayu jati & lampu kuningan hangat.
+
+02. space_private_courtyard_1798179637637.jpg
+    Halaman : Beranda (Filosofi), Suasana & Area, Reservasi Meja, Galeri Kuliner
+    Isi     : Area Taman Dalam (Courtyard) & ruang jamuan privat bernuansa tropis senja.
+
+03. dish_rendang_wagyu_1798179637170.jpg
+    Halaman : Beranda (Bento), Menu Makanan (No. 01), Detail Menu, Galeri Kuliner
+    Isi     : Rendang Wagyu Asap dengan sambal lado hijau di piring keramik gelap.
+
+04. dish_nasi_kecombrang_1798179636115.jpg
+    Halaman : Menu Makanan (No. 02), Detail Menu, Galeri Kuliner
+    Isi     : Nasi Bakar Kecombrang berbalut daun pisang panggang.
+
+05. dish_sate_lilit_1798179636516.jpg
+    Halaman : Menu Makanan (No. 03), Detail Menu, Galeri Kuliner
+    Isi     : Sate Lilit Ikan Laut Bali di batang serai dengan sambal matah.
+
+06. dish_bebek_betutu_1798181531802.jpg
+    Halaman : Menu Makanan (No. 04), Detail Menu, Galeri Kuliner
+    Isi     : Bebek Betutu Asap Jati di atas daun pisang panggang & piring keramik arang.
+
+07. dish_tahu_kunyit_1798181530410.jpg
+    Halaman : Menu Makanan (No. 05), Detail Menu, Galeri Kuliner
+    Isi     : Tahu Sutra Saus Kunyit kelapa dengan daun kari renyah & wijen sangrai.
+
+08. dish_iga_konro_1798181533411.jpg
+    Halaman : Menu Makanan (No. 06), Detail Menu, Galeri Kuliner
+    Isi     : Iga Konro Kayu Manis berkuah keluak gelap bersama burasa hangat.
+
+09. dish_gado_gado_1798181533339.jpg
+    Halaman : Menu Makanan (No. 07), Detail Menu, Galeri Kuliner
+    Isi     : Gado-Gado Kacang Mete dengan sayuran segar, telur setengah matang & emping.
+
+10. dish_klappertaart_1798181537583.jpg
+    Halaman : Menu Makanan (No. 08), Detail Menu, Galeri Kuliner
+    Isi     : Klappertaart Panggang hangat bertabur kayu manis Ceylon, kenari & kismis.
+
+11. drink_kopi_aren_1798179637832.jpg
+    Halaman : Beranda (Bento), Menu Minuman (No. 09), Galeri Kuliner
+    Isi     : Kopi Susu Gula Aren Asap single-origin dalam gelas kaca bening.
+
+12. drink_wedang_serai_1798181534999.jpg
+    Halaman : Menu Minuman (No. 11), Detail Menu, Galeri Kuliner
+    Isi     : Wedang Serai Madu Hutan dituang hangat dari teko keramik gelap.

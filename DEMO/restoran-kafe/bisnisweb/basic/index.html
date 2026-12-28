@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bara &amp; Biji — Restoran Dapur Bara &amp; Kafe Seduh Manual</title>
+  <meta name="description" content="Website demo resmi Bara &amp; Biji: restoran dapur bara kayu kopi dan kafe seduh manual dengan ruang lengkung batu kapur dan hidangan Nusantara kontemporer.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://GANTI_DENGAN_DOMAIN_FINAL.com/index.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bara &amp; Biji — Restoran Dapur Bara &amp; Kafe Seduh Manual">
+  <meta property="og:description" content="Restoran dapur bara kayu kopi dan kafe seduh manual dengan ruang lengkung batu kapur dan hidangan Nusantara kontemporer.">
+  <meta property="og:url" content="https://GANTI_DENGAN_DOMAIN_FINAL.com/index.html">
+  <meta property="og:image" content="https://GANTI_DENGAN_DOMAIN_FINAL.com/assets/images/01-ruang-utama-bara-biji.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bara &amp; Biji — Restoran Dapur Bara &amp; Kafe Seduh Manual">
+  <meta name="twitter:description" content="Restoran dapur bara kayu kopi dan kafe seduh manual dengan ruang lengkung batu kapur.">
+  <meta name="twitter:image" content="https://GANTI_DENGAN_DOMAIN_FINAL.com/assets/images/01-ruang-utama-bara-biji.jpg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Bara & Biji",
+    "description": "Restoran dapur bara kayu kopi dan kafe seduh manual (data contoh demo).",
+    "url": "https://GANTI_DENGAN_DOMAIN_FINAL.com/index.html",
+    "image": "https://GANTI_DENGAN_DOMAIN_FINAL.com/assets/images/01-ruang-utama-bara-biji.jpg",
+    "telephone": "+62-812-3456-7890",
+    "servesCuisine": ["Indonesian", "Wood-Fire Grill", "Specialty Coffee"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Kemang Selatan Raya No. 48",
+      "addressLocality": "Jakarta Selatan",
+      "postalCode": "12560",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "22:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="home" data-base="">
+  <a class="skip-link" href="#main-content" data-i18n="nav.skipToMain">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html" aria-label="Bara &amp; Biji">
+        <svg class="brand-crest" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" fill="#14261E"/>
+          <path d="M8 33V18a12 12 0 0 1 24 0v15H8z" fill="none" stroke="#B56E45" stroke-width="2"/>
+          <line x1="13" y1="33" x2="27" y2="33" stroke="#EFECE4" stroke-width="1.5"/>
+          <text x="20" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#EFECE4">B&amp;B</text>
+        </svg>
+        <span class="brand-wordmark">Bara &amp; Biji</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a class="nav-link is-active" href="index.html" data-i18n="nav.home">Beranda</a>
+        <a class="nav-link" href="pages/tentang.html" data-i18n="nav.about">Tentang</a>
+        <a class="nav-link" href="pages/menu-makanan.html" data-i18n="nav.food">Menu Makanan</a>
+        <a class="nav-link" href="pages/detail-menu.html" data-i18n="nav.detail">Detail Menu</a>
+        <a class="nav-link" href="pages/menu-minuman.html" data-i18n="nav.drinks">Minuman</a>
+        <a class="nav-link" href="pages/paket-promo.html" data-i18n="nav.promo">Paket &amp; Promo</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" data-i18n-aria="nav.openMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14261E" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile">
+    <div class="drawer-top">
+      <span class="brand-wordmark" style="color:#EFECE4;">Bara &amp; Biji</span>
+      <button type="button" class="drawer-close" id="drawerClose" data-i18n-aria="nav.closeMenu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a class="drawer-link is-active" href="index.html"><span data-i18n="nav.home">Beranda</span><span class="idx">01</span></a>
+      <a class="drawer-link" href="pages/tentang.html"><span data-i18n="nav.about">Tentang</span><span class="idx">02</span></a>
+      <a class="drawer-link" href="pages/menu-makanan.html"><span data-i18n="nav.food">Menu Makanan</span><span class="idx">03</span></a>
+      <a class="drawer-link" href="pages/detail-menu.html"><span data-i18n="nav.detail">Detail Menu</span><span class="idx">04</span></a>
+      <a class="drawer-link" href="pages/menu-minuman.html"><span data-i18n="nav.drinks">Minuman</span><span class="idx">05</span></a>
+      <a class="drawer-link" href="pages/paket-promo.html"><span data-i18n="nav.promo">Paket &amp; Promo</span><span class="idx">06</span></a>
+    </nav>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-copper" data-open-reserve="general" data-i18n="common.reserveCta">Reservasi Meja</button>
+      <a class="btn btn-outline-light" data-wa-default href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-i18n="common.whatsappCta">Hubungi WhatsApp</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-copy-col">
+          <div class="hero-main-copy">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.kicker">Dapur Bara &amp; Kedai Kopi — Jakarta Selatan</span></p>
+            <h1 class="display-xl" data-i18n="home.heroTitle">Api Kayu Kopi, Aroma Seduh Pagi.</h1>
+            <p class="lead" style="margin-top:20px;" data-i18n="home.heroLead">Bara &amp; Biji mempertemukan masakan panggang tungku batu dengan seduhan single-origin Nusantara dalam ruang lengkung batu kapur yang tenang.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-open-reserve="general" data-i18n="common.reserveCta">Reservasi Meja</button>
+              <a class="btn" href="pages/menu-makanan.html" data-i18n="common.viewMenuCta">Lihat Menu Makanan</a>
+            </div>
+          </div>
+
+          <div class="hero-note">
+            <div class="hero-note-item">
+              <strong class="tabular" data-i18n="home.stat1Val">10 Jam</strong>
+              <span data-i18n="home.stat1Lbl">Proses asap iga kayu kopi</span>
+            </div>
+            <div class="hero-note-item">
+              <strong class="tabular" data-i18n="home.stat2Val">09.00</strong>
+              <span data-i18n="home.stat2Lbl">Buka mulai seduh pagi</span>
+            </div>
+            <div class="hero-note-item">
+              <strong class="tabular" data-i18n="home.stat3Val">6 Halaman</strong>
+              <span data-i18n="home.stat3Lbl">Struktur menu &amp; informasi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-col">
+          <div class="arch-frame hero-arch">
+            <img src="assets/images/01-ruang-utama-bara-biji.jpg" alt="Ruang makan utama Bara &amp; Biji dengan dinding lengkung batu kapur, kisi kayu hijau hutan, lampu tembaga, dan tungku perapian terbuka" width="1376" height="768" data-gal-alt="0">
+          </div>
+          <div class="hero-visual-caption">
+            <span data-i18n="home.heroCapLeft">Ruang makan lengkung batu kapur &amp; tungku terbuka</span>
+            <span class="tabular" data-i18n="home.heroCapRight">Foto 01 / 08</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="category-strip" aria-label="Kategori utama">
+      <div class="category-strip-inner" id="categoryStripInner">
+        <a class="strip-item" href="pages/menu-makanan.html">01 · Panggangan Bara</a>
+        <a class="strip-item" href="pages/menu-minuman.html">02 · Seduh Manual Tembaga</a>
+        <a class="strip-item" href="pages/menu-makanan.html?cat=starter">03 · Pembuka Berbagi</a>
+        <a class="strip-item" href="pages/menu-minuman.html?cat=signature">04 · Tonik Espresso Botani</a>
+        <a class="strip-item" href="pages/paket-promo.html">05 · Paket Meja Bersama</a>
+        <a class="strip-item" href="pages/paket-promo.html#reservasi">06 · Reservasi Demo</a>
+      </div>
+    </div>
+
+    <section class="section surface-paper">
+      <div class="container">
+        <div class="split-grid">
+          <div class="media-slab split-media-tall">
+            <img src="assets/images/04-dapur-perapian-terbuka.jpg" alt="Dapur perapian batu terbuka Bara &amp; Biji dengan bara kayu kopi menyala dan panggangan besi" loading="lazy" width="1200" height="896" data-gal-alt="3">
+          </div>
+          <div class="split-copy-panel">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.conceptKicker">Konsep Restoran</span></p>
+            <h2 class="display-lg" data-i18n="home.conceptTitle">Dua Ritual, Satu Tungku Terbuka</h2>
+            <p class="lead" data-i18n="home.conceptLead">Pagi dibuka oleh uap air panas dari ketel tembaga; sore hingga malam menghangat oleh bara kayu kopi yang mematangkan daging dan hasil laut pilihan.</p>
+            <div class="principle-list">
+              <div class="principle-row">
+                <div class="principle-num">01</div>
+                <div>
+                  <h3 data-i18n="home.p1Title">Bara Kayu Kopi Kering</h3>
+                  <p data-i18n="home.p1Desc">Menghasilkan aroma asap bersih dan panas merata untuk iga, udang galah, serta sayuran panggang.</p>
+                </div>
+              </div>
+              <div class="principle-row">
+                <div class="principle-num">02</div>
+                <div>
+                  <h3 data-i18n="home.p2Title">Biji Kopi Single-Origin</h3>
+                  <p data-i18n="home.p2Desc">Disangrai dalam jumlah kecil tiap pekan untuk menjaga kejernihan rasa seduh manual dan espresso.</p>
+                </div>
+              </div>
+              <div class="principle-row">
+                <div class="principle-num">03</div>
+                <div>
+                  <h3 data-i18n="home.p3Title">Arsitektur Batu &amp; Hutan Gelap</h3>
+                  <p data-i18n="home.p3Desc">Kontras bidang tegas dan bingkai lengkung menciptakan pengalaman makan yang tenang namun berkarakter.</p>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:8px;">
+              <a class="btn-ghost-link" href="pages/tentang.html" data-i18n="common.exploreAboutCta">Cerita Bara &amp; Biji →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.featuredKicker">Menu Unggulan</span></p>
+            <h2 class="display-lg" data-i18n="home.featuredTitle">Pilihan Utama dari Meja Kami</h2>
+            <p class="lead" style="margin-top:12px;" data-i18n="home.featuredLead">Tiga sajian yang paling sering dipesan oleh tamu untuk mengawali kunjungan pertama di Bara &amp; Biji.</p>
+          </div>
+          <a class="btn" href="pages/menu-makanan.html" data-i18n="common.viewMenuCta">Lihat Menu Makanan</a>
+        </div>
+        <div class="tile-grid-3" id="homeFeaturedGrid"></div>
+      </div>
+    </section>
+
+    <section class="section surface-warm">
+      <div class="container">
+        <div class="promo-slab">
+          <div class="promo-slab-media">
+            <img src="assets/images/06-meja-hidangan-bersama.jpg" alt="Meja hidangan bersama Bara &amp; Biji dengan daging panggang, roti pipih, sambal terong asap, dan tonik espresso dingin" loading="lazy" width="1376" height="768" data-gal-alt="5">
+          </div>
+          <div class="promo-slab-body">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.promoKicker">Promo Musiman</span></p>
+            <h2 class="display-md" data-i18n="home.promoTitle">Paket Meja Berempat Akhir Pekan</h2>
+            <p class="lead" data-i18n="home.promoDesc">Nikmati satu porsi Iga Bakar Bara Kopi, Udang Galah Rempah, Roti Pipih Terong Asap, dan empat gelas Tonik Espresso Dingin atau Seduh Manual.</p>
+            <div class="promo-price-line">
+              <span class="promo-price-now" data-i18n="home.promoPriceNow">Rp 540.000</span>
+              <span class="promo-price-old" data-i18n="home.promoPriceOld">Rp 625.000</span>
+            </div>
+            <p class="meta-line" data-i18n="home.promoMeta">Berlaku Selasa – Jumat, 14.00 – 20.00 WIB · Demo Promo</p>
+            <div class="hero-actions" style="margin-top:8px;">
+              <a class="btn btn-primary" href="pages/paket-promo.html" data-i18n="common.viewPromoCta">Lihat Paket &amp; Promo</a>
+              <button type="button" class="btn" data-open-reserve="Paket Meja Bara Bersama" data-i18n="common.reserveCta">Reservasi Meja</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-paper">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.galleryKicker">Suasana &amp; Hidangan</span></p>
+            <h2 class="display-lg" data-i18n="home.galleryTitle">Dokumentasi Ruang &amp; Dapur</h2>
+            <p class="lead" style="margin-top:12px;" data-i18n="home.galleryLead">Tampilan galeri dasar delapan foto resmi Bara &amp; Biji yang menangkap arsitektur, bara api, hidangan, dan seduhan kopi.</p>
+          </div>
+          <a class="btn-ghost-link" href="pages/menu-minuman.html" data-i18n="common.viewDrinksCta">Jelajahi Minuman →</a>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item span-7" style="margin:0;">
+            <img src="assets/images/01-ruang-utama-bara-biji.jpg" alt="Ruang Utama &amp; Lengkungan Kapur — Bara &amp; Biji" loading="lazy" width="1376" height="768" data-gal-alt="0">
+            <figcaption class="gallery-caption"><span data-gal-cap="0">Ruang Utama &amp; Lengkungan Kapur</span><span class="tabular">01</span></figcaption>
+          </figure>
+          <figure class="gallery-item span-5" style="margin:0;">
+            <img src="assets/images/02-iga-bakar-bara-kopi.jpg" alt="Iga Bakar Bara Kopi — Bara &amp; Biji" loading="lazy" width="1200" height="896" data-gal-alt="1">
+            <figcaption class="gallery-caption"><span data-gal-cap="1">Iga Bakar Bara Kopi</span><span class="tabular">02</span></figcaption>
+          </figure>
+          <figure class="gallery-item span-4" style="margin:0;">
+            <img src="assets/images/03-seduh-manual-tembaga.jpg" alt="Seduh Manual Ketel Tembaga — Bara &amp; Biji" loading="lazy" width="896" height="1200" data-gal-alt="2">
+            <figcaption class="gallery-caption"><span data-gal-cap="2">Seduh Manual Ketel Tembaga</span><span class="tabular">03</span></figcaption>
+          </figure>
+          <figure class="gallery-item span-4" style="margin:0;">
+            <img src="assets/images/04-dapur-perapian-terbuka.jpg" alt="Dapur Perapian Batu Terbuka — Bara &amp; Biji" loading="lazy" width="1200" height="896" data-gal-alt="3">
+            <figcaption class="gallery-caption"><span data-gal-cap="3">Dapur Perapian Batu Terbuka</span><span class="tabular">04</span></figcaption>
+          </figure>
+          <figure class="gallery-item span-4" style="margin:0;">
+            <img src="assets/images/05-udang-galah-panggang.jpg" alt="Udang Galah Bara Rempah — Bara &amp; Biji" loading="lazy" width="1200" height="896" data-gal-alt="4">
+            <figcaption class="gallery-caption"><span data-gal-cap="4">Udang Galah Bara Rempah</span><span class="tabular">05</span></figcaption>
+          </figure>
+          <figure class="gallery-item span-6" style="margin:0;">
+            <img src="assets/images/06-meja-hidangan-bersama.jpg" alt="Meja Hidangan Bersama — Bara &amp; Biji" loading="lazy" width="1376" height="768" data-gal-alt="5">
+            <figcaption class="gallery-caption"><span data-gal-cap="5">Meja Hidangan Bersama</span><span class="tabular">06</span></figcaption>
+          </figure>
+          <figure class="gallery-item span-6" style="margin:0;">
+            <img src="assets/images/07-tonik-espresso-dingin.jpg" alt="Tonik Espresso Botani Dingin — Bara &amp; Biji" loading="lazy" width="482" height="538" data-gal-alt="6">
+            <figcaption class="gallery-caption"><span data-gal-cap="6">Tonik Espresso Botani Dingin</span><span class="tabular">07</span></figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0;grid-column:span 12;">
+            <img src="assets/images/08-detail-kopi-biji-pilihan.jpg" alt="Biji Kopi &amp; Karafe Kaca — Bara &amp; Biji" loading="lazy" width="824" height="540" style="max-height:360px;" data-gal-alt="7">
+            <figcaption class="gallery-caption"><span data-gal-cap="7">Biji Kopi &amp; Karafe Kaca</span><span class="tabular">08</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-forest">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.testiKicker">Kesan Pengunjung (Contoh Demo)</span></p>
+            <h2 class="display-lg" data-i18n="home.testiTitle">Catatan dari Meja Makan</h2>
+            <p class="meta-line" style="margin-top:10px;" data-i18n="home.testiDisclaimer">Kutipan berikut adalah contoh konten demonstrasi, bukan ulasan pelanggan terverifikasi.</p>
+          </div>
+        </div>
+        <div class="quote-grid" id="homeQuotesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="lokasi">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="kicker"><span class="kicker-line"></span><span data-i18n="home.locKicker">Lokasi &amp; Reservasi</span></p>
+            <h2 class="display-lg" data-i18n="home.locTitle">Kunjungi Ruang Bara &amp; Biji</h2>
+            <p class="lead" style="margin-top:12px;" data-i18n="home.locLead">Hubungi tim kami melalui WhatsApp atau gunakan formulir demo reservasi meja untuk simulasi pemesanan.</p>
+          </div>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info">
+            <dl class="info-rows" style="margin:0;">
+              <div class="info-row">
+                <dt data-i18n="footer.lblAddress">Alamat</dt>
+                <dd><span data-i18n="common.addressValue">Jl. Kemang Selatan Raya No. 48, Jakarta Selatan 12560</span> <span style="color:var(--ink-muted);" data-i18n="common.addressDemoTag">(Alamat contoh demo)</span></dd>
+              </div>
+              <div class="info-row">
+                <dt data-i18n="footer.lblHours">Jam Buka</dt>
+                <dd><span data-i18n="common.openHoursValue">Selasa – Minggu · 09.00 – 22.00 WIB</span><br><span style="color:var(--ink-muted);font-size:13px;" data-i18n="common.closedNote">Senin tutup untuk perawatan tungku &amp; sangrai kopi.</span></dd>
+              </div>
+              <div class="info-row">
+                <dt data-i18n="footer.lblPhone">Telepon / WA</dt>
+                <dd class="tabular">+62 812-3456-7890 · (021) 555-0148</dd>
+              </div>
+              <div class="info-row">
+                <dt data-i18n="footer.lblEmail">Surel</dt>
+                <dd>halo@baradanbiji.id</dd>
+              </div>
+            </dl>
+            <div class="hero-actions" style="margin-top:0;">
+              <button type="button" class="btn btn-primary" data-open-reserve="general" data-i18n="common.reserveCta">Reservasi Meja</button>
+              <a class="btn btn-copper" data-wa-default href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-i18n="common.whatsappCta">Hubungi WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              class="map-iframe"
+              title="Peta lokasi contoh Bara &amp; Biji"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Kemang%20Selatan%20Jakarta%20Selatan&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed">
+            </iframe>
+            <div class="map-foot">
+              <span data-i18n="common.mapCaption">Lokasi contoh untuk demonstrasi website.</span>
+              <a class="btn-ghost-link" href="https://maps.google.com/?q=Kemang+Selatan+Jakarta+Selatan" target="_blank" rel="noopener noreferrer" data-i18n="common.mapOpenLink">Buka di Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+              <rect width="40" height="40" fill="#0D1A14" stroke="#B56E45" stroke-width="1.5"/>
+              <path d="M8 33V18a12 12 0 0 1 24 0v15H8z" fill="none" stroke="#B56E45" stroke-width="2"/>
+              <text x="20" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="700" fill="#EFECE4">B&amp;B</text>
+            </svg>
+            <span>Bara &amp; Biji</span>
+          </div>
+          <p style="margin:0;max-width:38ch;font-size:14px;color:var(--ink-on-dark-muted);" data-i18n="footer.tagline">Dapur bara kayu kopi dan kedai seduh manual di ruang arsitektur batu kapur. Setiap sajian diracik jujur dari bahan pilihan Nusantara.</p>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="footer.colNav">Navigasi Utama</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="pages/tentang.html" data-i18n="nav.about">Tentang</a></li>
+            <li><a href="pages/menu-makanan.html" data-i18n="nav.food">Menu Makanan</a></li>
+            <li><a href="pages/detail-menu.html" data-i18n="nav.detail">Detail Menu</a></li>
+            <li><a href="pages/menu-minuman.html" data-i18n="nav.drinks">Minuman</a></li>
+            <li><a href="pages/paket-promo.html" data-i18n="nav.promo">Paket &amp; Promo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="footer.colVisit">Kunjungan &amp; Kontak</h3>
+          <ul class="footer-links">
+            <li data-i18n="common.addressValue">Jl. Kemang Selatan Raya No. 48, Jakarta Selatan 12560</li>
+            <li data-i18n="common.openHoursValue">Selasa – Minggu · 09.00 – 22.00 WIB</li>
+            <li class="tabular">+62 812-3456-7890</li>
+            <li><a href="mailto:halo@baradanbiji.id">halo@baradanbiji.id</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 data-i18n="footer.colSocial">Media Sosial</h3>
+          <ul class="footer-links">
+            <li><a href="https://instagram.com/baradanbiji.demo" target="_blank" rel="noopener noreferrer">Instagram — @baradanbiji.demo</a></li>
+            <li><a href="https://facebook.com/baradanbiji.demo" target="_blank" rel="noopener noreferrer">Facebook — Bara &amp; Biji</a></li>
+            <li><a href="https://tiktok.com/@baradanbiji.demo" target="_blank" rel="noopener noreferrer">TikTok — @baradanbiji.demo</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Bara &amp; Biji. Hak cipta dilindungi.</span>
+        <span data-i18n="footer.noteDemo">Demo portofolio VEBBEWEB D038 — seluruh alamat, nomor kontak, harga, dan testimoni merupakan contoh demonstrasi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h2 class="display-sm" id="reserveModalTitle" data-i18n="form.modalTitle">Formulir Reservasi Demo</h2>
+          <p style="margin:6px 0 0;font-size:13.5px;color:var(--ink-muted);" data-i18n="form.modalSub">Simulasi pemesanan meja tanpa backend. Ringkasan Anda dapat diteruskan langsung ke WhatsApp contoh.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Tutup">&times;</button>
+      </div>
+      <form data-demo-form novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="mName" data-i18n="form.name">Nama Lengkap</label>
+            <input id="mName" name="name" type="text" data-i18n-placeholder="form.namePh" placeholder="Contoh: Budi Santoso" required>
+          </div>
+          <div class="field">
+            <label for="mPhone" data-i18n="form.phone">Nomor WhatsApp</label>
+            <input id="mPhone" name="phone" type="tel" data-i18n-placeholder="form.phonePh" placeholder="Contoh: 081234567890" required>
+          </div>
+          <div class="field">
+            <label for="mDate" data-i18n="form.date">Tanggal Kunjungan</label>
+            <input id="mDate" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="mGuests" data-i18n="form.guests">Jumlah Tamu</label>
+            <select id="mGuests" name="guests">
+              <option value="2">2</option>
+              <option value="4">4</option>
+              <option value="6">6</option>
+              <option value="8">8</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="mPkg" data-i18n="form.pkg">Pilih Paket / Keperluan</label>
+            <select id="mPkg" name="package">
+              <option value="reguler" data-i18n="form.pkgOpt1">Reservasi Meja Reguler</option>
+              <option value="berempat" data-i18n="form.pkgOpt2">Paket Meja Bara Bersama (4 Orang)</option>
+              <option value="berdua" data-i18n="form.pkgOpt3">Dua Piring &amp; Dua Seduh (2 Orang)</option>
+              <option value="kopi" data-i18n="form.pkgOpt4">Jeda Kopi &amp; Manis</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="mNotes" data-i18n="form.notes">Catatan Khusus (Opsional)</label>
+            <textarea id="mNotes" name="notes" rows="2" data-i18n-placeholder="form.notesPh" placeholder="Contoh: meja dekat jendela, alergi udang, ulang tahun"></textarea>
+          </div>
+        </div>
+        <div class="hero-actions" style="margin-top:20px;">
+          <button type="submit" class="btn btn-primary" data-i18n="form.submit">Buat Ringkasan Demo</button>
+          <a class="btn btn-copper" data-wa-summary-link style="display:none;" target="_blank" rel="noopener noreferrer" data-i18n="form.sendWa">Lanjutkan ke WhatsApp</a>
+        </div>
+        <div class="form-notice" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="floating-tools">
+    <button type="button" class="float-btn float-top" id="backToTop" data-i18n-aria="nav.backToTop" aria-label="Kembali ke atas">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"/>
+      </svg>
+    </button>
+    <a class="float-btn float-wa" data-wa-default href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Bara &amp; Biji">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span class="wa-label" data-i18n="nav.waFloat">WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /database/
+
+Sitemap: https://temurasa-demo.example/sitemap.xml

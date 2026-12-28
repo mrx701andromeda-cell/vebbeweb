@@ -1,0 +1,16 @@
+CHECKLIST SEBELUM PUBLIKASI — TEMU RASA
+=========================================
+
+[ ] Semua teks placeholder "(Contoh)" dan "(DEMO)" sudah diganti data asli klien.
+[ ] Nomor WhatsApp resmi, telepon, email, dan alamat Google Maps sudah akurat.
+[ ] Domain "https://temurasa-demo.example" sudah diganti domain resmi di:
+    - Seluruh tag canonical, OpenGraph, dan JSON-LD di index.html & pages/*.html
+    - robots.txt dan sitemap.xml
+    - Pengaturan Admin CMS
+[ ] Total foto unik di assets/images/ tidak melebihi 30 file dan berformat WebP/JPG ringan.
+[ ] Seluruh 15 halaman diuji di layar HP (390px), tablet, dan desktop (1440px).
+[ ] Formulir reservasi (termasuk uji bentrok jadwal), keranjang WA, dan kontak diuji.
+[ ] Kode QR tiap meja diuji menggunakan kamera ponsel fisik.
+[ ] Sitemap.xml sudah disubmit ke Google Search Console.
+[ ] SSL / HTTPS aktif pada domain hosting produksi.
+[ ] Jika menggunakan mode produksi Supabase, RLS (policies.sql) sudah diverifikasi aktif.

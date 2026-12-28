@@ -1,0 +1,19 @@
+KONFIGURASI & INTEGRASI PRODUKSI (MODE DEMO -> SUPABASE)
+========================================================
+
+PENTING: Saat ini aplikasi berjalan dalam MODE DEMO (data tersimpan di localStorage
+browser masing-masing pengunjung). Belum terhubung ke database server eksternal.
+
+Langkah Migrasi ke Database Nyata (Supabase - Gratis Tier Tersedia):
+1. Buat proyek baru di https://supabase.com
+2. Buka menu SQL Editor di dashboard Supabase, lalu jalankan secara berurutan:
+   a) database/schema.sql
+   b) database/policies.sql
+   c) database/seed.sql (opsional, data contoh awal)
+3. Aktifkan Supabase Auth (Email/Password) dan buat tepat 1 akun admin resmi.
+4. Salin assets/js/config.example.js menjadi assets/js/config.js dan isi:
+   - mode: 'supabase'
+   - siteUrl: domain asli Anda (misal https://namarestoran.com)
+   - supabase.url & supabase.anonKey (HANYA anon public key, JANGAN service_role key!)
+5. Hubungkan panggilan baca/tulis pada script.js & admin.js ke Supabase JS client.
+6. Daftarkan sitemap.xml ke Google Search Console dan tambahkan kode GA4 bila perlu.

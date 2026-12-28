@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Racik Pagi — Restoran &amp; Kafe Retro-Modern Sepanjang Hari</title>
+  <meta name="description" content="Nikmati sarapan Nusantara modern, sajian utama hangat, kopi spesialti V60, dan ruang makan tenang di Racik Pagi. Buka setiap hari sejak pukul 07.00.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://racikpagi.example/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Racik Pagi">
+  <meta property="og:title" content="Racik Pagi — Restoran &amp; Kafe Retro-Modern Sepanjang Hari">
+  <meta property="og:description" content="Nikmati sarapan Nusantara modern, sajian utama hangat, kopi spesialti V60, dan ruang makan tenang di Racik Pagi. Buka setiap hari sejak pukul 07.00.">
+  <meta property="og:url" content="https://racikpagi.example/">
+  <meta property="og:image" content="https://racikpagi.example/assets/images/01-hero-ruang-utama.webp">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Racik Pagi — Restoran &amp; Kafe Retro-Modern Sepanjang Hari">
+  <meta name="twitter:description" content="Nikmati sarapan Nusantara modern, sajian utama hangat, kopi spesialti V60, dan ruang makan tenang di Racik Pagi. Buka setiap hari sejak pukul 07.00.">
+  <meta name="twitter:image" content="https://racikpagi.example/assets/images/01-hero-ruang-utama.webp">
+
+  <!-- Google Fonts: Minimalist Sans-Serif + Tabular Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- Structured Data (Restaurant — Demo Data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Racik Pagi",
+    "url": "https://racikpagi.example/",
+    "image": "https://racikpagi.example/assets/images/01-hero-ruang-utama.webp",
+    "description": "Restoran dan kafe retro-modern yang menyajikan sarapan Nusantara, sajian sepanjang hari, dan kopi spesialti single origin.",
+    "servesCuisine": ["Indonesian", "Breakfast", "Specialty Coffee"],
+    "telephone": "+62-812-0000-0500",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Kemang Timur Raya No. 50 (Alamat Demo)",
+      "addressLocality": "Jakarta Selatan",
+      "addressRegion": "DKI Jakarta",
+      "postalCode": "12730",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "07:00",
+        "closes": "22:00"
+      }
+    ]
+  }
+  </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body data-base="./" data-page="home">
+  <a href="#main-content" class="skip-link" data-i18n="skip_link">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link">
+        <svg class="brand-monogram" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="#C4CDD9" stroke-width="1.2"/>
+          <circle cx="20" cy="20" r="15" fill="none" stroke="#909FB2" stroke-width="0.8" stroke-dasharray="2 2"/>
+          <text x="20" y="24.5" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#EAF1F8">RP</text>
+        </svg>
+        <span>Racik Pagi</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a href="./index.html" class="nav-link" aria-current="page" data-i18n="nav_home">Beranda</a>
+        <a href="./pages/tentang.html" class="nav-link" data-i18n="nav_about">Tentang</a>
+        <a href="./pages/menu-makanan.html" class="nav-link" data-i18n="nav_food">Makanan</a>
+        <a href="./pages/detail-menu.html" class="nav-link" data-i18n="nav_detail">Detail</a>
+        <a href="./pages/menu-minuman.html" class="nav-link" data-i18n="nav_drinks">Minuman</a>
+        <a href="./pages/paket-promo.html" class="nav-link" data-i18n="nav_promo">Promo</a>
+        <a href="./pages/suasana-area.html" class="nav-link" data-i18n="nav_spaces">Suasana</a>
+        <a href="./pages/fasilitas.html" class="nav-link" data-i18n="nav_facilities">Fasilitas</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="./pages/fasilitas.html#reservasi" class="btn btn-silver btn-sm header-cta" data-i18n="nav_cta">Reservasi</a>
+        <button type="button" class="menu-toggle" data-menu-open aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="nav_menu_label" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu navigasi">
+      <div class="mobile-drawer-head">
+        <span class="brand-link">Racik Pagi</span>
+        <button type="button" class="mobile-drawer-close" data-menu-close data-i18n-aria="nav_close_label" aria-label="Tutup menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="nav-mobile" aria-label="Navigasi seluler">
+        <a href="./index.html" class="nav-link" aria-current="page" data-i18n="nav_home">Beranda</a>
+        <a href="./pages/tentang.html" class="nav-link" data-i18n="nav_about">Tentang</a>
+        <a href="./pages/menu-makanan.html" class="nav-link" data-i18n="nav_food">Makanan</a>
+        <a href="./pages/detail-menu.html" class="nav-link" data-i18n="nav_detail">Detail</a>
+        <a href="./pages/menu-minuman.html" class="nav-link" data-i18n="nav_drinks">Minuman</a>
+        <a href="./pages/paket-promo.html" class="nav-link" data-i18n="nav_promo">Promo</a>
+        <a href="./pages/suasana-area.html" class="nav-link" data-i18n="nav_spaces">Suasana</a>
+        <a href="./pages/fasilitas.html" class="nav-link" data-i18n="nav_facilities">Fasilitas</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="./pages/fasilitas.html#reservasi" class="btn btn-silver" data-i18n="nav_cta">Reservasi</a>
+        <a href="https://wa.me/6281200000500" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-wa-link data-i18n="home_cta_btn2">Chat WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Band 1: Immersive Midnight Navy Color-Field Hero -->
+    <section class="hero">
+      <div class="container hero-top-grid">
+        <div class="hero-copy">
+          <div class="hero-headline-block">
+            <span class="micro-label" data-i18n="home_kicker">Restoran &amp; Kafe · D050</span>
+            <h1 class="hero-title" data-i18n="home_h1">Ritual pagi yang tenang, rasa yang terjaga.</h1>
+            <p class="hero-subtitle" data-i18n="home_subtitle">Racik Pagi memadukan sarapan klasik Nusantara, panggangan roti hangat, dan seduhan kopi spesialti dalam ruang retro-modern bernuansa midnight navy dan cahaya pagi.</p>
+          </div>
+          <div class="btn-group">
+            <a href="./pages/menu-makanan.html" class="btn btn-silver" data-i18n="home_cta_primary">Lihat Menu Makanan</a>
+            <a href="./pages/fasilitas.html#reservasi" class="btn btn-outline-light" data-i18n="home_cta_secondary">Reservasi Meja</a>
+          </div>
+        </div>
+
+        <aside class="hero-stamp-panel">
+          <div class="hero-stamp-row">
+            <div>
+              <span class="hero-meta-label" data-i18n="home_stamp_note">Dapur Pagi &amp; Bar Kopi</span>
+              <p class="tabular mt-1" style="font-size:0.9rem;color:#DCE6F2;">No. 050 · JKT</p>
+            </div>
+            <div class="seal-mark seal-rotate" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                <circle cx="60" cy="60" r="32" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+                <path id="rp-seal-arc" d="M 16,60 A 44,44 0 1,1 104,60 A 44,44 0 1,1 16,60" fill="none"/>
+                <text font-family="IBM Plex Mono, monospace" font-size="7.2" letter-spacing="2.1" fill="currentColor">
+                  <textPath href="#rp-seal-arc" startOffset="4%">RACIK PAGI · MORNING KITCHEN · </textPath>
+                </text>
+                <text x="60" y="57" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="currentColor">RP</text>
+                <text x="60" y="72" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8" letter-spacing="1.5" fill="currentColor">07:00</text>
+              </svg>
+            </div>
+          </div>
+
+          <p data-i18n="home_stamp_desc" style="font-size:0.92rem;line-height:1.6;color:#C4CDD9;">Sarapan hangat &amp; seduhan single origin disajikan setiap pagi sejak pukul 07.00 WIB.</p>
+
+          <div class="hero-meta-grid">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label" data-i18n="home_meta_hours_l">Jam Buka</span>
+              <span class="hero-meta-value tabular" data-i18n="home_meta_hours_v">07.00 – 21.00 WIB</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label" data-i18n="home_meta_area_l">Lokasi (Demo)</span>
+              <span class="hero-meta-value" data-i18n="home_meta_area_v">Kemang Timur, JKT</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label" data-i18n="home_meta_cap_l">Kapasitas</span>
+              <span class="hero-meta-value" data-i18n="home_meta_cap_v">68 Kursi · 3 Area</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label" data-i18n="home_meta_wa_l">Reservasi Cepat</span>
+              <span class="hero-meta-value" data-i18n="home_meta_wa_v">WhatsApp &amp; Formulir</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero-media-frame">
+        <img src="./assets/images/01-hero-ruang-utama.webp" width="1376" height="768" alt="Ruang makan utama Racik Pagi dengan kursi banquette midnight navy, lampu gantung perak sikat, dan jendela lengkung menghadap taman tropis">
+        <div class="hero-media-caption">
+          <span data-i18n="home_hero_caption">Ruang makan utama dengan banquette midnight navy, lampu perak, dan jendela taman tropis.</span>
+          <a href="./pages/suasana-area.html" class="btn-link" style="color:#FFFFFF;border-color:rgba(255,255,255,0.6);" data-i18n="home_hero_caption_link">Jelajahi Ruang &amp; Galeri →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Facts Strip -->
+    <section class="band band-tight band-ice">
+      <div class="container">
+        <div class="facts-strip">
+          <div class="facts-cell">
+            <span class="facts-value tabular" data-i18n="home_fact_1_v">07.00 WIB</span>
+            <span class="facts-label" data-i18n="home_fact_1_l">Pintu dibuka &amp; panggangan roti pertama</span>
+          </div>
+          <div class="facts-cell">
+            <span class="facts-value tabular" data-i18n="home_fact_2_v">12 Sajian</span>
+            <span class="facts-label" data-i18n="home_fact_2_l">Kurasi makanan &amp; minuman inti harian</span>
+          </div>
+          <div class="facts-cell">
+            <span class="facts-value tabular" data-i18n="home_fact_3_v">3 Zona</span>
+            <span class="facts-label" data-i18n="home_fact_3_l">Indoor, halaman luar, &amp; ruang privat</span>
+          </div>
+          <div class="facts-cell">
+            <span class="facts-value tabular" data-i18n="home_fact_4_v">100% Lokal</span>
+            <span class="facts-label" data-i18n="home_fact_4_l">Biji kopi single origin Nusantara</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 2: Concept Split -->
+    <section class="band band-light reveal">
+      <div class="container split-stretch">
+        <div class="photo-frame photo-frame--fill">
+          <img src="./assets/images/02-area-banquette-navy.webp" width="680" height="560" loading="lazy" alt="Sudut banquette kulit midnight navy di bawah lampu gantung perak sikat Racik Pagi">
+        </div>
+        <div style="display:flex;flex-direction:column;justify-content:center;gap:1.25rem;">
+          <span class="micro-label" data-i18n="home_concept_kicker">01. Konsep Kami</span>
+          <h2 data-i18n="home_concept_h2">Dibangun untuk sarapan yang tidak terburu-buru.</h2>
+          <p class="text-secondary" data-i18n="home_concept_p1">Setiap elemen di Racik Pagi dirancang untuk memberi jeda di tengah kota—mulai dari pilihan bumbu segar yang diracik setiap subuh, keramik matte buatan lokal, hingga akustik ruang yang nyaman untuk berbincang.</p>
+          <p class="text-secondary" data-i18n="home_concept_p2">Kami tidak mengejar menu yang panjang; kami memilih resep sarapan dan makan siang yang benar-benar matang, bahan harian yang terukur, serta seduhan kopi yang seimbang di setiap cangkir.</p>
+          <div class="mt-2">
+            <a href="./pages/tentang.html" class="btn btn-outline" data-i18n="home_concept_cta">Baca Cerita Racik Pagi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Featured Menu & Coffee (Pale Blue Band) -->
+    <section class="band band-pale reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="micro-label" data-i18n="home_menu_kicker">02. Menu Unggulan</span>
+            <h2 data-i18n="home_menu_h2">Sajian paling dicari dari dapur &amp; bar kopi.</h2>
+            <p class="section-lead" data-i18n="home_menu_lead">Harga dan deskripsi berikut merupakan data contoh untuk demo portofolio.</p>
+          </div>
+          <div class="btn-group">
+            <a href="./pages/menu-makanan.html" class="btn-link" data-i18n="home_menu_all">Semua Menu Makanan →</a>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="menu-card card-interactive">
+            <div class="menu-card-media">
+              <img src="./assets/images/03-menu-nasi-racik.webp" width="670" height="610" loading="lazy" alt="Nasi Goreng Racik Kampung dengan telur mata sapi, sate ayam, dan kerupuk udang">
+            </div>
+            <div class="menu-card-body">
+              <div class="meta-line">
+                <span data-i18n="filter_breakfast">Sarapan</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span data-i18n="home_popular_tag">Favorit Tamu</span>
+              </div>
+              <div class="menu-card-head">
+                <h3 data-i18n="home_feat_1_t">Nasi Goreng Racik Kampung</h3>
+                <span class="menu-price">Rp 58.000</span>
+              </div>
+              <p class="menu-card-desc" data-i18n="home_feat_1_d">Beras pera sangrai terasi dengan telur mata sapi tepi renyah, sate ayam madura, dan acar segar.</p>
+              <div class="menu-card-foot">
+                <span class="tabular text-muted" style="font-size:0.78rem;">340 g</span>
+                <a href="./pages/detail-menu.html?item=nasi-racik-kampung" class="btn-link" data-i18n="home_detail_link">Lihat Detail →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card card-interactive">
+            <div class="menu-card-media">
+              <img src="./assets/images/08-menu-rendang-tartine.webp" width="680" height="544" loading="lazy" alt="Tartine Rendang Sapi Perlahan di atas roti country panggang dan piring perak">
+            </div>
+            <div class="menu-card-body">
+              <div class="meta-line">
+                <span data-i18n="filter_main">Hidangan Utama</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span data-i18n="home_popular_tag">Favorit Tamu</span>
+              </div>
+              <div class="menu-card-head">
+                <h3 data-i18n="home_feat_2_t">Tartine Rendang Sapi Perlahan</h3>
+                <span class="menu-price">Rp 76.000</span>
+              </div>
+              <p class="menu-card-desc" data-i18n="home_feat_2_d">Daging sapi rendang enam jam di atas roti country berkerak renyah dengan acar bawang merah.</p>
+              <div class="menu-card-foot">
+                <span class="tabular text-muted" style="font-size:0.78rem;">320 g</span>
+                <a href="./pages/detail-menu.html?item=rendang-tartine" class="btn-link" data-i18n="home_detail_link">Lihat Detail →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card card-interactive">
+            <div class="menu-card-media">
+              <img src="./assets/images/06-minuman-manual-brew.webp" width="640" height="640" loading="lazy" alt="Barista menyeduh kopi manual brew V60 menggunakan teko leher angsa perak">
+            </div>
+            <div class="menu-card-body">
+              <div class="meta-line">
+                <span data-i18n="filter_coffee">Kopi Spesialti</span>
+              </div>
+              <div class="menu-card-head">
+                <h3 data-i18n="home_feat_3_t">Seduh Manual V60 Musiman</h3>
+                <span class="menu-price">Rp 38.000</span>
+              </div>
+              <p class="menu-card-desc" data-i18n="home_feat_3_d">Single origin Nusantara (Bali Kintamani, Gayo, atau Toraja) sangrai ringan-sedang.</p>
+              <div class="menu-card-foot">
+                <span class="tabular text-muted" style="font-size:0.78rem;">220 ml</span>
+                <a href="./pages/menu-minuman.html" class="btn-link" data-i18n="home_menu_drinks">Lihat Menu Minuman</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 4: Seasonal Promo Split -->
+    <section class="band band-white reveal">
+      <div class="container split-stretch split-stretch--reverse">
+        <div style="display:flex;flex-direction:column;justify-content:center;gap:1.25rem;">
+          <span class="micro-label" data-i18n="home_promo_kicker">03. Paket &amp; Promo Musiman</span>
+          <h2 data-i18n="home_promo_h2">Set Pagi Berdua untuk hari kerja.</h2>
+          <p class="text-secondary" data-i18n="home_promo_p">Pesan kombinasi dua menu sarapan pilihan beserta dua kopi klasik seharga Rp 128.000 setiap Senin hingga Jumat pukul 07.00–10.30 WIB. Berlaku untuk santap di tempat.</p>
+          <div class="mt-2">
+            <a href="./pages/paket-promo.html" class="btn btn-primary" data-i18n="home_promo_cta">Lihat Semua Paket &amp; Promo</a>
+          </div>
+        </div>
+        <div class="photo-frame photo-frame--5x4">
+          <img src="./assets/images/04-menu-kaya-toast.webp" width="670" height="610" loading="lazy" alt="Set sarapan roti sourdough kaya pandan, croissant mentega, dan telur setengah matang">
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 5: Testimonials (Midnight Navy Band) -->
+    <section class="band band-navy reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="micro-label" data-i18n="home_testi_kicker">04. Catatan Pengunjung (Contoh)</span>
+            <h2 data-i18n="home_testi_h2">Pengalaman yang diceritakan kembali.</h2>
+            <p class="section-lead" data-i18n="home_testi_lead">Kutipan berikut adalah testimoni contoh untuk kebutuhan demo dan wajib diganti dengan ulasan pelanggan asli.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <blockquote class="testimonial-card" style="margin:0;">
+            <p class="testimonial-quote" data-i18n="testi_1_q">“Suasana ruang utamanya terang dan tenang untuk rapat pagi. Nasi goreng racik dan kopi V60-nya seimbang, tidak berlebihan.”</p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name" data-i18n="testi_1_n">Bima Pratama</span>
+              <span class="testimonial-role" data-i18n="testi_1_r">Contoh Testimoni · Arsitek, Jakarta Selatan</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" style="margin:0;">
+            <p class="testimonial-quote" data-i18n="testi_2_q">“Sourdough kaya pandan datang hangat dengan telur setengah matang yang pas. Area banquette navy membuat kami betah duduk berjam-jam.”</p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name" data-i18n="testi_2_n">Nadia Kusuma</span>
+              <span class="testimonial-role" data-i18n="testi_2_r">Contoh Testimoni · Editor Majalah Gaya Hidup</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card" style="margin:0;">
+            <p class="testimonial-quote" data-i18n="testi_3_q">“Kami memakai ruang semi-privat untuk sarapan keluarga 10 orang. Meja walnut panjangnya lega dan pelayanannya rapi tanpa terasa kaku.”</p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name" data-i18n="testi_3_n">Raka Santoso</span>
+              <span class="testimonial-role" data-i18n="testi_3_r">Contoh Testimoni · Pendiri Studio Desain</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 6: Location & Google Maps -->
+    <section class="band band-ice reveal">
+      <div class="container split-stretch">
+        <div style="display:flex;flex-direction:column;justify-content:center;gap:1.25rem;">
+          <span class="micro-label" data-i18n="home_loc_kicker">05. Lokasi &amp; Kunjungan</span>
+          <h2 data-i18n="home_loc_h2">Temukan kami di sudut teduh Kemang Timur.</h2>
+          <p class="text-secondary" data-i18n="home_loc_p">Alamat di bawah adalah contoh demo. Tersedia akses parkir teratur untuk mobil dan motor serta area ramah keluarga.</p>
+
+          <div class="layer-card" style="gap:1rem;">
+            <div>
+              <div class="spec-label" data-i18n="home_loc_addr_l">Alamat (Demo)</div>
+              <p class="mt-1" style="font-weight:500;" data-i18n="footer_address">Jl. Kemang Timur Raya No. 50 (Alamat Demo), Jakarta Selatan 12730</p>
+            </div>
+            <div>
+              <div class="spec-label" data-i18n="home_loc_phone_l">Telepon / WhatsApp (Demo)</div>
+              <p class="mt-1 tabular" style="font-weight:500;">+62 812-0000-0500</p>
+            </div>
+            <div>
+              <div class="spec-label" data-i18n="home_loc_email_l">Email (Demo)</div>
+              <p class="mt-1" style="font-weight:500;">halo@racikpagi.example</p>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <a href="https://maps.google.com/?q=-6.2383,106.8099" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="home_loc_map_btn">Buka di Google Maps</a>
+            <a href="https://wa.me/6281200000500" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-wa-link data-i18n="home_loc_wa_btn">Hubungi via WhatsApp</a>
+          </div>
+          <div>
+            <a href="./pages/fasilitas.html" class="btn-link" data-i18n="home_loc_fac_link">Lihat Fasilitas &amp; FAQ →</a>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            title="Peta lokasi contoh Racik Pagi di Kemang Timur, Jakarta Selatan"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=106.803%2C-6.244%2C106.817%2C-6.232&amp;layer=mapnik&amp;marker=-6.2383%2C106.8099"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 7: Final CTA -->
+    <section class="band band-navy band-tight">
+      <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem;">
+        <div class="section-header-stack">
+          <span class="micro-label" data-i18n="home_cta_kicker">Reservasi &amp; Pertanyaan</span>
+          <h2 data-i18n="home_cta_h2">Siapkan meja terbaik untuk pagi Anda.</h2>
+          <p class="section-lead" data-i18n="home_cta_p">Hubungi tim kami untuk reservasi grup kecil, ruang semi-privat, atau pertanyaan menu &amp; alergen.</p>
+        </div>
+        <div class="btn-group">
+          <a href="./pages/fasilitas.html#reservasi" class="btn btn-silver" data-i18n="home_cta_btn1">Isi Formulir Reservasi (Demo)</a>
+          <a href="https://wa.me/6281200000500" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-wa-link data-i18n="home_cta_btn2">Chat WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand-link">
+            <svg class="brand-monogram" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="18.5" fill="none" stroke="#C4CDD9" stroke-width="1.2"/>
+              <circle cx="20" cy="20" r="15" fill="none" stroke="#909FB2" stroke-width="0.8" stroke-dasharray="2 2"/>
+              <text x="20" y="24.5" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#EAF1F8">RP</text>
+            </svg>
+            <span>Racik Pagi</span>
+          </a>
+          <p data-i18n="footer_tagline" style="font-size:0.9rem;color:#9FB0C4;">Ruang makan pagi, sajian sepanjang hari, dan bar kopi spesialti bergaya retro-modern. Seluruh data alamat, harga, dan kontak pada situs ini merupakan data demonstrasi.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_nav_head">Navigasi Halaman</h3>
+          <ul class="footer-links">
+            <li><a href="./index.html" data-i18n="nav_home">Beranda</a></li>
+            <li><a href="./pages/tentang.html" data-i18n="nav_about">Tentang</a></li>
+            <li><a href="./pages/menu-makanan.html" data-i18n="nav_food">Makanan</a></li>
+            <li><a href="./pages/detail-menu.html" data-i18n="nav_detail">Detail</a></li>
+            <li><a href="./pages/menu-minuman.html" data-i18n="nav_drinks">Minuman</a></li>
+            <li><a href="./pages/paket-promo.html" data-i18n="nav_promo">Promo</a></li>
+            <li><a href="./pages/suasana-area.html" data-i18n="nav_spaces">Suasana</a></li>
+            <li><a href="./pages/fasilitas.html" data-i18n="nav_facilities">Fasilitas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_hours_head">Jam Operasional (Demo)</h3>
+          <ul class="footer-links">
+            <li data-i18n="footer_hours_1">Senin – Jumat: 07.00 – 21.00 WIB</li>
+            <li data-i18n="footer_hours_2">Sabtu – Minggu: 07.00 – 22.00 WIB</li>
+            <li data-i18n="footer_hours_3">Dapur sarapan hingga 11.30 WIB</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_contact_head">Kontak &amp; Lokasi (Demo)</h3>
+          <ul class="footer-links">
+            <li data-i18n="footer_address">Jl. Kemang Timur Raya No. 50 (Alamat Demo), Jakarta Selatan 12730</li>
+            <li><a href="https://wa.me/6281200000500" target="_blank" rel="noopener noreferrer" data-wa-link>+62 812-0000-0500</a></li>
+            <li><a href="mailto:halo@racikpagi.example">halo@racikpagi.example</a></li>
+            <li><a href="https://instagram.com/racikpagi.demo" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://facebook.com/racikpagi.demo" target="_blank" rel="noopener noreferrer">Facebook</a> · <a href="https://tiktok.com/@racikpagi.demo" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 Racik Pagi. Contoh website portofolio (data demo).</span>
+        <span class="tabular" data-i18n="footer_note">D050 · Business Web Proficient · Bilingual ID / EN</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" data-i18n-aria="back_to_top" aria-label="Kembali ke atas">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="./assets/js/logic.js"></script>
+  <script src="./assets/js/translations.js"></script>
+  <script src="./assets/js/main.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

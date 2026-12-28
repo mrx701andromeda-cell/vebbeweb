@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id" data-base="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Panel Admin – Temu Rasa CMS</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--bg);">
+  <main style="width:100%;max-width:440px;">
+    <div style="text-align:center;margin-bottom:28px;">
+      <svg width="48" height="48" viewBox="0 0 64 64" fill="none" style="margin:0 auto 12px;">
+        <circle cx="32" cy="32" r="29" fill="#0F2A22" stroke="#C9A668" stroke-width="1.5"/>
+        <circle cx="32" cy="32" r="24.5" stroke="#C9A668" stroke-width="0.9" stroke-opacity="0.65"/>
+        <path d="M32 14C27.5 19 23 25 23 31.5C23 36.8 27 40.5 32 40.5C37 40.5 41 36.8 41 31.5C41 28 39.2 24.4 36.8 21.5C35.8 25 34.4 27 32 28.5C33.4 24.2 33.8 18.8 32 14Z" stroke="#F5F3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M32 40.5V50" stroke="#C9A668" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="32" cy="32.5" r="2" fill="#C9A668"/>
+      </svg>
+      <h1 style="font-size:2.3rem;">Panel Admin Temu Rasa</h1>
+      <p class="text-sm text-muted mt-1">CMS, Reservasi, SEO &amp; Panduan Penggunaan (Mode Demo)</p>
+    </div>
+
+    <div class="admin-panel" style="padding:32px;">
+      <form id="admin-login-form" style="display:flex;flex-direction:column;gap:16px;">
+        <div class="field">
+          <label for="login-email">Email Admin</label>
+          <input id="login-email" type="email" class="input" value="admin@temurasa.id" required autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="login-pass">Kata Sandi</label>
+          <input id="login-pass" type="password" class="input" value="temurasa2026" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary w-full">Masuk ke Panel Admin</button>
+        <div id="login-error"></div>
+      </form>
+
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:12.5px;color:var(--ink-muted);line-height:1.6;">
+        <strong style="color:var(--ink);">Akun DEMO:</strong><br />
+        Email: <span class="font-mono">admin@temurasa.id</span><br />
+        Sandi: <span class="font-mono">temurasa2026</span>
+        <div class="mt-2"><button type="button" id="forgot-btn" style="background:none;border:0;padding:0;color:var(--brass);font-weight:600;">Lupa kata sandi?</button></div>
+        <div id="forgot-msg" class="mt-2"></div>
+      </div>
+    </div>
+
+    <p class="text-center text-sm mt-4"><a href="../index.html" class="text-muted">← Kembali ke website publik</a></p>
+  </main>
+
+  <script>
+    if (localStorage.getItem('temu_rasa_theme') === 'dark') document.documentElement.classList.add('dark');
+    document.getElementById('forgot-btn').onclick = function () {
+      document.getElementById('forgot-msg').innerHTML =
+        'Pada Mode Demo, kata sandi default adalah <strong class="font-mono">temurasa2026</strong>. Di mode produksi Supabase, reset kata sandi dikirim melalui email resmi admin.';
+    };
+    document.getElementById('admin-login-form').onsubmit = function (e) {
+      e.preventDefault();
+      var em = document.getElementById('login-email').value.trim().toLowerCase();
+      var pw = document.getElementById('login-pass').value;
+      if (em === 'admin@temurasa.id' && pw === 'temurasa2026') {
+        sessionStorage.setItem('temu_rasa_admin_auth', JSON.stringify({ email: em, ts: Date.now() }));
+        window.location.href = 'dashboard.html';
+      } else {
+        document.getElementById('login-error').innerHTML =
+          '<div class="form-error">Email atau kata sandi tidak cocok. Gunakan akun demo yang tertera di bawah.</div>';
+      }
+    };
+  </script>
+</body>
+</html>

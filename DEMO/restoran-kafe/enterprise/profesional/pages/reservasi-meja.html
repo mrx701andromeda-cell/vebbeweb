@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id" data-base="../" data-page="reservasi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservasi Meja Restoran Jakarta Online – Temu Rasa</title>
+  <meta name="description" content="Lakukan reservasi meja restoran secara mudah dalam 3 langkah bebas bentrok jadwal, dapatkan kode pesanan otomatis, dan konfirmasi via WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="canonical" href="https://temurasa-demo.example/pages/reservasi-meja.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+  <div id="site-announcement"></div>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="breadcrumb-sep">/</span><span>Reservasi Meja</span></nav>
+        <span class="kicker">Concierge Meja</span>
+        <h1 class="mt-2">Reservasi Meja</h1>
+        <p class="lead mt-3">Sistem secara otomatis mencegah jadwal ganda pada tanggal, jam, dan area yang sama. Konfirmasi akhir dilakukan manual oleh tim kami melalui WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-editorial">
+          <div class="admin-panel" style="padding:36px;">
+            <span class="font-mono text-xs text-brass">Formulir Reservasi</span>
+            <h2 class="mt-1 mb-4" style="font-size:2rem;">Pesan meja Anda</h2>
+            <form id="reservation-form" style="display:flex;flex-direction:column;gap:16px;">
+              <input type="text" id="res-website" name="website" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="grid-2" style="gap:16px;">
+                <div class="field"><label for="res-name">Nama Lengkap *</label><input id="res-name" class="input" required placeholder="Nama Anda" /></div>
+                <div class="field"><label for="res-phone">Nomor WhatsApp *</label><input id="res-phone" class="input" required placeholder="0812xxxxxxxx" /></div>
+              </div>
+              <div class="grid-2" style="gap:16px;">
+                <div class="field"><label for="res-email">Email (Opsional)</label><input id="res-email" type="email" class="input" placeholder="nama@email.com" /></div>
+                <div class="field"><label for="res-guests">Jumlah Tamu *</label><input id="res-guests" type="number" min="1" max="14" value="2" class="input tabular-nums" required /></div>
+              </div>
+              <div class="grid-2" style="gap:16px;">
+                <div class="field"><label for="res-date">Tanggal *</label><input id="res-date" type="date" class="input" value="2026-12-28" required /></div>
+                <div class="field"><label for="res-time">Jam Kedatangan *</label>
+                  <select id="res-time" class="select">
+                    <option value="11:30">11:30 WIB</option>
+                    <option value="12:30">12:30 WIB</option>
+                    <option value="14:00">14:00 WIB</option>
+                    <option value="18:00">18:00 WIB</option>
+                    <option value="19:00" selected>19:00 WIB</option>
+                    <option value="19:30">19:30 WIB</option>
+                    <option value="20:30">20:30 WIB</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field"><label for="res-area">Pilih Area Bersantap *</label><select id="res-area" class="select"></select></div>
+              <div class="field"><label for="res-note">Catatan Khusus / Alergi</label><textarea id="res-note" class="textarea" placeholder="Contoh: kursi anak, alergi kacang, perayaan ulang tahun kecil..."></textarea></div>
+              <button type="submit" class="btn btn-primary">Ajukan Reservasi</button>
+              <div id="res-feedback"></div>
+            </form>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:28px;">
+            <div class="admin-panel" style="padding:32px;">
+              <span class="font-mono text-xs text-brass">Cek Status Reservasi</span>
+              <h3 class="mt-1" style="font-size:1.6rem;">Sudah punya kode TR-?</h3>
+              <p class="text-sm text-secondary mt-2">Masukkan kode reservasi Anda untuk memantau status konfirmasi dari tim kami. Contoh kode aktif: <span class="font-mono">TR-261228-A102</span>.</p>
+              <div style="display:flex;gap:10px;margin-top:16px;">
+                <input id="status-code-input" class="input font-mono" placeholder="TR-261228-A102" />
+                <button type="button" class="btn btn-outline" id="check-status-btn">Cek</button>
+              </div>
+              <div id="status-lookup-result"></div>
+            </div>
+
+            <div class="plate-frame plate-ratio-card">
+              <img src="../assets/images/space_private_courtyard_1798179637637.jpg" alt="Suasana area Taman Dalam untuk reservasi malam" loading="lazy" referrerpolicy="no-referrer" />
+            </div>
+            <p class="text-xs text-muted">Catatan: Slot <span class="font-mono">2026-12-28 · 19:00 · Taman Dalam</span> sudah terisi oleh contoh reservasi <span class="font-mono">TR-261228-A102</span> sehingga dapat Anda coba untuk menguji pencegahan bentrok jadwal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/logic.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

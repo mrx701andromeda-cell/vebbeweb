@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id" data-base="../" data-page="catering">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan Catering Jakarta Selatan &amp; Acara Privat</title>
+  <meta name="description" content="Pesan layanan catering Jakarta Selatan, jamuan makan kantor, hingga privat dining intim dengan kalkulator estimasi biaya otomatis di Temu Rasa." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="canonical" href="https://temurasa-demo.example/pages/catering-acara.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+  <div id="site-announcement"></div>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a><span class="breadcrumb-sep">/</span><span>Catering &amp; Acara</span></nav>
+        <span class="kicker">Acara Privat &amp; Korporasi</span>
+        <h1 class="mt-2">Catering &amp; Acara</h1>
+        <p class="lead mt-3">Pilihan paket box artisan, prasmanan rempah Nusantara, hingga privat dining berurutan lengkap dengan kalkulator estimasi awal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-3 mb-4" id="catering-packages"></div>
+        <div class="admin-panel mt-6" style="max-width:760px;padding:36px;">
+          <span class="font-mono text-xs text-brass">Estimasi &amp; Permintaan Penawaran</span>
+          <h2 class="mt-1 mb-4" style="font-size:2rem;">Hitung perkiraan acara Anda</h2>
+          <form id="catering-form" style="display:flex;flex-direction:column;gap:16px;">
+            <div class="grid-2" style="gap:16px;">
+              <div class="field"><label for="cat-pkg">Pilih Paket</label><select id="cat-pkg" class="select"></select></div>
+              <div class="field"><label for="cat-guests">Perkiraan Jumlah Tamu</label><input id="cat-guests" type="number" min="10" max="500" value="30" class="input tabular-nums" /></div>
+            </div>
+            <div id="cat-estimate" style="background:var(--bg-alt);padding:16px 20px;border:1px solid var(--border);"></div>
+            <div class="grid-2" style="gap:16px;">
+              <div class="field"><label for="cat-name">Nama Penanggung Jawab *</label><input id="cat-name" class="input" required /></div>
+              <div class="field"><label for="cat-company">Instansi / Perusahaan</label><input id="cat-company" class="input" /></div>
+            </div>
+            <div class="grid-2" style="gap:16px;">
+              <div class="field"><label for="cat-phone">Nomor WhatsApp *</label><input id="cat-phone" class="input" required /></div>
+              <div class="field"><label for="cat-date">Tanggal Acara *</label><input id="cat-date" type="date" class="input" required /></div>
+            </div>
+            <div class="field"><label for="cat-note">Catatan Menu / Lokasi Acara</label><textarea id="cat-note" class="textarea"></textarea></div>
+            <button type="submit" class="btn btn-primary">Kirim Permintaan Penawaran</button>
+            <div id="cat-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/logic.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
