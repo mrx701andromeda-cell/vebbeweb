@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rona Rimba Tour">
+  <circle cx="32" cy="32" r="30" fill="#0F3D3E" stroke="#F6EFE2" stroke-width="2"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#B5523B" stroke-width="2" stroke-dasharray="3 2.5"/>
+  <path d="M16 41 L28 21 L35 32 L41 25 L49 41 Z" fill="#F6EFE2"/>
+  <path d="M23 41 L32 29 L41 41 Z" fill="#B5523B"/>
+  <circle cx="44" cy="19" r="3.5" fill="#DF9E88"/>
+</svg>

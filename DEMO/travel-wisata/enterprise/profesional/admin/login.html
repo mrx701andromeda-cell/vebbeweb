@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Admin CMS — Nusa Langkah</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' }; if (localStorage.getItem('nl_theme')==='dark') document.documentElement.classList.add('dark');</script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="min-h-screen flex flex-col justify-center items-center px-4 py-12">
+  <div class="w-full max-w-md space-y-6">
+    <div class="text-center space-y-2">
+      <a href="../index.html" class="inline-flex items-center gap-2.5 text-primary no-underline">
+        <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.3" stroke-dasharray="2 3.5"/>
+          <path d="M24 7L35.5 31H24V7Z" fill="var(--accent-teal)"/>
+          <path d="M24 12.5L14 31H24V12.5Z" fill="var(--accent-brass)"/>
+          <path d="M11 33.5h26c-2.2 4.8-7 7.2-13 7.2s-10.8-2.4-13-7.2Z" fill="currentColor"/>
+        </svg>
+        <span class="font-display text-3xl font-semibold">Nusa Langkah</span>
+      </a>
+      <p class="text-xs font-mono-tabular text-brass m-0">PANEL ADMIN &amp; CMS · MODE DEMO</p>
+    </div>
+
+    <div class="ticket-card p-7 space-y-5">
+      <div class="text-sm text-secondary bg-[var(--accent-brass-soft)] p-3.5 rounded-sm border border-[var(--border-hairline)]">
+        <strong class="text-primary block mb-1">Akses Demo (Bukan Database Produksi)</strong>
+        <div class="font-mono-tabular text-xs space-y-0.5">
+          <div>Email: <strong>admin@nusalangkah.com</strong></div>
+          <div>Sandi: <strong>demo1234</strong></div>
+        </div>
+        <button type="button" id="fill-demo" class="mt-2 text-xs font-semibold text-accent underline bg-transparent border-0 p-0 cursor-pointer">Isi otomatis kredensial demo</button>
+      </div>
+
+      <form id="admin-login-form" class="space-y-4">
+        <div>
+          <label for="login-email" class="nl-label">Email Admin</label>
+          <input id="login-email" type="email" class="nl-input" required placeholder="admin@nusalangkah.com" />
+        </div>
+        <div>
+          <label for="login-pass" class="nl-label">Kata Sandi</label>
+          <input id="login-pass" type="password" class="nl-input" required placeholder="••••••••" />
+        </div>
+        <div id="login-error" class="hidden text-xs text-[#9F2A2A] p-3 border border-[#9F2A2A] rounded-sm"></div>
+        <button type="submit" class="btn-primary w-full">Masuk ke Panel Admin</button>
+      </form>
+
+      <div class="ticket-divider pt-4 flex items-center justify-between text-xs text-muted">
+        <button type="button" id="forgot-btn" class="underline bg-transparent border-0 p-0 cursor-pointer text-muted hover:text-primary">Lupa kata sandi?</button>
+        <a href="panduan.html" class="underline text-accent font-medium">Baca Panduan Admin</a>
+      </div>
+      <div id="forgot-info" class="hidden text-xs text-secondary surface-alt p-3 rounded-sm">
+        Pada mode produksi dengan Supabase Auth, klik lupa kata sandi akan mengirim tautan reset ke email admin resmi. Panduan aktivasi ada di <code>KONFIGURASI_DAN_INTEGRASI.txt</code>.
+      </div>
+    </div>
+
+    <div class="text-center text-xs text-muted">
+      <a href="../index.html" class="hover:text-primary no-underline">← Kembali ke Website Publik</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('fill-demo').addEventListener('click', function(){
+      document.getElementById('login-email').value = 'admin@nusalangkah.com';
+      document.getElementById('login-pass').value = 'demo1234';
+    });
+    document.getElementById('forgot-btn').addEventListener('click', function(){
+      document.getElementById('forgot-info').classList.toggle('hidden');
+    });
+    document.getElementById('admin-login-form').addEventListener('submit', function(e){
+      e.preventDefault();
+      var em = document.getElementById('login-email').value.trim().toLowerCase();
+      var pw = document.getElementById('login-pass').value;
+      var err = document.getElementById('login-error');
+      if (em === 'admin@nusalangkah.com' && pw === 'demo1234') {
+        sessionStorage.setItem('nl_admin_session', JSON.stringify({
+          email: em,
+          loginAt: Date.now(),
+          expiresAt: Date.now() + 30 * 60 * 1000 // Sesi berakhir otomatis 30 menit
+        }));
+        window.location.href = 'dashboard.html';
+      } else {
+        err.textContent = 'Email atau kata sandi demo tidak cocok. Gunakan admin@nusalangkah.com / demo1234.';
+        err.classList.remove('hidden');
+      }
+    });
+  </script>
+</body>
+</html>

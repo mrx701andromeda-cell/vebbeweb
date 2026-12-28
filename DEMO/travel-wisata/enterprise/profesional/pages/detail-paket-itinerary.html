@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Paket & Itinerary Harian — Nusa Langkah</title>
+  <meta name="description" content="Rundown perjalanan hari per hari dengan koordinat lokasi, fasilitas termasuk dan tidak termasuk, jadwal keberangkatan, serta kalkulator biaya peserta." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-nusalangkah.com/pages/detail-paket-itinerary.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nusa Langkah" />
+  <meta property="og:title" content="Detail Paket & Itinerary Harian — Nusa Langkah" />
+  <meta property="og:description" content="Rundown perjalanan hari per hari dengan koordinat lokasi, fasilitas termasuk dan tidak termasuk, jadwal keberangkatan, serta kalkulator biaya peserta." />
+  <meta property="og:url" content="https://contoh-nusalangkah.com/pages/detail-paket-itinerary.html" />
+  <meta property="og:image" content="https://contoh-nusalangkah.com/assets/images/01-komodo-padar-dawn.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Detail Paket & Itinerary Harian — Nusa Langkah" />
+  <meta name="twitter:description" content="Rundown perjalanan hari per hari dengan koordinat lokasi, fasilitas termasuk dan tidak termasuk, jadwal keberangkatan, serta kalkulator biaya peserta." />
+  <meta name="twitter:image" content="https://contoh-nusalangkah.com/assets/images/01-komodo-padar-dawn.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tealbrand: '#0F5156',
+            brass: '#9A7B4F'
+          }
+        }
+      }
+    };
+  </script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('nl_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('nl_lang');
+        if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TouristTrip",
+  "name": "Ekspedisi Kurasi Nusa Langkah",
+  "description": "Itinerary harian dan jadwal keberangkatan."
+}</script>
+</head>
+<body>
+  <div id="nl-announcement"></div>
+  <header id="nl-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="nl-container pt-6 pb-2 text-xs text-muted">
+        <ol class="flex items-center flex-wrap gap-2 list-none p-0 m-0">
+          <li><a href="../index.html" class="hover:text-accent no-underline" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-primary font-medium" data-i18n-id="Detail Paket & Itinerary" data-i18n-en="Package & Itinerary">Detail Paket & Itinerary</li>
+        </ol>
+      </nav>
+    
+    <section class="nl-container py-10">
+      <div class="flex flex-wrap gap-2 mb-8" id="itn-switcher"></div>
+      <div id="itn-root"></div>
+    </section>
+  
+  </main>
+  <footer id="nl-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      function tierDiscount(pax){
+        if (pax >= 8) return 0.90;
+        if (pax >= 4) return 0.96;
+        return 1.0;
+      }
+      function render(){
+        var params = new URLSearchParams(window.location.search);
+        var id = params.get('id');
+        var list = window.NL_DATA.packages;
+        var pkg = list.find(function(x){ return x.id === id; }) || list[0];
+        document.getElementById('itn-switcher').innerHTML = list.map(function(p){
+          return '<a href="detail-paket-itinerary.html?id=' + p.id + '" class="filter-tab no-underline ' + (p.id===pkg.id?'is-active':'') + '">' + NL.escapeHTML(p.code) + '</a>';
+        }).join('');
+        var deps = (window.NL_DATA.departures || []).filter(function(d){ return d.packageId === pkg.id; });
+        document.getElementById('itn-root').innerHTML =
+          '<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">' +
+            '<div class="lg:col-span-8 space-y-8">' +
+              '<div>' +
+                '<div class="font-mono-tabular text-xs text-brass mb-2">' + NL.escapeHTML(pkg.code) + ' · ' + NL.escapeHTML(NL.t(pkg.destinationLabel)) + ' · ' + NL.escapeHTML(NL.t(pkg.durationLabel)) + '</div>' +
+                '<h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0">' + NL.escapeHTML(NL.t(pkg.title)) + '</h1>' +
+                '<p class="text-secondary mt-3 mb-0 leading-relaxed">' + NL.escapeHTML(NL.t(pkg.summary)) + '</p>' +
+              '</div>' +
+              '<div class="img-frame h-[300px] lg:h-[380px] rounded-sm"><img src="../assets/images/' + pkg.image + '" alt="' + NL.escapeHTML(NL.t(pkg.title)) + '" /></div>' +
+              '<div>' +
+                '<h2 class="font-display text-3xl font-semibold text-primary mb-6">' + (NL.getLang()==='en'?'Day-by-Day Itinerary':'Rencana Perjalanan per Hari') + '</h2>' +
+                '<div class="itinerary-track space-y-7">' +
+                  pkg.itinerary.map(function(day){
+                    return '<div class="relative">' +
+                      '<span class="itinerary-node">' + day.day + '</span>' +
+                      '<div class="surface-card p-5 space-y-2">' +
+                        '<div class="text-xs font-mono-tabular text-brass">' + (NL.getLang()==='en'?'Day ':'Hari ') + '0' + day.day + ' · ' + NL.escapeHTML(day.coords) + '</div>' +
+                        '<h3 class="font-display text-2xl font-semibold text-primary m-0">' + NL.escapeHTML(NL.t(day.title)) + '</h3>' +
+                        '<p class="text-sm text-secondary m-0">' + NL.escapeHTML(NL.t(day.desc)) + '</p>' +
+                        '<div class="text-xs text-muted pt-2 border-t border-hairline flex flex-wrap gap-4">' +
+                          '<span>' + (NL.getLang()==='en'?'Stay: ':'Akomodasi: ') + NL.escapeHTML(NL.t(day.stay)) + '</span>' +
+                          '<span>' + (NL.getLang()==='en'?'Meals: ':'Konsumsi: ') + NL.escapeHTML(NL.t(day.meals)) + '</span>' +
+                        '</div>' +
+                      '</div>' +
+                    '</div>';
+                  }).join('') +
+                '</div>' +
+              '</div>' +
+              '<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">' +
+                '<div class="surface-card p-6"><h3 class="font-display text-xl font-semibold text-primary mt-0 mb-3">' + (NL.getLang()==='en'?'Included':'Termasuk') + '</h3><ul class="text-sm text-secondary space-y-2 pl-5 m-0">' + NL.t(pkg.includes).map(function(i){ return '<li>' + NL.escapeHTML(i) + '</li>'; }).join('') + '</ul></div>' +
+                '<div class="surface-card p-6"><h3 class="font-display text-xl font-semibold text-primary mt-0 mb-3">' + (NL.getLang()==='en'?'Excluded':'Tidak Termasuk') + '</h3><ul class="text-sm text-secondary space-y-2 pl-5 m-0">' + NL.t(pkg.excludes).map(function(i){ return '<li>' + NL.escapeHTML(i) + '</li>'; }).join('') + '</ul></div>' +
+              '</div>' +
+            '</div>' +
+            '<aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">' +
+              '<div class="ticket-card">' +
+                '<div class="p-6 space-y-4">' +
+                  '<div class="text-xs font-mono-tabular text-brass">' + (NL.getLang()==='en'?'ESTIMATOR (SAMPLE)':'KALKULATOR PESERTA (CONTOH)') + '</div>' +
+                  '<div><div class="text-xs text-muted">' + (NL.getLang()==='en'?'Base rate per guest':'Harga indikatif / orang') + '</div><div class="font-display text-3xl font-semibold text-primary tabular-nums">' + NL.formatIDR(pkg.pricePerPax) + '</div></div>' +
+                  '<div><label for="calc-pax" class="nl-label">' + (NL.getLang()==='en'?'Number of Travelers':'Jumlah Peserta') + '</label><input id="calc-pax" type="number" min="' + pkg.minPax + '" max="' + pkg.maxPax + '" value="' + Math.max(2, pkg.minPax) + '" class="nl-input font-mono-tabular" /></div>' +
+                  '<p class="text-[11px] text-muted m-0">' + (NL.getLang()==='en'?'4–7 guests: -4% sample tier · 8+ guests: -10% sample tier.':'4–7 peserta: diskon contoh 4% · 8+ peserta: 10%.') + '</p>' +
+                '</div>' +
+                '<div class="ticket-divider p-6 space-y-4">' +
+                  '<div class="flex items-center justify-between"><span class="text-xs text-muted">' + (NL.getLang()==='en'?'Estimated Total':'Estimasi Total') + '</span><span id="calc-total" class="font-mono-tabular text-lg font-semibold text-primary"></span></div>' +
+                  '<a id="calc-book-btn" href="konsultasi-pemesanan.html?pkg=' + pkg.id + '" class="btn-primary w-full">' + (NL.getLang()==='en'?'Proceed to Booking':'Pesan Paket Ini') + '</a>' +
+                '</div>' +
+              '</div>' +
+              (deps.length ? '<div class="surface-card p-6 space-y-3"><h3 class="font-display text-xl font-semibold text-primary m-0">' + (NL.getLang()==='en'?'Upcoming Departures':'Jadwal Keberangkatan') + '</h3>' +
+                deps.map(function(d){ return '<div class="flex justify-between text-xs border-t border-hairline pt-2.5 font-mono-tabular"><span>' + d.date + '</span><span class="' + (d.quotaLeft===0?'text-danger':'text-accent') + '">' + (d.quotaLeft===0?(NL.getLang()==='en'?'Full':'Penuh'):(d.quotaLeft + ' ' + (NL.getLang()==='en'?'seats left':'kuota'))) + '</span></div>'; }).join('') +
+              '</div>' : '') +
+            '</aside>' +
+          '</div>';
+        function updateCalc(){
+          var pax = Math.max(pkg.minPax, Math.min(pkg.maxPax, Number(document.getElementById('calc-pax').value || pkg.minPax)));
+          var total = Math.round(pkg.pricePerPax * pax * tierDiscount(pax));
+          document.getElementById('calc-total').textContent = NL.formatIDR(total);
+          document.getElementById('calc-book-btn').href = 'konsultasi-pemesanan.html?pkg=' + pkg.id + '&pax=' + pax;
+        }
+        document.getElementById('calc-pax').addEventListener('input', updateCalc);
+        updateCalc();
+      }
+      document.addEventListener('DOMContentLoaded', render);
+      document.addEventListener('nl:langchange', render);
+    })();
+  </script>
+</body>
+</html>

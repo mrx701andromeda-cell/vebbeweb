@@ -1,0 +1,16 @@
+# Konfigurasi & Integrasi Eksternal — Peta Rasa Travel (D077)
+
+| Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi Aktual | Langkah Aktivasi / Pengujian |
+|---|---|---|---|---|
+| Pengalih Bahasa ID / EN | **Sudah bekerja (frontend)** | Tidak ada | `assets/js/translations.js` (`PETA_RASA_I18N`), `assets/js/main.js` | Klik tombol `ID` / `EN` di header; pindah halaman & muat ulang untuk memastikan `localStorage["peta_rasa_lang"]` tersimpan. |
+| Filter Destinasi & Paket | **Sudah bekerja (frontend)** | Tidak ada | `pages/destinasi-wisata.html`, `pages/paket-perjalanan.html`, `assets/js/main.js` | Klik setiap tombol kategori/durasi dan pastikan kartu tersaring rapi. |
+| Halaman Detail & Itinerary Dinamis | **Sudah bekerja (frontend)** | Data destinasi/paket final | `pages/detail-destinasi.html`, `pages/detail-paket.html`, `assets/js/translations.js` | Klik kartu atau tombol switcher di atas halaman dan pastikan URL `?slug=` / `?id=` memperbarui konten & foto. |
+| Galeri Lightbox, Tab, Accordion | **Sudah bekerja (frontend)** | Tidak ada | `assets/js/main.js` | Klik tombol `Perbesar` pada foto, tab aktivitas, dan judul accordion itinerary/FAQ; tekan `Esc` untuk menutup Lightbox. |
+| WhatsApp CTA (`wa.me`) | **Frontend-only (nomor demo)** | Nomor WhatsApp bisnis aktif (format `628...`) | `assets/js/translations.js` (`PETA_RASA_CONFIG.whatsappNumber`), tautan `wa.me/6281200000770` di semua HTML | Ganti nomor demo, lalu klik tombol WhatsApp di header mobile, CTA beranda, dan tombol mengambang. |
+| Formulir Konsultasi Paket | **BELUM AKTIF ke backend (frontend-only)** | Nomor WA penerima / layanan form pihak ketiga (opsional) | `pages/detail-paket.html` (`#pr-inquiry-form`), `assets/js/main.js` (`initInquiryForm`) | Saat ini hanya memvalidasi input dan menyusun tautan `wa.me`. Tidak menyimpan data ke database atau mengirim email otomatis. |
+| Google Maps Embed | **Frontend-only (lokasi demo)** | Alamat / koordinat bisnis asli | `pages/tentang-operator.html` (`<iframe>` embed), `assets/js/translations.js` (`mapsEmbed`, `mapsLink`) | Buka Google Maps -> Bagikan -> Sematkan peta -> salin URL `src` baru ke iframe. |
+| Google Fonts CDN | **Terhubung ke CDN** | Koneksi internet saat memuat font | `<link>` Google Fonts di semua 8 file HTML | Periksa tab Network browser agar font `Archivo`, `DM Sans`, dan `IBM Plex Mono` termuat (`200 OK`). |
+| Domain Final, HTTPS/SSL, Hosting | **Membutuhkan akun pemilik** | Domain `.com`/dll. & layanan hosting statis | `sitemap.xml`, `robots.txt`, metadata HTML, `assets/js/translations.js` | Arahkan DNS, aktifkan SSL, lalu ganti seluruh `petarasatravel.example` dengan domain final. |
+| Google Search Console | **Tidak aktif / opsional** | Akun Google & domain terverifikasi | Tidak ada tag verifikasi terpasang | Verifikasi domain di Search Console dan kirim `https://DOMAIN_FINAL/sitemap.xml`. |
+| Analytics (GA4 / GTM / Meta Pixel) | **Tidak digunakan** | ID pengukuran (jika diinginkan) | Tidak terpasang pada demo ini | Tambahkan skrip hanya jika pemilik bisnis memiliki akun dan persetujuan privasi yang sesuai. |
+| Booking Otomatis / Payment Gateway / CMS / Login / Database | **Tidak termasuk paket** | Layanan/pengembangan tambahan | Tidak ada | Di luar ruang lingkup **Signature Web Basic**; memerlukan pengembangan terpisah. |

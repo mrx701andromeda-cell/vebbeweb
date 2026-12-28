@@ -1,0 +1,22 @@
+========================================================================
+CHECKLIST SEBELUM PUBLIKASI (GO-LIVE) — NUSA LANGKAH
+========================================================================
+
+[ ] Ganti seluruh label "(Contoh)" dan "(DEMO)" dengan data bisnis asli.
+[ ] Ganti nomor WhatsApp, telepon, email, alamat, dan jam operasional.
+[ ] Ganti logo (`favicon.svg` & `assets/icons/logo-mark.svg`).
+[ ] Periksa harga indikatif, durasi, kuota, serta syarat & ketentuan paket.
+[ ] Pastikan jumlah foto unik di `assets/images/` <= 30 file (sebaiknya WebP).
+[ ] Pastikan jumlah video embed <= 3 tautan YouTube/Vimeo yang valid.
+[ ] Ganti domain placeholder `https://contoh-nusalangkah.com` pada
+    canonical, Open Graph, JSON-LD, `sitemap.xml`, dan `robots.txt`.
+[ ] Sambungkan Supabase (jalankan schema.sql, policies.sql, seed.sql)
+    dan nonaktifkan kredensial login demo sebelum go-live.
+[ ] Uji pengiriman formulir pemesanan, pencegahan jadwal ganda, dan
+    penerusan pesan WhatsApp otomatis di HP dan desktop.
+[ ] Uji toggle bahasa ID/EN dan mode terang/gelap pada semua 15 halaman.
+[ ] Uji tampilan responsif (desktop 1440px, tablet 768px, HP 390px)
+    tanpa adanya scroll horizontal.
+[ ] Aktifkan HTTPS/SSL pada hosting domain Anda.
+[ ] Daftarkan `sitemap.xml` ke Google Search Console.
+[ ] Lakukan unduh cadangan data pertama dari Panel Admin.

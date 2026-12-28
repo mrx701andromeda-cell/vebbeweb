@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paket Privat & Grup — Perencana Trip Nusa Langkah</title>
+  <meta name="description" content="Rancang perjalanan privat keluarga, bulan madu, atau rombongan perusahaan dengan estimasi biaya otomatis sesuai jumlah peserta dan kelas menginap." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-nusalangkah.com/pages/paket-privat-grup.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nusa Langkah" />
+  <meta property="og:title" content="Paket Privat & Grup — Perencana Trip Nusa Langkah" />
+  <meta property="og:description" content="Rancang perjalanan privat keluarga, bulan madu, atau rombongan perusahaan dengan estimasi biaya otomatis sesuai jumlah peserta dan kelas menginap." />
+  <meta property="og:url" content="https://contoh-nusalangkah.com/pages/paket-privat-grup.html" />
+  <meta property="og:image" content="https://contoh-nusalangkah.com/assets/images/02-raja-ampat-wayag.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Paket Privat & Grup — Perencana Trip Nusa Langkah" />
+  <meta name="twitter:description" content="Rancang perjalanan privat keluarga, bulan madu, atau rombongan perusahaan dengan estimasi biaya otomatis sesuai jumlah peserta dan kelas menginap." />
+  <meta name="twitter:image" content="https://contoh-nusalangkah.com/assets/images/02-raja-ampat-wayag.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tealbrand: '#0F5156',
+            brass: '#9A7B4F'
+          }
+        }
+      }
+    };
+  </script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('nl_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('nl_lang');
+        if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Nusa Langkah",
+  "url": "https://contoh-nusalangkah.com",
+  "description": "Kurator perjalanan dan ekspedisi laut-darat Nusantara untuk wisata bahari, pegunungan, budaya, serta pelayaran phinisi privat.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Labuan Bajo No. 18 (Contoh)",
+    "addressLocality": "Manggarai Barat",
+    "addressRegion": "Nusa Tenggara Timur",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="nl-announcement"></div>
+  <header id="nl-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="nl-container pt-6 pb-2 text-xs text-muted">
+        <ol class="flex items-center flex-wrap gap-2 list-none p-0 m-0">
+          <li><a href="../index.html" class="hover:text-accent no-underline" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-primary font-medium" data-i18n-id="Paket Privat & Grup" data-i18n-en="Private & Group Trips">Paket Privat & Grup</li>
+        </ol>
+      </nav>
+    
+    <section class="nl-container py-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="font-mono-tabular text-xs text-brass" data-i18n-id="Perencana Perjalanan Privat" data-i18n-en="Private Trip Planner">Perencana Perjalanan Privat</div>
+          <h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0" data-i18n-id="Rancang Trip Privat &amp; Grup" data-i18n-en="Plan a Private or Group Trip">Rancang Trip Privat &amp; Grup</h1>
+          <p class="text-secondary m-0" data-i18n-id="Tentukan rute, jumlah peserta, dan gaya akomodasi untuk memperoleh estimasi anggaran indikatif sebelum berdiskusi bersama kurator kami." data-i18n-en="Select your region, party size, and stay tier to generate an instant indicative estimate before consulting our desk.">Tentukan rute, jumlah peserta, dan gaya akomodasi untuk memperoleh estimasi anggaran indikatif sebelum berdiskusi bersama kurator kami.</p>
+
+          <form id="planner-form" class="surface-card p-6 lg:p-8 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="pl-region" class="nl-label" data-i18n-id="Wilayah Tujuan" data-i18n-en="Destination Region">Wilayah Tujuan</label>
+                <select id="pl-region" class="nl-select">
+                  <option value="2200000" data-label="Komodo & Flores">Komodo &amp; Flores</option>
+                  <option value="3100000" data-label="Raja Ampat">Raja Ampat</option>
+                  <option value="1450000" data-label="Bromo & Tengger">Bromo &amp; Tengger</option>
+                  <option value="1850000" data-label="Ubud & Bali Tengah">Ubud &amp; Bali Tengah</option>
+                </select>
+              </div>
+              <div>
+                <label for="pl-type" class="nl-label" data-i18n-id="Jenis Rombongan" data-i18n-en="Group Type">Jenis Rombongan</label>
+                <select id="pl-type" class="nl-select">
+                  <option value="Privat Keluarga / Pasangan">Privat Keluarga / Pasangan</option>
+                  <option value="Charter Kapal Penuh">Charter Kapal Penuh</option>
+                  <option value="Retret Perusahaan / Komunitas">Retret Perusahaan / Komunitas</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="pl-days" class="nl-label" data-i18n-id="Durasi (Hari)" data-i18n-en="Duration (Days)">Durasi (Hari)</label>
+                <input id="pl-days" type="number" min="2" max="10" value="4" class="nl-input font-mono-tabular" />
+              </div>
+              <div>
+                <label for="pl-pax" class="nl-label" data-i18n-id="Jumlah Peserta" data-i18n-en="Number of Guests">Jumlah Peserta</label>
+                <input id="pl-pax" type="number" min="2" max="40" value="6" class="nl-input font-mono-tabular" />
+              </div>
+            </div>
+            <div>
+              <label for="pl-tier" class="nl-label" data-i18n-id="Kelas Akomodasi &amp; Armada" data-i18n-en="Stay &amp; Vessel Class">Kelas Akomodasi &amp; Armada</label>
+              <select id="pl-tier" class="nl-select">
+                <option value="1" data-label="Kurasi Standar">Kurasi Standar (Butik / Phinisi Deluxe)</option>
+                <option value="1.35" data-label="Heritage Privat">Heritage Privat (Suite / Charter Eksklusif)</option>
+              </select>
+            </div>
+            <div>
+              <label for="pl-notes" class="nl-label" data-i18n-id="Permintaan Khusus (opsional)" data-i18n-en="Special Requests (optional)">Permintaan Khusus (opsional)</label>
+              <textarea id="pl-notes" rows="3" class="nl-textarea" placeholder="Contoh: menu vegetarian, sesi foto, acara ulang tahun..."></textarea>
+            </div>
+          </form>
+        </div>
+
+        <aside class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="ticket-card">
+            <div class="p-6 lg:p-8 space-y-4">
+              <div class="font-mono-tabular text-xs text-brass" data-i18n-id="RINGKASAN PERENCANA (CONTOH)" data-i18n-en="PLANNER SUMMARY (SAMPLE)">RINGKASAN PERENCANA (CONTOH)</div>
+              <h2 class="font-display text-3xl font-semibold text-primary m-0" id="pl-sum-region">Komodo &amp; Flores</h2>
+              <div class="space-y-2 text-sm text-secondary">
+                <div class="flex justify-between"><span data-i18n-id="Jenis" data-i18n-en="Format">Jenis</span><span id="pl-sum-type" class="text-primary font-medium"></span></div>
+                <div class="flex justify-between"><span data-i18n-id="Durasi" data-i18n-en="Duration">Durasi</span><span id="pl-sum-days" class="font-mono-tabular text-primary"></span></div>
+                <div class="flex justify-between"><span data-i18n-id="Peserta" data-i18n-en="Guests">Peserta</span><span id="pl-sum-pax" class="font-mono-tabular text-primary"></span></div>
+                <div class="flex justify-between"><span data-i18n-id="Kelas" data-i18n-en="Class">Kelas</span><span id="pl-sum-tier" class="text-primary font-medium"></span></div>
+              </div>
+            </div>
+            <div class="ticket-divider p-6 lg:p-8 space-y-4">
+              <div class="flex items-end justify-between gap-4">
+                <div>
+                  <div class="text-xs text-muted" data-i18n-id="Estimasi Total (Indikatif)" data-i18n-en="Indicative Total">Estimasi Total (Indikatif)</div>
+                  <div id="pl-sum-total" class="font-mono-tabular text-2xl font-semibold text-primary mt-0.5"></div>
+                </div>
+                <div class="text-right">
+                  <div class="text-[11px] text-muted" data-i18n-id="Per Orang" data-i18n-en="Per Guest">Per Orang</div>
+                  <div id="pl-sum-pp" class="font-mono-tabular text-sm font-medium text-accent"></div>
+                </div>
+              </div>
+              <p class="text-[11px] text-muted m-0" data-i18n-id="Estimasi dihitung otomatis dari tarif contoh dan akan difinalisasi tertulis oleh admin." data-i18n-en="Calculated from sample base rates and confirmed in a written proposal.">Estimasi dihitung otomatis dari tarif contoh dan akan difinalisasi tertulis oleh admin.</p>
+              <a id="pl-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary w-full" data-i18n-id="Kirim Rencana ke WhatsApp" data-i18n-en="Send Brief via WhatsApp">Kirim Rencana ke WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  
+  </main>
+  <footer id="nl-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      function calc(){
+        var regEl = document.getElementById('pl-region');
+        var baseRate = Number(regEl.value);
+        var region = regEl.options[regEl.selectedIndex].getAttribute('data-label');
+        var type = document.getElementById('pl-type').value;
+        var days = Math.max(2, Math.min(10, Number(document.getElementById('pl-days').value || 4)));
+        var pax = Math.max(2, Math.min(40, Number(document.getElementById('pl-pax').value || 6)));
+        var tierEl = document.getElementById('pl-tier');
+        var mult = Number(tierEl.value);
+        var tierLabel = tierEl.options[tierEl.selectedIndex].getAttribute('data-label');
+        var notes = document.getElementById('pl-notes').value.trim();
+        var groupDisc = pax >= 12 ? 0.88 : (pax >= 6 ? 0.94 : 1);
+        var pp = Math.round(baseRate * days * mult * groupDisc);
+        var total = pp * pax;
+
+        document.getElementById('pl-sum-region').textContent = region;
+        document.getElementById('pl-sum-type').textContent = type;
+        document.getElementById('pl-sum-days').textContent = days + (NL.getLang()==='en'?' Days':' Hari');
+        document.getElementById('pl-sum-pax').textContent = pax + (NL.getLang()==='en'?' Guests':' Peserta');
+        document.getElementById('pl-sum-tier').textContent = tierLabel;
+        document.getElementById('pl-sum-total').textContent = NL.formatIDR(total);
+        document.getElementById('pl-sum-pp').textContent = NL.formatIDR(pp);
+
+        var msg = 'Halo Nusa Langkah, saya ingin meminta penawaran Trip Privat:\n' +
+          '- Wilayah: ' + region + '\n- Jenis: ' + type + '\n- Durasi: ' + days + ' Hari\n' +
+          '- Peserta: ' + pax + ' orang\n- Kelas: ' + tierLabel + '\n- Estimasi web: ' + NL.formatIDR(total) +
+          (notes ? '\n- Catatan: ' + notes : '');
+        var wa = (window.NL_DATA && window.NL_DATA.meta.whatsapp) || '6281234567890';
+        document.getElementById('pl-wa-btn').href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(msg);
+      }
+      document.addEventListener('DOMContentLoaded', function(){
+        ['pl-region','pl-type','pl-days','pl-pax','pl-tier','pl-notes'].forEach(function(id){
+          document.getElementById(id).addEventListener('input', calc);
+          document.getElementById(id).addEventListener('change', calc);
+        });
+        calc();
+      });
+      document.addEventListener('nl:langchange', calc);
+    })();
+  </script>
+</body>
+</html>

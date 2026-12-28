@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi keindahan Indonesia bersama JejakNusa Trip. Pilih paket wisata, temukan pengalaman baru, dan rencanakan perjalananmu.">
+  <meta name="theme-color" content="#087e9b">
+  <meta property="og:title" content="JejakNusa Trip — Temukan Cerita di Setiap Perjalanan">
+  <meta property="og:description" content="Paket wisata pilihan untuk pengalaman perjalanan yang berkesan.">
+  <meta property="og:type" content="website">
+  <title>JejakNusa Trip | Jelajahi Indonesia</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="JejakNusa Trip - Beranda">
+      <span class="brand-mark">JN</span>
+      <span class="brand-name">JejakNusa<span>Trip</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#beranda" data-id="navHome">Beranda</a>
+      <a href="#tentang" data-id="navAbout">Tentang</a>
+      <a href="#paket" data-id="navPackages">Paket Wisata</a>
+      <a href="#galeri" data-id="navGallery">Galeri</a>
+      <a href="#kontak" data-id="navContact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">EN</button>
+      <a class="button button-small button-yellow nav-cta" href="#paket" data-id="navExplore">Jelajahi</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-image" role="img" aria-label="Pemandangan pantai tropis Indonesia"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow" data-id="heroEyebrow">PERJALANAN DIMULAI DI SINI</span>
+        <h1 data-id="heroTitle">Temukan cerita<br><em>di setiap perjalanan.</em></h1>
+        <p data-id="heroDesc">Jelajahi pesona Indonesia dengan perjalanan yang dirancang untuk menjadi kenangan tak terlupakan.</p>
+        <div class="hero-buttons">
+          <a class="button button-yellow" href="#paket" data-id="heroButton">Lihat Paket Wisata <span>↗</span></a>
+          <a class="text-link" href="#tentang" data-id="heroSecondary">Kenali JejakNusa <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="sun-dot"></span><span data-id="heroNote">Temukan tempat baru, bawa pulang cerita.</span></div>
+      </div>
+      <div class="hero-bottom">
+        <span>08° 40' S — 115° 13' E</span>
+        <span data-id="heroLocation">BALI, INDONESIA & SEKITARNYA</span>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="tentang">
+      <div class="intro-label reveal"><span class="section-index">01 /</span><span data-id="aboutLabel">TENTANG KAMI</span></div>
+      <div class="intro-copy reveal">
+        <h2 data-id="aboutTitle">Bukan sekadar pergi.<br><span>Ini tentang merasakan.</span></h2>
+        <p data-id="aboutDesc">JejakNusa Trip mengajakmu mengenal Indonesia lebih dekat. Dari garis pantai yang menenangkan hingga lanskap alam yang memukau, kami membantu merancang perjalanan yang terasa personal, nyaman, dan penuh cerita.</p>
+        <a class="underlined-link" href="#kontak" data-id="aboutLink">Rencanakan perjalanan <span>↗</span></a>
+      </div>
+      <div class="intro-stats reveal">
+        <div><strong>12+</strong><span data-id="statOne">Destinasi pilihan</span></div>
+        <div><strong>100%</strong><span data-id="statTwo">Cerita autentik</span></div>
+      </div>
+    </section>
+
+    <section class="packages section-pad" id="paket">
+      <div class="section-heading reveal">
+        <div><span class="section-index">02 / <span data-id="packageLabel">PILIH PETUALANGAN</span></span><h2 data-id="packageTitle">Perjalanan yang<br><span>menunggumu.</span></h2></div>
+        <p data-id="packageDesc">Tiga cara untuk menikmati keindahan Nusantara. Pilih suasana yang paling sesuai dengan ceritamu.</p>
+      </div>
+      <div class="package-grid">
+        <article class="package-card reveal">
+          <div class="package-photo photo-one"><span class="photo-tag" data-id="tagNature">ALAM & BUDAYA</span></div>
+          <div class="package-body">
+            <div class="package-meta"><span data-id="durationOne">3 HARI 2 MALAM</span><span>01</span></div>
+            <h3 data-id="packageOne">Ubud Escape</h3>
+            <p data-id="packageOneDesc">Rasakan sisi tenang Bali melalui sawah hijau, seni lokal, dan suasana desa yang hangat.</p>
+            <div class="package-footer"><span data-id="from">Mulai dari</span><strong>Rp1.250.000</strong></div>
+            <a class="package-link whatsapp-link" data-package="Ubud Escape" href="#" data-id="details">Tanya paket <span>↗</span></a>
+          </div>
+        </article>
+        <article class="package-card package-featured reveal">
+          <div class="package-photo photo-two"><span class="photo-tag" data-id="tagIsland">PULAU & LAUT</span><span class="popular" data-id="popular">FAVORIT</span></div>
+          <div class="package-body">
+            <div class="package-meta"><span data-id="durationTwo">2 HARI 1 MALAM</span><span>02</span></div>
+            <h3 data-id="packageTwo">Nusa Island</h3>
+            <p data-id="packageTwoDesc">Jelajahi pantai bertebing, air laut jernih, dan panorama pulau yang memanjakan mata.</p>
+            <div class="package-footer"><span data-id="from">Mulai dari</span><strong>Rp1.650.000</strong></div>
+            <a class="package-link whatsapp-link" data-package="Nusa Island" href="#" data-id="details">Tanya paket <span>↗</span></a>
+          </div>
+        </article>
+        <article class="package-card reveal">
+          <div class="package-photo photo-three"><span class="photo-tag" data-id="tagAdventure">PETUALANGAN</span></div>
+          <div class="package-body">
+            <div class="package-meta"><span data-id="durationThree">4 HARI 3 MALAM</span><span>03</span></div>
+            <h3 data-id="packageThree">Komodo Journey</h3>
+            <p data-id="packageThreeDesc">Temukan lanskap savana, pulau eksotis, dan pengalaman bahari di Nusa Tenggara.</p>
+            <div class="package-footer"><span data-id="from">Mulai dari</span><strong>Rp3.450.000</strong></div>
+            <a class="package-link whatsapp-link" data-package="Komodo Journey" href="#" data-id="details">Tanya paket <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="price-note reveal" data-id="priceNote">*Harga merupakan contoh estimasi per orang dan dapat disesuaikan dengan tanggal serta kebutuhan perjalanan.</p>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-inner reveal"><span class="quote-mark">“</span><p data-id="quote">Tempat boleh menjadi tujuan, tetapi pengalamanlah yang akan selalu kita bawa pulang.</p><span class="quote-caption">— JEJAKNUSA TRIP</span></div>
+    </section>
+
+    <section class="gallery section-pad" id="galeri">
+      <div class="section-heading gallery-heading reveal">
+        <div><span class="section-index">03 / <span data-id="galleryLabel">POTRET PERJALANAN</span></span><h2 data-id="galleryTitle">Sekilas keindahan<br><span>Nusantara.</span></h2></div>
+        <p data-id="galleryDesc">Setiap sudut punya kisah. Ini beberapa pemandangan yang bisa menjadi awal petualanganmu.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-large reveal"><img src="assets/travel-01.jpg" alt="Pantai tropis dengan air laut biru"><figcaption data-id="captionOne">Warna laut yang memanggil</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/travel-02.jpg" alt="Lanskap sawah terasering hijau"><figcaption data-id="captionTwo">Tenangnya alam Bali</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/travel-03.jpg" alt="Perahu wisata di perairan tropis"><figcaption data-id="captionThree">Menepi ke pulau kecil</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="testimonial section-pad">
+      <div class="testimonial-top reveal"><span class="section-index">04 / <span data-id="reviewLabel">CERITA PELANGGAN</span></span><span class="stars">★★★★★</span></div>
+      <div class="testimonial-row reveal">
+        <p class="review-quote" data-id="reviewText">“Perjalanannya terasa santai dan tertata. Kami bisa menikmati setiap tempat tanpa terburu-buru. Pengalaman yang ingin kami ulang lagi.”</p>
+        <div class="review-person"><div class="avatar">AP</div><div><strong>Aditya & Putri</strong><span data-id="reviewMeta">Wisatawan • Jakarta</span></div></div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="kontak">
+      <div class="cta-image"></div><div class="cta-overlay"></div>
+      <div class="cta-content reveal">
+        <span class="eyebrow" data-id="ctaEyebrow">LANGKAH PERTAMA MENUJU CERITA BARU</span>
+        <h2 data-id="ctaTitle">Sudah siap<br><em>menjelajah?</em></h2>
+        <p data-id="ctaDesc">Ceritakan perjalanan impianmu. Kami siap membantu menemukan rute dan pengalaman yang tepat.</p>
+        <a class="button button-yellow whatsapp-link" data-package="Konsultasi perjalanan" href="#" data-id="ctaButton">Konsultasi via WhatsApp <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#beranda"><span class="brand-mark">JN</span><span class="brand-name">JejakNusa<span>Trip</span></span></a>
+    <p data-id="footerText">Temukan tempat baru, bawa pulang cerita.</p>
+    <div class="footer-links"><a href="#tentang" data-id="footerAbout">Tentang</a><a href="#paket" data-id="footerPackages">Paket Wisata</a><a href="#kontak" data-id="footerContact">Kontak</a></div>
+    <small>© <span id="year"></span> JejakNusa Trip. <span data-id="rights">Seluruh hak cipta dilindungi.</span></small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konsultasi & Pemesanan Trip — Nusa Langkah</title>
+  <meta name="description" content="Formulir pemesanan perjalanan bertahap dengan kode pesanan unik, pencegahan jadwal ganda, cek status pesanan, dan konfirmasi WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-nusalangkah.com/pages/konsultasi-pemesanan.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nusa Langkah" />
+  <meta property="og:title" content="Konsultasi & Pemesanan Trip — Nusa Langkah" />
+  <meta property="og:description" content="Formulir pemesanan perjalanan bertahap dengan kode pesanan unik, pencegahan jadwal ganda, cek status pesanan, dan konfirmasi WhatsApp." />
+  <meta property="og:url" content="https://contoh-nusalangkah.com/pages/konsultasi-pemesanan.html" />
+  <meta property="og:image" content="https://contoh-nusalangkah.com/assets/images/06-phinisi-twilight-deck.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Konsultasi & Pemesanan Trip — Nusa Langkah" />
+  <meta name="twitter:description" content="Formulir pemesanan perjalanan bertahap dengan kode pesanan unik, pencegahan jadwal ganda, cek status pesanan, dan konfirmasi WhatsApp." />
+  <meta name="twitter:image" content="https://contoh-nusalangkah.com/assets/images/06-phinisi-twilight-deck.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tealbrand: '#0F5156',
+            brass: '#9A7B4F'
+          }
+        }
+      }
+    };
+  </script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('nl_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('nl_lang');
+        if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Nusa Langkah",
+  "url": "https://contoh-nusalangkah.com",
+  "description": "Kurator perjalanan dan ekspedisi laut-darat Nusantara untuk wisata bahari, pegunungan, budaya, serta pelayaran phinisi privat.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Labuan Bajo No. 18 (Contoh)",
+    "addressLocality": "Manggarai Barat",
+    "addressRegion": "Nusa Tenggara Timur",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="nl-announcement"></div>
+  <header id="nl-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="nl-container pt-6 pb-2 text-xs text-muted">
+        <ol class="flex items-center flex-wrap gap-2 list-none p-0 m-0">
+          <li><a href="../index.html" class="hover:text-accent no-underline" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-primary font-medium" data-i18n-id="Konsultasi & Pemesanan" data-i18n-en="Consultation & Booking">Konsultasi & Pemesanan</li>
+        </ol>
+      </nav>
+    
+    <section class="nl-container py-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <div class="font-mono-tabular text-xs text-brass mb-1" data-i18n-id="Formulir Pemesanan (Mode DEMO)" data-i18n-en="Booking Form (DEMO Mode)">Formulir Pemesanan (Mode DEMO)</div>
+            <h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0" data-i18n-id="Konsultasi &amp; Pemesanan" data-i18n-en="Consultation &amp; Booking">Konsultasi &amp; Pemesanan</h1>
+          </div>
+
+          <form id="booking-form" class="surface-card p-6 lg:p-8 space-y-5" novalidate>
+            <!-- Honeypot anti-spam -->
+            <input type="text" id="bf-company" name="company" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="bf-pkg" class="nl-label" data-i18n-id="Pilih Paket" data-i18n-en="Select Package">Pilih Paket</label>
+                <select id="bf-pkg" class="nl-select" required></select>
+              </div>
+              <div>
+                <label for="bf-pickup" class="nl-label" data-i18n-id="Titik Penjemputan" data-i18n-en="Pickup Hub">Titik Penjemputan</label>
+                <select id="bf-pickup" class="nl-select"></select>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="bf-date" class="nl-label" data-i18n-id="Tanggal Keberangkatan" data-i18n-en="Departure Date">Tanggal Keberangkatan</label>
+                <input id="bf-date" type="date" class="nl-input font-mono-tabular" required />
+              </div>
+              <div>
+                <label for="bf-pax" class="nl-label" data-i18n-id="Jumlah Peserta" data-i18n-en="Travelers">Jumlah Peserta</label>
+                <input id="bf-pax" type="number" min="1" max="30" value="2" class="nl-input font-mono-tabular" required />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="bf-name" class="nl-label" data-i18n-id="Nama Lengkap" data-i18n-en="Full Name">Nama Lengkap</label>
+                <input id="bf-name" type="text" class="nl-input" required placeholder="Contoh: Rendra Pratama" />
+              </div>
+              <div>
+                <label for="bf-phone" class="nl-label" data-i18n-id="Nomor WhatsApp" data-i18n-en="WhatsApp Number">Nomor WhatsApp</label>
+                <input id="bf-phone" type="tel" class="nl-input font-mono-tabular" required placeholder="0812xxxxxxxx" />
+              </div>
+            </div>
+            <div>
+              <label for="bf-email" class="nl-label" data-i18n-id="Email" data-i18n-en="Email">Email</label>
+              <input id="bf-email" type="email" class="nl-input" required placeholder="nama@email.com" />
+            </div>
+            <div>
+              <label for="bf-notes" class="nl-label" data-i18n-id="Catatan Khusus" data-i18n-en="Notes / Requests">Catatan Khusus</label>
+              <textarea id="bf-notes" rows="3" class="nl-textarea" placeholder="Preferensi kabin, alergi makanan, jam penerbangan..."></textarea>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pt-2 border-t border-hairline">
+              <div class="max-w-[200px]">
+                <label for="bf-captcha" id="bf-captcha-label" class="nl-label">Anti-Spam</label>
+                <input id="bf-captcha" type="number" class="nl-input font-mono-tabular" required />
+              </div>
+              <div class="text-left sm:text-right">
+                <div class="text-xs text-muted" data-i18n-id="Estimasi Biaya (Contoh)" data-i18n-en="Indicative Total (Sample)">Estimasi Biaya (Contoh)</div>
+                <div id="bf-estimate" class="font-mono-tabular text-xl font-semibold text-primary">Rp 0</div>
+              </div>
+            </div>
+            <div id="bf-feedback" class="hidden text-sm p-4 rounded-sm border"></div>
+            <button type="submit" class="btn-primary w-full" data-i18n-id="Simpan Pesanan &amp; Terbitkan Kode" data-i18n-en="Submit Booking &amp; Generate Code">Simpan Pesanan &amp; Terbitkan Kode</button>
+          </form>
+        </div>
+
+        <!-- Booking Status Checker -->
+        <aside class="lg:col-span-5 space-y-6">
+          <div class="ticket-card p-6 lg:p-8 space-y-4">
+            <div class="font-mono-tabular text-xs text-brass" data-i18n-id="CEK STATUS PESANAN" data-i18n-en="BOOKING STATUS LOOKUP">CEK STATUS PESANAN</div>
+            <h2 class="font-display text-2xl font-semibold text-primary m-0" data-i18n-id="Lacak Kode Pemesanan Anda" data-i18n-en="Track Your Booking Code">Lacak Kode Pemesanan Anda</h2>
+            <p class="text-xs text-secondary m-0" data-i18n-id="Coba contoh kode demo: NL-2026-8401, NL-2026-8402, atau kode yang baru Anda buat." data-i18n-en="Try sample codes: NL-2026-8401, NL-2026-8402, or your newly generated code.">Coba contoh kode demo: NL-2026-8401, NL-2026-8402, atau kode yang baru Anda buat.</p>
+            <form id="lookup-form" class="flex gap-2">
+              <input id="lookup-code" type="text" class="nl-input font-mono-tabular uppercase" placeholder="NL-2026-8401" />
+              <button type="submit" class="btn-outline shrink-0" data-i18n-id="Cek" data-i18n-en="Check">Cek</button>
+            </form>
+            <div id="lookup-result" class="text-sm pt-2"></div>
+          </div>
+
+          <div class="surface-card p-6 space-y-2 text-xs text-secondary">
+            <div class="font-semibold text-primary" data-i18n-id="Catatan Keamanan &amp; Database" data-i18n-en="Database &amp; Security Note">Catatan Keamanan &amp; Database</div>
+            <p class="m-0 leading-relaxed" data-i18n-id="Saat kredensial Supabase belum diisi, pesanan disimpan sementara di browser Anda (localStorage) sebagai simulasi DEMO dan langsung dapat dikelola dari Panel Admin CMS." data-i18n-en="Before Supabase credentials are attached, bookings are stored locally in your browser (DEMO mode) and immediately appear inside the Admin CMS.">Saat kredensial Supabase belum diisi, pesanan disimpan sementara di browser Anda (localStorage) sebagai simulasi DEMO dan langsung dapat dikelola dari Panel Admin CMS.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  
+  </main>
+  <footer id="nl-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      var a = Math.floor(Math.random()*6)+2;
+      var b = Math.floor(Math.random()*5)+1;
+      function fillSelects(){
+        var pSel = document.getElementById('bf-pkg');
+        var kSel = document.getElementById('bf-pickup');
+        var params = new URLSearchParams(window.location.search);
+        pSel.innerHTML = window.NL_DATA.packages.map(function(p){
+          return '<option value="' + p.id + '" data-price="' + p.pricePerPax + '" ' + (params.get('pkg')===p.id?'selected':'') + '>' + NL.escapeHTML(NL.t(p.title)) + '</option>';
+        }).join('');
+        kSel.innerHTML = window.NL_DATA.pickups.map(function(k){
+          return '<option value="' + k.id + '">' + NL.escapeHTML(NL.t(k.city)) + '</option>';
+        }).join('');
+        if (params.get('pax')) document.getElementById('bf-pax').value = params.get('pax');
+        updateEstimate();
+      }
+      function updateEstimate(){
+        var pSel = document.getElementById('bf-pkg');
+        var price = Number((pSel.options[pSel.selectedIndex]||{}).getAttribute('data-price') || 0);
+        var pax = Math.max(1, Number(document.getElementById('bf-pax').value || 1));
+        var disc = pax >= 8 ? 0.90 : (pax >= 4 ? 0.96 : 1);
+        document.getElementById('bf-estimate').textContent = NL.formatIDR(Math.round(price * pax * disc));
+      }
+      function renderStatus(code){
+        var out = document.getElementById('lookup-result');
+        var clean = (code||'').trim().toUpperCase();
+        var item = (window.NL_DATA.bookings||[]).find(function(x){ return x.code.toUpperCase() === clean; });
+        if (!item) {
+          out.innerHTML = '<div class="text-danger text-xs">Kode tidak ditemukan. Periksa kembali penulisan Anda.</div>';
+          return;
+        }
+        var steps = ['pemesanan','dikonfirmasi','berangkat','selesai'];
+        var labels = { pemesanan: 'Pemesanan', dikonfirmasi: 'Konfirmasi', berangkat: 'Berangkat', selesai: 'Selesai' };
+        var pos = steps.indexOf(item.status);
+        out.innerHTML = '<div class="border-t border-hairline pt-4 space-y-3">' +
+          '<div class="font-mono-tabular text-xs text-brass">' + NL.escapeHTML(item.code) + '</div>' +
+          '<div class="font-semibold text-primary">' + NL.escapeHTML(item.packageTitle) + '</div>' +
+          '<div class="text-xs text-muted">' + NL.escapeHTML(item.name) + ' · ' + NL.escapeHTML(item.date) + ' · ' + item.pax + ' pax</div>' +
+          '<div class="grid grid-cols-4 gap-1 pt-2">' +
+            steps.map(function(s, i){
+              return '<div class="text-center"><div class="h-1.5 rounded-full ' + (i<=pos?'bg-[#0F5156] dark:bg-[#3FA7A3]':'bg-black/10 dark:bg-white/15') + '"></div><div class="text-[10px] mt-1 ' + (i<=pos?'text-primary font-semibold':'text-muted') + '">' + labels[s] + '</div></div>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+      }
+      document.addEventListener('DOMContentLoaded', function(){
+        document.getElementById('bf-captcha-label').textContent = (NL.getLang()==='en'?'Verify: ':'Anti-Spam: ') + a + ' + ' + b + ' = ?';
+        var dEl = document.getElementById('bf-date');
+        var tomorrow = new Date(Date.now() + 86400000*7).toISOString().slice(0,10);
+        dEl.min = new Date().toISOString().slice(0,10);
+        if (!dEl.value) dEl.value = tomorrow;
+        fillSelects();
+        document.getElementById('bf-pkg').addEventListener('change', updateEstimate);
+        document.getElementById('bf-pax').addEventListener('input', updateEstimate);
+
+        document.getElementById('booking-form').addEventListener('submit', function(e){
+          e.preventDefault();
+          var fb = document.getElementById('bf-feedback');
+          if (document.getElementById('bf-company').value) return; // Honeypot caught
+          if (Number(document.getElementById('bf-captcha').value) !== a + b) {
+            fb.className = 'text-sm p-4 rounded-sm border border-[#9F2A2A] text-[#9F2A2A]';
+            fb.textContent = 'Jawaban anti-spam belum tepat. Silakan periksa kembali.';
+            fb.classList.remove('hidden'); return;
+          }
+          var pkgId = document.getElementById('bf-pkg').value;
+          var date = document.getElementById('bf-date').value;
+          var name = document.getElementById('bf-name').value.trim();
+          var phone = document.getElementById('bf-phone').value.trim();
+          var email = document.getElementById('bf-email').value.trim();
+          var pax = Math.max(1, Number(document.getElementById('bf-pax').value || 1));
+          if (!name || !phone || !email || !date) {
+            fb.className = 'text-sm p-4 rounded-sm border border-[#9F2A2A] text-[#9F2A2A]';
+            fb.textContent = 'Mohon lengkapi nama, WhatsApp, email, dan tanggal keberangkatan.';
+            fb.classList.remove('hidden'); return;
+          }
+          // Double booking check for same phone + package + date
+          var dup = (window.NL_DATA.bookings||[]).some(function(x){
+            return x.packageId === pkgId && x.date === date && x.phone === phone;
+          });
+          if (dup) {
+            fb.className = 'text-sm p-4 rounded-sm border border-[#92600A] text-[#92600A]';
+            fb.textContent = 'Pencegahan jadwal ganda: pesanan untuk paket, tanggal, dan nomor tersebut sudah terdaftar.';
+            fb.classList.remove('hidden'); return;
+          }
+          var pkg = window.NL_DATA.packages.find(function(x){ return x.id === pkgId; });
+          var disc = pax >= 8 ? 0.90 : (pax >= 4 ? 0.96 : 1);
+          var est = Math.round(pkg.pricePerPax * pax * disc);
+          var code = 'NL-2026-' + Math.floor(1000 + Math.random()*8999);
+          var nextData = window.NL_STORE.load();
+          nextData.bookings.unshift({
+            code: code, name: name, email: email, phone: phone,
+            packageId: pkgId, packageTitle: NL.t(pkg.title), date: date, pax: pax,
+            estimatedTotal: est, status: 'pemesanan',
+            pickupId: document.getElementById('bf-pickup').value,
+            notes: document.getElementById('bf-notes').value.trim(),
+            createdAt: new Date().toISOString()
+          });
+          nextData.activityLog.unshift({ time: new Date().toISOString().slice(0,16).replace('T',' '), text: 'Pesanan baru (DEMO): ' + code + ' — ' + name });
+          window.NL_STORE.save(nextData);
+
+          var wa = nextData.meta.whatsapp || '6281234567890';
+          var waText = encodeURIComponent('Halo Nusa Langkah, saya baru mengirim pemesanan kode ' + code + ' untuk paket ' + NL.t(pkg.title) + ' tanggal ' + date + ' (' + pax + ' peserta). Mohon konfirmasi ketersediaan.');
+          fb.className = 'text-sm p-4 rounded-sm border border-[#165D41] bg-[#165D41]/5 text-primary space-y-2';
+          fb.innerHTML = '<div><strong>Pesanan DEMO tersimpan!</strong> Kode pesanan Anda: <span class="font-mono-tabular font-semibold">' + code + '</span></div>' +
+            '<div class="pt-1"><a href="https://wa.me/' + wa + '?text=' + waText + '" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-accent">Lanjutkan Konfirmasi ke WhatsApp →</a></div>';
+          fb.classList.remove('hidden');
+          document.getElementById('lookup-code').value = code;
+          renderStatus(code);
+          NL.showToast('Pesanan disimpan: ' + code);
+        });
+
+        document.getElementById('lookup-form').addEventListener('submit', function(e){
+          e.preventDefault();
+          renderStatus(document.getElementById('lookup-code').value);
+        });
+      });
+      document.addEventListener('nl:langchange', fillSelects);
+    })();
+  </script>
+</body>
+</html>

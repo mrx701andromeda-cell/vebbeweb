@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+  <circle cx="60" cy="60" r="54" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.3"/>
+  <circle cx="60" cy="60" r="42" stroke="currentColor" stroke-width="0.75" stroke-dasharray="2 4" stroke-opacity="0.4"/>
+  <line x1="60" y1="2" x2="60" y2="118" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.28"/>
+  <line x1="2" y1="60" x2="118" y2="60" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.28"/>
+  <polygon points="60,12 65,55 60,60 55,55" fill="currentColor" fill-opacity="0.55"/>
+  <polygon points="60,108 65,65 60,60 55,65" fill="currentColor" fill-opacity="0.22"/>
+  <polygon points="108,60 65,65 60,60 65,55" fill="currentColor" fill-opacity="0.35"/>
+  <polygon points="12,60 55,65 60,60 55,55" fill="currentColor" fill-opacity="0.35"/>
+  <circle cx="60" cy="60" r="3" fill="currentColor" fill-opacity="0.65"/>
+</svg>

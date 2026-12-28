@@ -1,0 +1,16 @@
+# Konfigurasi dan Integrasi — Langkah Timur (D053)
+
+| Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi Aktual | Langkah Aktivasi | Cara Menguji |
+|---|---|---|---|---|---|
+| Navigasi 8 Halaman & Responsive | SUDAH DIKONFIGURASI | Tidak ada | `index.html`, `pages/*.html`, `assets/css/style.css` | Siap pakai | Klik seluruh 8 menu di desktop & mobile |
+| Sistem Bilingual ID / EN | SUDAH DIKONFIGURASI | Copy ID & EN bisnis pelanggan | `assets/js/translations.js` | Edit pasangan teks pada objek `id` dan `en` | Klik tombol `ID` / `EN`, muat ulang & pindah halaman |
+| Galeri Interaktif & Lightbox (12 Foto) | SUDAH DIKONFIGURASI | 12 foto milik pelanggan (WebP) | `assets/images/01-*.webp` s.d. `12-*.webp`, `pages/aktivitas.html`, `pages/detail-destinasi.html` | Ganti file gambar dan caption di `translations.js` | Klik foto, tekan panah kiri/kanan dan `Esc` |
+| FAQ & Itinerari Accordion | SUDAH DIKONFIGASI | Daftar FAQ dan jadwal resmi | `pages/paket.html`, `pages/detail-paket.html`, `assets/js/translations.js` | Ubah teks pertanyaan/jadwal | Klik setiap baris untuk buka/tutup |
+| Tombol WhatsApp (`wa.me`) | WAJIB DIGANTI (Nomor Demo) | Nomor WhatsApp bisnis aktif (format `628...`) | `assets/js/main.js` (`WA_NUMBER`) & atribut `href` pada `index.html` serta `pages/*.html` | Ganti `6281234567890` dengan nomor asli | Klik tombol WA dan cek pesan praisi |
+| Google Maps Embed & Link | WAJIB DIGANTI (Lokasi Demo) | Alamat/koordinat kantor asli | `pages/transportasi.html` (tag `<iframe src=...>` dan tombol peta) | Ganti parameter `q=` pada URL embed dan tautan peta | Pastikan pin peta menunjuk alamat benar |
+| Media Sosial (IG, FB, YT, TT) | WAJIB DIGANTI (Handle Demo) | URL profil media sosial resmi | Footer `index.html` | Ganti URL akun `.demo` dengan akun resmi | Klik tautan sosial di footer |
+| Formulir Konsultasi | FRONTEND-ONLY (BELUM AKTIF ke Server) | Layanan form backend (Formspree / Web3Forms / email server) jika ingin kirim otomatis | `pages/detail-paket.html`, `assets/js/main.js` (`initDemoForm`) | Saat ini menampilkan ringkasan dan mengarahkan ke WA; hubungkan endpoint pihak ketiga bila diperlukan | Isi form & klik kirim; cek ringkasan dan tombol WA |
+| SEO (Title, Meta, Canonical, OG, Twitter, Schema, Sitemap, Robots) | WAJIB DIGANTI (Domain Demo) | Domain final, judul, deskripsi unik, alamat asli | `index.html`, `pages/*.html`, `sitemap.xml`, `robots.txt` | Ikuti potongan kode verbatim di `README_PANDUAN_PENGGANTIAN.md` | Cek View Page Source & validator schema |
+| Google Search Console | TIDAK DIGUNAKAN / BUTUH AKUN | Akun Google pemilik domain | Panel DNS / file verifikasi HTML di root hosting | Verifikasi domain lalu kirim `/sitemap.xml` | Periksa status sitemap di Search Console |
+| Google Analytics 4 / GTM / Meta Pixel | TIDAK DIGUNAKAN | Measurement ID / Container ID resmi | Tidak dipasang pada demo ini | Tambahkan script resmi hanya jika pelanggan meminta dan menyediakan ID | Uji di Realtime Report / DebugView |
+| Payment Gateway / Booking Otomatis / Database / CMS / Login | TIDAK DIGUNAKAN / TIDAK TERMASUK | Pengembangan backend di luar paket Proficient | Tidak ada | Tidak tersedia pada paket ini | — |

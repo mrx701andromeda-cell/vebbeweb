@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Area Layanan & Titik Penjemputan — Nusa Langkah</title>
+  <meta name="description" content="Peta area layanan dan daftar meeting point penjemputan resmi di Labuan Bajo, Bali, Surabaya/Malang, dan Sorong." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-nusalangkah.com/pages/area-titik-penjemputan.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nusa Langkah" />
+  <meta property="og:title" content="Area Layanan & Titik Penjemputan — Nusa Langkah" />
+  <meta property="og:description" content="Peta area layanan dan daftar meeting point penjemputan resmi di Labuan Bajo, Bali, Surabaya/Malang, dan Sorong." />
+  <meta property="og:url" content="https://contoh-nusalangkah.com/pages/area-titik-penjemputan.html" />
+  <meta property="og:image" content="https://contoh-nusalangkah.com/assets/images/02-raja-ampat-wayag.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Area Layanan & Titik Penjemputan — Nusa Langkah" />
+  <meta name="twitter:description" content="Peta area layanan dan daftar meeting point penjemputan resmi di Labuan Bajo, Bali, Surabaya/Malang, dan Sorong." />
+  <meta name="twitter:image" content="https://contoh-nusalangkah.com/assets/images/02-raja-ampat-wayag.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tealbrand: '#0F5156',
+            brass: '#9A7B4F'
+          }
+        }
+      }
+    };
+  </script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('nl_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('nl_lang');
+        if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Nusa Langkah",
+  "url": "https://contoh-nusalangkah.com",
+  "description": "Kurator perjalanan dan ekspedisi laut-darat Nusantara untuk wisata bahari, pegunungan, budaya, serta pelayaran phinisi privat.",
+  "telephone": "+62-812-3456-7890",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Raya Labuan Bajo No. 18 (Contoh)",
+    "addressLocality": "Manggarai Barat",
+    "addressRegion": "Nusa Tenggara Timur",
+    "addressCountry": "ID"
+  }
+}</script>
+</head>
+<body>
+  <div id="nl-announcement"></div>
+  <header id="nl-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="nl-container pt-6 pb-2 text-xs text-muted">
+        <ol class="flex items-center flex-wrap gap-2 list-none p-0 m-0">
+          <li><a href="../index.html" class="hover:text-accent no-underline" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-primary font-medium" data-i18n-id="Area & Titik Penjemputan" data-i18n-en="Service Area & Pickups">Area & Titik Penjemputan</li>
+        </ol>
+      </nav>
+    
+    <section class="nl-container py-10 space-y-10">
+      <div class="max-w-2xl space-y-3">
+        <div class="font-mono-tabular text-xs text-brass" data-i18n-id="Titik Kumpul &amp; Peta" data-i18n-en="Meeting Points &amp; Map">Titik Kumpul &amp; Peta</div>
+        <h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0" data-i18n-id="Area &amp; Titik Penjemputan" data-i18n-en="Service Area &amp; Pickup Hubs">Area &amp; Titik Penjemputan</h1>
+        <p class="text-secondary m-0" data-i18n-id="Daftar lokasi penjemputan bandara, dermaga, dan stasiun yang dikelola langsung dari panel admin (alamat contoh)." data-i18n-en="Official airport, harbor, and station pickup hubs managed from the admin CMS (sample coordinates).">Daftar lokasi penjemputan bandara, dermaga, dan stasiun yang dikelola langsung dari panel admin (alamat contoh).</p>
+      </div>
+      <div id="pickup-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+  
+  </main>
+  <footer id="nl-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      function render(){
+        document.getElementById('pickup-grid').innerHTML = window.NL_DATA.pickups.map(function(p){
+          return '<article class="ticket-card p-6 space-y-3">' +
+            '<div class="flex items-center justify-between text-xs font-mono-tabular">' +
+              '<span class="text-brass">' + NL.escapeHTML(p.id) + ' · ' + NL.escapeHTML(NL.t(p.region)) + '</span>' +
+              '<span class="text-muted">' + NL.escapeHTML(NL.t(p.time)) + '</span>' +
+            '</div>' +
+            '<h2 class="font-display text-2xl font-semibold text-primary m-0">' + NL.escapeHTML(NL.t(p.city)) + '</h2>' +
+            '<p class="text-sm text-secondary m-0">' + NL.escapeHTML(NL.t(p.note)) + '</p>' +
+            '<div class="pt-3 border-t border-hairline flex items-center justify-between gap-2 text-xs font-mono-tabular">' +
+              '<span class="text-muted">' + NL.escapeHTML(p.coords) + '</span>' +
+              '<a href="' + p.mapsUrl + '" target="_blank" rel="noopener noreferrer" class="text-accent font-semibold underline">' + (NL.getLang()==='en'?'Open Google Maps':'Buka Google Maps') + '</a>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+      }
+      document.addEventListener('DOMContentLoaded', render);
+      document.addEventListener('nl:langchange', render);
+    })();
+  </script>
+</body>
+</html>

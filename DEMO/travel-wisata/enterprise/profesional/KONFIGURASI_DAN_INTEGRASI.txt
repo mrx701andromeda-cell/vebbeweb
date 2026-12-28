@@ -1,0 +1,33 @@
+========================================================================
+KONFIGURASI & INTEGRASI SUPABASE, WHATSAPP, MAPS & ANALITIK
+========================================================================
+
+A. MENGAKTIFKAN DATABASE & LOGIN ASLI (SUPABASE)
+   1. Buat proyek gratis di https://supabase.com
+   2. Buka SQL Editor pada dashboard Supabase, lalu jalankan secara berurutan:
+      - Langkah 1: isi file `database/schema.sql`
+      - Langkah 2: isi file `database/policies.sql`
+      - Langkah 3: isi file `database/seed.sql`
+   3. Buat 1 akun admin di menu Authentication > Users > Add User
+      (paket ini memakai 1 akun admin tunggal, tanpa akun pelanggan).
+   4. Salin `SUPABASE_URL` dan `SUPABASE_ANON_KEY` (BUKAN service_role key!)
+      dari Settings > API ke dalam file `assets/js/config.js` (salinan dari
+      `config.example.js`), lalu ubah `DEMO_MODE: false`.
+   5. Buat bucket Storage bernama `nusa-langkah-media` (public read) untuk
+      menyimpan foto hasil unggahan WebP dari Panel Admin.
+
+B. WHATSAPP & FORMULIR PEMESANAN
+   - Format nomor WhatsApp harus kode negara tanpa tanda `+` atau spasi,
+     contoh: `6281234567890`.
+   - Pesan WhatsApp otomatis terbentuk dari formulir Konsultasi & Pemesanan
+     serta Perencana Trip Privat.
+
+C. GOOGLE MAPS MULTI-LOKASI
+   - Perbarui nilai `coords` dan `mapsUrl` pada `assets/js/data.js`
+     (atau tabel `pickup_points` di Supabase).
+
+D. GOOGLE SEARCH CONSOLE, GA4 & META PIXEL
+   - Tambahkan meta tag verifikasi Google Search Console di `<head>` `index.html`.
+   - Submit URL `https://domain-anda.com/sitemap.xml` pada Search Console.
+   - Isi `GA4_MEASUREMENT_ID` dan `META_PIXEL_ID` pada `assets/js/config.js`
+     bila Anda ingin melacak trafik dan konversi iklan.

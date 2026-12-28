@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Foto & Video Perjalanan — Nusa Langkah</title>
+  <meta name="description" content="Dokumentasi fotografi perjalanan Komodo, Raja Ampat, Bromo, Ubud, dan kapal phinisi lengkap dengan lightbox dan 3 slot video embed." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-nusalangkah.com/pages/galeri-perjalanan.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nusa Langkah" />
+  <meta property="og:title" content="Galeri Foto & Video Perjalanan — Nusa Langkah" />
+  <meta property="og:description" content="Dokumentasi fotografi perjalanan Komodo, Raja Ampat, Bromo, Ubud, dan kapal phinisi lengkap dengan lightbox dan 3 slot video embed." />
+  <meta property="og:url" content="https://contoh-nusalangkah.com/pages/galeri-perjalanan.html" />
+  <meta property="og:image" content="https://contoh-nusalangkah.com/assets/images/05-nusantara-coral-reef.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Galeri Foto & Video Perjalanan — Nusa Langkah" />
+  <meta name="twitter:description" content="Dokumentasi fotografi perjalanan Komodo, Raja Ampat, Bromo, Ubud, dan kapal phinisi lengkap dengan lightbox dan 3 slot video embed." />
+  <meta name="twitter:image" content="https://contoh-nusalangkah.com/assets/images/05-nusantara-coral-reef.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            tealbrand: '#0F5156',
+            brass: '#9A7B4F'
+          }
+        }
+      }
+    };
+  </script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('nl_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+        var l = localStorage.getItem('nl_lang');
+        if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Galeri Perjalanan Nusa Langkah",
+  "description": "Arsip visual destinasi dan pelayaran Nusantara."
+}</script>
+</head>
+<body>
+  <div id="nl-announcement"></div>
+  <header id="nl-header"></header>
+  <main>
+    <nav aria-label="Breadcrumb" class="nl-container pt-6 pb-2 text-xs text-muted">
+        <ol class="flex items-center flex-wrap gap-2 list-none p-0 m-0">
+          <li><a href="../index.html" class="hover:text-accent no-underline" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-primary font-medium" data-i18n-id="Galeri Perjalanan" data-i18n-en="Travel Gallery">Galeri Perjalanan</li>
+        </ol>
+      </nav>
+    
+    <section class="nl-container py-10 space-y-14">
+      <div class="max-w-2xl space-y-3">
+        <div class="font-mono-tabular text-xs text-brass" data-i18n-id="Arsip Visual (6 Foto Unik / Maks 30)" data-i18n-en="Visual Archive (6 Unique Photos / Max 30)">Arsip Visual (6 Foto Unik / Maks 30)</div>
+        <h1 class="font-display text-4xl lg:text-5xl font-semibold text-primary m-0" data-i18n-id="Galeri Perjalanan" data-i18n-en="Travel Gallery">Galeri Perjalanan</h1>
+        <p class="text-secondary m-0" data-i18n-id="Klik foto mana pun untuk membuka tampilan layar penuh (lightbox). Foto dikelola dari panel admin dengan batas maksimal 30 foto unik." data-i18n-en="Select any plate to open the full-screen lightbox. Managed from the admin CMS with a 30-unique-photo cap.">Klik foto mana pun untuk membuka tampilan layar penuh (lightbox). Foto dikelola dari panel admin dengan batas maksimal 30 foto unik.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="gal-filters">
+        <button type="button" class="filter-tab is-active" data-cat="all" data-i18n-id="Semua" data-i18n-en="All">Semua</button>
+        <button type="button" class="filter-tab" data-cat="destinasi" data-i18n-id="Destinasi" data-i18n-en="Destinations">Destinasi</button>
+        <button type="button" class="filter-tab" data-cat="aktivitas" data-i18n-id="Aktivitas" data-i18n-en="Activities">Aktivitas</button>
+        <button type="button" class="filter-tab" data-cat="akomodasi" data-i18n-id="Armada &amp; Akomodasi" data-i18n-en="Vessels &amp; Stays">Armada &amp; Akomodasi</button>
+      </div>
+      <div id="gal-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- 3 Video Embed Slots -->
+      <div class="pt-6 border-t border-hairline">
+        <div class="mb-6">
+          <div class="font-mono-tabular text-xs text-brass" data-i18n-id="Film Perjalanan (Maks. 3 Video Embed)" data-i18n-en="Expedition Films (Max 3 Video Embeds)">Film Perjalanan (Maks. 3 Video Embed)</div>
+          <h2 class="font-display text-3xl font-semibold text-primary m-0" data-i18n-id="Cuplikan Video" data-i18n-en="Featured Video Clips">Cuplikan Video</h2>
+        </div>
+        <div id="vid-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+  
+  </main>
+  <footer id="nl-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      var cat = 'all';
+      function render(){
+        var imgs = window.NL_DATA.images;
+        if (cat !== 'all') imgs = imgs.filter(function(i){ return i.category === cat; });
+        var grid = document.getElementById('gal-grid');
+        grid.innerHTML = imgs.map(function(i){
+          return '<figure class="surface-card p-3 m-0 cursor-pointer group" data-img="../assets/images/' + i.file + '" data-title="' + NL.escapeHTML(NL.t(i.title)) + '" data-cap="' + NL.escapeHTML(i.coords + ' · ' + i.id) + '">' +
+            '<div class="img-frame h-60"><img src="../assets/images/' + i.file + '" alt="' + NL.escapeHTML(NL.t(i.alt)) + '" loading="lazy" /></div>' +
+            '<figcaption class="pt-3 flex items-center justify-between gap-2">' +
+              '<span class="font-display text-xl text-primary font-semibold truncate">' + NL.escapeHTML(NL.t(i.title)) + '</span>' +
+              '<span class="font-mono-tabular text-[11px] text-muted shrink-0">' + NL.escapeHTML(i.id) + '</span>' +
+            '</figcaption>' +
+          '</figure>';
+        }).join('');
+        grid.querySelectorAll('figure').forEach(function(fig){
+          fig.addEventListener('click', function(){
+            NL.openLightbox(fig.getAttribute('data-img'), fig.getAttribute('data-title'), fig.getAttribute('data-cap'));
+          });
+        });
+
+        document.getElementById('vid-grid').innerHTML = window.NL_DATA.videos.map(function(v){
+          return '<article class="surface-card overflow-hidden flex flex-col">' +
+            '<div class="aspect-video bg-black"><iframe src="' + v.embedUrl + '" title="' + NL.escapeHTML(NL.t(v.title)) + '" class="w-full h-full border-0" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>' +
+            '<div class="p-4 space-y-1">' +
+              '<div class="font-mono-tabular text-[11px] text-brass">' + NL.escapeHTML(v.provider) + ' · ' + NL.escapeHTML(v.duration) + '</div>' +
+              '<h3 class="font-display text-xl font-semibold text-primary m-0">' + NL.escapeHTML(NL.t(v.title)) + '</h3>' +
+              '<p class="text-xs text-muted m-0">' + NL.escapeHTML(NL.t(v.caption)) + '</p>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+      }
+      document.addEventListener('DOMContentLoaded', function(){
+        document.querySelectorAll('#gal-filters button').forEach(function(b){
+          b.addEventListener('click', function(){
+            document.querySelectorAll('#gal-filters button').forEach(function(x){ x.classList.remove('is-active'); });
+            b.classList.add('is-active');
+            cat = b.getAttribute('data-cat');
+            render();
+          });
+        });
+        render();
+      });
+      document.addEventListener('nl:langchange', render);
+    })();
+  </script>
+</body>
+</html>

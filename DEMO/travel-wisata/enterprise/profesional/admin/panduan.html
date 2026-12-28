@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buku Panduan Panel Admin — Nusa Langkah</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' }; if (localStorage.getItem('nl_theme')==='dark') document.documentElement.classList.add('dark');</script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="py-12 px-4">
+  <div class="max-w-4xl mx-auto space-y-10">
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-hairline">
+      <div>
+        <div class="font-mono-tabular text-xs text-brass mb-1">BUKU PANDUAN PEMILIK WEBSITE</div>
+        <h1 class="font-display text-4xl font-semibold text-primary m-0">Panduan Penggunaan Panel Admin &amp; CMS</h1>
+      </div>
+      <div class="flex gap-2">
+        <a href="login.html" class="btn-primary !py-2 !text-xs">Masuk Admin</a>
+        <a href="../index.html" class="btn-outline !py-2 !text-xs">Website Publik</a>
+      </div>
+    </div>
+
+    <div class="surface-card p-6 lg:p-8 space-y-3 text-sm text-secondary">
+      <h2 class="font-display text-2xl font-semibold text-primary m-0">Status Mode DEMO vs Database Asli</h2>
+      <p class="m-0 leading-relaxed">Saat website dibuka tanpa koneksi Supabase, seluruh perubahan yang Anda lakukan di panel admin tersimpan sementara di browser Anda (<code>localStorage</code>) agar mudah diuji dan dipelajari. Saat siap dipublikasikan ke pelanggan, ikuti langkah koneksi di <code>KONFIGURASI_DAN_INTEGRASI.txt</code> dan jalankan skrip SQL di folder <code>database/</code>.</p>
+    </div>
+
+    <div class="space-y-4">
+      <h2 class="font-display text-3xl font-semibold text-primary m-0">Penjelasan Setiap Bagian &amp; Kegunaannya</h2>
+      <div class="overflow-x-auto surface-card p-4 lg:p-6">
+        <table class="w-full text-sm border-collapse min-w-[600px]">
+          <thead>
+            <tr class="border-b border-hairline text-left text-xs text-muted">
+              <th class="py-3 pr-4">Menu Panel Admin</th>
+              <th class="py-3 px-4">Isi di Dalamnya</th>
+              <th class="py-3 px-4">Kegunaan Praktis</th>
+            </tr>
+          </thead>
+          <tbody class="text-secondary align-top">
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">1. Ringkasan</td><td class="py-3 px-4">KPI pesanan baru, sisa kuota, paket terlaris, dan grafik 30 hari.</td><td class="py-3 px-4">Memantau kesehatan operasional perjalanan dalam sekali pandang setiap pagi.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">2. Pesanan &amp; Peserta</td><td class="py-3 px-4">Tabel data masuk, pencarian nama/kode, filter status, catatan, dan tombol Ekspor CSV.</td><td class="py-3 px-4">Memproses alur <em>Pemesanan → Konfirmasi → Berangkat → Selesai</em> dan mengunduh daftar peserta.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">3. Jadwal &amp; Kuota</td><td class="py-3 px-4">Daftar tanggal keberangkatan, kuota total, dan sisa kursi.</td><td class="py-3 px-4">Mencegah jadwal penuh/ganda serta memberi tahu calon tamu berapa kursi tersisa.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">4. Paket &amp; Itinerary</td><td class="py-3 px-4">Daftar paket, harga indikatif, status terbit/draft, dan editor hari itinerary.</td><td class="py-3 px-4">Mengubah harga, menambah rute harian baru, atau menyembunyikan paket musiman sementara.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">5. Titik Penjemputan</td><td class="py-3 px-4">Daftar bandara/dermaga, jam operasional, koordinat, dan link Google Maps.</td><td class="py-3 px-4">Memperbarui meeting point otomatis di halaman publik dan pilihan formulir pemesanan.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">6. Galeri &amp; WebP</td><td class="py-3 px-4">Penghitung kuota foto (maks 30 unik) dan alat kompres foto ke WebP otomatis.</td><td class="py-3 px-4">Menjaga ukuran gambar tetap ringan sehingga kecepatan SEO website optimal.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">7. Promo, Testimoni &amp; FAQ</td><td class="py-3 px-4">Banner pengumuman terjadwal, ulasan tamu, dan daftar tanya-jawab.</td><td class="py-3 px-4">Menjalankan promo musiman di bagian atas web dan memperbarui ulasan terbaru tanpa coding.</td></tr>
+            <tr class="border-b border-hairline"><td class="py-3 pr-4 font-semibold text-primary">8. Pengaturan &amp; SEO</td><td class="py-3 px-4">Nomor WhatsApp, telepon, email, alamat, jam kerja, dan ringkasan konfigurasi SEO.</td><td class="py-3 px-4">Mengganti seluruh identitas kontak demo menjadi data bisnis asli dari satu layar.</td></tr>
+            <tr><td class="py-3 pr-4 font-semibold text-primary">9. Riwayat &amp; Cadangan</td><td class="py-3 px-4">Log aktivitas admin, pemulihan item terhapus, unduh JSON, dan reset demo.</td><td class="py-3 px-4">Keamanan data operasional agar perubahan tidak hilang dan item yang terhapus dapat dipulihkan.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="surface-card p-6 lg:p-8 space-y-3 text-sm text-secondary">
+      <h2 class="font-display text-2xl font-semibold text-primary m-0">Alur Kerja Harian Admin (SOP Singkat)</h2>
+      <ol class="space-y-2 pl-5 m-0 leading-relaxed">
+        <li>Buka tab <strong>Ringkasan</strong> untuk melihat apakah ada pesanan baru atau keberangkatan dekat.</li>
+        <li>Masuk ke <strong>Pesanan &amp; Peserta</strong>, cek bukti transfer manual di WhatsApp Anda, lalu ubah status dari <em>Pemesanan</em> menjadi <em>Konfirmasi</em>.</li>
+        <li>Sesuaikan sisa kursi di <strong>Jadwal &amp; Kuota</strong> agar website publik menampilkan kapasitas terbaru.</li>
+        <li>Sebelum hari keberangkatan, gunakan tombol <strong>Ekspor CSV</strong> untuk mencetak daftar peserta bagi pemandu lapangan.</li>
+        <li>Minimal seminggu sekali, klik <strong>Unduh Cadangan (JSON)</strong> di menu <em>Riwayat &amp; Cadangan</em> sebagai arsip aman.</li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Destinasi — Peta Rasa Travel</title>
+  <meta name="description" content="Lembar detail destinasi Peta Rasa Travel lengkap dengan koordinat, musim terbaik, durasi ideal, akses menuju lokasi, aktivitas utama, dan tips wisata.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://petarasatravel.example/pages/detail-destinasi.html">
+  <meta property="og:title" content="Detail Destinasi — Peta Rasa Travel">
+  <meta property="og:description" content="Panduan akses lokasi, aktivitas, durasi kunjungan, dan tips praktis setiap destinasi Peta Rasa Travel.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://petarasatravel.example/pages/detail-destinasi.html">
+  <meta property="og:image" content="https://petarasatravel.example/assets/images/02-dest-raja-ampat-lagoon.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Detail Destinasi — Peta Rasa Travel">
+  <meta name="twitter:description" content="Highlight lokasi, aktivitas, akses, dan tips wisata.">
+  <meta name="twitter:image" content="https://petarasatravel.example/assets/images/02-dest-raja-ampat-lagoon.jpg">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand-mark" aria-label="Peta Rasa Travel — Beranda">
+        <span class="brand-stamp" aria-hidden="true">PR</span>
+        <span class="brand-name">Peta Rasa Travel</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="../index.html" class="nav-link" data-i18n="nav_home">Beranda</a>
+        <a href="destinasi-wisata.html" class="nav-link" aria-current="page" data-i18n="nav_dest">Destinasi</a>
+        <a href="paket-perjalanan.html" class="nav-link" data-i18n="nav_pkg">Paket</a>
+        <a href="aktivitas-pengalaman.html" class="nav-link" data-i18n="nav_act">Aktivitas</a>
+        <a href="transportasi-akomodasi.html" class="nav-link" data-i18n="nav_stay">Transportasi</a>
+        <a href="tentang-operator.html" class="nav-link" data-i18n="nav_about">Tentang</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilihan bahasa">
+          <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="nav_menu_label">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav-list" aria-label="Navigasi mobile">
+      <a href="../index.html" class="mobile-nav-link" data-i18n="nav_home">Beranda</a>
+      <a href="destinasi-wisata.html" class="mobile-nav-link" aria-current="page" data-i18n="nav_dest">Destinasi</a>
+      <a href="paket-perjalanan.html" class="mobile-nav-link" data-i18n="nav_pkg">Paket</a>
+      <a href="aktivitas-pengalaman.html" class="mobile-nav-link" data-i18n="nav_act">Aktivitas</a>
+      <a href="transportasi-akomodasi.html" class="mobile-nav-link" data-i18n="nav_stay">Transportasi</a>
+      <a href="tentang-operator.html" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a href="https://wa.me/6281200000770" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-wa-link data-i18n="nav_cta_wa">Konsultasi WhatsApp</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html" data-i18n="bc_home">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <a href="destinasi-wisata.html" data-i18n="dest_bc">Destinasi Wisata</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="dd_bc">Detail Destinasi</span>
+        </nav>
+        <p class="mono-meta" style="margin:0 0 8px;" data-i18n="dd_switcher_lbl">Ganti Destinasi:</p>
+        <div id="dest-switcher" class="selector-strip"></div>
+        <span class="mono-meta"><span data-i18n="dd_meta">LEMBAR DESTINASI</span> · <span id="dd-code">PR-01</span></span>
+        <h1 id="dd-title" class="display-h1" style="margin-top:8px;">Teluk Karst Raja Ampat</h1>
+      </div>
+    </section>
+
+    <section id="dest-detail-root" class="section-pad">
+      <div class="container detail-layout">
+        <div>
+          <div id="dest-img-slot" class="arch-frame detail-visual-arch"></div>
+          <div class="spec-grid" style="margin-top:20px;">
+            <div class="spec-cell">
+              <span class="mono-meta" data-i18n="dd_lbl_coords">Koordinat</span>
+              <span id="dd-coords" class="spec-value">0.23° S · 130.51° E</span>
+            </div>
+            <div class="spec-cell">
+              <span class="mono-meta" data-i18n="dd_lbl_region">Wilayah</span>
+              <span id="dd-region" class="spec-value">Papua Barat Daya</span>
+            </div>
+            <div class="spec-cell">
+              <span class="mono-meta" data-i18n="dd_lbl_season">Musim Terbaik</span>
+              <span id="dd-season" class="spec-value">Okt–Apr</span>
+            </div>
+            <div class="spec-cell">
+              <span class="mono-meta" data-i18n="dd_lbl_duration">Durasi Kunjungan</span>
+              <span id="dd-duration" class="spec-value">4–5 Hari</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-panel-stack">
+          <div class="detail-panel">
+            <p id="dd-desc" class="lead-copy" style="margin:0;">Rute bahari lambat menyusuri teluk tenang, titik snorkeling dangkal, serta dermaga kayu tempat nelayan lokal menurunkan hasil tangkapan pagi.</p>
+          </div>
+
+          <div class="detail-panel">
+            <h2 class="display-h3" style="margin-bottom:10px;" data-i18n="dd_access_t">Akses Menuju Lokasi</h2>
+            <p id="dd-access" style="margin:0;">Penerbangan ke Sorong dilanjutkan kapal cepat 2 jam menuju Waisai.</p>
+          </div>
+
+          <div class="detail-panel">
+            <h2 class="display-h3" style="margin-bottom:12px;" data-i18n="dd_act_t">Aktivitas Utama</h2>
+            <ul id="dd-activities" class="check-list"></ul>
+          </div>
+
+          <div class="detail-panel detail-panel-moss">
+            <h2 class="display-h3" style="margin-bottom:10px;" data-i18n="dd_tips_t">Tips Praktis Wisata</h2>
+            <p id="dd-tips" style="margin:0; color:var(--oat-light);">Bawa tabir surya ramah terumbu, tas kering, dan uang tunai pecahan kecil untuk warung pulau.</p>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a id="dd-pkg-link" href="detail-paket.html?id=PKG-01" class="btn btn-primary" data-i18n="dd_cta_pkg">Lihat Paket Terkait</a>
+            <a href="destinasi-wisata.html" class="btn btn-secondary" data-i18n="dd_cta_back">Kembali ke Daftar Destinasi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="brand-mark" style="margin-bottom:14px;">
+            <span class="brand-stamp" aria-hidden="true">PR</span>
+            <span class="brand-name" style="color:var(--oat-light);">Peta Rasa Travel</span>
+          </a>
+          <p style="color:var(--oat-deep); max-width:34ch; font-size:0.92rem;" data-i18n="ft_desc">Demo website perjalanan &amp; wisata kurasi oleh Peta Rasa Travel. Seluruh tarif, alamat, dan nomor kontak adalah contoh demonstrasi.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="ft_nav_t">HALAMAN</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav_home">Beranda</a></li>
+            <li><a href="destinasi-wisata.html" data-i18n="nav_dest">Destinasi</a></li>
+            <li><a href="aktivitas-pengalaman.html" data-i18n="nav_act">Aktivitas</a></li>
+            <li><a href="transportasi-akomodasi.html" data-i18n="nav_stay">Transportasi</a></li>
+            <li><a href="tentang-operator.html" data-i18n="nav_about">Tentang</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="ft_route_t">RUTE &amp; PAKET</h3>
+          <ul class="footer-links">
+            <li><a href="paket-perjalanan.html" data-i18n="nav_pkg">Paket</a></li>
+            <li><a href="detail-paket.html?id=PKG-01">Raja Ampat 4H3M</a></li>
+            <li><a href="detail-paket.html?id=PKG-02">Dieng &amp; Jawa 3H2M</a></li>
+            <li><a href="detail-destinasi.html?slug=jogja-heritage">Yogyakarta Heritage</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="ft_contact_t">KONTAK DEMO</h3>
+          <ul class="footer-links">
+            <li>Jl. Prawirotaman No. 48, Yogyakarta</li>
+            <li><a href="tel:+6281200000770">+62 812-0000-0770</a></li>
+            <li><a href="mailto:halo@petarasatravel.example">halo@petarasatravel.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="ft_copy">© 2026 Peta Rasa Travel · Demo Portofolio (Data Contoh).</span>
+        <span data-i18n="ft_lang_note">Bahasa default: Indonesia (ID)</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fab-stack">
+    <button type="button" id="fab-top" class="fab-top" aria-label="Kembali ke atas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+    </button>
+    <a href="https://wa.me/6281200000770" target="_blank" rel="noopener noreferrer" class="fab-wa" data-wa-link aria-label="WhatsApp Peta Rasa Travel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

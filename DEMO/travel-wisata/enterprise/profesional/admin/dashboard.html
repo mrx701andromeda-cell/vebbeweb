@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Admin &amp; CMS — Nusa Langkah</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' }; if (localStorage.getItem('nl_theme')==='dark') document.documentElement.classList.add('dark');</script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div class="admin-layout">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar p-5 flex flex-col gap-6 lg:sticky lg:top-0 lg:h-screen overflow-y-auto">
+      <div class="flex items-center justify-between gap-2 pb-4 border-b border-hairline">
+        <a href="../index.html" class="flex items-center gap-2 text-primary no-underline">
+          <svg width="24" height="24" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 7L35.5 31H24V7Z" fill="var(--accent-teal)"/>
+            <path d="M24 12.5L14 31H24V12.5Z" fill="var(--accent-brass)"/>
+            <path d="M11 33.5h26c-2.2 4.8-7 7.2-13 7.2s-10.8-2.4-13-7.2Z" fill="currentColor"/>
+          </svg>
+          <div>
+            <div class="font-display text-xl font-semibold leading-none">Nusa Langkah</div>
+            <div class="font-mono-tabular text-[10px] text-brass mt-0.5">ADMIN CMS · DEMO</div>
+          </div>
+        </a>
+        <button type="button" id="admin-theme-btn" class="btn-ghost-icon !w-8 !h-8" aria-label="Ganti Tema">◐</button>
+      </div>
+
+      <nav class="space-y-1 flex-1" id="admin-nav" aria-label="Menu Panel Admin">
+        <button type="button" class="admin-nav-btn is-active" data-tab="overview"><span>Ringkasan</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="bookings"><span>Pesanan &amp; Peserta</span><span id="nav-new-count" class="font-mono-tabular text-[11px] text-brass"></span></button>
+        <button type="button" class="admin-nav-btn" data-tab="departures"><span>Jadwal &amp; Kuota</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="packages"><span>Paket &amp; Itinerary</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="pickups"><span>Titik Penjemputan</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="media"><span>Galeri &amp; WebP</span><span id="nav-img-count" class="font-mono-tabular text-[11px] text-muted">6/30</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="content"><span>Promo, Testimoni &amp; FAQ</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="settings"><span>Pengaturan &amp; SEO</span></button>
+        <button type="button" class="admin-nav-btn" data-tab="backup"><span>Riwayat &amp; Cadangan</span></button>
+        <div class="pt-3 mt-3 border-t border-hairline">
+          <button type="button" class="admin-nav-btn" data-tab="guide"><span>Panduan Penggunaan</span></button>
+        </div>
+      </nav>
+
+      <div class="pt-4 border-t border-hairline space-y-2 text-xs">
+        <a href="../index.html" target="_blank" class="btn-outline w-full !py-2 !text-xs">Lihat Website Publik ↗</a>
+        <button type="button" id="admin-logout" class="btn-outline w-full !py-2 !text-xs">Keluar (Logout)</button>
+      </div>
+    </aside>
+
+    <!-- Main Content Viewport -->
+    <div class="flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 surface-card border-x-0 border-t-0 border-b border-hairline px-5 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="text-[11px] font-mono-tabular text-muted" id="admin-breadcrumb">Panel Admin / Ringkasan</div>
+          <h1 class="font-display text-2xl lg:text-3xl font-semibold text-primary m-0 leading-tight" id="admin-page-title">Ringkasan Operasional</h1>
+        </div>
+        <div class="flex items-center gap-3 text-xs">
+          <a href="panduan.html" target="_blank" class="underline text-accent font-medium whitespace-nowrap">Buku Panduan Lengkap ↗</a>
+          <span class="text-muted hidden sm:inline font-mono-tabular" id="session-timer">Sesi aktif</span>
+        </div>
+      </header>
+
+      <main class="p-5 lg:p-8 flex-1 min-w-0">
+        <div id="admin-view-root" class="space-y-6"></div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

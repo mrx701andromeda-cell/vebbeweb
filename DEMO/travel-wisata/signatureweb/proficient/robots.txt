@@ -1,0 +1,7 @@
+# robots.txt — Rona Rimba Tour (Demo)
+# Ganti domain di baris Sitemap dengan domain final setelah website dipublikasikan.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://GANTI-DOMAIN-FINAL.com/sitemap.xml
