@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JalanJauh Rent">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#4A0E17"/>
+  <rect x="6" y="6" width="52" height="52" rx="12" fill="none" stroke="#B9975B" stroke-width="1.75" stroke-opacity="0.72"/>
+  <path d="M22 18V36C22 41.5 18.5 45 13.5 45" fill="none" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M36 18V37C36 42.2 31.8 46.5 26.5 46.5C24.2 46.5 22.1 45.7 20.4 44.3" fill="none" stroke="#D5BA84" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="46" cy="24" r="4.5" fill="#B9975B"/>
+  <path d="M46 31V45" stroke="#F4EFE6" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

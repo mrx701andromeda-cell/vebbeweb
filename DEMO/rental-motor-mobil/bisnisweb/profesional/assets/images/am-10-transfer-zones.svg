@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F6F4EF"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#0F241C" stroke-width="1.5"/>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#0F241C" stroke-width="1.5"/>
+  <text x="48" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C" letter-spacing="2">PLATE 10 · DELIVERY &amp; PICKUP ZONES</text>
+  <!-- Concentric Brutalist Rings -->
+  <rect x="118" y="128" width="564" height="368" fill="#ECE9E1" stroke="#0F241C" stroke-width="1"/>
+  <rect x="198" y="182" width="404" height="260" fill="#DFDAD0" stroke="#0F241C" stroke-width="1"/>
+  <rect x="288" y="240" width="224" height="144" fill="#0F241C"/>
+  <text x="400" y="302" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#D59A73" letter-spacing="1.5">ZONE A · CORE HUB</text>
+  <text x="400" y="334" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="19" font-weight="700" fill="#ECE9E1">Central &amp; South</text>
+  <text x="400" y="358" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#C9D0CC">Complimentary Drop-off*</text>
+
+  <text x="400" y="216" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F241C" letter-spacing="1.5">ZONE B · HOTELS &amp; BUSINESS DISTRICTS · Rp 100.000 (DEMO)</text>
+  <text x="400" y="160" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F241C" letter-spacing="1.5">ZONE C · SOETTA AIRPORT &amp; BODETABEK · Rp 200.000 (DEMO)</text>
+
+  <circle cx="146" cy="468" r="8" fill="#B8734A"/>
+  <text x="164" y="472" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F241C">SOETTA CGK</text>
+  <circle cx="600" cy="468" r="8" fill="#0F241C"/>
+  <text x="618" y="472" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F241C">HALIM HLP</text>
+  <text x="48" y="556" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4A544F">*ILLUSTRATIVE FEES &amp; COVERAGE RADIUS · SUBJECT TO SCHEDULE CONFIRMATION</text>
+</svg>

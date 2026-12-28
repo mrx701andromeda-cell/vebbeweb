@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#ECE9E1"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#0F241C" stroke-width="1.5"/>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#0F241C" stroke-width="1.5"/>
+  <text x="48" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C" letter-spacing="2">PLATE 07 · FLEET CLASS DIMENSIONS</text>
+  <text x="640" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#B8734A" letter-spacing="1.5">CAR ONLY</text>
+
+  <!-- Grid bars -->
+  <g font-family="DM Sans, sans-serif">
+    <!-- Row 1: City / EV -->
+    <rect x="48" y="114" width="704" height="90" fill="#F6F4EF" stroke="#0F241C" stroke-width="1"/>
+    <text x="72" y="150" font-size="20" font-weight="700" fill="#0F241C">City &amp; Electric</text>
+    <text x="72" y="176" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4A544F">4–5 Seats · 2 Cabin Bags · Automatic</text>
+    <rect x="430" y="140" width="160" height="36" fill="#0F241C"/>
+    <text x="510" y="163" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#ECE9E1">4.0 – 4.3 M</text>
+    <text x="724" y="164" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#B8734A">01</text>
+
+    <!-- Row 2: Executive Sedan -->
+    <rect x="48" y="220" width="704" height="90" fill="#F6F4EF" stroke="#0F241C" stroke-width="1"/>
+    <text x="72" y="256" font-size="20" font-weight="700" fill="#0F241C">Executive Sedan</text>
+    <text x="72" y="282" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4A544F">5 Seats · 3 Luggage · Automatic</text>
+    <rect x="430" y="246" width="210" height="36" fill="#163328"/>
+    <text x="535" y="269" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#ECE9E1">4.6 – 4.9 M</text>
+    <text x="724" y="270" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#B8734A">02</text>
+
+    <!-- Row 3: Family MPV -->
+    <rect x="48" y="326" width="704" height="90" fill="#F6F4EF" stroke="#0F241C" stroke-width="1"/>
+    <text x="72" y="362" font-size="20" font-weight="700" fill="#0F241C">Family MPV</text>
+    <text x="72" y="388" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4A544F">7 Seats · 4 Luggage · Automatic / MT</text>
+    <rect x="430" y="352" width="235" height="36" fill="#B8734A"/>
+    <text x="547" y="375" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C">4.7 – 5.0 M</text>
+    <text x="724" y="376" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#0F241C">03</text>
+
+    <!-- Row 4: Full-Size SUV -->
+    <rect x="48" y="432" width="704" height="90" fill="#0F241C"/>
+    <text x="72" y="468" font-size="20" font-weight="700" fill="#ECE9E1">Executive SUV</text>
+    <text x="72" y="494" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D0CC">5–7 Seats · 4–5 Luggage · AWD Automatic</text>
+    <rect x="430" y="458" width="255" height="36" fill="#D59A73"/>
+    <text x="557" y="481" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C">4.8 – 5.2 M</text>
+    <text x="724" y="482" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700" fill="#D59A73">04</text>
+  </g>
+  <text x="48" y="556" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4A544F">ARAH MOBILITY · ILLUSTRATIVE CLASS SPECIFICATION MATRIX (CARS ONLY)</text>
+</svg>

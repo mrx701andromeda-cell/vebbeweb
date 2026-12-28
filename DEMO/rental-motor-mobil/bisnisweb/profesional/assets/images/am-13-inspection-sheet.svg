@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F6F4EF"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#0F241C" stroke-width="1.5"/>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#0F241C" stroke-width="1.5"/>
+  <text x="48" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C" letter-spacing="2">PLATE 13 · 12-POINT PRE-DISPATCH CHECK</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="12.5" fill="#0F241C">
+    <rect x="48" y="114" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="68" y="147">[OK] 01 · Exterior panels &amp; paint</text>
+    <rect x="412" y="114" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="432" y="147">[OK] 02 · Windshield &amp; wiper blades</text>
+    <rect x="48" y="182" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="68" y="215">[OK] 03 · Tire tread &amp; pressure</text>
+    <rect x="412" y="182" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="432" y="215">[OK] 04 · Brake pads &amp; fluid check</text>
+    <rect x="48" y="250" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="68" y="283">[OK] 05 · Headlights &amp; turn signals</text>
+    <rect x="412" y="250" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="432" y="283">[OK] 06 · Cabin AC &amp; sanitation</text>
+    <rect x="48" y="318" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="68" y="351">[OK] 07 · Engine oil &amp; coolant</text>
+    <rect x="412" y="318" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="432" y="351">[OK] 08 · EV battery / fuel level</text>
+    <rect x="48" y="386" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="68" y="419">[OK] 09 · Spare tire &amp; tool kit</text>
+    <rect x="412" y="386" width="340" height="56" fill="#ECE9E1" stroke="#0F241C"/><text x="432" y="419">[OK] 10 · First aid &amp; triangle</text>
+    <rect x="48" y="454" width="340" height="56" fill="#0F241C"/><text x="68" y="487" fill="#D59A73">[OK] 11 · STNK &amp; insurance copy</text>
+    <rect x="412" y="454" width="340" height="56" fill="#B8734A"/><text x="432" y="487" fill="#0F241C">[OK] 12 · Joint photo documentation</text>
+  </g>
+  <text x="48" y="556" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4A544F">SIGNED DIGITALLY BY CUSTOMER &amp; STAFF AT HANDOVER (ILLUSTRATIVE SHEET)</text>
+</svg>

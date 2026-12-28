@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#0F241C"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#ECE9E1" stroke-opacity="0.3" stroke-width="1"/>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#ECE9E1" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="48" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#D59A73" letter-spacing="2">PLATE 12 · PROTECTION ARCHITECTURE</text>
+  <g font-family="DM Sans, sans-serif">
+    <rect x="48" y="116" width="340" height="190" fill="#163328"/>
+    <text x="72" y="156" font-family="IBM Plex Mono, monospace" font-size="11" fill="#D59A73">01 · BODY &amp; COLLISION</text>
+    <text x="72" y="196" font-size="22" font-weight="700" fill="#ECE9E1">All-Risk Option</text>
+    <text x="72" y="232" font-size="14" fill="#C9D0CC">Optional deductible cap agreed clearly</text>
+    <text x="72" y="256" font-size="14" fill="#C9D0CC">prior to vehicle dispatch.</text>
+
+    <rect x="412" y="116" width="340" height="190" fill="#ECE9E1"/>
+    <text x="436" y="156" font-family="IBM Plex Mono, monospace" font-size="11" fill="#9A5A35">02 · 24H ASSISTANCE</text>
+    <text x="436" y="196" font-size="22" font-weight="700" fill="#0F241C">Roadside Support</text>
+    <text x="436" y="232" font-size="14" fill="#4A544F">Flat tire, battery jump, towing coord.</text>
+    <text x="436" y="256" font-size="14" fill="#4A544F">within operational service zones.</text>
+
+    <rect x="48" y="330" width="340" height="190" fill="#ECE9E1"/>
+    <text x="72" y="370" font-family="IBM Plex Mono, monospace" font-size="11" fill="#9A5A35">03 · REPLACEMENT CAR</text>
+    <text x="72" y="410" font-size="22" font-weight="700" fill="#0F241C">Continuity Guarantee</text>
+    <text x="72" y="446" font-size="14" fill="#4A544F">Equivalent class car subject to</text>
+    <text x="72" y="470" font-size="14" fill="#4A544F">availability if mechanical fault occurs.</text>
+
+    <rect x="412" y="330" width="340" height="190" fill="#B8734A"/>
+    <text x="436" y="370" font-family="IBM Plex Mono, monospace" font-size="11" fill="#0F241C">04 · EXCLUSIONS</text>
+    <text x="436" y="410" font-size="22" font-weight="700" fill="#0F241C">Clear Boundaries</text>
+    <text x="436" y="446" font-size="14" fill="#163328">Excludes off-road misuse, flooding</text>
+    <text x="436" y="470" font-size="14" fill="#163328">entry, or unauthorized drivers.</text>
+  </g>
+  <text x="48" y="556" font-family="IBM Plex Mono, monospace" font-size="11" fill="#C9D0CC">DEMO POLICY VISUAL · REPLACE WITH VERIFIED INSURER TERMS BEFORE LAUNCH</text>
+</svg>

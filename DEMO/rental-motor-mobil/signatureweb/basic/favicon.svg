@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kelana Wheels">
+  <rect width="64" height="64" rx="10" fill="#0B192C"/>
+  <rect x="4" y="4" width="56" height="56" rx="7" fill="none" stroke="#8FB3D0" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#CFE0EE" stroke-width="2.5"/>
+  <circle cx="32" cy="32" r="12" fill="none" stroke="#C4CCD4" stroke-width="1.25"/>
+  <path d="M32 10 L35.5 28.5 L54 32 L35.5 35.5 L32 54 L28.5 35.5 L10 32 L28.5 28.5 Z" fill="#CFE0EE"/>
+  <circle cx="32" cy="32" r="4.5" fill="#0B192C" stroke="#E3E7EB" stroke-width="1.5"/>
+</svg>

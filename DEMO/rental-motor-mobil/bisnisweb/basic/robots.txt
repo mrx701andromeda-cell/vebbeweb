@@ -1,0 +1,5 @@
+# robots.txt untuk Roda Kencana (ganti domain placeholder sebelum publikasi)
+User-agent: *
+Allow: /
+
+Sitemap: https://www.rodakencana-demo.example/sitemap.xml

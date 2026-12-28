@@ -1,0 +1,878 @@
+/* ==========================================================================
+   JalanJauh Rent — Konfigurasi Bisnis & Kamus Bilingual (ID / EN)
+   File ini menyimpan data demo terpusat agar mudah diganti oleh pemilik bisnis.
+   Bahasa default: Bahasa Indonesia ("id").
+   ========================================================================== */
+
+window.JJ_CONFIG = {
+  brandName: "JalanJauh Rent",
+  whatsappNumber: "6281200008800", // GANTI dengan nomor WhatsApp bisnis asli (format 62...)
+  phoneDisplay: "+62 812-0000-8800", // GANTI dengan nomor telepon bisnis
+  email: "halo@jalanjauhrent-demo.id", // GANTI dengan email bisnis asli
+  addressId: "Jl. Ring Road Utara No. 88 (Contoh Data Demo), Sleman, DI Yogyakarta 55283",
+  addressEn: "Jl. Ring Road Utara No. 88 (Sample Demo Data), Sleman, Yogyakarta 55283",
+  hoursId: "Setiap Hari · 07.00 – 22.00 WIB",
+  hoursEn: "Daily · 07:00 – 22:00 WIB",
+  emergencyPhone: "+62 812-0000-8899",
+  mapEmbedUrl: "https://www.google.com/maps?q=-7.7524,110.4090&z=13&output=embed",
+  mapDirectUrl: "https://www.google.com/maps/search/?api=1&query=-7.7524,110.4090",
+  socials: {
+    instagram: "https://instagram.com/jalanjauhrent.demo",
+    tiktok: "https://tiktok.com/@jalanjauhrent.demo",
+    facebook: "https://facebook.com/jalanjauhrent.demo",
+    youtube: "https://youtube.com/@jalanjauhrentdemo"
+  },
+  defaultLang: "id"
+};
+
+/* Katalog 10 foto lokal WebP di assets/images/ (khusus mobil & layanan) */
+window.JJ_GALLERY = [
+  {
+    id: "01",
+    file: "01-hero-armada.webp",
+    category: "armada",
+    title: { id: "Armada Mobil Siap Jalan", en: "Cars Ready to Roll" },
+    alt: {
+      id: "SUV crossover putih JalanJauh Rent terparkir di halaman modern",
+      en: "White crossover SUV from JalanJauh Rent parked in a modern courtyard"
+    },
+    caption: {
+      id: "Armada mobil terawat untuk perjalanan harian maupun luar kota.",
+      en: "Well-maintained car fleet for city commutes and out-of-town trips."
+    }
+  },
+  {
+    id: "02",
+    file: "02-mobil-mpv-keluarga.webp",
+    category: "mobil",
+    title: { id: "MPV Keluarga di Jalur Perbukitan", en: "Family MPV on Scenic Hillside Road" },
+    alt: {
+      id: "Mobil MPV 7 penumpang melaju di jalan beraspal perbukitan hijau",
+      en: "7-seater family MPV driving along a paved green hillside road"
+    },
+    caption: {
+      id: "Kabin lapang 7 penumpang yang stabil untuk agenda wisata keluarga atau perjalanan dinas.",
+      en: "Spacious 7-seater cabin engineered for comfortable family getaways and team travel."
+    }
+  },
+  {
+    id: "03",
+    file: "03-mobil-city-hatchback.webp",
+    category: "mobil",
+    title: { id: "Hatchback Lincah Dalam Kota", en: "Agile City Hatchback" },
+    alt: {
+      id: "Mobil hatchback silver terparkir di depan kafe halaman batu",
+      en: "Silver compact city hatchback parked outside a stone courtyard cafe"
+    },
+    caption: {
+      id: "Hemat bahan bakar, mudah parkir di pusat kota, cocok untuk 2–4 penumpang.",
+      en: "Fuel-efficient and easy to park downtown, ideal for 2–4 passengers."
+    }
+  },
+  {
+    id: "04",
+    file: "04-mobil-compact-suv.webp",
+    category: "mobil",
+    title: { id: "Compact SUV Oxblood Edition", en: "Compact SUV Oxblood Edition" },
+    alt: {
+      id: "Mobil compact SUV warna merah maroon tua di depan dinding arsitektur beton",
+      en: "Deep burgundy compact crossover SUV parked against warm concrete architecture"
+    },
+    caption: {
+      id: "Ground clearance tinggi dan suspensi nyaman untuk rute kombinasi kota hingga perbukitan.",
+      en: "Generous ground clearance and balanced suspension for city and highland routes."
+    }
+  },
+  {
+    id: "05",
+    file: "05-mobil-sedan-eksekutif.webp",
+    category: "mobil",
+    title: { id: "Sedan Eksekutif Kunjungan Tamu", en: "Executive Sedan for Business" },
+    alt: {
+      id: "Sedan warna abu gelap terparkir di bawah kanopi lobby hotel modern",
+      en: "Dark charcoal executive sedan parked under a modern hotel arrival portico"
+    },
+    caption: {
+      id: "Tampilan elegan dan kabin senyap untuk penjemputan klien, tamu acara, atau dinas.",
+      en: "Refined presence and quiet cabin for executive pickups, guests, and formal events."
+    }
+  },
+  {
+    id: "06",
+    file: "06-mobil-van-wisata.webp",
+    category: "mobil",
+    title: { id: "Van Wisata Rombongan", en: "Group Tour Passenger Van" },
+    alt: {
+      id: "Van wisata warna silver champagne terparkir di jalur pegunungan hijau",
+      en: "Champagne-silver passenger van parked along a scenic highland road"
+    },
+    caption: {
+      id: "Kapasitas lega hingga 10–12 penumpang lengkap dengan bagasi ekstra.",
+      en: "Roomy seating for up to 10–12 passengers with generous luggage capacity."
+    }
+  },
+  {
+    id: "11",
+    file: "11-layanan-serah-terima.webp",
+    category: "layanan",
+    title: { id: "Serah Terima Kunci Transparan", en: "Transparent Key Handover" },
+    alt: {
+      id: "Petugas rental menyerahkan kunci mobil kepada pelanggan sambil tersenyum",
+      en: "Rental staff handing a car key fob to a smiling traveler beside a clean vehicle"
+    },
+    caption: {
+      id: "Pemeriksaan fisik bersama dan dokumentasi foto sebelum unit mulai digunakan.",
+      en: "Joint exterior checklist and photo documentation before every departure."
+    }
+  },
+  {
+    id: "12",
+    file: "12-layanan-antar-bandara.webp",
+    category: "layanan",
+    title: { id: "Penjemputan Bandara Tepat Waktu", en: "On-Time Airport Pickup" },
+    alt: {
+      id: "Wisatawan membawa koper menuju mobil MPV putih di area kedatangan bandara",
+      en: "Traveler rolling a suitcase toward a clean white MPV at airport arrival curbside"
+    },
+    caption: {
+      id: "Antar-jemput terjadwal ke bandara, stasiun kereta, maupun lobi hotel sesuai konfirmasi.",
+      en: "Scheduled curbside delivery to airports, train stations, and hotel lobbies."
+    }
+  },
+  {
+    id: "13",
+    file: "13-layanan-inspeksi-unit.webp",
+    category: "layanan",
+    title: { id: "Inspeksi Rutin 24 Titik", en: "24-Point Routine Inspection" },
+    alt: {
+      id: "Teknisi memeriksa tekanan ban mobil di bengkel yang bersih dan terang",
+      en: "Technician checking tire pressure inside a bright tidy inspection bay"
+    },
+    caption: {
+      id: "Tekanan ban, rem, oli, dan kelistrikan dicek berkala sebelum jadwal sewa berikutnya.",
+      en: "Tires, brakes, fluids, and lighting are checked systematically between rentals."
+    }
+  },
+  {
+    id: "14",
+    file: "14-layanan-interior-kabin.webp",
+    category: "layanan",
+    title: { id: "Interior Kabin Bersih & Nyaman", en: "Clean & Comfortable Cabin Interior" },
+    alt: {
+      id: "Interior kabin mobil modern dengan jok kulit cokelat hangat dan dashboard rapi",
+      en: "Clean modern car interior with warm tan seats and organized dashboard"
+    },
+    caption: {
+      id: "Setiap kabin dibersihkan menyeluruh, bebas asap rokok, dan siap menempuh perjalanan jauh.",
+      en: "Every cabin is sanitized, smoke-free, and prepared for long-distance comfort."
+    }
+  }
+];
+
+/* Data 5 unit armada mobil (menggunakan foto lokal dari JJ_GALLERY) */
+window.JJ_FLEET = [
+  {
+    slug: "mpv-keluarga",
+    category: "mobil",
+    transmission: "matic",
+    name: { id: "Grand MPV Keluarga 2.0", en: "Grand Family MPV 2.0" },
+    tier: { id: "Mobil Keluarga · 7 Kursi", en: "Family Car · 7 Seats" },
+    image: "02-mobil-mpv-keluarga.webp",
+    altKey: "02",
+    capacity: { id: "7 Penumpang", en: "7 Passengers" },
+    transmissionLabel: { id: "Otomatis (AT)", en: "Automatic (AT)" },
+    engine: "2.0L Bensin",
+    baggage: { id: "3 Koper Besar", en: "3 Large Bags" },
+    fuel: { id: "Bensin / Pertamax", en: "Petrol (RON 92)" },
+    yearDemo: "2024 (Contoh)",
+    deposit: 500000,
+    priceDaily: 550000,
+    priceWeekly: 3450000,
+    priceMonthly: 11800000,
+    summary: {
+      id: "Pilihan favorit untuk liburan keluarga besar maupun perjalanan bisnis lintas kota dengan kabin luas dan AC double blower.",
+      en: "Our go-to choice for family road trips and intercity business schedules with generous legroom and dual-zone AC."
+    },
+    features: {
+      id: ["AC Double Blower 3 baris", "Layar sentuh Bluetooth & USB-C", "Kamera parkir mundur", "Dongkrak, segitiga pengaman & P3K", "Opsi lepas kunci atau dengan pengemudi"],
+      en: ["3-row dual-zone air conditioning", "Touchscreen with Bluetooth & USB-C", "Rear parking camera", "Jack, warning triangle & first-aid kit", "Self-drive or chauffeur option"]
+    }
+  },
+  {
+    slug: "city-hatchback",
+    category: "mobil",
+    transmission: "matic",
+    name: { id: "Urban Hatchback Compact", en: "Urban Compact Hatchback" },
+    tier: { id: "City Car · 5 Kursi", en: "City Car · 5 Seats" },
+    image: "03-mobil-city-hatchback.webp",
+    altKey: "03",
+    capacity: { id: "5 Penumpang", en: "5 Passengers" },
+    transmissionLabel: { id: "Otomatis (CVT)", en: "Automatic (CVT)" },
+    engine: "1.2L Bensin",
+    baggage: { id: "2 Koper Kabin", en: "2 Cabin Bags" },
+    fuel: { id: "Bensin Irit", en: "Economy Petrol" },
+    yearDemo: "2023 (Contoh)",
+    deposit: 350000,
+    priceDaily: 325000,
+    priceWeekly: 2050000,
+    priceMonthly: 6900000,
+    summary: {
+      id: "Kompak, irit konsumsi bahan bakar, dan lincah bermanuver di jalan kota yang padat maupun area parkir kafe.",
+      en: "Compact, economical, and nimble through busy city streets and tight cafe parking spaces."
+    },
+    features: {
+      id: ["Konsumsi BBM efisien untuk dalam kota", "Audio Android Auto / Apple CarPlay", "Dual SRS Airbag & rem ABS", "Port pengisian daya cepat di kabin", "Gratis konsultasi rute wisata kota"],
+      en: ["Fuel-efficient urban tuning", "Android Auto / Apple CarPlay audio", "Dual SRS airbags & ABS braking", "Fast cabin charging ports", "Complimentary city route guidance"]
+    }
+  },
+  {
+    slug: "compact-suv",
+    category: "mobil",
+    transmission: "matic",
+    name: { id: "Oxblood Compact SUV", en: "Oxblood Compact SUV" },
+    tier: { id: "Crossover SUV · 5 Kursi", en: "Crossover SUV · 5 Seats" },
+    image: "04-mobil-compact-suv.webp",
+    altKey: "04",
+    capacity: { id: "5 Penumpang", en: "5 Passengers" },
+    transmissionLabel: { id: "Otomatis (AT)", en: "Automatic (AT)" },
+    engine: "1.5L Turbo",
+    baggage: { id: "3 Koper Sedang", en: "3 Medium Bags" },
+    fuel: { id: "Bensin (RON 92+)", en: "Petrol (RON 92+)" },
+    yearDemo: "2024 (Contoh)",
+    deposit: 600000,
+    priceDaily: 680000,
+    priceWeekly: 4250000,
+    priceMonthly: 14500000,
+    summary: {
+      id: "Crossover modern berkarakter tegas dengan suspensi empuk untuk perjalanan kota menuju jalur perbukitan dan pantai.",
+      en: "A bold modern crossover with composed suspension equally ready for city boulevards and scenic hills."
+    },
+    features: {
+      id: ["Ground clearance tinggi untuk rute variatif", "Sensor parkir keliling & kamera", "Kontrol stabilitas & Hill Start Assist", "Jok semi-kulit mudah dibersihkan", "Lampu LED siang dan malam yang terang"],
+      en: ["High ground clearance for varied roads", "Surround parking sensors & camera", "Stability control & Hill Start Assist", "Easy-clean leatherette seating", "Full LED daytime & night illumination"]
+    }
+  },
+  {
+    slug: "sedan-eksekutif",
+    category: "mobil",
+    transmission: "matic",
+    name: { id: "Sedan Eksekutif Charcoal", en: "Charcoal Executive Sedan" },
+    tier: { id: "Eksekutif · 4 Kursi", en: "Executive · 4 Seats" },
+    image: "05-mobil-sedan-eksekutif.webp",
+    altKey: "05",
+    capacity: { id: "4 Penumpang", en: "4 Passengers" },
+    transmissionLabel: { id: "Otomatis (AT)", en: "Automatic (AT)" },
+    engine: "2.0L Bensin",
+    baggage: { id: "2 Koper Besar", en: "2 Large Bags" },
+    fuel: { id: "Bensin (RON 95)", en: "Petrol (RON 95)" },
+    yearDemo: "2024 (Contoh)",
+    deposit: 1000000,
+    priceDaily: 1150000,
+    priceWeekly: 7200000,
+    priceMonthly: 24500000,
+    summary: {
+      id: "Kabin kedap suara dan tampilan berwibawa untuk penjemputan tamu VIP, kebutuhan acara resmi, atau kunjungan direksi.",
+      en: "Whisper-quiet cabin and distinguished styling suited for VIP arrivals, formal ceremonies, and executive visits."
+    },
+    features: {
+      id: ["Rekomendasi paket dengan pengemudi rapi", "Air mineral & tisu kabin tersedia", "Jok belakang dengan armrest & AC mandiri", "Kaca film penolak panas optimal", "Jadwal tunggu fleksibel sesuai konfirmasi"],
+      en: ["Recommended with uniformed chauffeur", "Bottled water & cabin tissues included", "Rear armrest & independent air vents", "High-grade solar heat-rejection tint", "Flexible standby window upon confirmation"]
+    }
+  },
+  {
+    slug: "van-wisata",
+    category: "mobil",
+    transmission: "manual",
+    name: { id: "Van Wisata Rombongan", en: "Group Tour Passenger Van" },
+    tier: { id: "Minibus · 10 Kursi", en: "Minibus · 10 Seats" },
+    image: "06-mobil-van-wisata.webp",
+    altKey: "06",
+    capacity: { id: "10 Penumpang", en: "10 Passengers" },
+    transmissionLabel: { id: "Manual (MT)", en: "Manual (MT)" },
+    engine: "2.5L Diesel",
+    baggage: { id: "6 Koper Sedang", en: "6 Medium Bags" },
+    fuel: { id: "Diesel", en: "Diesel" },
+    yearDemo: "2023 (Contoh)",
+    deposit: 800000,
+    priceDaily: 980000,
+    priceWeekly: 6100000,
+    priceMonthly: 20500000,
+    summary: {
+      id: "Solusi hemat untuk outing kantor, rombongan keluarga, atau perjalanan grup dengan kursi individual yang lega.",
+      en: "Practical solution for corporate outings, extended families, and group tours with roomy individual seats."
+    },
+    features: {
+      id: ["Tersedia dengan pengemudi berpengalaman", "Kursi reclining & ventilasi atap penuh", "Ruang bagasi belakang terpisah", "Port USB di baris tengah & belakang", "Cocok untuk itinerary seharian penuh"],
+      en: ["Available with experienced route driver", "Reclining seats & full roof vents", "Dedicated rear luggage compartment", "USB outlets across middle & rear rows", "Tailored for full-day itineraries"]
+    }
+  }
+];
+
+/* Kamus Terjemahan Lengkap ID & EN */
+window.JJ_I18N = {
+  id: {
+    /* Navigation & Chrome */
+    "skip_link": "Lewati ke konten utama",
+    "nav_home": "Beranda",
+    "nav_catalog": "Katalog",
+    "nav_packages": "Paket Sewa",
+    "nav_shuttle": "Antar-Jemput",
+    "nav_area": "Area Layanan",
+    "nav_more": "Informasi",
+    "nav_about": "Tentang Rental",
+    "nav_detail": "Detail Kendaraan",
+    "nav_terms": "Syarat Penyewaan",
+    "nav_guide": "Panduan & FAQ",
+    "nav_safety": "Asuransi & Keamanan",
+    "nav_cta": "Cek Armada",
+    "mobile_group_fleet": "Armada & Layanan",
+    "mobile_group_info": "Panduan & Informasi",
+    "wa_float": "Tanya Unit",
+    "back_to_top": "Kembali ke atas",
+    "footer_tagline": "Rental mobil dengan perawatan berkala, tarif jelas sejak awal, serta serah terima cepat di seluruh zona layanan contoh Yogyakarta.",
+    "footer_col_fleet": "Armada",
+    "footer_col_info": "Informasi",
+    "footer_col_contact": "Kontak Demo",
+    "footer_demo_note": "Catatan Demo: Seluruh alamat, nomor telepon, tarif, dan ulasan adalah data contoh fiktif untuk demonstrasi desain Signature Web Proficient JalanJauh Rent.",
+    "footer_hours_label": "Jam Operasional",
+    "footer_copyright": "© 2026 JalanJauh Rent. Demo portofolio VEBBEWEB (D088).",
+    "footer_built": "Bilingual ID / EN · 10 Halaman",
+    "lightbox_close": "Tutup pratinjau",
+    "lightbox_prev": "Foto sebelumnya",
+    "lightbox_next": "Foto berikutnya",
+
+    /* Shared UI Labels */
+    "lbl_all": "Semua",
+    "lbl_car": "Mobil",
+    "lbl_auto": "Matic / AT",
+    "lbl_manual": "Manual / MT",
+    "lbl_capacity": "Kapasitas",
+    "lbl_transmission": "Transmisi",
+    "lbl_engine": "Mesin",
+    "lbl_baggage": "Bagasi",
+    "lbl_deposit": "Deposit",
+    "lbl_per_day": "/ hari",
+    "lbl_per_week": "/ minggu",
+    "lbl_per_month": "/ bulan",
+    "btn_view_detail": "Lihat Detail",
+    "btn_ask_wa": "Konfirmasi via WhatsApp",
+    "btn_see_catalog": "Lihat Katalog Armada",
+    "btn_see_packages": "Lihat Paket Sewa",
+    "btn_see_terms": "Baca Syarat Sewa",
+    "btn_see_guide": "Panduan Pemesanan",
+    "btn_open_map": "Buka di Google Maps",
+    "btn_reset_filter": "Tampilkan Semua",
+    "notice_availability": "Ketersediaan unit dikonfirmasi manual oleh tim via WhatsApp sebelum pembayaran.",
+
+    /* Page Titles & Descriptions (client-side sync) */
+    "meta_home_title": "JalanJauh Rent — Rental Mobil Terawat",
+    "meta_home_desc": "Sewa mobil harian, mingguan, hingga bulanan dengan antar-jemput bandara dan syarat transparan. Demo website resmi JalanJauh Rent.",
+    "meta_about_title": "Tentang Rental — JalanJauh Rent",
+    "meta_about_desc": "Profil, pengalaman operasional, visi misi, dan komitmen perawatan armada JalanJauh Rent.",
+    "meta_catalog_title": "Katalog Kendaraan — JalanJauh Rent",
+    "meta_catalog_desc": "Pilih city hatchback, MPV keluarga, compact SUV, sedan eksekutif, hingga van wisata lengkap dengan filter transmisi dan tarif sewa.",
+    "meta_detail_title": "Detail Kendaraan — JalanJauh Rent",
+    "meta_detail_desc": "Spesifikasi lengkap, fitur kabin, tarif harian hingga bulanan, dan syarat konfirmasi unit armada JalanJauh Rent.",
+    "meta_packages_title": "Paket Sewa — JalanJauh Rent",
+    "meta_packages_desc": "Bandingkan paket sewa harian, mingguan, dan bulanan beserta layanan termasuk dan kalkulator estimasi biaya.",
+    "meta_terms_title": "Syarat Penyewaan — JalanJauh Rent",
+    "meta_terms_desc": "Dokumen identitas, usia minimum, SIM, deposit keamanan, dan ketentuan penggunaan unit mobil.",
+    "meta_shuttle_title": "Layanan Antar-Jemput — JalanJauh Rent",
+    "meta_shuttle_desc": "Jadwal, zona tarif, dan mekanisme konfirmasi antar-jemput kendaraan ke bandara, stasiun, maupun hotel.",
+    "meta_guide_title": "Panduan Penyewaan & FAQ — JalanJauh Rent",
+    "meta_guide_desc": "Langkah pemesanan mudah, pembayaran, serah terima, pertanyaan umum, dan formulir permintaan unit demo.",
+    "meta_safety_title": "Asuransi & Keamanan — JalanJauh Rent",
+    "meta_safety_desc": "Perlindungan dasar unit, tanggung jawab penyewa, daftar inspeksi 24 titik, dan nomor bantuan darurat jalan.",
+    "meta_area_title": "Area Layanan — JalanJauh Rent",
+    "meta_area_desc": "Jangkauan wilayah operasional, titik penjemputan utama, peta lokasi, dan batas zona layanan JalanJauh Rent.",
+
+    /* HOME */
+    "home_kicker": "Rental Mobil · Yogyakarta (Demo)",
+    "home_h1": "Pilih unit bersih, berangkat tanpa drama.",
+    "home_lead": "Dari city hatchback lincah untuk gang kota sampai MPV lega untuk agenda keluarga. Seluruh unit menjalani inspeksi rutin sebelum kunci berpindah tangan.",
+    "home_hero_caption_kicker": "Armada Terkurasi",
+    "home_hero_caption_title": "Siap antar ke bandara, stasiun, atau lobi hotel Anda.",
+    "home_stat_1_num": "5",
+    "home_stat_1_lbl": "Tipe mobil contoh",
+    "home_stat_2_num": "24",
+    "home_stat_2_lbl": "Titik inspeksi sebelum serah terima",
+    "home_stat_3_num": "07–22",
+    "home_stat_3_lbl": "Jam operasional layanan harian",
+    "home_cat_kicker": "Kategori Armada",
+    "home_cat_title": "Tentukan mobil yang paling pas dengan rencana Anda",
+    "home_cat_car_title": "Armada Mobil",
+    "home_cat_car_desc": "City hatchback, MPV keluarga 7 kursi, compact SUV, sedan eksekutif, hingga van rombongan 10 penumpang.",
+    "home_cat_car_meta": "Mulai Rp325.000 / hari · Lepas kunci atau dengan pengemudi",
+    "home_featured_kicker": "Unit Pilihan",
+    "home_featured_title": "Armada yang paling sering diminta",
+    "home_adv_kicker": "Mengapa JalanJauh Rent",
+    "home_adv_title": "Dirancang rapi agar perjalanan tetap tenang",
+    "home_adv_1_t": "Harga Jelas di Awal",
+    "home_adv_1_d": "Tarif harian, mingguan, bulanan, dan estimasi biaya antar-jemput tertulis rapi tanpa biaya tersembunyi.",
+    "home_adv_2_t": "Inspeksi 24 Titik",
+    "home_adv_2_d": "Tekanan ban, rem, kelistrikan, oli, dan kebersihan kabin dicek sebelum unit diantarkan ke lokasi.",
+    "home_adv_3_t": "Antar-Jemput Zona",
+    "home_adv_3_d": "Pengantaran terjadwal ke bandara, stasiun, atau penginapan di area cakupan dengan bukti foto serah terima.",
+    "home_adv_4_t": "Syarat Realistis",
+    "home_adv_4_d": "Verifikasi KTP & SIM aktif dengan alur dokumen sederhana yang dijelaskan terang sejak sebelum memesan.",
+    "home_pkg_kicker": "Ringkasan Paket",
+    "home_pkg_title": "Pilih durasi sesuai agenda perjalanan",
+    "home_pkg_daily_t": "Harian",
+    "home_pkg_daily_p": "1 – 6 Hari",
+    "home_pkg_daily_d": "Fleksibel untuk liburan akhir pekan, agenda wisuda, atau kunjungan kerja singkat.",
+    "home_pkg_weekly_t": "Mingguan",
+    "home_pkg_weekly_p": "7 – 29 Hari",
+    "home_pkg_weekly_d": "Tarif lebih hemat untuk penjelajahan panjang, proyek lapangan, atau liburan keluarga.",
+    "home_pkg_monthly_t": "Bulanan",
+    "home_pkg_monthly_p": "30 Hari +",
+    "home_pkg_monthly_d": "Prioritas perawatan rutin & unit pengganti sesuai kebijakan untuk mobilitas bisnis.",
+    "home_gal_kicker": "Galeri Visual",
+    "home_gal_title": "Dokumentasi armada & proses layanan",
+    "home_gal_hint": "Klik foto mana saja untuk memperbesar di Lightbox.",
+    "home_testi_kicker": "Cerita Penyewa (Contoh Demo)",
+    "home_testi_1_q": "“Unit MPV diterima tepat waktu di area kedatangan bandara, kabin bersih bebas bau rokok, dan penjelasan depositnya sangat jelas dari awal.”",
+    "home_testi_1_a": "Nadia Pratama · Contoh Ulasan Keluarga · Surabaya",
+    "home_testi_2_q": "“Sewa compact SUV tiga hari buat rute perbukitan, rem responsif dan kabinnya benar-benar bersih serta nyaman dipakai.”",
+    "home_testi_2_a": "Raka Wijaya · Contoh Ulasan Solo Traveler · Bandung",
+    "home_testi_3_q": "“Tim admin cepat mengonfirmasi ketersediaan jadwal kantor kami untuk sewa sedan beserta pengemudi. Koordinasi penjemputan berjalan rapi.”",
+    "home_testi_3_a": "Dimas Santoso · Contoh Ulasan Korporat · Jakarta",
+    "home_cta_kicker": "Langkah Berikutnya",
+    "home_cta_title": "Siap memastikan jadwal dan ketersediaan unit?",
+    "home_cta_desc": "Kirim tanggal pakai, pilihan mobil, serta titik pengantaran. Tim kami akan mengonfirmasi unit yang tersedia.",
+
+    /* ABOUT */
+    "about_kicker": "Tentang Rental",
+    "about_h1": "Mobilitas yang terasa seperti memakai kendaraan sendiri.",
+    "about_lead": "JalanJauh Rent berdiri dari kebutuhan sederhana: penyewa seharusnya tidak perlu menebak kondisi rem, kebersihan kabin, atau aturan deposit saat tiba di kota tujuan.",
+    "about_story_t": "Cerita & Pengalaman Operasional",
+    "about_story_p1": "Sebagai demo bisnis rental mobil di kategori Signature Web Proficient, JalanJauh Rent menggambarkan alur kerja penyedia transportasi lokal yang terstruktur sejak reservasi awal hingga pemeriksaan pengembalian.",
+    "about_story_p2": "Kami memisahkan alur informasi armada, paket durasi, syarat dokumen, antar-jemput, dan kebijakan keamanan agar calon penyewa dapat menilai kecocokan layanan tanpa harus bertanya berulang kali.",
+    "about_vision_t": "Visi",
+    "about_vision_d": "Menjadi layanan rental kendaraan lokal pilihan utama yang dikenal karena kejelasan informasi, kerapian unit, dan komunikasi yang sopan.",
+    "about_mission_t": "Misi",
+    "about_mission_1": "Menjalankan inspeksi teknis berkala pada seluruh unit mobil.",
+    "about_mission_2": "Menyajikan struktur harga, deposit, dan syarat sewa secara terbuka di setiap halaman.",
+    "about_mission_3": "Menghadirkan ketepatan waktu pada layanan antar-jemput bandara, stasiun, dan hotel.",
+    "about_val_kicker": "Komitmen Layanan",
+    "about_val_title": "Empat prinsip kerja tim lapangan",
+    "about_val_1_t": "Bersih Sebelum Berangkat",
+    "about_val_1_d": "Pencucian eksterior, pembersihan kabin, serta sanitasi interior dikerjakan sebelum unit diserahterimakan.",
+    "about_val_2_t": "Dokumentasi Bersama",
+    "about_val_2_d": "Kondisi bodi, indikator BBM, dan kelengkapan dicatat bersama saat pengambilan maupun pengembalian.",
+    "about_val_3_t": "Komunikasi Jujur",
+    "about_val_3_d": "Ketersediaan unit dan estimasi biaya tambahan disampaikan tertulis sebelum konfirmasi final.",
+    "about_val_4_t": "Dukungan Terarah",
+    "about_val_4_d": "Jalur bantuan darurat jelas untuk memandu penyewa jika terjadi kendala teknis di jalan.",
+    "about_gal_t": "Cuplikan Operasional & Armada",
+
+    /* CATALOG */
+    "cat_kicker": "Katalog Kendaraan",
+    "cat_h1": "Temukan mobil sesuai kebutuhan rute.",
+    "cat_lead": "Gunakan penyaring transmisi di bawah ini. Seluruh harga adalah contoh tarif sewa per 24 jam sebelum biaya antar-jemput luar zona.",
+    "cat_filter_trans": "Transmisi",
+    "cat_count_suffix": "unit ditampilkan",
+    "cat_empty": "Tidak ada unit yang cocok dengan kombinasi filter ini.",
+
+    /* DETAIL */
+    "det_kicker": "Detail Kendaraan",
+    "det_selector_lbl": "Pilih Unit Armada",
+    "det_tab_specs": "Spesifikasi",
+    "det_tab_rates": "Tarif & Deposit",
+    "det_tab_features": "Fitur & Kelengkapan",
+    "det_rate_note": "Tarif dapat berubah saat musim liburan panjang (high season). Konfirmasikan jadwal final via WhatsApp.",
+    "det_avail_title": "Status Ketersediaan",
+    "det_avail_desc": "Website ini menampilkan katalog statis tanpa koneksi stok otomatis. Ketersediaan tanggal dipastikan secara manual oleh tim operasional kami.",
+    "det_tbl_duration": "Durasi Sewa",
+    "det_tbl_price": "Tarif Contoh",
+    "det_tbl_note": "Catatan",
+    "det_dur_daily": "Harian (24 jam)",
+    "det_dur_weekly": "Mingguan (7 hari)",
+    "det_dur_monthly": "Bulanan (30 hari)",
+    "det_note_daily": "Cocok untuk agenda singkat",
+    "det_note_weekly": "Hemat hingga ~10% dibanding harian",
+    "det_note_monthly": "Prioritas servis berkala",
+    "det_other_t": "Unit lain yang mungkin cocok",
+
+    /* PACKAGES */
+    "pkg_kicker": "Paket Sewa",
+    "pkg_h1": "Durasi fleksibel dengan komponen biaya yang jelas.",
+    "pkg_lead": "Pilih paket harian, mingguan, atau bulanan, lalu coba kalkulator estimasi cepat untuk melihat gambaran anggaran sebelum menghubungi admin.",
+    "pkg_tab_daily": "Harian",
+    "pkg_tab_weekly": "Mingguan",
+    "pkg_tab_monthly": "Bulanan",
+    "pkg_daily_h": "Paket Harian (1 – 6 Hari)",
+    "pkg_daily_p": "Dirancang untuk wisatawan akhir pekan, kunjungan keluarga, dan perjalanan dinas pendek dengan hitungan 24 jam penuh sejak jam serah terima.",
+    "pkg_weekly_h": "Paket Mingguan (7 – 29 Hari)",
+    "pkg_weekly_p": "Menawarkan potongan tarif bertahap bagi tamu dengan masa tinggal lebih lama, proyek kerja di kota tujuan, maupun road trip bertahap.",
+    "pkg_monthly_h": "Paket Bulanan (30 Hari +)",
+    "pkg_monthly_p": "Solusi mobilitas terencana untuk perusahaan, ekpatriat, atau kebutuhan sementara selama unit pribadi sedang diperbaiki.",
+    "pkg_inc_t": "Sudah Termasuk",
+    "pkg_exc_t": "Belum Termasuk",
+    "pkg_calc_kicker": "Kalkulator Estimasi (Simulasi Frontend)",
+    "pkg_calc_title": "Hitung perkiraan biaya sewa Anda",
+    "pkg_calc_unit": "Pilih Kendaraan",
+    "pkg_calc_days": "Jumlah Hari",
+    "pkg_calc_driver": "Layanan Tambahan",
+    "pkg_calc_opt_self": "Lepas Kunci (Tanpa Pengemudi)",
+    "pkg_calc_opt_driver": "Dengan Pengemudi (+Rp200.000/hari, mobil)",
+    "pkg_calc_opt_shuttle": "Tambah Antar-Jemput Bandara PP (+Rp150.000)",
+    "pkg_calc_res_total": "Estimasi Total",
+    "pkg_calc_res_tier": "Skema Tarif",
+    "pkg_calc_res_deposit": "Estimasi Deposit (dikembalikan)",
+    "pkg_calc_disclaimer": "Simulasi ini hanya perkiraan di sisi browser dan bukan tagihan resmi. Harga final mengikuti konfirmasi jadwal & ketersediaan.",
+
+    /* TERMS */
+    "terms_kicker": "Syarat Penyewaan",
+    "terms_h1": "Ketentuan sederhana agar hak penyewa dan penyedia sama-sama aman.",
+    "terms_lead": "Pelajari dokumen yang dibutuhkan, usia minimum, aturan deposit, serta ketentuan pemakaian sebelum jadwal pengambilan kendaraan.",
+    "terms_tab_car": "Sewa Mobil",
+    "terms_tab_corp": "Korporat / Instansi",
+    "terms_check_t": "Checklist Kesiapan Dokumen",
+    "terms_check_d": "Tandai dokumen yang sudah Anda siapkan agar proses verifikasi lebih cepat:",
+    "terms_check_done": "Dokumen lengkap — siap lanjut konfirmasi unit.",
+    "terms_check_prog": "dokumen ditandai",
+    "terms_rules_t": "Larangan & Aturan Penggunaan",
+    "terms_dep_t": "Ketentuan Deposit & Pengembalian",
+    "terms_dep_d": "Deposit keamanan dibayarkan saat serah terima dan dikembalikan penuh melalui transfer atau tunai setelah pengecekan akhir unit tidak menemukan kerusakan baru, kekurangan BBM signifikan, atau keterlambatan.",
+
+    /* SHUTTLE */
+    "sh_kicker": "Layanan Antar-Jemput",
+    "sh_h1": "Unit siap menunggu di titik kedatangan Anda.",
+    "sh_lead": "Tidak perlu repot mencari transportasi menuju garasi. Tim kami dapat mengantarkan maupun menjemput kembali mobil di bandara, stasiun, atau penginapan.",
+    "sh_tbl_zone": "Zona / Titik",
+    "sh_tbl_area": "Cakupan Contoh",
+    "sh_tbl_car": "Mobil (Sekali Jalan)",
+    "sh_sched_t": "Jadwal & Batas Waktu Konfirmasi",
+    "sh_steps_t": "Mekanisme Konfirmasi Antar-Jemput",
+    "sh_note_t": "Catatan Perubahan Jadwal Penerbangan / Kereta",
+    "sh_note_d": "Jika jadwal kedatangan bergeser, kabari tim kami minimal 2 jam sebelumnya beserta nomor penerbangan atau kereta agar petugas dapat menyesuaikan waktu tunggu tanpa biaya tak terduga.",
+
+    /* GUIDE & FAQ */
+    "guide_kicker": "Panduan Penyewaan & FAQ",
+    "guide_h1": "Lima langkah dari pilih unit sampai pengembalian.",
+    "guide_lead": "Alur pemesanan dirancang singkat dan jelas. Bagian bawah halaman juga menyediakan pertanyaan umum serta formulir permintaan unit demonstrasi.",
+    "guide_steps_t": "Tahapan Penyewaan",
+    "guide_faq_t": "Pertanyaan Umum (FAQ)",
+    "guide_form_kicker": "Formulir Demo (Frontend Only)",
+    "guide_form_title": "Kirim ringkasan kebutuhan unit",
+    "guide_form_note": "Penting: Formulir ini hanya melakukan validasi dan menampilkan ringkasan di browser (tidak tersimpan ke database). Untuk pemesanan nyata, gunakan tombol WhatsApp atau integrasikan backend pada tahap lanjutan.",
+    "f_name": "Nama Lengkap",
+    "f_name_ph": "Contoh: Budi Santoso",
+    "f_phone": "Nomor WhatsApp",
+    "f_phone_ph": "Contoh: 0812xxxxxxxx",
+    "f_unit": "Unit Diminati",
+    "f_date": "Tanggal Mulai",
+    "f_duration": "Durasi (Hari)",
+    "f_pickup": "Lokasi Serah Terima",
+    "f_pickup_ph": "Contoh: Bandara YIA / Stasiun Tugu / Hotel",
+    "f_notes": "Catatan Tambahan",
+    "f_notes_ph": "Misalnya jam tiba, permintaan kursi anak, atau opsi pengemudi",
+    "f_submit": "Buat Ringkasan Permintaan",
+    "f_err_required": "Mohon lengkapi nama, nomor WhatsApp yang valid (min. 9 digit), tanggal mulai, dan lokasi serah terima.",
+    "f_success_prefix": "Ringkasan siap! Data demo berikut belum terkirim ke server otomatis. Klik tombol WhatsApp di bawah untuk meneruskannya secara manual:",
+
+    /* SAFETY */
+    "safe_kicker": "Asuransi & Keamanan",
+    "safe_h1": "Perjalanan tenang dimulai dari pemeriksaan menyeluruh.",
+    "safe_lead": "Pahami perlindungan dasar yang berlaku, tanggung jawab penyewa terhadap risiko pemakaian, standar inspeksi 24 titik kami, serta panduan bantuan darurat.",
+    "safe_cov_t": "Cakupan Perlindungan Dasar",
+    "safe_resp_t": "Tanggung Jawab Penyewa",
+    "safe_insp_t": "Daftar Pemeriksaan 24 Titik",
+    "safe_emg_kicker": "Bantuan Darurat Jalan",
+    "safe_emg_t": "Langkah cepat jika terjadi kendala teknis",
+    "safe_emg_call": "Hotline Darurat (Demo)",
+
+    /* AREA */
+    "area_kicker": "Area Layanan",
+    "area_h1": "Wilayah operasional, titik temu, dan batas jangkauan.",
+    "area_lead": "Peta dan daftar wilayah di bawah ini menggunakan contoh lokasi Yogyakarta sebagai data demo. Ganti koordinat dan alamat sesuai kota bisnis pelanggan.",
+    "area_zones_t": "Cakupan Zona Operasional",
+    "area_pickups_t": "Titik Penjemputan Populer",
+    "area_limits_t": "Batas Jangkauan & Luar Kota",
+    "area_map_t": "Peta Garasi & Titik Temu (Contoh)",
+    "area_contact_t": "Hubungi Tim Operasional"
+  },
+
+  en: {
+    /* Navigation & Chrome */
+    "skip_link": "Skip to main content",
+    "nav_home": "Home",
+    "nav_catalog": "Catalog",
+    "nav_packages": "Packages",
+    "nav_shuttle": "Delivery",
+    "nav_area": "Service Area",
+    "nav_more": "Information",
+    "nav_about": "About Us",
+    "nav_detail": "Vehicle Details",
+    "nav_terms": "Rental Terms",
+    "nav_guide": "Guide & FAQ",
+    "nav_safety": "Safety & Insurance",
+    "nav_cta": "Browse Fleet",
+    "mobile_group_fleet": "Fleet & Services",
+    "mobile_group_info": "Guides & Info",
+    "wa_float": "Ask Fleet",
+    "back_to_top": "Back to top",
+    "footer_tagline": "Car rental with routine maintenance, upfront rates, and prompt handover across our sample Yogyakarta service zones.",
+    "footer_col_fleet": "Fleet",
+    "footer_col_info": "Information",
+    "footer_col_contact": "Demo Contact",
+    "footer_demo_note": "Demo Notice: All addresses, phone numbers, rates, and testimonials are fictional sample data for the JalanJauh Rent Signature Web Proficient portfolio demo.",
+    "footer_hours_label": "Operating Hours",
+    "footer_copyright": "© 2026 JalanJauh Rent. VEBBEWEB portfolio demo (D088).",
+    "footer_built": "Bilingual ID / EN · 10 Pages",
+    "lightbox_close": "Close preview",
+    "lightbox_prev": "Previous photo",
+    "lightbox_next": "Next photo",
+
+    /* Shared UI Labels */
+    "lbl_all": "All",
+    "lbl_car": "Cars",
+    "lbl_auto": "Automatic",
+    "lbl_manual": "Manual",
+    "lbl_capacity": "Capacity",
+    "lbl_transmission": "Transmission",
+    "lbl_engine": "Engine",
+    "lbl_baggage": "Luggage",
+    "lbl_deposit": "Deposit",
+    "lbl_per_day": "/ day",
+    "lbl_per_week": "/ week",
+    "lbl_per_month": "/ month",
+    "btn_view_detail": "View Details",
+    "btn_ask_wa": "Confirm via WhatsApp",
+    "btn_see_catalog": "Browse Fleet Catalog",
+    "btn_see_packages": "Explore Packages",
+    "btn_see_terms": "Read Rental Terms",
+    "btn_see_guide": "Booking Guide",
+    "btn_open_map": "Open in Google Maps",
+    "btn_reset_filter": "Show All Units",
+    "notice_availability": "Unit availability is confirmed manually by our team via WhatsApp before payment.",
+
+    /* Page Titles & Descriptions */
+    "meta_home_title": "JalanJauh Rent — Maintained Car Rental",
+    "meta_home_desc": "Daily, weekly, and monthly car rentals with airport delivery and transparent terms. Official JalanJauh Rent demo website.",
+    "meta_about_title": "About Us — JalanJauh Rent",
+    "meta_about_desc": "Company profile, operational standards, vision, mission, and maintenance commitment of JalanJauh Rent.",
+    "meta_catalog_title": "Vehicle Catalog — JalanJauh Rent",
+    "meta_catalog_desc": "Browse city hatchbacks, family MPVs, compact SUVs, executive sedans, and group vans with transmission filters and rates.",
+    "meta_detail_title": "Vehicle Details — JalanJauh Rent",
+    "meta_detail_desc": "Full specifications, cabin features, daily to monthly rates, and availability confirmation for JalanJauh Rent units.",
+    "meta_packages_title": "Rental Packages — JalanJauh Rent",
+    "meta_packages_desc": "Compare daily, weekly, and monthly rental plans including what is covered plus an instant cost estimator.",
+    "meta_terms_title": "Rental Terms — JalanJauh Rent",
+    "meta_terms_desc": "Required ID documents, minimum age, driver license, security deposit, and usage rules for cars.",
+    "meta_shuttle_title": "Delivery & Pickup — JalanJauh Rent",
+    "meta_shuttle_desc": "Zones, delivery rates, schedule, and confirmation procedure for airport, station, and hotel vehicle drop-offs.",
+    "meta_guide_title": "Rental Guide & FAQ — JalanJauh Rent",
+    "meta_guide_desc": "Five simple booking steps, payment flow, handover checklist, FAQs, and interactive demo request form.",
+    "meta_safety_title": "Safety & Insurance — JalanJauh Rent",
+    "meta_safety_desc": "Basic coverage rules, renter responsibility, 24-point vehicle inspection checklist, and roadside assistance guide.",
+    "meta_area_title": "Service Area — JalanJauh Rent",
+    "meta_area_desc": "Operating zones, popular pickup points, embedded location map, and out-of-town travel boundaries.",
+
+    /* HOME */
+    "home_kicker": "Car Rental · Yogyakarta (Demo)",
+    "home_h1": "Pick a spotless ride, hit the road with ease.",
+    "home_lead": "From agile city hatchbacks for narrow lanes to spacious family MPVs for weekend escapes. Every unit passes a routine inspection before keys change hands.",
+    "home_hero_caption_kicker": "Curated Fleet",
+    "home_hero_caption_title": "Ready for pickup or delivery to airports, stations, and hotels.",
+    "home_stat_1_num": "5",
+    "home_stat_1_lbl": "Sample car types",
+    "home_stat_2_num": "24",
+    "home_stat_2_lbl": "Inspection points before handover",
+    "home_stat_3_num": "07–22",
+    "home_stat_3_lbl": "Daily operating hours (WIB)",
+    "home_cat_kicker": "Fleet Categories",
+    "home_cat_title": "Match the right car to the trip ahead",
+    "home_cat_car_title": "Car Fleet",
+    "home_cat_car_desc": "City hatchbacks, 7-seater family MPVs, compact SUVs, executive sedans, and 10-passenger group vans.",
+    "home_cat_car_meta": "From IDR 325,000 / day · Self-drive or chauffeur",
+    "home_featured_kicker": "Featured Picks",
+    "home_featured_title": "Most requested vehicles",
+    "home_adv_kicker": "Why JalanJauh Rent",
+    "home_adv_title": "Built cleanly for stress-free travel",
+    "home_adv_1_t": "Upfront Pricing",
+    "home_adv_1_d": "Daily, weekly, and monthly rates plus delivery zone estimates are stated clearly before booking.",
+    "home_adv_2_t": "24-Point Check",
+    "home_adv_2_d": "Tires, brakes, lights, fluids, and cabin hygiene are reviewed before every dispatch.",
+    "home_adv_3_t": "Zone Delivery",
+    "home_adv_3_d": "Scheduled drop-off to airports, train stations, or stays with documented handover photos.",
+    "home_adv_4_t": "Clear Requirements",
+    "home_adv_4_d": "Straightforward ID and driver license verification explained plainly before you reserve.",
+    "home_pkg_kicker": "Package Overview",
+    "home_pkg_title": "Choose a duration that fits your schedule",
+    "home_pkg_daily_t": "Daily",
+    "home_pkg_daily_p": "1 – 6 Days",
+    "home_pkg_daily_d": "Flexible option for weekend escapes, ceremonies, or short business stays.",
+    "home_pkg_weekly_t": "Weekly",
+    "home_pkg_weekly_p": "7 – 29 Days",
+    "home_pkg_weekly_d": "Better daily rates for extended travel, fieldwork assignments, or family trips.",
+    "home_pkg_monthly_t": "Monthly",
+    "home_pkg_monthly_p": "30+ Days",
+    "home_pkg_monthly_d": "Scheduled maintenance priority and replacement unit terms for long-term mobility.",
+    "home_gal_kicker": "Visual Gallery",
+    "home_gal_title": "Fleet showcase & service snapshots",
+    "home_gal_hint": "Click any photo to open it in the Lightbox viewer.",
+    "home_testi_kicker": "Renter Notes (Sample Demo)",
+    "home_testi_1_q": "“Our family MPV arrived right on time at airport arrivals, smelled completely fresh inside, and the deposit policy was crystal clear.”",
+    "home_testi_1_a": "Nadia Pratama · Sample Family Review · Surabaya",
+    "home_testi_2_q": "“Rented the compact SUV for three days in the hills—strong brakes and a genuinely clean, comfortable cabin.”",
+    "home_testi_2_a": "Raka Wijaya · Sample Solo Traveler Review · Bandung",
+    "home_testi_3_q": "“Admin confirmed our executive sedan and driver quickly. Pickup coordination outside the hotel lobby was effortless.”",
+    "home_testi_3_a": "Dimas Santoso · Sample Corporate Review · Jakarta",
+    "home_cta_kicker": "Next Step",
+    "home_cta_title": "Ready to check dates and unit availability?",
+    "home_cta_desc": "Share your travel dates, preferred car, and drop-off point. Our team will confirm available options.",
+
+    /* ABOUT */
+    "about_kicker": "About Rental",
+    "about_h1": "Mobility that feels as reliable as driving your own.",
+    "about_lead": "JalanJauh Rent starts from a simple promise: travelers should never guess brake condition, cabin cleanliness, or deposit rules upon arrival.",
+    "about_story_t": "Our Story & Operational Approach",
+    "about_story_p1": "Built as a Signature Web Proficient rental showcase, JalanJauh Rent models how a structured local vehicle rental operates from first inquiry through final return check.",
+    "about_story_p2": "We separate fleet details, rental plans, document requirements, delivery fees, and safety policies clearly so renters can decide confidently without endless back-and-forth.",
+    "about_vision_t": "Vision",
+    "about_vision_d": "To be the trusted local rental partner recognized for clear policies, dependable maintenance, and courteous communication.",
+    "about_mission_t": "Mission",
+    "about_mission_1": "Perform consistent technical inspections across every car in the fleet.",
+    "about_mission_2": "Display rental rates, deposits, and usage requirements transparently on every page.",
+    "about_mission_3": "Deliver punctual vehicle handovers at airports, stations, and partner hotels.",
+    "about_val_kicker": "Service Commitments",
+    "about_val_title": "Four principles guiding our team",
+    "about_val_1_t": "Clean Before Dispatch",
+    "about_val_1_d": "Exterior wash, interior vacuuming, and cabin sanitization happen ahead of every trip.",
+    "about_val_2_t": "Joint Documentation",
+    "about_val_2_d": "Body condition, fuel gauge, and accessories are recorded together at pickup and return.",
+    "about_val_3_t": "Honest Communication",
+    "about_val_3_d": "Availability and any extra zone fees are shared in writing before final confirmation.",
+    "about_val_4_t": "Guided Support",
+    "about_val_4_d": "Clear emergency hotline instructions assist renters whenever roadside issues occur.",
+    "about_gal_t": "Operations & Fleet Moments",
+
+    /* CATALOG */
+    "cat_kicker": "Vehicle Catalog",
+    "cat_h1": "Find the car built for your route.",
+    "cat_lead": "Use the transmission filter below. Prices shown are sample 24-hour rates prior to any outside-zone delivery fees.",
+    "cat_filter_trans": "Transmission",
+    "cat_count_suffix": "units shown",
+    "cat_empty": "No vehicles match this filter combination.",
+
+    /* DETAIL */
+    "det_kicker": "Vehicle Details",
+    "det_selector_lbl": "Select Fleet Unit",
+    "det_tab_specs": "Specifications",
+    "det_tab_rates": "Rates & Deposit",
+    "det_tab_features": "Features & Gear",
+    "det_rate_note": "Rates may vary during peak holiday dates. Please confirm final dates via WhatsApp.",
+    "det_avail_title": "Availability Notice",
+    "det_avail_desc": "This website is a static showcase without live inventory sync. Exact date availability is confirmed manually by our team.",
+    "det_tbl_duration": "Rental Duration",
+    "det_tbl_price": "Sample Rate",
+    "det_tbl_note": "Notes",
+    "det_dur_daily": "Daily (24 hours)",
+    "det_dur_weekly": "Weekly (7 days)",
+    "det_dur_monthly": "Monthly (30 days)",
+    "det_note_daily": "Ideal for brief schedules",
+    "det_note_weekly": "Save up to ~10% vs daily rate",
+    "det_note_monthly": "Priority routine servicing",
+    "det_other_t": "Other units you might like",
+
+    /* PACKAGES */
+    "pkg_kicker": "Rental Packages",
+    "pkg_h1": "Flexible durations with clear inclusions.",
+    "pkg_lead": "Compare daily, weekly, and monthly options, then try our frontend estimator to gauge your budget before contacting our team.",
+    "pkg_tab_daily": "Daily",
+    "pkg_tab_weekly": "Weekly",
+    "pkg_tab_monthly": "Monthly",
+    "pkg_daily_h": "Daily Package (1 – 6 Days)",
+    "pkg_daily_p": "Made for weekend escapes, family visits, and short work trips billed per full 24-hour block starting from handover time.",
+    "pkg_weekly_h": "Weekly Package (7 – 29 Days)",
+    "pkg_weekly_p": "Stepped savings for extended stays, temporary project assignments, or unhurried multi-stop road trips.",
+    "pkg_monthly_h": "Monthly Package (30+ Days)",
+    "pkg_monthly_p": "Planned mobility for businesses, visiting staff, or households needing dependable transport for a full month or more.",
+    "pkg_inc_t": "Included",
+    "pkg_exc_t": "Not Included",
+    "pkg_calc_kicker": "Cost Estimator (Frontend Demo)",
+    "pkg_calc_title": "Estimate your rental total",
+    "pkg_calc_unit": "Select Vehicle",
+    "pkg_calc_days": "Number of Days",
+    "pkg_calc_driver": "Optional Add-On",
+    "pkg_calc_opt_self": "Self-Drive (No Driver)",
+    "pkg_calc_opt_driver": "With Driver (+IDR 200,000/day, cars)",
+    "pkg_calc_opt_shuttle": "Add Round-Trip Airport Delivery (+IDR 150,000)",
+    "pkg_calc_res_total": "Estimated Total",
+    "pkg_calc_res_tier": "Pricing Tier",
+    "pkg_calc_res_deposit": "Refundable Deposit",
+    "pkg_calc_disclaimer": "This estimator runs locally in your browser and is not an official quote. Final pricing follows schedule confirmation.",
+
+    /* TERMS */
+    "terms_kicker": "Rental Requirements",
+    "terms_h1": "Fair rules protecting both renters and vehicles.",
+    "terms_lead": "Review required ID documents, minimum age, deposit rules, and usage policies ahead of vehicle handover.",
+    "terms_tab_car": "Car Rental",
+    "terms_tab_corp": "Corporate / Group",
+    "terms_check_t": "Document Readiness Checklist",
+    "terms_check_d": "Check off items you already have ready to speed up verification:",
+    "terms_check_done": "Checklist complete — ready to confirm a unit.",
+    "terms_check_prog": "items checked",
+    "terms_rules_t": "Usage Rules & Restrictions",
+    "terms_dep_t": "Deposit & Refund Policy",
+    "terms_dep_d": "Security deposits are collected at handover and refunded in full via transfer or cash after final inspection confirms no new damage, major fuel shortage, or overdue return.",
+
+    /* SHUTTLE */
+    "sh_kicker": "Delivery & Pickup",
+    "sh_h1": "Your vehicle waiting right where you arrive.",
+    "sh_lead": "Skip extra transfers to the garage. Our team can deliver and collect cars directly at airports, rail stations, or hotels.",
+    "sh_tbl_zone": "Zone / Point",
+    "sh_tbl_area": "Sample Coverage",
+    "sh_tbl_car": "Car (One-Way)",
+    "sh_sched_t": "Schedule & Confirmation Cutoff",
+    "sh_steps_t": "How Delivery Confirmation Works",
+    "sh_note_t": "Flight or Train Delay Notice",
+    "sh_note_d": "If your arrival changes, let us know at least 2 hours prior with your flight or train code so our dispatcher can adjust waiting windows smoothly.",
+
+    /* GUIDE & FAQ */
+    "guide_kicker": "Rental Guide & FAQ",
+    "guide_h1": "Five clear steps from inquiry to return.",
+    "guide_lead": "Our workflow stays concise and predictable. Below you will also find answers to common questions and a demo inquiry builder.",
+    "guide_steps_t": "Step-by-Step Process",
+    "guide_faq_t": "Frequently Asked Questions",
+    "guide_form_kicker": "Demo Inquiry Form (Frontend Only)",
+    "guide_form_title": "Prepare a rental inquiry summary",
+    "guide_form_note": "Note: This form validates input and builds a local summary in your browser (no database storage). For real booking, use WhatsApp or connect a backend later.",
+    "f_name": "Full Name",
+    "f_name_ph": "e.g., Budi Santoso",
+    "f_phone": "WhatsApp Number",
+    "f_phone_ph": "e.g., +62812xxxxxxxx",
+    "f_unit": "Preferred Vehicle",
+    "f_date": "Start Date",
+    "f_duration": "Duration (Days)",
+    "f_pickup": "Handover Location",
+    "f_pickup_ph": "e.g., YIA Airport / Tugu Station / Hotel",
+    "f_notes": "Additional Notes",
+    "f_notes_ph": "Arrival time, child seat request, or driver request",
+    "f_submit": "Generate Inquiry Summary",
+    "f_err_required": "Please enter your name, a valid WhatsApp number (min. 9 digits), start date, and handover location.",
+    "f_success_prefix": "Summary ready! This demo data is not automatically sent to a server. Click the WhatsApp button below to forward it manually:",
+
+    /* SAFETY */
+    "safe_kicker": "Safety & Insurance",
+    "safe_h1": "Confident travel starts with thorough inspection.",
+    "safe_lead": "Understand baseline coverage, renter responsibilities, our 24-point maintenance checklist, and emergency roadside guidance.",
+    "safe_cov_t": "Basic Protection Scope",
+    "safe_resp_t": "Renter Responsibilities",
+    "safe_insp_t": "24-Point Inspection Checklist",
+    "safe_emg_kicker": "Roadside Assistance",
+    "safe_emg_t": "Quick steps if a mechanical issue arises",
+    "safe_emg_call": "Emergency Hotline (Demo)",
+
+    /* AREA */
+    "area_kicker": "Service Area",
+    "area_h1": "Operating zones, pickup points, and travel limits.",
+    "area_lead": "The map and zone list below use Yogyakarta as sample demo data. Replace coordinates and address details with your actual city.",
+    "area_zones_t": "Operational Zone Overview",
+    "area_pickups_t": "Popular Pickup Points",
+    "area_limits_t": "Coverage Limits & Out-of-Town Travel",
+    "area_map_t": "Garage & Meetup Map (Sample)",
+    "area_contact_t": "Reach Our Operations Team"
+  }
+};

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <rect x="2" y="4" width="48" height="48" rx="14" fill="#070B14"/>
+  <rect x="3" y="5" width="46" height="46" rx="13" stroke="#F97316" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="26" cy="28" r="14" stroke="#F8FAFC" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M15.5 21A13 13 0 0 1 36.5 21" stroke="#F97316" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M36.5 35A13 13 0 0 1 15.5 35" stroke="#F8FAFC" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="26" cy="28" r="4.5" fill="#F97316"/>
+  <text x="64" y="29" fill="#0B1120" font-family="Archivo,system-ui,sans-serif" font-weight="800" font-size="22" letter-spacing="-0.03em">ORBIT</text>
+  <text x="64" y="44" fill="#C2410C" font-family="JetBrains Mono,monospace" font-weight="700" font-size="9.5" letter-spacing="0.22em">AUTO RENTAL</text>
+</svg>

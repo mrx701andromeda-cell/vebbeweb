@@ -1,0 +1,21 @@
+=====================================================================
+KONFIGURASI & INTEGRASI PRODUKSI
+=====================================================================
+
+1. WHATSAPP OTOMATIS
+   - Semua tombol CTA & formulir booking mengarah ke https://wa.me/<NOMOR>.
+   - Ganti nomor pada assets/js/data.js (contoh 6281234567890).
+
+2. GOOGLE ANALYTICS 4 / META PIXEL
+   - Isi ID pengukuran di Admin CMS -> "Pengaturan Website".
+
+3. SUPABASE / POSTGRESQL (OPSIONAL UNTUK MULTI-USER ONLINE)
+   - Jalankan berurutan di SQL Editor:
+     1) database/schema.sql
+     2) database/policies.sql
+     3) database/seed.sql
+   - Salin assets/js/config.example.js menjadi assets/js/config.js dan isi URL + ANON KEY.
+
+4. HOSTING STATIS
+   - Upload seluruh isi folder ke root domain (public_html di cPanel atau Netlify).
+   - Aktifkan HTTPS/SSL dan arahkan halaman error ke 404.html.

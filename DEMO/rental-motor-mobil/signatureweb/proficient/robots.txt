@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://CONTOH-DOMAIN-PELANGGAN.com/sitemap.xml

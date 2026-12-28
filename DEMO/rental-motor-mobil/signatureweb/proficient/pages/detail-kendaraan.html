@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Kendaraan — JalanJauh Rent</title>
+  <meta name="description" content="Spesifikasi lengkap, fitur kabin, tarif harian hingga bulanan, dan syarat konfirmasi unit armada JalanJauh Rent." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://CONTOH-DOMAIN-PELANGGAN.com/pages/detail-kendaraan.html" />
+  <meta property="og:title" content="Detail Kendaraan — JalanJauh Rent" />
+  <meta property="og:description" content="Lihat foto unit, kapasitas, transmisi, fitur, deposit, dan tarif sewa berdasarkan konfirmasi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://CONTOH-DOMAIN-PELANGGAN.com/pages/detail-kendaraan.html" />
+  <meta property="og:image" content="https://CONTOH-DOMAIN-PELANGGAN.com/assets/images/02-mobil-mpv-keluarga.webp" />
+  <meta property="og:locale" content="id_ID" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Detail Kendaraan — JalanJauh Rent" />
+  <meta name="twitter:description" content="Spesifikasi mendalam dan tarif lengkap unit armada JalanJauh Rent." />
+  <meta name="twitter:image" content="https://CONTOH-DOMAIN-PELANGGAN.com/assets/images/02-mobil-mpv-keluarga.webp" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page="detail">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main-content">
+    <section class="section-tight">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:18px">
+          <nav class="breadcrumb" style="margin-bottom:0" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav_home">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <a href="./katalog-kendaraan.html" data-i18n="nav_catalog">Katalog</a>
+            <span aria-hidden="true">/</span>
+            <span data-i18n="nav_detail">Detail Kendaraan</span>
+          </nav>
+
+          <div class="field detail-selector-field">
+            <label for="unit-selector" style="margin:0;white-space:nowrap" data-i18n="det_selector_lbl">Pilih Unit Armada</label>
+            <select id="unit-selector"></select>
+          </div>
+        </div>
+
+        <div id="detail-view"></div>
+
+        <div class="bento-card bento-card-sand" style="margin-top:22px">
+          <h2 class="card-title" style="color:var(--oxblood)" data-i18n="det_avail_title">Status Ketersediaan</h2>
+          <p class="muted" style="margin-top:6px" data-i18n="det_avail_desc">Website ini menampilkan katalog statis tanpa koneksi stok otomatis. Ketersediaan tanggal dipastikan secara manual oleh tim operasional kami.</p>
+        </div>
+
+        <div style="margin-top:42px">
+          <h2 class="section-title" style="margin-bottom:20px" data-i18n="det_other_t">Unit lain yang mungkin cocok</h2>
+          <div id="detail-related" class="bento-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

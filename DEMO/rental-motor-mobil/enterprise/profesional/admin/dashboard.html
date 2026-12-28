@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard CMS &amp; SEO — Orbit Mobility</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="background:var(--bg)">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div style="margin-bottom:18px">
+        <a href="../index.html"><img src="../assets/icons/orbit-logo.svg" alt="Orbit Mobility" style="height:32px;width:auto"></a>
+        <div class="eyebrow" style="margin-top:8px">CMS &amp; SEO Studio</div>
+      </div>
+      <nav style="display:grid;gap:4px;flex:1" aria-label="Menu Admin">
+        <button type="button" class="admin-nav-btn" data-admin-tab="ringkasan">📊 Ringkasan</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="pesanan">🧾 Pesanan Masuk</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="armada">🚗 Kelola Armada</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="jadwal">📅 Jadwal &amp; Servis</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="konten">🖼 Konten CMS &amp; Media</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="seo">🔎 Pusat SEO</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="pengaturan">⚙ Pengaturan Website</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="riwayat">🗄 Riwayat &amp; Backup</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="panduan">📘 Panduan Penggunaan</button>
+      </nav>
+      <div style="padding-top:14px;border-top:1px solid var(--border);display:grid;gap:6px">
+        <a class="btn btn-secondary btn-sm" href="../index.html" target="_blank">Lihat Website ↗</a>
+        <button type="button" class="btn btn-ghost btn-sm" id="admin-logout" style="color:var(--danger)">Keluar (Logout)</button>
+      </div>
+    </aside>
+    <div class="admin-content">
+      <header class="admin-topbar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <strong style="font-size:0.95rem">Panel Admin Orbit Mobility</strong>
+          <select id="admin-mobile-tab" class="select" aria-label="Pilih menu admin" style="padding:6px 10px;font-size:0.82rem;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text)">
+            <option value="ringkasan">Ringkasan</option>
+            <option value="pesanan">Pesanan Masuk</option>
+            <option value="armada">Kelola Armada</option>
+            <option value="jadwal">Jadwal &amp; Servis</option>
+            <option value="konten">Konten CMS</option>
+            <option value="seo">Pusat SEO</option>
+            <option value="pengaturan">Pengaturan</option>
+            <option value="riwayat">Riwayat &amp; Backup</option>
+            <option value="panduan">Panduan Penggunaan</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-secondary btn-sm" href="panduan-admin.html" target="_blank">Panduan Cetak</a>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Ubah tema">☾</button>
+        </div>
+      </header>
+      <main class="admin-main" id="admin-main"></main>
+    </div>
+  </div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

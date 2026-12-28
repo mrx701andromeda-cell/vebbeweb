@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#ECE9E1"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#0F241C" stroke-width="1.5"/>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#0F241C" stroke-width="1.5"/>
+  <text x="48" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C" letter-spacing="2">PLATE 09 · VERIFICATION CHECKLIST</text>
+  <g font-family="DM Sans, sans-serif">
+    <rect x="48" y="122" width="336" height="190" fill="#F6F4EF" stroke="#0F241C" stroke-width="1"/>
+    <rect x="48" y="122" width="54" height="54" fill="#0F241C"/>
+    <text x="75" y="156" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#D59A73">01</text>
+    <text x="120" y="156" font-size="20" font-weight="700" fill="#0F241C">Identity (KTP / Passport)</text>
+    <text x="72" y="218" font-size="14" fill="#4A544F">Original valid Indonesian e-KTP or</text>
+    <text x="72" y="242" font-size="14" fill="#4A544F">international passport for verification</text>
+    <text x="72" y="266" font-size="14" fill="#4A544F">prior to key handover.</text>
+
+    <rect x="416" y="122" width="336" height="190" fill="#F6F4EF" stroke="#0F241C" stroke-width="1"/>
+    <rect x="416" y="122" width="54" height="54" fill="#B8734A"/>
+    <text x="443" y="156" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#0F241C">02</text>
+    <text x="488" y="156" font-size="20" font-weight="700" fill="#0F241C">Driver License (SIM A)</text>
+    <text x="440" y="218" font-size="14" fill="#4A544F">Active SIM A (or International Driving</text>
+    <text x="440" y="242" font-size="14" fill="#4A544F">Permit for cars) required strictly for</text>
+    <text x="440" y="266" font-size="14" fill="#4A544F">all self-drive car bookings.</text>
+
+    <rect x="48" y="338" width="336" height="184" fill="#0F241C"/>
+    <text x="72" y="384" font-family="IBM Plex Mono, monospace" font-size="12" fill="#D59A73">03 · MINIMUM AGE</text>
+    <text x="72" y="446" font-size="52" font-weight="700" fill="#ECE9E1">21+</text>
+    <text x="72" y="484" font-size="13" fill="#C9D0CC">Years for self-drive standard &amp; executive fleet</text>
+
+    <rect x="416" y="338" width="336" height="184" fill="#163328"/>
+    <text x="440" y="384" font-family="IBM Plex Mono, monospace" font-size="12" fill="#D59A73">04 · REFUNDABLE DEPOSIT</text>
+    <text x="440" y="440" font-size="30" font-weight="700" fill="#ECE9E1">1× Day</text>
+    <text x="440" y="484" font-size="13" fill="#C9D0CC">Returned within 24h after post-return inspection</text>
+  </g>
+  <text x="48" y="556" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4A544F">ILLUSTRATIVE POLICY SUMMARY · CONFIRM FULL AGREEMENT BEFORE PICKUP</text>
+</svg>

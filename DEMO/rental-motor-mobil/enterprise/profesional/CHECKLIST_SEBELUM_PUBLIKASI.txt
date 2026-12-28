@@ -1,0 +1,14 @@
+=====================================================================
+CHECKLIST SEBELUM PUBLIKASI KE DOMAIN ASLI
+=====================================================================
+
+[ ] Ganti semua teks "contoh-domain-anda.com" dengan domain asli Anda.
+[ ] Ganti nomor WhatsApp, email, alamat showroom, dan jam operasional.
+[ ] Ganti 30 foto demo mobil WebP di assets/images/ dengan foto asli armada Anda.
+[ ] Perbarui harga sewa harian/mingguan/bulanan dan syarat SIM A / deposit.
+[ ] Periksa setiap halaman di Admin CMS -> "Pusat SEO" hingga skor optimal.
+[ ] Uji formulir pemesanan mobil di pages/pemesanan-kendaraan.html.
+[ ] Uji tombol WhatsApp di desktop maupun ponsel.
+[ ] Uji Light Mode, Dark Mode, serta tombol ganti bahasa ID / EN.
+[ ] Hapus label "Demo / Contoh" setelah data asli dimasukkan.
+[ ] Daftarkan sitemap.xml ke Google Search Console setelah domain aktif.

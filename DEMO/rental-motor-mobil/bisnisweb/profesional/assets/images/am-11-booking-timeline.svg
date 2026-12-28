@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#ECE9E1"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#0F241C" stroke-width="1.5"/>
+  <line x1="24" y1="78" x2="776" y2="78" stroke="#0F241C" stroke-width="1.5"/>
+  <text x="48" y="57" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C" letter-spacing="2">PLATE 11 · FIVE-STEP BOOKING WORKFLOW</text>
+  <line x1="68" y1="296" x2="732" y2="296" stroke="#0F241C" stroke-width="2"/>
+  <g font-family="DM Sans, sans-serif">
+    <g transform="translate(56,144)">
+      <rect width="124" height="124" fill="#0F241C"/>
+      <text x="16" y="34" font-family="IBM Plex Mono, monospace" font-size="12" fill="#D59A73">01</text>
+      <text x="16" y="74" font-size="16" font-weight="700" fill="#ECE9E1">Choose</text>
+      <text x="16" y="96" font-size="16" font-weight="700" fill="#ECE9E1">Car Model</text>
+      <circle cx="62" cy="152" r="9" fill="#B8734A"/>
+    </g>
+    <g transform="translate(196,326)">
+      <rect width="124" height="124" fill="#F6F4EF" stroke="#0F241C" stroke-width="1.5"/>
+      <text x="16" y="34" font-family="IBM Plex Mono, monospace" font-size="12" fill="#9A5A35">02</text>
+      <text x="16" y="74" font-size="16" font-weight="700" fill="#0F241C">Verify</text>
+      <text x="16" y="96" font-size="16" font-weight="700" fill="#0F241C">Schedule</text>
+      <circle cx="62" cy="-30" r="9" fill="#0F241C"/>
+    </g>
+    <g transform="translate(336,144)">
+      <rect width="124" height="124" fill="#163328"/>
+      <text x="16" y="34" font-family="IBM Plex Mono, monospace" font-size="12" fill="#D59A73">03</text>
+      <text x="16" y="74" font-size="16" font-weight="700" fill="#ECE9E1">Docs &amp;</text>
+      <text x="16" y="96" font-size="16" font-weight="700" fill="#ECE9E1">Payment</text>
+      <circle cx="62" cy="152" r="9" fill="#B8734A"/>
+    </g>
+    <g transform="translate(476,326)">
+      <rect width="124" height="124" fill="#F6F4EF" stroke="#0F241C" stroke-width="1.5"/>
+      <text x="16" y="34" font-family="IBM Plex Mono, monospace" font-size="12" fill="#9A5A35">04</text>
+      <text x="16" y="74" font-size="16" font-weight="700" fill="#0F241C">Inspect &amp;</text>
+      <text x="16" y="96" font-size="16" font-weight="700" fill="#0F241C">Handover</text>
+      <circle cx="62" cy="-30" r="9" fill="#0F241C"/>
+    </g>
+    <g transform="translate(616,144)">
+      <rect width="124" height="124" fill="#B8734A"/>
+      <text x="16" y="34" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0F241C">05</text>
+      <text x="16" y="74" font-size="16" font-weight="700" fill="#0F241C">Return &amp;</text>
+      <text x="16" y="96" font-size="16" font-weight="700" fill="#0F241C">Refund</text>
+      <circle cx="62" cy="152" r="9" fill="#0F241C"/>
+    </g>
+  </g>
+  <text x="48" y="556" font-family="IBM Plex Mono, monospace" font-size="11" fill="#4A544F">BOOKING CONFIRMATION HANDLED VIA WHATSAPP · NO ONLINE PAYMENT GATEWAY</text>
+</svg>

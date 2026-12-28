@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinetik Rental — Rental Mobil Eksekutif &amp; Harian Terkurasi</title>
+  <meta name="description" content="Kinetik Rental menghadirkan layanan sewa mobil eksekutif, SUV, MPV korporat, dan mobil listrik dengan standar inspeksi ketat, lepas kunci atau sopir, serta antar-jemput bandara.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kinetikrental.example/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kinetik Rental">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://kinetikrental.example/">
+  <meta property="og:title" content="Kinetik Rental — Rental Mobil Eksekutif &amp; Harian Terkurasi">
+  <meta property="og:description" content="Sewa mobil eksekutif, SUV touring, MPV korporat, dan mobil listrik dengan inspeksi 32 titik, lepas kunci atau sopir, serta antar-jemput bandara.">
+  <meta property="og:image" content="https://kinetikrental.example/assets/images/hero-obsidian-sedan.webp">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kinetik Rental — Rental Mobil Eksekutif &amp; Harian Terkurasi">
+  <meta name="twitter:description" content="Armada mobil terkurasi dengan inspeksi 32 titik, opsi lepas kunci atau sopir, serta antar-jemput bandara.">
+  <meta name="twitter:image" content="https://kinetikrental.example/assets/images/hero-obsidian-sedan.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "name": "Kinetik Rental",
+    "url": "https://kinetikrental.example/",
+    "image": "https://kinetikrental.example/assets/images/hero-obsidian-sedan.webp",
+    "telephone": "+62-812-0000-0520",
+    "email": "halo@kinetikrental.example",
+    "priceRange": "Rp1450000-Rp2450000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Senopati Raya No. 48, Kebayoran Baru",
+      "addressLocality": "Jakarta Selatan",
+      "postalCode": "12110",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -6.2305,
+      "longitude": 106.8095
+    },
+    "openingHours": "Mo-Su 07:00-22:00",
+    "description": "Layanan rental mobil eksekutif, SUV, MPV korporat, dan mobil listrik (data demo)."
+  }
+  </script>
+</head>
+<body data-page="index" class="has-story-rail">
+  <a class="skip-link" href="#main-content" data-i18n="nav.skip">Lewati ke konten utama</a>
+
+  <header class="site-header site-header--dark">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html" aria-label="Kinetik Rental">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="10" fill="#1E293B"/>
+          <path d="M18 14V50" stroke="#F4F6F8" stroke-width="5" stroke-linecap="square"/>
+          <path d="M46 14L23 32L46 50" stroke="#F4F6F8" stroke-width="5" stroke-linecap="square"/>
+          <rect x="44" y="45" width="7" height="5" fill="#B9F527"/>
+        </svg>
+        <span>KINETIK</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a class="nav-link active" href="index.html" data-i18n="nav.home">Beranda</a>
+        <a class="nav-link" href="pages/tentang.html" data-i18n="nav.about">Tentang</a>
+        <a class="nav-link" href="pages/katalog.html" data-i18n="nav.catalog">Katalog</a>
+        <a class="nav-link" href="pages/detail-kendaraan.html" data-i18n="nav.detail">Detail</a>
+        <a class="nav-link" href="pages/paket-sewa.html" data-i18n="nav.packages">Paket</a>
+        <a class="nav-link" href="pages/syarat-penyewaan.html" data-i18n="nav.terms">Syarat</a>
+        <a class="nav-link" href="pages/antar-jemput.html" data-i18n="nav.delivery">Antar-Jemput</a>
+        <a class="nav-link" href="pages/panduan-penyewaan.html" data-i18n="nav.guide">Panduan</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang-switch="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-lime btn-sm header-cta" href="pages/panduan-penyewaan.html" data-i18n="nav.cta">Cek Unit</a>
+        <button type="button" class="mobile-toggle" id="mobile-menu-open" data-i18n-aria="nav.menuOpen" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="story-rail" aria-label="Chapter Navigation">
+    <div class="rail-progress-track" aria-hidden="true">
+      <div class="rail-progress-fill" id="rail-progress-fill"></div>
+    </div>
+    <nav class="rail-chapters">
+      <a class="rail-link active" href="#ch-01" aria-label="Chapter 01">01</a>
+      <a class="rail-link" href="#ch-02" aria-label="Chapter 02">02</a>
+      <a class="rail-link" href="#ch-03" aria-label="Chapter 03">03</a>
+      <a class="rail-link" href="#ch-04" aria-label="Chapter 04">04</a>
+      <a class="rail-link" href="#ch-05" aria-label="Chapter 05">05</a>
+      <a class="rail-link" href="#ch-06" aria-label="Chapter 06">06</a>
+    </nav>
+    <span class="rail-axis-label" data-i18n="home.railAxis">KINETIK · MOBIL</span>
+  </aside>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" data-i18n-aria="nav.drawerLabel" aria-label="Navigasi Utama">
+      <div class="mobile-drawer-top">
+        <span class="brand-link" style="color:var(--glacier-pure);">KINETIK</span>
+        <button type="button" class="mobile-close" id="mobile-menu-close" data-i18n-aria="nav.menuClose" aria-label="Tutup menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a class="mobile-nav-link active" href="index.html"><span class="num">01</span><span data-i18n="nav.home">Beranda</span></a>
+        <a class="mobile-nav-link" href="pages/tentang.html"><span class="num">02</span><span data-i18n="nav.about">Tentang</span></a>
+        <a class="mobile-nav-link" href="pages/katalog.html"><span class="num">03</span><span data-i18n="nav.catalog">Katalog</span></a>
+        <a class="mobile-nav-link" href="pages/detail-kendaraan.html"><span class="num">04</span><span data-i18n="nav.detail">Detail</span></a>
+        <a class="mobile-nav-link" href="pages/paket-sewa.html"><span class="num">05</span><span data-i18n="nav.packages">Paket</span></a>
+        <a class="mobile-nav-link" href="pages/syarat-penyewaan.html"><span class="num">06</span><span data-i18n="nav.terms">Syarat</span></a>
+        <a class="mobile-nav-link" href="pages/antar-jemput.html"><span class="num">07</span><span data-i18n="nav.delivery">Antar-Jemput</span></a>
+        <a class="mobile-nav-link" href="pages/panduan-penyewaan.html"><span class="num">08</span><span data-i18n="nav.guide">Panduan</span></a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a class="btn btn-lime btn-full" data-wa-default target="_blank" rel="noopener noreferrer" href="https://wa.me/6281200000520" data-i18n="common.askWa">Tanya via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="hero-cinema" id="ch-01" data-chapter="01">
+      <div class="hero-media">
+        <img src="assets/images/hero-obsidian-sedan.webp" alt="Sedan Eksekutif Obsidian Kinetik Rental di paviliun beton minimalis" fetchpriority="high" decoding="async" width="1376" height="768">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="container">
+          <div class="hero-layout">
+            <div>
+              <p class="hero-kicker" data-i18n="home.kicker">01 — Rental Mobil Terkurasi · Jakarta Selatan (Demo)</p>
+              <h1 class="hero-title" data-i18n="home.title">Presisi di setiap kilometer perjalanan.</h1>
+              <p class="hero-lead" data-i18n="home.lead">Armada mobil eksekutif, SUV touring, MPV lounge, dan kendaraan listrik yang dirawat dengan inspeksi 32 titik. Siap lepas kunci atau dengan sopir berpengalaman.</p>
+              <div class="hero-cta-row">
+                <a class="btn btn-lime" href="pages/katalog.html" data-i18n="home.ctaPrimary">Jelajahi Katalog Mobil</a>
+                <a class="btn btn-outline-light" href="pages/panduan-penyewaan.html" data-i18n="home.ctaSecondary">Panduan &amp; WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="hero-aside-note">
+              <div class="hero-spec-line"><span class="k" data-i18n="home.spec1k">Fokus Armada</span><span class="v" data-i18n="home.spec1v">Khusus Mobil (6 Tipe)</span></div>
+              <div class="hero-spec-line"><span class="k" data-i18n="home.spec2k">Inspeksi Unit</span><span class="v" data-i18n="home.spec2v">32 Titik Pra-Serah</span></div>
+              <div class="hero-spec-line"><span class="k" data-i18n="home.spec3k">Opsi Sewa</span><span class="v" data-i18n="home.spec3v">Lepas Kunci / Sopir</span></div>
+              <div class="hero-spec-line"><span class="k" data-i18n="home.spec4k">Cakupan Demo</span><span class="v" data-i18n="home.spec4v">Jabodetabek &amp; Bandara</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-fact-strip" aria-label="Ringkasan Armada">
+      <div class="container" style="padding-inline:0;">
+        <div class="fact-grid">
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact1v">06</div>
+            <div class="fact-label" data-i18n="home.fact1l">Kategori &amp; unit mobil terkurasi</div>
+          </div>
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact2v">32</div>
+            <div class="fact-label" data-i18n="home.fact2l">Titik pemeriksaan teknis rutin</div>
+          </div>
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact3v">24j</div>
+            <div class="fact-label" data-i18n="home.fact3l">Jadwal antar-jemput bandara konfirmasi</div>
+          </div>
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact4v">100%</div>
+            <div class="fact-label" data-i18n="home.fact4l">Kabin bebas asap rokok &amp; disanitasi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-backdrop-light" id="ch-02" data-chapter="02">
+      <div class="container">
+        <div class="measure-rule">
+          <span class="measure-index">02 · KINETIK FLEET</span>
+          <span class="measure-meta" data-i18n="home.spec1v">Khusus Mobil (6 Tipe)</span>
+        </div>
+        <div class="chapter-header reveal">
+          <div class="chapter-numeral chapter-numeral-muted">02</div>
+          <h2 class="chapter-title" data-i18n="home.ch02Title">Armada unggulan untuk setiap kebutuhan agenda.</h2>
+          <p class="chapter-summary" data-i18n="home.ch02Sum">Mulai dari sedan eksekutif untuk rapat penting hingga SUV tangguh dan mobil listrik bebas emisi. Tidak ada sepeda motor — fokus penuh pada kenyamanan roda empat.</p>
+        </div>
+
+        <div class="fleet-highlight-grid" id="home-fleet-grid"></div>
+
+        <div style="margin-top:36px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+          <p class="micro-label" data-i18n="common.demoDisclaimer">Catatan demo: Seluruh harga, ketersediaan, nomor kontak, dan alamat adalah contoh untuk demonstrasi website.</p>
+          <a class="btn btn-slate" href="pages/katalog.html" data-i18n="common.viewAllFleet">Lihat Semua Armada</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="ch-03" data-chapter="03">
+      <div class="container">
+        <div class="measure-rule">
+          <span class="measure-index">03 · OPERATIONS</span>
+          <span class="measure-meta">32-POINT STANDARD</span>
+        </div>
+        <div class="split-grid reveal">
+          <div class="split-media">
+            <div class="photo-frame aspect-4x3">
+              <img src="assets/images/interior-cockpit-slate.webp" alt="Kabin dark slate terawat pada unit sedan bisnis Kinetik Rental" loading="lazy" decoding="async" width="1200" height="896">
+              <div class="photo-caption-layer">
+                <div>
+                  <span class="photo-caption-title" style="display:block;">Meridian Business Cockpit</span>
+                  <span class="photo-caption-meta" style="display:block;">32-Point Cabin Check</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-copy">
+            <div class="chapter-numeral chapter-numeral-muted" style="font-size:3.25rem;">03</div>
+            <h2 class="chapter-title" data-i18n="home.ch03Title">Standar operasional yang tenang, rapi, dan terukur.</h2>
+            <p class="chapter-summary" data-i18n="home.ch03Sum">Setiap unit dikelola seperti kendaraan pribadi: jadwal servis tercatat, interior disterilkan sebelum kunci diserahkan, dan biaya dijelaskan sejak awal.</p>
+            <div class="feature-list">
+              <div class="feature-row">
+                <span class="feature-num">01</span>
+                <div>
+                  <h3 class="feature-title" data-i18n="home.adv1t">Inspeksi 32 Titik Sebelum Jalan</h3>
+                  <p class="feature-desc" data-i18n="home.adv1d">Pengecekan rem, tekanan ban, cairan mesin, baterai EV, AC, serta fungsi lampu dilakukan dan dicatat sebelum serah terima.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <span class="feature-num">02</span>
+                <div>
+                  <h3 class="feature-title" data-i18n="home.adv2t">Struktur Tarif Transparan</h3>
+                  <p class="feature-desc" data-i18n="home.adv2d">Rincian sewa dasar, opsi sopir, deposit jaminan, dan zona antar-jemput tertulis jelas tanpa biaya tersembunyi.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <span class="feature-num">03</span>
+                <div>
+                  <h3 class="feature-title" data-i18n="home.adv3t">Pengantaran Tepat Waktu</h3>
+                  <p class="feature-desc" data-i18n="home.adv3d">Tersedia layanan antar-jemput ke bandara, hotel, kantor, atau kediaman berdasarkan jadwal yang dikonfirmasi tim.</p>
+                </div>
+              </div>
+              <div class="feature-row">
+                <span class="feature-num">04</span>
+                <div>
+                  <h3 class="feature-title" data-i18n="home.adv4t">Bantuan Responsif Selama Sewa</h3>
+                  <p class="feature-desc" data-i18n="home.adv4d">Akses langsung ke koordinator operasional melalui WhatsApp untuk perpanjangan durasi atau panduan perjalanan.</p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <a class="btn btn-outline-dark" href="pages/tentang.html" data-i18n="home.advLink">Pelajari Profil &amp; Standar Kami</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid-backdrop-light" id="ch-04" data-chapter="04">
+      <div class="container">
+        <div class="measure-rule">
+          <span class="measure-index">04 · RENTAL PACKAGES</span>
+          <span class="measure-meta">24H · 7D · 30D</span>
+        </div>
+        <div class="chapter-header reveal">
+          <div class="chapter-numeral chapter-numeral-muted">04</div>
+          <h2 class="chapter-title" data-i18n="home.ch04Title">Pilihan durasi fleksibel tanpa kerumitan.</h2>
+          <p class="chapter-summary" data-i18n="home.ch04Sum">Sesuaikan durasi sewa dengan ritme bisnis atau liburan Anda — harian, mingguan, maupun bulanan untuk perusahaan.</p>
+        </div>
+
+        <div class="package-grid reveal">
+          <div class="package-card">
+            <span class="micro-label">01 · DAILY</span>
+            <h3 style="font-size:1.35rem;font-weight:700;" data-i18n="home.pkg1Name">Harian Fleksibel</h3>
+            <div>
+              <div class="package-price" data-i18n="home.pkg1Price">Mulai Rp 1.450.000</div>
+              <span class="price-unit" data-i18n="home.pkg1Sub">per 24 jam · contoh tarif</span>
+            </div>
+            <ul class="package-list">
+              <li data-i18n="home.pkg1f1">Pilihan lepas kunci atau dengan sopir</li>
+              <li data-i18n="home.pkg1f2">Serah terima di pool atau antar lokasi</li>
+              <li data-i18n="home.pkg1f3">Inspeksi unit bersama saat pengambilan</li>
+            </ul>
+            <a class="btn btn-outline-dark btn-full" href="pages/paket-sewa.html" data-i18n="home.pkgBtn">Lihat Perbandingan Paket</a>
+          </div>
+
+          <div class="package-card package-card--featured">
+            <span class="micro-label" style="color:var(--lime-accent);">02 · WEEKLY</span>
+            <h3 style="font-size:1.35rem;font-weight:700;color:var(--glacier-pure);" data-i18n="home.pkg2Name">Mingguan Eksekutif</h3>
+            <div>
+              <div class="package-price" data-i18n="home.pkg2Price">Hemat s/d 13%</div>
+              <span class="price-unit" style="color:var(--slate-300);" data-i18n="home.pkg2Sub">durasi 7 hari berturut-turut</span>
+            </div>
+            <ul class="package-list">
+              <li data-i18n="home.pkg2f1">Prioritas pemilihan warna &amp; waktu antar</li>
+              <li data-i18n="home.pkg2f2">Gratis 1x pengantaran zona kota (demo)</li>
+              <li data-i18n="home.pkg2f3">Cocok untuk dinas &amp; kunjungan keluarga</li>
+            </ul>
+            <a class="btn btn-lime btn-full" href="pages/paket-sewa.html" data-i18n="home.pkgBtn">Lihat Perbandingan Paket</a>
+          </div>
+
+          <div class="package-card">
+            <span class="micro-label">03 · MONTHLY</span>
+            <h3 style="font-size:1.35rem;font-weight:700;" data-i18n="home.pkg3Name">Bulanan Korporat</h3>
+            <div>
+              <div class="package-price" data-i18n="home.pkg3Price">Tarif Kontrak</div>
+              <span class="price-unit" data-i18n="home.pkg3Sub">durasi 30 hari / perpanjangan</span>
+            </div>
+            <ul class="package-list">
+              <li data-i18n="home.pkg3f1">Jadwal perawatan berkala terkelola</li>
+              <li data-i18n="home.pkg3f2">Opsi kendaraan pengganti sesuai ketentuan</li>
+              <li data-i18n="home.pkg3f3">Dukungan faktur &amp; berita acara perusahaan</li>
+            </ul>
+            <a class="btn btn-outline-dark btn-full" href="pages/paket-sewa.html" data-i18n="home.pkgBtn">Lihat Perbandingan Paket</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="ch-05" data-chapter="05">
+      <div class="container">
+        <div class="measure-rule">
+          <span class="measure-index">05 · VISUAL ARCHIVE</span>
+          <span class="measure-meta">12 / 12 PHOTOGRAPHS · LIGHTBOX</span>
+        </div>
+        <div class="chapter-header reveal">
+          <div class="chapter-numeral chapter-numeral-muted">05</div>
+          <h2 class="chapter-title" data-i18n="home.ch05Title">Dokumentasi visual armada &amp; layanan.</h2>
+          <p class="chapter-summary" data-i18n="home.ch05Sum">Seluruh 12 foto dokumentasi asli mobil, detail kokpit, dan suasana penjemputan bandara. Klik foto mana pun untuk membuka tampilan penuh (Lightbox).</p>
+        </div>
+
+        <div class="gallery-mosaic reveal" id="gallery-mosaic"></div>
+      </div>
+    </section>
+
+    <section class="section section-dark grid-backdrop-dark" id="ch-06" data-chapter="06">
+      <div class="container">
+        <div class="measure-rule">
+          <span class="measure-index">06 · CLIENT NOTES</span>
+          <span class="measure-meta">SAMPLE TESTIMONIALS</span>
+        </div>
+        <div class="chapter-header reveal">
+          <div class="chapter-numeral chapter-numeral-muted">06</div>
+          <h2 class="chapter-title" style="color:var(--glacier-pure);" data-i18n="home.ch06Title">Catatan pengalaman pengguna layanan.</h2>
+          <p class="chapter-summary" data-i18n="home.ch06Sum">Contoh testimoni ilustratif untuk kebutuhan demonstrasi tata letak — wajib diganti dengan ulasan pelanggan asli saat publikasi.</p>
+        </div>
+
+        <div class="testimonial-grid reveal">
+          <article class="testimonial-card">
+            <p class="testimonial-quote" data-i18n="home.t1q">“Serah terima sedan di terminal berlangsung sangat tepat waktu. Kondisi kabin bersih, tenang, dan komunikasi dengan koordinator jelas sejak hari sebelumnya.”</p>
+            <div class="testimonial-author">
+              <div class="testimonial-name" data-i18n="home.t1n">Raka Pratama (Contoh)</div>
+              <div class="testimonial-role" data-i18n="home.t1r">Manajer Operasional · Kunjungan Korporat</div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-quote" data-i18n="home.t2q">“Kami menyewa SUV Touring untuk perjalanan luar kota keluarga selama empat hari. Transmisi halus, bagasi lega, dan proses pengembalian berlangsung singkat.”</p>
+            <div class="testimonial-author">
+              <div class="testimonial-name" data-i18n="home.t2n">Nadia Kusuma (Contoh)</div>
+              <div class="testimonial-role" data-i18n="home.t2r">Pelanggan Individu · Sewa Mingguan</div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-quote" data-i18n="home.t3q">“Opsi mobil listrik membantu mobilitas rapat dalam kota menjadi lebih hening dan praktis. Semua informasi pengisian daya dijelaskan dengan ramah.”</p>
+            <div class="testimonial-author">
+              <div class="testimonial-name" data-i18n="home.t3n">Dimas Hendrawan (Contoh)</div>
+              <div class="testimonial-role" data-i18n="home.t3r">Konsultan Produk · Lepas Kunci</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-band-grid">
+          <div>
+            <h2 class="cta-band-title" data-i18n="home.ctaTitle">Siap menjadwalkan mobil untuk agenda berikutnya?</h2>
+            <p style="color:var(--slate-300);margin-top:14px;max-width:56ch;" data-i18n="home.ctaDesc">Cek ketersediaan unit pilihan Anda secara langsung melalui WhatsApp atau pelajari panduan pemesanan 5 langkah.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="btn btn-lime" data-wa-default target="_blank" rel="noopener noreferrer" href="https://wa.me/6281200000520" data-i18n="home.ctaBtn1">Cek Ketersediaan Unit</a>
+            <a class="btn btn-outline-light" href="pages/panduan-penyewaan.html" data-i18n="home.ctaBtn2">Baca Panduan Sewa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-brand" href="index.html">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="10" fill="#1E293B"/>
+              <path d="M18 14V50" stroke="#F4F6F8" stroke-width="5" stroke-linecap="square"/>
+              <path d="M46 14L23 32L46 50" stroke="#F4F6F8" stroke-width="5" stroke-linecap="square"/>
+              <rect x="44" y="45" width="7" height="5" fill="#B9F527"/>
+            </svg>
+            <span>KINETIK RENTAL</span>
+          </a>
+          <p style="font-size:0.9rem;color:var(--slate-400);max-width:34ch;line-height:1.65;" data-i18n="footer.desc">Layanan rental mobil terkurasi untuk mobilitas eksekutif, perjalanan keluarga, dan kebutuhan korporat. Seluruh kontak dan tarif pada situs ini merupakan data demo.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colNav">Navigasi Halaman</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="pages/tentang.html" data-i18n="nav.about">Tentang</a></li>
+            <li><a href="pages/katalog.html" data-i18n="nav.catalog">Katalog</a></li>
+            <li><a href="pages/detail-kendaraan.html" data-i18n="nav.detail">Detail</a></li>
+            <li><a href="pages/paket-sewa.html" data-i18n="nav.packages">Paket</a></li>
+            <li><a href="pages/syarat-penyewaan.html" data-i18n="nav.terms">Syarat</a></li>
+            <li><a href="pages/antar-jemput.html" data-i18n="nav.delivery">Antar-Jemput</a></li>
+            <li><a href="pages/panduan-penyewaan.html" data-i18n="nav.guide">Panduan</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colService">Layanan Utama</h3>
+          <ul class="footer-links">
+            <li><a href="pages/katalog.html" data-i18n="footer.svc1">Sewa Harian Lepas Kunci</a></li>
+            <li><a href="pages/detail-kendaraan.html?unit=obsidian-s-class" data-i18n="footer.svc2">Sedan Eksekutif &amp; Sopir</a></li>
+            <li><a href="pages/antar-jemput.html" data-i18n="footer.svc3">Antar-Jemput Bandara</a></li>
+            <li><a href="pages/paket-sewa.html" data-i18n="footer.svc4">Kontrak Korporat Bulanan</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colContact">Kontak &amp; Pool (Demo)</h3>
+          <ul class="footer-links">
+            <li data-i18n="footer.address">Jl. Senopati Raya No. 48, Kebayoran Baru, Jakarta Selatan 12110 (Demo)</li>
+            <li class="mono-spec"><a data-wa-default target="_blank" rel="noopener noreferrer" href="https://wa.me/6281200000520">+62 812-0000-0520</a></li>
+            <li class="mono-spec"><a href="mailto:halo@kinetikrental.example">halo@kinetikrental.example</a></li>
+            <li data-i18n="footer.hours">Senin – Minggu, 07:00 – 22:00 WIB</li>
+            <li style="display:flex;gap:14px;padding-top:6px;">
+              <a href="https://instagram.com/kinetikrental.demo" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://tiktok.com/@kinetikrental.demo" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <a href="https://linkedin.com/company/kinetikrental-demo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Kinetik Rental. Demo Portofolio — Seluruh data bersifat contoh.</span>
+        <span class="mono-spec" data-i18n="footer.demoBadge">Fokus Rental Mobil · Bahasa ID / EN</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="kinetik-lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <div class="lightbox-topbar">
+        <span id="lightbox-counter">01 / 12</span>
+        <button type="button" class="icon-btn" id="lightbox-close" data-i18n="common.lightboxClose">Tutup</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="assets/images/hero-obsidian-sedan.webp" alt="">
+      </div>
+      <div class="lightbox-controls">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <div class="lightbox-nav">
+          <button type="button" class="icon-btn" id="lightbox-prev" data-i18n="common.lightboxPrev">Sebelumnya</button>
+          <button type="button" class="icon-btn" id="lightbox-next" data-i18n="common.lightboxNext">Berikutnya</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="floating-stack">
+    <button type="button" class="fab-top" id="back-to-top" data-i18n-aria="nav.backTop" aria-label="Kembali ke atas">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <a class="fab-wa" data-wa-default target="_blank" rel="noopener noreferrer" href="https://wa.me/6281200000520" aria-label="WhatsApp Kinetik Rental">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+      <span data-i18n="nav.waFloat">WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
