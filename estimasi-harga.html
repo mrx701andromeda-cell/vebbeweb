@@ -556,7 +556,7 @@
 .vbw-preview-frame iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 .vbw-preview-caption{text-align:center;color:rgba(255,255,255,.58);font-size:11px}
 .vbw-in-preview-frame .topbar{position:relative}
-.vbw-in-preview-frame .vbw-tools,.vbw-in-preview-frame .navcta{display:none!important}
+.vbw-in-preview-frame .navcta{display:none!important}
 @media(max-width:900px){.vbw-tools{margin:10px 0 0}.vbw-preview-open,.vbw-language{min-height:38px}}
 @media(max-width:600px){.vbw-preview-overlay{padding:8px}.vbw-preview-panel{height:96vh;padding:10px;border-radius:13px}.vbw-preview-top{align-items:flex-start;flex-direction:column}.vbw-preview-actions{width:100%}.vbw-device{flex:1}.vbw-preview-close{position:absolute;right:18px;top:16px}}
 
@@ -2913,7 +2913,7 @@ body.estimator-page .vbw-estimate b{color:#795c27}
   languageSelect?.addEventListener('change',()=>setLanguage(languageSelect.value));
   document.addEventListener('click',e=>{const b=e.target.closest('.vbw-demo-preview');if(b)openDemoPreview(b)});
   const inFrame=new URLSearchParams(location.search).has('vbw-preview-frame');
-  if(inFrame){document.documentElement.classList.add('vbw-in-preview-frame');document.querySelector('.vbw-tools')?.remove();document.querySelector('.navcta')?.remove();overlay?.remove();}
+  if(inFrame){document.documentElement.classList.add('vbw-in-preview-frame');void 0;document.querySelector('.navcta')?.remove();overlay?.remove();}
   setLanguage('id');
   window.addEventListener('message',event=>{if(event.data?.type==='vbw-language-change')setLanguage(event.data.language)});
 })();
@@ -3029,6 +3029,9 @@ document.addEventListener('DOMContentLoaded',function(){
    sw.onclick=function(){var v=sel.value==="en"?"id":"en";try{localStorage.setItem(KEY,v)}catch(e){}apply(v)};
    var restore=function(){var v=get();if(v==="en"||v==="id")apply(v);else paint()};
    setTimeout(restore,0);
+   window.addEventListener("storage",function(e){if(e.key===KEY)restore()});
+   var pv=document.getElementById("vbwPreviewOpen");
+   if(pv&&new URLSearchParams(location.search).has("vbw-preview-frame")){pv.disabled=true;pv.style.opacity=".5"}
    window.addEventListener("pageshow",function(e){if(e.persisted)restore()});
   }
   if(!btn||!nav)return;
