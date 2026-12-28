@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Diagram alur metodologi 4 tahap transformasi Citra Karya">
+  <defs>
+    <linearGradient id="bg11" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF7F6"/>
+      <stop offset="100%" stop-color="#F3E5EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg11)"/>
+  <g font-family="Georgia, "Cormorant Garamond", serif">
+    <text x="72" y="76" font-size="14" font-weight="600" letter-spacing="1.6" fill="#3E1B37">METHODOLOGY · 4-PHASE DELIVERY</text>
+    <text x="72" y="114" font-size="28" font-weight="600" fill="#2A2528">From Listening to Living Space</text>
+  </g>
+  <line x1="120" y1="268" x2="680" y2="268" stroke="#3E1B37" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 6"/>
+  <g transform="translate(72,172)">
+    <rect width="152" height="236" rx="28" fill="#FFFFFF" stroke="#3E1B37" stroke-opacity="0.16"/>
+    <text x="24" y="54" font-size="38" font-weight="600" fill="#C89FA8">01</text>
+    <text x="24" y="110" font-size="17" font-weight="600" fill="#2A2528">Discovery</text>
+    <text x="24" y="138" font-size="12.5" fill="#63595E">Interviews, audit,</text>
+    <text x="24" y="158" font-size="12.5" fill="#63595E">work rhythm map.</text>
+    <text x="24" y="206" font-size="12" font-weight="600" fill="#3E1B37">Week 1–2</text>
+  </g>
+  <g transform="translate(240,212)">
+    <rect width="152" height="236" rx="28" fill="#F5E7EC" stroke="#C89FA8"/>
+    <text x="24" y="54" font-size="38" font-weight="600" fill="#3E1B37">02</text>
+    <text x="24" y="110" font-size="17" font-weight="600" fill="#2A2528">Concept</text>
+    <text x="24" y="138" font-size="12.5" fill="#63595E">Spatial zoning,</text>
+    <text x="24" y="158" font-size="12.5" fill="#63595E">mood &amp; materials.</text>
+    <text x="24" y="206" font-size="12" font-weight="600" fill="#3E1B37">Week 3–5</text>
+  </g>
+  <g transform="translate(408,172)">
+    <rect width="152" height="236" rx="28" fill="#3E1B37"/>
+    <text x="24" y="54" font-size="38" font-weight="600" fill="#E8C4CC">03</text>
+    <text x="24" y="110" font-size="17" font-weight="600" fill="#F7F3F0">Build</text>
+    <text x="24" y="138" font-size="12.5" fill="#F2DCE2">Vendor curation,</text>
+    <text x="24" y="158" font-size="12.5" fill="#F2DCE2">site supervision.</text>
+    <text x="24" y="206" font-size="12" font-weight="600" fill="#E8C4CC">Week 6–10</text>
+  </g>
+  <g transform="translate(576,212)">
+    <rect width="152" height="236" rx="28" fill="#2A2528"/>
+    <text x="24" y="54" font-size="38" font-weight="600" fill="#E8C4CC">04</text>
+    <text x="24" y="110" font-size="17" font-weight="600" fill="#F7F3F0">Care</text>
+    <text x="24" y="138" font-size="12.5" fill="#D5CDD0">Handover guide,</text>
+    <text x="24" y="158" font-size="12.5" fill="#D5CDD0">adoption review.</text>
+    <text x="24" y="206" font-size="12" font-weight="600" fill="#E8C4CC">Week 11–12</text>
+  </g>
+  <text x="72" y="528" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#63595E">Illustrative engagement cadence tailored per client scope.</text>
+</svg>

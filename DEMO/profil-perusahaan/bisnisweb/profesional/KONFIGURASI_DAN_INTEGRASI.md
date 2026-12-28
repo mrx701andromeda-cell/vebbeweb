@@ -1,0 +1,21 @@
+# Konfigurasi dan Integrasi — Citra Karya Website
+
+Tabel berikut membedakan fitur yang sudah bekerja penuh di sisi klien, fitur simulasi frontend-only, serta integrasi yang membutuhkan akun/layanan eksternal sebelum produksi.
+
+| Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi Aktual | Langkah Aktivasi | Cara Menguji |
+|---|---|---|---|---|---|
+| Navigasi 10 Halaman, Dropdown, Mobile Drawer | SUDAH BEKERJA | Tidak ada | `index.html`, `pages/*.html`, `assets/js/main.js` | Sudah aktif | Klik seluruh menu desktop, dropdown, dan drawer mobile di HP |
+| Switcher Bahasa ID / EN Persisten | SUDAH BEKERJA | Teks final pelanggan (opsional edit) | `assets/js/translations.js`, `assets/js/main.js` | Sudah aktif (`localStorage`) | Ganti ke `EN`, pindah ke halaman lain, lalu muat ulang browser |
+| Galeri Interaktif & Lightbox | SUDAH BEKERJA | Foto final pelanggan | `index.html`, `pages/portofolio-proyek.html`, `assets/js/main.js` | Sudah aktif | Klik foto, tekan panah kiri/kanan, tombol Next/Prev, dan `Esc` |
+| Filter Konten (Tim, Industri, Portofolio) | SUDAH BEKERJA | Kategori sesuai bisnis | `pages/tim-manajemen.html`, `pages/solusi-industri.html`, `pages/portofolio-proyek.html` | Sudah aktif | Klik tiap tombol filter dan pastikan item menyaring dengan benar |
+| Tab Interaktif (Detail Layanan & Studi Kasus) | SUDAH BEKERJA | Isi teks layanan/studi kasus | `pages/detail-layanan.html`, `pages/studi-kasus.html` | Sudah aktif | Klik setiap tab dan pastikan panel berganti tanpa error |
+| Slider Testimoni | SUDAH BEKERJA | Testimoni asli klien | `index.html`, `pages/klien-mitra.html` | Sudah aktif | Klik panah Next/Prev, titik indikator, atau swipe di layar sentuh |
+| FAQ Accordion | SUDAH BEKERJA | Pertanyaan & jawaban asli | `pages/detail-layanan.html`, `pages/klien-mitra.html` | Sudah aktif | Klik pertanyaan untuk membuka dan menutup jawaban |
+| Formulir Kontak | FRONTEND-ONLY (BELUM AKTIF MENGIRIM) | Akun layanan form (mis. Formspree / Web3Forms / endpoint backend) | `pages/klien-mitra.html` (`#ck-contact-form`), `assets/js/main.js` (`initContactForm`) | Tambahkan `action="ENDPOINT_LAYANAN"` atau integrasi `fetch()` ke backend/form provider, plus proteksi anti-spam (reCAPTCHA/Turnstile) | Kirim form dengan input kosong (cek error), lalu input valid (cek pengiriman ke inbox layanan) |
+| Tombol WhatsApp & Floating WA | SUDAH BEKERJA (NOMOR DEMO) | Nomor WhatsApp bisnis format internasional (`628...`) | `assets/js/main.js` (`wa.me/6281234567890`), semua HTML (`href="https://wa.me/6281234567890"`), `assets/js/translations.js` (`common.waMessage`) | Ganti `6281234567890` dengan nomor asli | Klik tombol WA di header/footer/floating dan cek nomor + pesan otomatis |
+| Google Maps Embed | SUDAH BEKERJA (LOKASI DEMO SCBD) | Alamat/koordinat kantor asli | `pages/klien-mitra.html` (`iframe` dalam `.map-frame`) | Ganti URL query/embed dari Google Maps -> Bagikan -> Sematkan peta | Muat `pages/klien-mitra.html` dan cek pin peta sesuai alamat asli |
+| Media Sosial (Instagram, LinkedIn, YouTube) | TAUTAN PLACEHOLDER | URL akun resmi | Footer di semua 10 file HTML (`.footer-social`) | Ganti `https://instagram.com/`, dll. dengan URL profil resmi | Klik tautan dan pastikan terbuka di tab baru |
+| Canonical, Open Graph, Schema, Sitemap, Robots | SUDAH TERPASANG (DOMAIN PLACEHOLDER) | Domain final HTTPS (mis. `https://citrakarya.co.id`) | Semua 10 file HTML, `sitemap.xml`, `robots.txt` | Ganti seluruh string `GANTI_DENGAN_DOMAIN_FINAL` | Lihat View Source, cek URL canonical/OG, uji `sitemap.xml` dan `robots.txt` |
+| Google Search Console | TIDAK DIGUNAKAN / BUTUH AKUN PELANGGAN | Akun Google pemilik domain | Tidak ada di file (verifikasi DNS/meta tag ditambahkan pemilik) | Verifikasi domain di Search Console lalu kirim `sitemap.xml` | Periksa status property terverifikasi dan sitemap terbaca |
+| Google Analytics 4 / GTM / Meta Pixel | TIDAK DIGUNAKAN | Measurement ID asli (bila diminta) | Tidak dipasang di proyek ini | Bila diperlukan, tempel script resmi di `<head>` seluruh 10 HTML dengan izin privasi | Verifikasi lewat mode DebugView/Tag Assistant |
+| CMS / Database / Login / Payment Gateway | TIDAK DIGUNAKAN / DI LUAR PAKET | — | Tidak termasuk dalam paket statis Business Web Professional | Diperlukan pekerjaan tambahan / backend terpisah jika suatu saat diminta | — |

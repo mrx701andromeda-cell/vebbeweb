@@ -1,0 +1,7 @@
+# Robots.txt untuk Teras Kreasi
+# GANTI_DENGAN_DOMAIN_FINAL sebelum publikasi produksi.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://teraskreasi.id/sitemap.xml

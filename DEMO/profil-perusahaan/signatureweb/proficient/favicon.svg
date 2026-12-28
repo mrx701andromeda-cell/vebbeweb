@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Monogram Teras Kreasi">
+  <rect width="64" height="64" rx="14" fill="#1B3529"/>
+  <path d="M16 48V30C16 21.163 23.163 14 32 14C40.837 14 48 21.163 48 30V48" fill="none" stroke="#F3EFE7" stroke-width="2.5"/>
+  <path d="M23 26H41M32 26V48" stroke="#C48F6C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="32" cy="20" r="2.2" fill="#C48F6C"/>
+</svg>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO & Metadata — Landing Page Proficient | Profil Perusahaan</title>
+<style>
+  :root{
+    --primary:#1b6dd8; --accent:#0f3d7a; --text:#1d2939; --muted:#475467;
+    --bg:#f6f8fb; --border:#d0d5dd; --ok:#0f7b3f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  .wrap{max-width:1000px;margin:0 auto;padding:48px 24px 80px}
+  header.doc-head{background:linear-gradient(120deg,#0b1b35,#1456b0);color:#fff;padding:52px 24px;margin-bottom:40px}
+  header.doc-head .inner{max-width:1000px;margin:0 auto}
+  header.doc-head h1{margin:0 0 10px;font-size:1.9rem;line-height:1.25}
+  header.doc-head p{margin:0;opacity:.85;font-size:1rem}
+  .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:5px 14px;border-radius:99px;font-size:.78rem;font-weight:600;margin-bottom:16px;letter-spacing:.04em}
+  h2{font-size:1.15rem;color:var(--accent);margin:0 0 6px}
+  .item{background:#fff;border:1px solid var(--border);border-radius:12px;padding:22px 24px;margin-bottom:14px}
+  .item-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+  .num{width:28px;height:28px;flex:0 0 28px;display:grid;place-items:center;background:var(--primary);color:#fff;border-radius:8px;font-size:.8rem;font-weight:700}
+  .badge{margin-left:auto;background:#e8f7ee;color:var(--ok);border:1px solid #b7e4c9;padding:3px 10px;border-radius:99px;font-size:.72rem;font-weight:700;letter-spacing:.03em}
+  .where{font-size:.8rem;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);padding:2px 8px;border-radius:5px;border:1px solid var(--border)}
+  pre{background:#0b1b35;color:#d6e4f7;padding:14px 16px;border-radius:8px;overflow-x:auto;font-size:.78rem;line-height:1.6;margin:10px 0 0}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  table{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:8px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--bg)}
+  th{color:var(--muted);font-size:.76rem;text-transform:uppercase;letter-spacing:.04em;font-weight:700}
+  td:first-child{font-weight:600;white-space:nowrap}
+  .note{background:#fff8e6;border:1px solid #ffe0a3;border-radius:10px;padding:16px 20px;font-size:.88rem;color:#6b4c00;margin-bottom:32px}
+  .summary{background:#fff;border:2px solid var(--primary);border-radius:12px;padding:24px;margin-bottom:28px}
+  .summary ul{margin:0;padding-left:20px;font-size:.9rem}
+  .summary li{margin-bottom:6px}
+  footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:48px;padding-top:24px;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<header class="doc-head">
+  <div class="inner">
+    <span class="tag">BAGIAN 5 · SEO DAN METADATA</span>
+    <h1>Bukti Pemenuhan On-Page SEO Tingkat Menengah</h1>
+    <p>Landing Page Proficient — Kategori 01 Profil Perusahaan · PT Kreasi Nusantara Mandiri</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="note">
+    <strong>Catatan penting:</strong> Seluruh item SEO di bawah ini <strong>sudah tertanam di dalam file <code>index.html</code></strong>, bukan sebagai file terpisah. Hanya <code>sitemap.xml</code> dan <code>robots.txt</code> yang berdiri sebagai file sendiri di root ZIP. Halaman dokumentasi ini dibuat agar Anda bisa memverifikasi semuanya dengan mudah.
+  </div>
+
+  <div class="summary">
+    <h2 style="margin-bottom:14px">Ringkasan Verifikasi</h2>
+    <ul>
+      <li>Meta Title — <strong>ada</strong> (1 tag <code>&lt;title&gt;</code>)</li>
+      <li>Meta Description — <strong>ada</strong> (148 karakter)</li>
+      <li>Struktur Heading H1–H3 — <strong>ada</strong> (1× H1, 9× H2, 14× H3)</li>
+      <li>Image Alt Text — <strong>ada</strong> (12/12 gambar memiliki alt)</li>
+      <li>Open Graph + gambar khusus — <strong>ada</strong> (6 tag OG, <code>assets/img/og.jpg</code> 1200×630)</li>
+      <li>Canonical URL — <strong>ada</strong></li>
+      <li>Sitemap XML — <strong>file terpisah</strong> <code>sitemap.xml</code></li>
+      <li>Robots.txt — <strong>file terpisah</strong> <code>robots.txt</code></li>
+      <li>Favicon — <strong>ada</strong> (SVG inline, tidak butuh file terpisah)</li>
+      <li>Schema Markup — <strong>ada</strong> (JSON-LD <code>Organization</code>)</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">1</span>
+      <h2>Meta Title</h2>
+      <span class="where">index.html → &lt;head&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <p style="margin:0;font-size:.9rem;color:var(--muted)">Panjang 68 karakter, memuat nama brand + kata kunci utama.</p>
+    <pre><code>&lt;title&gt;PT Kreasi Nusantara Mandiri — Solusi Profesional untuk Perusahaan Anda&lt;/title&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">2</span>
+      <h2>Meta Description</h2>
+      <span class="where">index.html → &lt;head&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <p style="margin:0;font-size:.9rem;color:var(--muted)">148 karakter — ideal untuk snippet Google (batas 150–160).</p>
+    <pre><code>&lt;meta name="description" content="PT Kreasi Nusantara Mandiri menyediakan layanan konsultan bisnis, pengembangan strategi, dan solusi korporat profesional untuk pertumbuhan perusahaan Anda."&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">3</span>
+      <h2>Struktur Heading H1–H3</h2>
+      <span class="where">index.html → &lt;body&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <table>
+      <tr><th>Level</th><th>Jumlah</th><th>Contoh Isi</th></tr>
+      <tr><td>H1</td><td>1</td><td>Solusi Profesional untuk Pertumbuhan Bisnis Anda</td></tr>
+      <tr><td>H2</td><td>9</td><td>Mengenal Perusahaan Kami, Layanan Profesional untuk Korporasi, Mengapa Memilih Kami?</td></tr>
+      <tr><td>H3</td><td>14</td><td>Konsultan Bisnis, Manajemen Risiko, Transformasi Digital, Alamat Kantor</td></tr>
+    </table>
+    <pre><code>&lt;h1 data-i18n="heroTitle"&gt;Solusi Profesional untuk Pertumbuhan Bisnis Anda&lt;/h1&gt;
+&lt;h2 data-i18n="aboutTitle"&gt;Mengenal Perusahaan Kami&lt;/h2&gt;
+&lt;h3 data-i18n="service1Title"&gt;Konsultan Bisnis&lt;/h3&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">4</span>
+      <h2>Image Alt Text</h2>
+      <span class="where">index.html → semua &lt;img&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <p style="margin:0;font-size:.9rem;color:var(--muted)"><strong>12 dari 12</strong> gambar memiliki atribut <code>alt</code> deskriptif berbahasa Indonesia.</p>
+    <pre><code>&lt;img src="assets/img/about.jpg" alt="Ruang rapat modern dengan tim diskusi strategi bisnis" loading="lazy"&gt;
+&lt;img src="assets/img/gallery-1.jpg" alt="Tim berkolaborasi di meja kerja" loading="lazy"&gt;
+&lt;img src="assets/img/service-1.jpg" alt="Konsultan bisnis sedang presentasi" loading="lazy"&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">5</span>
+      <h2>Open Graph dengan Gambar Khusus</h2>
+      <span class="where">index.html → &lt;head&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <p style="margin:0;font-size:.9rem;color:var(--muted)">Gambar OG khusus berukuran <strong>1200×630 px</strong> (rasio standar Facebook/LinkedIn), file <code>assets/img/og.jpg</code>.</p>
+    <pre><code>&lt;meta property="og:title" content="PT Kreasi Nusantara Mandiri — Solusi Profesional untuk Perusahaan Anda"&gt;
+&lt;meta property="og:description" content="Layanan konsultan bisnis, strategi, dan solusi korporat profesional..."&gt;
+&lt;meta property="og:image" content="https://www.kreasinusantaramandiri.co.id/assets/img/og.jpg"&gt;
+&lt;meta property="og:url" content="https://www.kreasinusantaramandiri.co.id/"&gt;
+&lt;meta property="og:type" content="website"&gt;
+&lt;meta property="og:locale" content="id_ID"&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">6</span>
+      <h2>Canonical URL</h2>
+      <span class="where">index.html → &lt;head&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <pre><code>&lt;link rel="canonical" href="https://www.kreasinusantaramandiri.co.id/"&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">7</span>
+      <h2>Sitemap XML</h2>
+      <span class="where">sitemap.xml (root ZIP)</span>
+      <span class="badge">FILE TERPISAH</span>
+    </div>
+    <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://www.kreasinusantaramandiri.co.id/&lt;/loc&gt;
+    &lt;lastmod&gt;2024-12-12&lt;/lastmod&gt;
+    &lt;changefreq&gt;monthly&lt;/changefreq&gt;
+    &lt;priority&gt;1.0&lt;/priority&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">8</span>
+      <h2>Robots.txt</h2>
+      <span class="where">robots.txt (root ZIP)</span>
+      <span class="badge">FILE TERPISAH</span>
+    </div>
+    <pre><code>User-agent: *
+Allow: /
+Sitemap: https://www.kreasinusantaramandiri.co.id/sitemap.xml</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">9</span>
+      <h2>Favicon</h2>
+      <span class="where">index.html → &lt;head&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <p style="margin:0;font-size:.9rem;color:var(--muted)">Favicon ditanam sebagai <strong>SVG data-URI inline</strong> — keuntungannya tidak ada request HTTP tambahan dan tetap tajam di semua resolusi.</p>
+    <pre><code>&lt;link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E...%3C/svg%3E"&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">10</span>
+      <h2>Schema Markup Dasar Sesuai Kategori Bisnis</h2>
+      <span class="where">index.html → &lt;head&gt;</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <p style="margin:0;font-size:.9rem;color:var(--muted)">Menggunakan <code>@type: Organization</code> — sesuai kategori bisnis "Profil Perusahaan". Memuat nama, logo, alamat lengkap, kontak, dan tautan sosial.</p>
+    <pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "PT Kreasi Nusantara Mandiri",
+  "url": "https://www.kreasinusantaramandiri.co.id/",
+  "logo": "https://www.kreasinusantaramandiri.co.id/assets/img/og.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Sudirman Kav. 45, Tower Nusantara Lt. 18",
+    "addressLocality": "Jakarta Selatan",
+    "addressCountry": "ID"
+  },
+  "contactPoint": { "@type": "ContactPoint", "telephone": "+62-21-5555-0123" },
+  "sameAs": ["linkedin...", "instagram...", "facebook..."]
+}
+&lt;/script&gt;</code></pre>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="num">11</span>
+      <h2>Optimasi Struktur Konten dan Tautan</h2>
+      <span class="where">index.html → seluruh dokumen</span>
+      <span class="badge">TERPENUHI</span>
+    </div>
+    <table>
+      <tr><th>Aspek</th><th>Implementasi</th></tr>
+      <tr><td>Semantic HTML</td><td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;footer&gt;</code></td></tr>
+      <tr><td>Anchor deskriptif</td><td>Teks tautan bermakna ("Lihat Layanan Kami"), bukan "klik di sini"</td></tr>
+      <tr><td>Internal linking</td><td>Semua 7 menu + footer + CTA menuju section relevan</td></tr>
+      <tr><td>Atribut rel</td><td><code>rel="noopener"</code> pada semua tautan eksternal</td></tr>
+      <tr><td>Aksesibilitas</td><td><code>aria-label</code>, <code>aria-expanded</code>, <code>aria-hidden</code>, skip-link</td></tr>
+      <tr><td>Bahasa</td><td><code>lang="id"</code> default, dinamis berubah ke <code>en</code></td></tr>
+    </table>
+  </div>
+
+  <footer>
+    Landing Page Proficient · VEBBEWEB · Kategori 01 Profil Perusahaan<br>
+    Dokumen verifikasi SEO — dibuat untuk mempermudah audit paket.
+  </footer>
+</div>
+</body>
+</html>

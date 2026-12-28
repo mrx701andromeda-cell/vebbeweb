@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /database/
+
+Sitemap: https://www.contoh-astranusa.co.id/sitemap.xml

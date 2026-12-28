@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Diagram perbandingan alur ruang kerja sebelum dan sesudah penataan">
+  <defs>
+    <linearGradient id="bg12" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F5E9EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg12)"/>
+  <g font-family="Georgia, "Cormorant Garamond", serif">
+    <text x="68" y="72" font-size="14" font-weight="600" letter-spacing="1.6" fill="#3E1B37">CASE STUDY · FLOW TRANSFORMATION</text>
+    <text x="68" y="110" font-size="27" font-weight="600" fill="#2A2528">Before &amp; After Space Allocation</text>
+  </g>
+  <g transform="translate(68,148)">
+    <rect width="316" height="332" rx="30" fill="#EFEAE9"/>
+    <text x="28" y="46" font-size="14" font-weight="600" fill="#63595E">Before · Rigid Layout</text>
+    <rect x="28" y="74" width="260" height="44" rx="14" fill="#CFC8C9"/>
+    <rect x="28" y="132" width="160" height="44" rx="14" fill="#BFB5B8"/>
+    <rect x="28" y="190" width="90" height="44" rx="14" fill="#A99DA1"/>
+    <text x="28" y="274" font-size="13.5" fill="#4A4246">68% fixed individual desks</text>
+    <text x="28" y="298" font-size="13.5" fill="#4A4246">Limited acoustic quiet rooms</text>
+  </g>
+  <g transform="translate(416,148)">
+    <rect width="316" height="332" rx="30" fill="#3E1B37"/>
+    <text x="28" y="46" font-size="14" font-weight="600" fill="#E8C4CC">After · Wellness Topology</text>
+    <rect x="28" y="74" width="142" height="44" rx="14" fill="#F7F3F0"/>
+    <rect x="178" y="74" width="110" height="44" rx="14" fill="#E8C4CC"/>
+    <rect x="28" y="132" width="186" height="44" rx="14" fill="#E8C4CC"/>
+    <rect x="28" y="190" width="260" height="44" rx="14" fill="#C89FA8" fill-opacity="0.45" stroke="#E8C4CC"/>
+    <text x="28" y="274" font-size="13.5" fill="#F7F3F0">38% shared commons &amp; pods</text>
+    <text x="28" y="298" font-size="13.5" fill="#F2DCE2">Dedicated quiet &amp; restorative areas</text>
+  </g>
+  <circle cx="400" cy="314" r="24" fill="#F7F3F0" stroke="#3E1B37" stroke-width="2"/>
+  <path d="M393 314 H407 M402 308 L408 314 L402 320" fill="none" stroke="#3E1B37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="534" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" fill="#63595E">Illustrative demo study diagram (Nusantara Prima Tower concept).</text>
+</svg>

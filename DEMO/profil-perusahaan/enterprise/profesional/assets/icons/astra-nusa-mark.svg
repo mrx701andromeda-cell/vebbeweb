@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Astra Nusa">
+  <!-- Monogram A: three ascending architectural planes forming a gateway with star at peak -->
+  <polygon points="5,44 15,44 23,15 17.5,15" fill="currentColor"/>
+  <polygon points="43,44 33,44 25,15 30.5,15" fill="#8B6A3E"/>
+  <polygon points="16.5,34 31.5,34 29.2,27.5 18.8,27.5" fill="currentColor"/>
+  <polygon points="24,3 25.3,6.9 29.2,8.2 25.3,9.5 24,13.4 22.7,9.5 18.8,8.2 22.7,6.9" fill="#8B6A3E"/>
+</svg>

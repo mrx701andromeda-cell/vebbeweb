@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Perusahaan — Astra Nusa</title>
+  <meta name="description" content="Dokumentasi foto kantor pusat, fasilitas rekayasa, proyek infrastruktur, tim, serta 3 video profil Astra Nusa." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/galeri-perusahaan.html" />
+  <meta property="og:title" content="Galeri Perusahaan — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Perusahaan" data-i18n-en="Company">Perusahaan</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Galeri Perusahaan" data-i18n-en="Corporate Gallery">Galeri Perusahaan</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 12 · Arsip Visual" data-i18n-en="Page 12 · Visual Archive">Halaman 12 · Arsip Visual</p>
+        <h1 class="page-title" data-i18n-id="Galeri Perusahaan" data-i18n-en="Corporate Gallery">Galeri Perusahaan</h1>
+        <p class="lead measure mt-2" data-i18n-id="Arsip foto kantor, aktivitas tim, dan proyek strategis (6 foto unik WebP — kuota maksimal 30 foto) serta 3 video profil." data-i18n-en="Photography archive of headquarters, team operations, and flagship projects (6 unique WebP images — within 30-photo quota) plus 3 profile videos.">Arsip foto kantor, aktivitas tim, dan proyek strategis (6 foto unik WebP — kuota maksimal 30 foto) serta 3 video profil.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="gal-filters"></div>
+        <div class="grid-12" id="gal-grid"></div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Dokumentasi Video (Maks. 3)" data-i18n-en="Video Archive (Max. 3)">Dokumentasi Video (Maks. 3)</p>
+        <h2 class="section-title mb-3" data-i18n-id="Profil &amp; Ikhtisar Korporat" data-i18n-en="Corporate Briefings &amp; Films">Profil &amp; Ikhtisar Korporat</h2>
+        <div class="grid-12" id="vid-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let filter = 'all';
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const cats = [
+          { id: 'all', lbl: { id: 'Semua Foto', en: 'All Photos' } },
+          { id: 'kantor', lbl: { id: 'Kantor & Fasilitas', en: 'Office & Facilities' } },
+          { id: 'proyek', lbl: { id: 'Proyek', en: 'Projects' } },
+          { id: 'tim', lbl: { id: 'Tim & Aktivitas', en: 'Team & Activities' } }
+        ];
+        document.getElementById('gal-filters').innerHTML = cats.map(c =>
+          `<button type="button" class="filter-btn ${filter === c.id ? 'active' : ''}" data-c="${c.id}">${esc(t(c.lbl))}</button>`
+        ).join('');
+        document.querySelectorAll('#gal-filters button').forEach(b => b.addEventListener('click', () => { filter = b.dataset.c; render(); }));
+
+        const list = data.gallery.filter(g => filter === 'all' || g.category === filter);
+        document.getElementById('gal-grid').innerHTML = list.map((g, i) => `
+          <figure class="col-span-4 lg-col-6 editorial-card" style="margin:0;">
+            <button type="button" class="editorial-card-media ratio-4-3 w-full" data-lb="${i}" aria-label="${esc(t(g.caption))}" style="padding:0;border:0;">
+              <img src="../assets/images/${esc(g.image)}" alt="${esc(t(g.caption))}" loading="lazy" />
+            </button>
+            <figcaption class="editorial-card-body" style="padding:1rem 1.25rem;">
+              <span class="text-xs text-muted">${esc(g.category.toUpperCase())}</span>
+              <span class="text-sm text-secondary">${esc(t(g.caption))}</span>
+            </figcaption>
+          </figure>`).join('');
+        document.querySelectorAll('[data-lb]').forEach(btn => btn.addEventListener('click', () => {
+          window.astraOpenLightbox(list, Number(btn.dataset.lb));
+        }));
+
+        // Lazy video facades (max 3)
+        document.getElementById('vid-grid').innerHTML = data.videos.slice(0, 3).map(v => `
+          <div class="col-span-4 lg-col-12">
+            <div class="video-wrap" data-embed="${esc(v.embedUrl)}">
+              <button type="button" class="video-facade" aria-label="${lang === 'en' ? 'Play video:' : 'Putar video:'} ${esc(t(v.title))}">
+                <img src="../assets/images/${esc(v.thumb)}" alt="${esc(t(v.title))}" loading="lazy" />
+                <span class="video-play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg></span>
+              </button>
+            </div>
+            <p class="font-mono text-xs text-accent mt-2" style="margin-bottom:0.25rem;">${esc(v.duration)}</p>
+            <h3 class="card-title" style="font-size:1.25rem;">${esc(t(v.title))}</h3>
+            <p class="text-xs text-muted mt-1">${esc(t(v.desc))}</p>
+          </div>`).join('');
+        document.querySelectorAll('.video-facade').forEach(btn => btn.addEventListener('click', () => {
+          const wrap = btn.closest('.video-wrap');
+          const url = wrap.dataset.embed;
+          wrap.innerHTML = `<iframe src="${url}?autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+        }));
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

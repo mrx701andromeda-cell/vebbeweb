@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Zoning ruang sektor teknologi dan studio kreatif">
+  <defs>
+    <linearGradient id="bg09" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A2528"/>
+      <stop offset="65%" stop-color="#3F243B"/>
+      <stop offset="100%" stop-color="#3E1B37"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg09)"/>
+  <g opacity="0.16" stroke="#F7F3F0" stroke-width="1">
+    <path d="M90 150 H710 M90 300 H710 M90 450 H710"/>
+    <path d="M200 90 V510 M400 90 V510 M600 90 V510"/>
+  </g>
+  <rect x="96" y="138" width="230" height="150" rx="34" fill="#F7F3F0" fill-opacity="0.1" stroke="#E8C4CC" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="352" y="138" width="352" height="150" rx="34" fill="#E8C4CC" fill-opacity="0.18" stroke="#E8C4CC" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="96" y="314" width="360" height="154" rx="34" fill="#F7F3F0"/>
+  <rect x="482" y="314" width="222" height="154" rx="34" fill="#C89FA8"/>
+  <circle cx="211" cy="213" r="32" fill="#E8C4CC" fill-opacity="0.85"/>
+  <rect x="392" y="182" width="120" height="62" rx="18" fill="#F7F3F0" fill-opacity="0.88"/>
+  <rect x="536" y="182" width="128" height="62" rx="18" fill="#F7F3F0" fill-opacity="0.22" stroke="#F7F3F0" stroke-opacity="0.4"/>
+  <g font-family="Georgia, "Cormorant Garamond", serif">
+    <text x="96" y="96" font-size="14" font-weight="600" letter-spacing="1.6" fill="#E8C4CC">PLATE 03 · TECHNOLOGY &amp; CREATIVE</text>
+    <text x="172" y="218" font-size="13" font-weight="700" fill="#2A2528">Deep Pod</text>
+    <text x="415" y="218" font-size="13" font-weight="700" fill="#2A2528">Hybrid Sync</text>
+    <text x="556" y="218" font-size="13" font-weight="500" fill="#F7F3F0">Sprint Wall</text>
+    <text x="134" y="378" font-size="22" font-weight="600" fill="#2A2528">Modular Commons</text>
+    <text x="134" y="408" font-size="14" font-weight="400" fill="#63595E">Flexible tables for 40–120 people</text>
+    <text x="134" y="434" font-size="13" font-weight="600" fill="#3E1B37">Reconfigurable in 12 mins</text>
+    <text x="518" y="382" font-size="22" font-weight="600" fill="#2A2528">Reset Lounge</text>
+    <text x="518" y="412" font-size="14" font-weight="500" fill="#482141">Screen-free zone</text>
+    <text x="96" y="532" font-size="13" font-weight="500" fill="#E8C4CC">Adaptive Hybrid Topology</text>
+    <text x="598" y="532" font-size="13" font-weight="500" fill="#E8C4CC">Scale 1:200</text>
+  </g>
+</svg>

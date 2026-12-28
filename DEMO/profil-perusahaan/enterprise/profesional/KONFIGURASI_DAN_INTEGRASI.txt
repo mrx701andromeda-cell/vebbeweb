@@ -1,0 +1,36 @@
+===========================================================================
+KONFIGURASI DAN INTEGRASI SUPABASE (MODE DEMO -> PRODUKSI)
+===========================================================================
+
+STATUS SAAT INI: MODE DEMO
+Website dan panel admin saat ini berjalan menggunakan data contoh lokal
+(localStorage browser). Perubahan data hanya terlihat di perangkat Anda
+dan TIDAK terhubung ke server/database cloud.
+
+LANGKAH MENGAKTIFKAN DATABASE & LOGIN ASLI (SUPABASE)
+1. Buat proyek baru di https://supabase.com
+2. Buka SQL Editor di dashboard Supabase, lalu jalankan secara berurutan:
+   a. database/schema.sql   (membuat seluruh tabel)
+   b. database/policies.sql (ganti email 'admin@domainanda.co.id' dengan
+                             email admin resmi Anda, lalu jalankan untuk
+                             mengaktifkan Row Level Security / RLS)
+   c. database/seed.sql     (opsional: mengisi data awal contoh)
+3. Buka menu Authentication -> Users -> Add User untuk membuat 1 akun admin.
+   Gunakan email yang sama dengan yang ditulis di policies.sql.
+4. Buka menu Storage -> Buat 2 bucket:
+   a. astra-media       (Public)  — untuk gambar WebP terkompres
+   b. astra-private-cv  (Private) — khusus file CV PDF pelamar
+5. Salin assets/js/config.example.js menjadi assets/js/config.js lalu isi:
+   - mode: 'supabase'
+   - supabaseUrl: 'https://xxxxx.supabase.co'
+   - supabaseAnonKey: 'eyJ...' (anon public key, JANGAN service_role!)
+6. Tambahkan script CDN @supabase/supabase-js sebelum admin.js dan script.js
+   untuk memanggil endpoint Auth, Table, dan Storage bucket secara live.
+7. Opsional: Isi ga4MeasurementId, metaPixelId, atau token verifikasi
+   Google Search Console pada config.js bila diperlukan.
+
+CATATAN KEAMANAN
+- JANGAN PERNAH meletakkan service_role key atau password database di file
+  HTML/JavaScript frontend.
+- Pastikan bucket CV tetap bertipe PRIVATE agar pelamar lain tidak dapat
+  membuka dokumen pelamar.

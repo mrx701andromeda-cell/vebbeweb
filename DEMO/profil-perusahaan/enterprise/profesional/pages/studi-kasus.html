@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studi Kasus — Astra Nusa</title>
+  <meta name="description" content="Kajian mendalam latar masalah, pendekatan rekayasa, solusi teknis, dan hasil terukur proyek Astra Nusa (data contoh)." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/studi-kasus.html" />
+  <meta property="og:title" content="Studi Kasus — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Karya" data-i18n-en="Portfolio">Karya</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Studi Kasus" data-i18n-en="Case Studies">Studi Kasus</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 09 · Bukti Eksekusi" data-i18n-en="Page 09 · Proof of Delivery">Halaman 09 · Bukti Eksekusi</p>
+        <h1 class="page-title" data-i18n-id="Studi Kasus Terpilih" data-i18n-en="Selected Case Studies">Studi Kasus Terpilih</h1>
+        <p class="lead measure mt-2" data-i18n-id="Analisis masalah, pendekatan strategis, solusi teknis, dan dampak terukur yang telah disetujui untuk dipublikasikan (contoh)." data-i18n-en="Structured analyses of challenge, strategic approach, engineering solution, and verified outcomes (samples).">Analisis masalah, pendekatan strategis, solusi teknis, dan dampak terukur yang telah disetujui untuk dipublikasikan (contoh).</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="cs-filters"></div>
+        <div class="flex flex-col gap-3" id="cs-list"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let filter = 'all';
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const cats = [
+          { id: 'all', lbl: { id: 'Semua', en: 'All' } },
+          { id: 'infrastruktur', lbl: { id: 'Infrastruktur', en: 'Infrastructure' } },
+          { id: 'kawasan', lbl: { id: 'Kawasan Industri', en: 'Industrial Estates' } },
+          { id: 'properti', lbl: { id: 'Gedung Korporat', en: 'Corporate Buildings' } }
+        ];
+        document.getElementById('cs-filters').innerHTML = cats.map(c =>
+          `<button type="button" class="filter-btn ${filter === c.id ? 'active' : ''}" data-c="${c.id}">${esc(t(c.lbl))}</button>`
+        ).join('');
+        document.querySelectorAll('#cs-filters button').forEach(b => b.addEventListener('click', () => { filter = b.dataset.c; render(); }));
+
+        const list = data.caseStudies.filter(cs => filter === 'all' || cs.category === filter);
+        document.getElementById('cs-list').innerHTML = list.map((cs, idx) => `
+          <article class="admin-card">
+            <div class="grid-12 items-stretch">
+              <div class="col-span-5 lg-col-12">
+                <img src="../assets/images/${esc(cs.image)}" alt="${esc(t(cs.title))}" style="width:100%;height:100%;object-fit:cover;min-height:260px;border:1px solid var(--rule);" loading="lazy" />
+              </div>
+              <div class="col-span-7 lg-col-12 flex flex-col gap-2">
+                <div class="meta-line"><span class="font-mono text-accent">CS-0${idx + 1}</span><span class="meta-sep">·</span><span class="font-mono">${esc(cs.year)}</span><span class="meta-sep">·</span><span>${esc(cs.category)}</span></div>
+                <h2 class="card-title" style="font-size:1.85rem;">${esc(t(cs.title))}</h2>
+                <p class="text-sm text-secondary" style="margin:0;"><strong>${lang === 'en' ? 'Background:' : 'Latar Masalah:'}</strong> ${esc(t(cs.background))}</p>
+                <p class="text-sm text-secondary" style="margin:0;"><strong>${lang === 'en' ? 'Approach:' : 'Pendekatan:'}</strong> ${esc(t(cs.approach))}</p>
+                <p class="text-sm text-secondary" style="margin:0;"><strong>${lang === 'en' ? 'Solution:' : 'Solusi:'}</strong> ${esc(t(cs.solution))}</p>
+                <div class="grid-12-tight border-top mt-2" style="padding-top:1.25rem;">
+                  ${cs.metrics.map(m => `<div class="col-span-4"><div class="figure-xl" style="font-size:1.85rem;color:var(--accent);">${esc(m.k)}</div><span class="text-xs text-muted">${esc(t(m.v))}</span></div>`).join('')}
+                </div>
+              </div>
+            </div>
+          </article>`).join('');
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

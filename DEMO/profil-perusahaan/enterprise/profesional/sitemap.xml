@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Domain menggunakan placeholder. Ganti https://www.contoh-astranusa.co.id sebelum publikasi -->
+  <url><loc>https://www.contoh-astranusa.co.id/index.html</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/profil-sejarah.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/tim-manajemen.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/layanan-utama.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/detail-layanan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/solusi-industri.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/keunggulan-standar.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/portofolio-proyek.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/studi-kasus.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/klien-mitra.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/sertifikasi-pencapaian.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/galeri-perusahaan.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/artikel-wawasan.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/karier.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.contoh-astranusa.co.id/pages/kontak-kerja-sama.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+</urlset>

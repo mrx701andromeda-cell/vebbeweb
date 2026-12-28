@@ -1,0 +1,40 @@
+===========================================================================
+CHECKLIST SEBELUM PUBLIKASI RESMI — ASTRA NUSA
+===========================================================================
+
+IDENTITAS & KONTEN
+[ ] Ganti seluruh label "(Contoh)" dan "(Sample)" dengan data resmi.
+[ ] Ganti nomor WhatsApp, telepon, email, dan alamat seluruh cabang.
+[ ] Ganti legalitas (AHU, NPWP), sertifikasi ISO, dan penghargaan resmi.
+[ ] Ganti testimoni klien & pastikan telah mendapat izin publikasi.
+[ ] Periksa terjemahan Bahasa Indonesia dan Bahasa Inggris di 15 halaman.
+
+MEDIA & KUOTA
+[ ] Pastikan jumlah file foto unik di assets/images/ <= 30 file.
+[ ] Seluruh foto sudah dikompres WebP dan memiliki atribut alt deskriptif.
+[ ] Tautan 3 video profil YouTube/Vimeo sudah diganti dengan video resmi.
+[ ] Favicon SVG dan logo header sudah memakai identitas klien.
+
+SEO & ANALITIK
+[ ] Ganti domain placeholder `https://www.contoh-astranusa.co.id` di:
+    - Seluruh tag <link rel="canonical"> dan <meta property="og:*">
+    - robots.txt
+    - sitemap.xml
+[ ] Daftarkan sitemap.xml ke Google Search Console setelah domain aktif.
+[ ] Pasang GA4 / Meta Pixel bila diperlukan klien.
+
+KEAMANAN & DATABASE
+[ ] Jalankan schema.sql & policies.sql di Supabase dengan email admin asli.
+[ ] Verifikasi bahwa akses anonymous TIDAK bisa membaca tabel leads/pelamar.
+[ ] Verifikasi bucket CV (astra-private-cv) berstatus PRIVATE.
+[ ] Uji login, lupa password, dan auto-logout 30 menit.
+[ ] Pastikan tidak ada kunci rahasia (service_role) di frontend.
+[ ] Pastikan situs berjalan melalui HTTPS.
+
+PENGUJIAN AKHIR
+[ ] Uji seluruh 15 halaman di desktop (1440px), tablet, dan HP (390px).
+[ ] Pastikan tidak ada scroll horizontal di layar HP.
+[ ] Uji formulir proposal bertahap dan penerusan ke WhatsApp.
+[ ] Uji unggah CV PDF pada halaman Karier.
+[ ] Uji ekspor CSV dan backup JSON di Panel Admin.
+[ ] Pastikan halaman 404 tampil rapi saat URL salah dibuka.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Zoning ruang sektor kesehatan dan wellness korporat">
+  <defs>
+    <linearGradient id="bg08" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF6F7"/>
+      <stop offset="55%" stop-color="#F0E3E8"/>
+      <stop offset="100%" stop-color="#E5D5DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg08)"/>
+  <circle cx="400" cy="300" r="215" fill="#FFFFFF" fill-opacity="0.7" stroke="#3E1B37" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="400" cy="300" r="150" fill="#F6EBEF" stroke="#C89FA8" stroke-width="1.5"/>
+  <circle cx="400" cy="300" r="88" fill="#3E1B37"/>
+  <circle cx="400" cy="300" r="56" fill="none" stroke="#E8C4CC" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M185 300 C240 165, 560 165, 615 300" fill="none" stroke="#3E1B37" stroke-opacity="0.35" stroke-width="1.8"/>
+  <path d="M185 300 C240 435, 560 435, 615 300" fill="none" stroke="#3E1B37" stroke-opacity="0.35" stroke-width="1.8"/>
+  <circle cx="220" cy="300" r="34" fill="#FFFFFF" stroke="#3E1B37" stroke-opacity="0.22"/>
+  <circle cx="580" cy="300" r="34" fill="#FFFFFF" stroke="#3E1B37" stroke-opacity="0.22"/>
+  <circle cx="400" cy="128" r="28" fill="#E8C4CC"/>
+  <circle cx="400" cy="472" r="28" fill="#E8C4CC"/>
+  <g font-family="Georgia, "Cormorant Garamond", serif">
+    <text x="86" y="76" font-size="14" font-weight="600" letter-spacing="1.6" fill="#3E1B37">PLATE 02 · HEALTH &amp; WELLNESS</text>
+    <text x="352" y="296" font-size="15" font-weight="600" fill="#F7F3F0">Biophilic</text>
+    <text x="352" y="316" font-size="15" font-weight="600" fill="#E8C4CC">Courtyard</text>
+    <text x="197" y="305" font-size="12" font-weight="600" fill="#2A2528">Calm</text>
+    <text x="556" y="305" font-size="12" font-weight="600" fill="#2A2528">Care</text>
+    <text x="372" y="133" font-size="12" font-weight="600" fill="#3E1B37">Daylight</text>
+    <text x="370" y="477" font-size="12" font-weight="600" fill="#3E1B37">Acoustic</text>
+    <text x="86" y="546" font-size="13" font-weight="500" fill="#63595E">Circadian &amp; Restorative Flow</text>
+    <text x="580" y="546" font-size="13" font-weight="500" fill="#63595E">Citra Karya Plate</text>
+  </g>
+</svg>

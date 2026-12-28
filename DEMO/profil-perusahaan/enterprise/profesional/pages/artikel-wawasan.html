@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel &amp; Wawasan — Astra Nusa</title>
+  <meta name="description" content="Kumpulan artikel, berita korporat, dan wawasan industri infrastruktur, energi terbarukan, serta tata kelola dari Astra Nusa." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/artikel-wawasan.html" />
+  <meta property="og:title" content="Artikel &amp; Wawasan — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Artikel &amp; Wawasan" data-i18n-en="Insights &amp; News">Artikel &amp; Wawasan</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 13 · Publikasi" data-i18n-en="Page 13 · Publications">Halaman 13 · Publikasi</p>
+        <h1 class="page-title" data-i18n-id="Artikel &amp; Wawasan Industri" data-i18n-en="Articles &amp; Industry Insights">Artikel &amp; Wawasan Industri</h1>
+        <p class="lead measure mt-2" data-i18n-id="Kajian praktis, pemikiran strategis, dan pembaruan sektor dari tim rekayasa serta manajemen Astra Nusa." data-i18n-en="Practical briefings, strategic perspectives, and sector updates authored by our engineering and governance teams.">Kajian praktis, pemikiran strategis, dan pembaruan sektor dari tim rekayasa serta manajemen Astra Nusa.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="art-filters"></div>
+        <div class="grid-12" id="art-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="art-modal" class="modal-backdrop">
+    <div class="modal-panel" role="dialog" aria-modal="true" id="art-modal-body"></div>
+  </div>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let filter = 'all';
+      function openArticle(art) {
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const modal = document.getElementById('art-modal');
+        const body = document.getElementById('art-modal-body');
+        body.innerHTML = `
+          <button type="button" class="modal-close" data-close aria-label="Tutup">&times;</button>
+          <p class="eyebrow">${esc(t(art.categoryLabel))} · ${esc(art.date)} · ${esc(art.readTime)}</p>
+          <h2 class="section-title mb-2">${esc(t(art.title))}</h2>
+          <p class="text-xs text-muted mb-3">${esc(art.author)}</p>
+          <img src="../assets/images/${esc(art.image)}" alt="${esc(t(art.title))}" style="width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule);margin-bottom:1.5rem;" />
+          <div class="measure flex flex-col gap-2 text-secondary">
+            ${t(art.body).map(p => `<p style="margin:0;">${esc(p)}</p>`).join('')}
+          </div>`;
+        body.querySelector('[data-close]').addEventListener('click', () => modal.classList.remove('open'));
+        modal.classList.add('open');
+      }
+      document.getElementById('art-modal')?.addEventListener('click', (e) => {
+        if (e.target.id === 'art-modal') e.target.classList.remove('open');
+      });
+
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const cats = [
+          { id: 'all', lbl: { id: 'Semua', en: 'All' } },
+          { id: 'infrastruktur', lbl: { id: 'Infrastruktur', en: 'Infrastructure' } },
+          { id: 'tata-kelola', lbl: { id: 'Tata Kelola', en: 'Governance' } },
+          { id: 'energi', lbl: { id: 'Energi Bersih', en: 'Clean Energy' } }
+        ];
+        document.getElementById('art-filters').innerHTML = cats.map(c =>
+          `<button type="button" class="filter-btn ${filter === c.id ? 'active' : ''}" data-c="${c.id}">${esc(t(c.lbl))}</button>`
+        ).join('');
+        document.querySelectorAll('#art-filters button').forEach(b => b.addEventListener('click', () => { filter = b.dataset.c; render(); }));
+
+        const list = data.articles.filter(a => a.status !== 'draft' && (filter === 'all' || a.category === filter));
+        document.getElementById('art-grid').innerHTML = list.map(a => `
+          <article class="editorial-card col-span-4 lg-col-12" id="${esc(a.slug)}">
+            <div class="editorial-card-media ratio-4-3">
+              <img src="../assets/images/${esc(a.image)}" alt="${esc(t(a.title))}" loading="lazy" />
+            </div>
+            <div class="editorial-card-body">
+              <div class="meta-line">
+                <span>${esc(t(a.categoryLabel))}</span><span class="meta-sep">·</span>
+                <span class="font-mono">${esc(a.date)}</span><span class="meta-sep">·</span>
+                <span>${esc(a.readTime)}</span>
+              </div>
+              <h2 class="card-title" style="font-size:1.35rem;">${esc(t(a.title))}</h2>
+              <p class="text-sm text-secondary" style="margin:0;">${esc(t(a.excerpt))}</p>
+              <div class="editorial-card-footer">
+                <span class="text-xs text-muted">${esc(a.author)}</span>
+                <button type="button" class="btn-ghost text-xs font-medium text-accent" data-read="${esc(a.id)}">${lang === 'en' ? 'Read Full →' : 'Baca Lengkap →'}</button>
+              </div>
+            </div>
+          </article>`).join('');
+        document.querySelectorAll('[data-read]').forEach(btn => btn.addEventListener('click', () => {
+          const art = data.articles.find(x => x.id === btn.dataset.read);
+          if (art) openArticle(art);
+        }));
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

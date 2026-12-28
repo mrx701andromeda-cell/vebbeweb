@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sertifikasi &amp; Pencapaian — Astra Nusa</title>
+  <meta name="description" content="Daftar sertifikasi ISO, legalitas usaha konstruksi, dan penghargaan Astra Nusa (seluruh nomor sertifikat dan legalitas bersifat contoh)." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/sertifikasi-pencapaian.html" />
+  <meta property="og:title" content="Sertifikasi &amp; Pencapaian — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Perusahaan" data-i18n-en="Company">Perusahaan</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Sertifikasi &amp; Pencapaian" data-i18n-en="Certifications &amp; Awards">Sertifikasi &amp; Pencapaian</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 11 · Kepatuhan &amp; Legalitas" data-i18n-en="Page 11 · Compliance &amp; Credentials">Halaman 11 · Kepatuhan &amp; Legalitas</p>
+        <h1 class="page-title" data-i18n-id="Sertifikasi &amp; Pencapaian" data-i18n-en="Certifications &amp; Recognitions">Sertifikasi &amp; Pencapaian</h1>
+        <p class="lead measure mt-2" data-i18n-id="Seluruh sertifikasi, izin usaha, dan penghargaan di bawah ini ditandai sebagai contoh demonstrasi untuk diganti dengan dokumen resmi perusahaan Anda." data-i18n-en="All certifications, licenses, and awards below are marked as sample entries to be replaced with your verified corporate documents.">Seluruh sertifikasi, izin usaha, dan penghargaan di bawah ini ditandai sebagai contoh demonstrasi untuk diganti dengan dokumen resmi perusahaan Anda.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n-id="Kode" data-i18n-en="Code">Kode</th>
+                <th data-i18n-id="Sertifikat / Penghargaan" data-i18n-en="Certification / Award">Sertifikat / Penghargaan</th>
+                <th data-i18n-id="Penerbit" data-i18n-en="Issuer">Penerbit</th>
+                <th data-i18n-id="Berlaku" data-i18n-en="Valid Until">Berlaku</th>
+                <th data-i18n-id="Catatan" data-i18n-en="Notes">Catatan</th>
+              </tr>
+            </thead>
+            <tbody id="cert-tbody"></tbody>
+          </table>
+        </div>
+        <div class="grid-12 mt-5 items-stretch">
+          <div class="col-span-5 lg-col-12 admin-card flex flex-col justify-center gap-2">
+            <p class="eyebrow" data-i18n-id="Ringkasan Legalitas (Contoh)" data-i18n-en="Legal Summary (Sample)">Ringkasan Legalitas (Contoh)</p>
+            <p class="text-sm font-mono" style="margin:0;">AHU-0018942.AH.01.01 (Contoh)</p>
+            <p class="text-sm font-mono text-muted" style="margin:0;">NPWP: 01.234.567.8-091.000 (Contoh)</p>
+            <p class="text-sm text-secondary mt-2" data-i18n-id="Salinan dokumen verifikasi dapat diminta melalui sekretariat perusahaan untuk keperluan prakualifikasi tender." data-i18n-en="Verification copies may be requested via the corporate secretariat for tender pre-qualification.">Salinan dokumen verifikasi dapat diminta melalui sekretariat perusahaan untuk keperluan prakualifikasi tender.</p>
+          </div>
+          <div class="col-span-7 lg-col-12">
+            <img src="../assets/images/02-ruang-dewan-eksekutif.webp" alt="Ruang dewan direksi dan tata kelola Astra Nusa" style="width:100%;height:100%;object-fit:cover;min-height:260px;border:1px solid var(--rule);" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        document.getElementById('cert-tbody').innerHTML = data.certifications.map(c => `
+          <tr>
+            <td class="font-mono text-accent" style="white-space:nowrap;">${esc(c.code)}</td>
+            <td><strong>${esc(t(c.title))}</strong></td>
+            <td class="text-secondary">${esc(c.issuer)}</td>
+            <td class="font-mono">${esc(c.validUntil)}</td>
+            <td class="text-xs text-muted">${esc(t(c.note))}</td>
+          </tr>`).join('');
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

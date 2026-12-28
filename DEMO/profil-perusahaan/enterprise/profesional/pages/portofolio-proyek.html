@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio &amp; Proyek — Astra Nusa</title>
+  <meta name="description" content="Daftar portofolio proyek infrastruktur, energi bersih, gedung korporat, dan kawasan industri Astra Nusa. Filter dan bandingkan hingga 3 proyek." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/portofolio-proyek.html" />
+  <meta property="og:title" content="Portofolio &amp; Proyek — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Karya" data-i18n-en="Portfolio">Karya</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Portofolio &amp; Proyek" data-i18n-en="Projects Portfolio">Portofolio &amp; Proyek</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <div class="grid-12 items-end">
+          <div class="col-span-8 lg-col-12">
+            <p class="eyebrow" data-i18n-id="Halaman 08 · Rekam Jejak Proyek" data-i18n-en="Page 08 · Track Record">Halaman 08 · Rekam Jejak Proyek</p>
+            <h1 class="page-title" data-i18n-id="Portofolio &amp; Proyek Strategis" data-i18n-en="Strategic Projects Portfolio">Portofolio &amp; Proyek Strategis</h1>
+            <p class="lead measure mt-2" data-i18n-id="Saring berdasarkan kategori, urutkan tahun pengerjaan, simpan ke daftar favorit, atau bandingkan hingga 3 proyek secara berdampingan." data-i18n-en="Filter by sector, sort by delivery year, bookmark favorites, or compare up to 3 projects side by side.">Saring berdasarkan kategori, urutkan tahun pengerjaan, simpan ke daftar favorit, atau bandingkan hingga 3 proyek secara berdampingan.</p>
+          </div>
+          <div class="col-span-4 lg-col-12 flex justify-between items-center gap-2">
+            <label for="prj-sort" class="sr-only">Urutkan proyek</label>
+            <select id="prj-sort" class="select">
+              <option value="newest" data-i18n-id="Urutkan: Terbaru" data-i18n-en="Sort: Newest">Urutkan: Terbaru</option>
+              <option value="oldest" data-i18n-id="Urutkan: Terlama" data-i18n-en="Sort: Oldest">Urutkan: Terlama</option>
+              <option value="name" data-i18n-id="Urutkan: Nama A–Z" data-i18n-en="Sort: Name A–Z">Urutkan: Nama A–Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="prj-filters"></div>
+        <div class="grid-12" id="prj-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let cat = 'all';
+      let sort = 'newest';
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const cmp = window.astraCompare.get();
+        const favs = window.astraFavs.get();
+
+        const cats = [
+          { id: 'all', lbl: { id: 'Semua Proyek', en: 'All Projects' } },
+          { id: 'infrastruktur', lbl: { id: 'Infrastruktur', en: 'Infrastructure' } },
+          { id: 'energi', lbl: { id: 'Energi Bersih', en: 'Clean Energy' } },
+          { id: 'kawasan', lbl: { id: 'Kawasan Industri', en: 'Industrial Estates' } },
+          { id: 'properti', lbl: { id: 'Gedung Korporat', en: 'Corporate Buildings' } },
+          { id: 'fav', lbl: { id: `Favorit (${favs.length})`, en: `Saved (${favs.length})` } }
+        ];
+        document.getElementById('prj-filters').innerHTML = cats.map(c =>
+          `<button type="button" class="filter-btn ${cat === c.id ? 'active' : ''}" data-cat="${c.id}">${esc(t(c.lbl))}</button>`
+        ).join('');
+        document.querySelectorAll('#prj-filters button').forEach(b => b.addEventListener('click', () => { cat = b.dataset.cat; render(); }));
+
+        let list = data.projects.filter(p => p.status !== 'draft');
+        if (cat === 'fav') list = list.filter(p => favs.includes(p.id));
+        else if (cat !== 'all') list = list.filter(p => p.category === cat);
+        if (sort === 'newest') list.sort((a, b) => b.year - a.year);
+        if (sort === 'oldest') list.sort((a, b) => a.year - b.year);
+        if (sort === 'name') list.sort((a, b) => t(a.title).localeCompare(t(b.title)));
+
+        const grid = document.getElementById('prj-grid');
+        if (!list.length) {
+          grid.innerHTML = `<div class="col-span-12 admin-card"><p class="text-muted" style="margin:0;">${lang === 'en' ? 'No projects found in this category.' : 'Belum ada proyek pada kategori ini.'}</p></div>`;
+          return;
+        }
+        grid.innerHTML = list.map(p => {
+          const isCmp = cmp.includes(p.id);
+          const isFav = favs.includes(p.id);
+          return `<article class="editorial-card col-span-6 lg-col-12" id="${esc(p.slug)}">
+            <div class="editorial-card-media">
+              <img src="../assets/images/${esc(p.image)}" alt="${esc(t(p.title))}" loading="lazy" />
+            </div>
+            <div class="editorial-card-body">
+              <div class="meta-line">
+                <span>${esc(t(p.categoryLabel))}</span><span class="meta-sep">·</span>
+                <span class="font-mono">${esc(p.year)}</span><span class="meta-sep">·</span>
+                <span>${esc(t(p.location))}</span>
+              </div>
+              <h2 class="card-title">${esc(t(p.title))}</h2>
+              <p class="text-sm text-secondary" style="margin:0;">${esc(t(p.summary))}</p>
+              <p class="text-xs text-muted" style="margin:0;"><strong>${lang === 'en' ? 'Role:' : 'Peran:'}</strong> ${esc(t(p.role))} · <strong>${lang === 'en' ? 'Value:' : 'Nilai:'}</strong> <span class="font-mono">${esc(p.value)}</span></p>
+              <p class="text-xs text-accent" style="margin:0;">${esc(t(p.result))}</p>
+              <div class="editorial-card-footer flex-wrap">
+                <button type="button" class="btn ${isCmp ? 'btn-accent' : 'btn-outline'} btn-sm" data-cmp="${esc(p.id)}">${isCmp ? (lang === 'en' ? '✓ Selected' : '✓ Dibandingkan') : (lang === 'en' ? '+ Compare' : '+ Bandingkan')}</button>
+                <button type="button" class="btn-ghost text-xs font-medium" data-fav="${esc(p.id)}">${isFav ? (lang === 'en' ? '★ Saved' : '★ Tersimpan') : (lang === 'en' ? '☆ Save' : '☆ Favorit')}</button>
+              </div>
+            </div>
+          </article>`;
+        }).join('');
+
+        grid.querySelectorAll('[data-cmp]').forEach(btn => btn.addEventListener('click', () => {
+          window.astraCompare.toggle(btn.dataset.cmp);
+          render();
+        }));
+        grid.querySelectorAll('[data-fav]').forEach(btn => btn.addEventListener('click', () => {
+          window.astraFavs.toggle(btn.dataset.fav);
+          render();
+        }));
+      }
+      document.getElementById('prj-sort')?.addEventListener('change', (e) => { sort = e.target.value; render(); });
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+      document.addEventListener('astra:comparechange', render);
+    })();
+  </script>
+</body>
+</html>

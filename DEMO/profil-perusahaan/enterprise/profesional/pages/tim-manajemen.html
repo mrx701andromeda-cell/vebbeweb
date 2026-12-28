@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tim &amp; Manajemen — Astra Nusa</title>
+  <meta name="description" content="Kenali jajaran Dewan Direksi, manajemen senior, keahlian, dan tanggung jawab strategis di balik Astra Nusa (data contoh)." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/tim-manajemen.html" />
+  <meta property="og:title" content="Tim &amp; Manajemen — Astra Nusa" />
+  <meta property="og:description" content="Struktur kepemimpinan, pengalaman, dan tanggung jawab manajemen PT Astra Nusa Persada (Contoh)." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Perusahaan" data-i18n-en="Company">Perusahaan</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Tim &amp; Manajemen" data-i18n-en="Team &amp; Management">Tim &amp; Manajemen</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 03 · Kepemimpinan" data-i18n-en="Page 03 · Leadership">Halaman 03 · Kepemimpinan</p>
+        <h1 class="page-title" data-i18n-id="Tim &amp; Manajemen" data-i18n-en="Leadership &amp; Management">Tim &amp; Manajemen</h1>
+        <p class="lead measure mt-2" data-i18n-id="Jajaran direksi dan kepala divisi berpengalaman lintas sektor infrastruktur, pembiayaan proyek, dan energi terbarukan (profil contoh)." data-i18n-en="Directors and division heads bringing multi-decade track records across infrastructure, project finance, and clean energy (sample profiles).">Jajaran direksi dan kepala divisi berpengalaman lintas sektor infrastruktur, pembiayaan proyek, dan energi terbarukan (profil contoh).</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="team-filters"></div>
+        <div class="grid-12" id="team-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let filter = 'all';
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const divs = ['all', 'Dewan Direksi', 'Manajemen Senior'];
+        document.getElementById('team-filters').innerHTML = divs.map(d => {
+          const lbl = d === 'all' ? (lang === 'en' ? 'All Leadership' : 'Seluruh Pimpinan')
+            : (d === 'Dewan Direksi' ? (lang === 'en' ? 'Board of Directors' : 'Dewan Direksi') : (lang === 'en' ? 'Senior Management' : 'Manajemen Senior'));
+          return `<button type="button" class="filter-btn ${filter === d ? 'active' : ''}" data-div="${esc(d)}">${esc(lbl)}</button>`;
+        }).join('');
+        document.querySelectorAll('#team-filters button').forEach(b => b.addEventListener('click', () => { filter = b.dataset.div; render(); }));
+
+        const list = data.team.filter(m => m.status !== 'draft' && (filter === 'all' || m.division.id === filter));
+        document.getElementById('team-grid').innerHTML = list.map((m, idx) => `
+          <article class="editorial-card ${idx === 0 && filter === 'all' ? 'col-span-6' : 'col-span-6'} lg-col-12">
+            <div class="grid-12-tight h-full" style="gap:0;">
+              <div class="col-span-5 editorial-card-media ratio-3-4" style="aspect-ratio:auto;min-height:280px;">
+                <img src="../assets/images/${esc(m.image)}" alt="${esc(m.name)}" style="object-position:top center;" loading="lazy" />
+              </div>
+              <div class="col-span-7 editorial-card-body">
+                <div class="meta-line">
+                  <span>${esc(t(m.division))}</span><span class="meta-sep">·</span>
+                  <span class="font-mono">${esc(m.experience)}</span>
+                </div>
+                <h2 class="card-title">${esc(m.name)}</h2>
+                <p class="text-sm text-accent font-medium" style="margin:0;">${esc(t(m.role))}</p>
+                <p class="text-sm text-secondary" style="margin:0.5rem 0 0;">${esc(t(m.bio))}</p>
+                <div class="editorial-card-footer flex-col items-start" style="gap:0.25rem;">
+                  <span class="text-xs text-muted">${lang === 'en' ? 'Mandate' : 'Tanggung Jawab'}: ${esc(t(m.responsibility))}</span>
+                  <span class="text-xs font-mono text-muted">${esc(m.education)}</span>
+                </div>
+              </div>
+            </div>
+          </article>`).join('');
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

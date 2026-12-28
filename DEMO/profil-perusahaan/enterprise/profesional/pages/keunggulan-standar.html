@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keunggulan &amp; Standar — Astra Nusa</title>
+  <meta name="description" content="Keunggulan kompetitif, standar mutu ISO, prosedur keselamatan kerja K3, dan komitmen layanan Astra Nusa." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/keunggulan-standar.html" />
+  <meta property="og:title" content="Keunggulan &amp; Standar — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Perusahaan" data-i18n-en="Company">Perusahaan</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Keunggulan &amp; Standar" data-i18n-en="Strengths &amp; Standards">Keunggulan &amp; Standar</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 07 · Standar Mutu" data-i18n-en="Page 07 · Quality Benchmarks">Halaman 07 · Standar Mutu</p>
+        <h1 class="page-title" data-i18n-id="Keunggulan &amp; Standar Operasional" data-i18n-en="Competitive Strengths &amp; Standards">Keunggulan &amp; Standar Operasional</h1>
+        <p class="lead measure mt-2" data-i18n-id="Setiap proyek dijalankan dengan kerangka pengawasan mutu, manajemen risiko, dan kepatuhan keselamatan kerja terukur." data-i18n-en="Every mandate operates under strict quality assurance, enterprise risk review, and auditable safety compliance.">Setiap proyek dijalankan dengan kerangka pengawasan mutu, manajemen risiko, dan kepatuhan keselamatan kerja terukur.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-12" id="std-cards"></div>
+        <div class="grid-12 mt-5 items-stretch">
+          <div class="col-span-6 lg-col-12">
+            <img src="../assets/images/05-studio-rekayasa-strategi.webp" alt="Tim arsitek dan insinyur meninjau maket standar konstruksi" style="width:100%;height:100%;object-fit:cover;min-height:300px;border:1px solid var(--rule);" loading="lazy" />
+          </div>
+          <div class="col-span-6 lg-col-12 admin-card flex flex-col justify-center gap-2">
+            <p class="eyebrow" data-i18n-id="Matriks Komitmen Layanan" data-i18n-en="Service Commitment Matrix">Matriks Komitmen Layanan</p>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th data-i18n-id="Aspek" data-i18n-en="Aspect">Aspek</th><th data-i18n-id="Standar Target (Contoh)" data-i18n-en="Target Benchmark (Sample)">Standar Target (Contoh)</th></tr></thead>
+                <tbody>
+                  <tr><td data-i18n-id="Respons Proposal Awal" data-i18n-en="Initial Proposal Response">Respons Proposal Awal</td><td class="font-mono">≤ 2 Hari Kerja</td></tr>
+                  <tr><td data-i18n-id="Target Kecelakaan Kerja (LTIR)" data-i18n-en="Lost-Time Injury Rate">Target Kecelakaan Kerja (LTIR)</td><td class="font-mono">0,00</td></tr>
+                  <tr><td data-i18n-id="Ketepatan Jadwal Serah Terima" data-i18n-en="On-Time Handover Rate">Ketepatan Jadwal Serah Terima</td><td class="font-mono">96,4%</td></tr>
+                  <tr><td data-i18n-id="Audit Kepatuhan Eksternal" data-i18n-en="External Compliance Audits">Audit Kepatuhan Eksternal</td><td class="font-mono">2× / Tahun</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="section-title mb-3" data-i18n-id="Pertanyaan yang Sering Diajukan" data-i18n-en="Frequently Asked Questions">Pertanyaan yang Sering Diajukan</h2>
+        <div class="faq-list" id="std-faq"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        document.getElementById('std-cards').innerHTML = data.standards.map(s => `
+          <div class="col-span-6 lg-col-12" style="border-top:1px solid var(--rule-strong);padding-top:1.5rem;">
+            <span class="font-mono text-xs text-accent">${esc(s.code)}</span>
+            <h2 class="card-title mt-1" style="font-size:1.65rem;">${esc(t(s.title))}</h2>
+            <p class="text-secondary mt-2" style="margin-bottom:0;">${esc(t(s.desc))}</p>
+          </div>`).join('');
+        document.getElementById('std-faq').innerHTML = data.faqs.map((f, i) => `
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="${i === 0}" aria-controls="faq-a-${i}">
+              <span>${esc(t(f.q))}</span><span class="faq-icon">${i === 0 ? '−' : '+'}</span>
+            </button>
+            <div class="faq-a" id="faq-a-${i}" ${i === 0 ? '' : 'hidden'}>${esc(t(f.a))}</div>
+          </div>`).join('');
+        document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+          const panel = document.getElementById(btn.getAttribute('aria-controls'));
+          const open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          btn.querySelector('.faq-icon').textContent = open ? '+' : '−';
+          panel.hidden = open;
+        }));
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

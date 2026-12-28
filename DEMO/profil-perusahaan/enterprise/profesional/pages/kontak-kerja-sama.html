@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak &amp; Kerja Sama — Astra Nusa</title>
+  <meta name="description" content="Formulir proposal kerja sama bertahap, departemen tujuan, kontak kantor pusat dan regional, serta peta lokasi Astra Nusa." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/kontak-kerja-sama.html" />
+  <meta property="og:title" content="Kontak &amp; Kerja Sama — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Kontak &amp; Kerja Sama" data-i18n-en="Contact &amp; Partnership">Kontak &amp; Kerja Sama</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 15 · Inquiry &amp; Proposal" data-i18n-en="Page 15 · Inquiry &amp; Proposal">Halaman 15 · Inquiry &amp; Proposal</p>
+        <h1 class="page-title" data-i18n-id="Kontak &amp; Kerja Sama Strategis" data-i18n-en="Contact &amp; Strategic Partnerships">Kontak &amp; Kerja Sama Strategis</h1>
+        <p class="lead measure mt-2" data-i18n-id="Kirimkan ringkasan kebutuhan proyek melalui formulir bertahap di bawah ini. Data otomatis tercatat ke CRM Admin (Mode Demo) dan dapat diteruskan ke WhatsApp." data-i18n-en="Share your preliminary brief via the multi-step form below. Submissions save directly to the Admin CRM (Demo Mode) with optional WhatsApp handoff.">Kirimkan ringkasan kebutuhan proyek melalui formulir bertahap di bawah ini. Data otomatis tercatat ke CRM Admin (Mode Demo) dan dapat diteruskan ke WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section" id="formulir-proposal">
+      <div class="container">
+        <div class="grid-12">
+          <div class="col-span-7 lg-col-12">
+            <div class="admin-card">
+              <div class="step-indicator" id="step-indicator">
+                <div class="step-item active" data-si="1"><span class="font-mono text-xs">01</span><span data-i18n-id="Identitas" data-i18n-en="Identity">Identitas</span><div class="step-bar"></div></div>
+                <div class="step-item" data-si="2"><span class="font-mono text-xs">02</span><span data-i18n-id="Ruang Lingkup" data-i18n-en="Scope">Ruang Lingkup</span><div class="step-bar"></div></div>
+                <div class="step-item" data-si="3"><span class="font-mono text-xs">03</span><span data-i18n-id="Konfirmasi" data-i18n-en="Confirm">Konfirmasi</span><div class="step-bar"></div></div>
+              </div>
+
+              <form id="proposal-form" novalidate>
+                <div class="sr-only" aria-hidden="true"><label>Website <input type="text" name="honeypot" tabindex="-1" autocomplete="off" /></label></div>
+
+                <!-- Step 1 -->
+                <div data-step="1" class="flex flex-col gap-2">
+                  <div class="field">
+                    <label for="p-name" data-i18n-id="Nama Lengkap *" data-i18n-en="Full Name *">Nama Lengkap *</label>
+                    <input type="text" id="p-name" class="input" required />
+                  </div>
+                  <div class="field">
+                    <label for="p-company" data-i18n-id="Nama Perusahaan / Institusi *" data-i18n-en="Company / Institution *">Nama Perusahaan / Institusi *</label>
+                    <input type="text" id="p-company" class="input" required />
+                  </div>
+                  <div class="grid-12-tight">
+                    <div class="col-span-6 field">
+                      <label for="p-email">Email Bisnis *</label>
+                      <input type="email" id="p-email" class="input" required />
+                    </div>
+                    <div class="col-span-6 field">
+                      <label for="p-phone" data-i18n-id="Telepon / WhatsApp *" data-i18n-en="Phone / WhatsApp *">Telepon / WhatsApp *</label>
+                      <input type="tel" id="p-phone" class="input" required />
+                    </div>
+                  </div>
+                  <p class="field-error" id="err-1"></p>
+                  <div class="flex justify-between mt-2">
+                    <span></span>
+                    <button type="button" class="btn btn-primary" data-next="2" data-i18n-id="Lanjut ke Ruang Lingkup →" data-i18n-en="Next: Scope →">Lanjut ke Ruang Lingkup →</button>
+                  </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div data-step="2" class="flex flex-col gap-2 hidden">
+                  <div class="grid-12-tight">
+                    <div class="col-span-6 field">
+                      <label for="p-dept" data-i18n-id="Departemen Tujuan *" data-i18n-en="Target Department *">Departemen Tujuan *</label>
+                      <select id="p-dept" class="select">
+                        <option value="Infrastruktur & EPC">Infrastruktur &amp; EPC</option>
+                        <option value="Energi & Transisi Bersih">Energi &amp; Transisi Bersih</option>
+                        <option value="Kawasan Industri">Kawasan Industri</option>
+                        <option value="Strategi & Tata Kelola">Strategi &amp; Tata Kelola</option>
+                        <option value="Sekretariat & Investor">Sekretariat &amp; Investor</option>
+                      </select>
+                    </div>
+                    <div class="col-span-6 field">
+                      <label for="p-budget" data-i18n-id="Estimasi Skala Proyek" data-i18n-en="Estimated Project Scale">Estimasi Skala Proyek</label>
+                      <select id="p-budget" class="select">
+                        <option value="Rp500Jt – Rp2M">Rp500Jt – Rp2M</option>
+                        <option value="Rp2M – Rp5M">Rp2M – Rp5M</option>
+                        <option value="Rp5M – Rp20M">Rp5M – Rp20M</option>
+                        <option value="> Rp20M">&gt; Rp20M</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="p-msg" data-i18n-id="Ringkasan Proposal / Kebutuhan Proyek *" data-i18n-en="Proposal / Project Summary *">Ringkasan Proposal / Kebutuhan Proyek *</label>
+                    <textarea id="p-msg" class="textarea" required></textarea>
+                  </div>
+                  <p class="field-error" id="err-2"></p>
+                  <div class="flex justify-between mt-2">
+                    <button type="button" class="btn btn-outline" data-prev="1" data-i18n-id="← Kembali" data-i18n-en="← Back">← Kembali</button>
+                    <button type="button" class="btn btn-primary" data-next="3" data-i18n-id="Tinjau Ringkasan →" data-i18n-en="Review Summary →">Tinjau Ringkasan →</button>
+                  </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div data-step="3" class="flex flex-col gap-2 hidden">
+                  <div id="p-summary" style="background:var(--bg-alt);border:1px solid var(--rule);padding:1.25rem;font-size:0.88rem;"></div>
+                  <p class="field-error" id="err-3"></p>
+                  <div class="flex flex-wrap justify-between gap-2 mt-2">
+                    <button type="button" class="btn btn-outline" data-prev="2" data-i18n-id="← Ubah" data-i18n-en="← Edit">← Ubah</button>
+                    <button type="submit" class="btn btn-accent" data-i18n-id="Kirim Proposal Sekarang" data-i18n-en="Submit Proposal Now">Kirim Proposal Sekarang</button>
+                  </div>
+                </div>
+              </form>
+
+              <div id="p-done" class="hidden" style="padding:1rem 0;">
+                <p class="eyebrow" data-i18n-id="Tersimpan (Mode Demo)" data-i18n-en="Saved (Demo Mode)">Tersimpan (Mode Demo)</p>
+                <h2 class="section-title" id="p-ref-code">PRP-2026-000</h2>
+                <p class="text-sm text-secondary mt-2" data-i18n-id="Proposal Anda telah masuk ke CRM Panel Admin (status: Proposal Masuk). Anda juga dapat langsung meneruskan pesan ringkas ke WhatsApp tim bisnis kami." data-i18n-en="Your proposal has been recorded in the Admin CRM (status: New Inquiry). You may also forward a pre-filled summary to our WhatsApp desk.">Proposal Anda telah masuk ke CRM Panel Admin (status: Proposal Masuk). Anda juga dapat langsung meneruskan pesan ringkas ke WhatsApp tim bisnis kami.</p>
+                <div class="flex flex-wrap gap-2 mt-3">
+                  <a id="p-wa-link" href="#" target="_blank" rel="noopener" class="btn btn-primary" data-i18n-id="Teruskan ke WhatsApp" data-i18n-en="Send via WhatsApp">Teruskan ke WhatsApp</a>
+                  <button type="button" class="btn btn-outline" id="p-reset" data-i18n-id="Kirim Proposal Lain" data-i18n-en="Submit Another">Kirim Proposal Lain</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-5 lg-col-12 flex flex-col gap-3">
+            <img src="../assets/images/01-gedung-kantor-pusat.webp" alt="Kantor Pusat Menara Astra Nusa Jakarta" style="width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--rule);" loading="lazy" />
+            <div class="admin-card flex flex-col gap-2" id="contact-branches"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="peta-lokasi">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Lokasi Multi-Kantor" data-i18n-en="Multi-Location Directory">Lokasi Multi-Kantor</p>
+        <h2 class="section-title mb-3" data-i18n-id="Peta Kantor Pusat &amp; Regional" data-i18n-en="Headquarters &amp; Regional Maps">Peta Kantor Pusat &amp; Regional</h2>
+        <div class="filter-bar" id="map-tabs"></div>
+        <div style="border:1px solid var(--rule-strong);background:var(--surface-muted);aspect-ratio:21/9;min-height:300px;overflow:hidden;">
+          <iframe id="map-frame" title="Peta lokasi Astra Nusa" style="width:100%;height:100%;border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let curStep = 1;
+      let activeBranch = 0;
+      const startTime = Date.now();
+
+      function showStep(n) {
+        curStep = n;
+        document.querySelectorAll('[data-step]').forEach(el => el.classList.toggle('hidden', Number(el.dataset.step) !== n));
+        document.querySelectorAll('[data-si]').forEach(el => {
+          const i = Number(el.dataset.si);
+          el.classList.toggle('active', i === n);
+          el.classList.toggle('done', i < n);
+        });
+        if (n === 3) {
+          const esc = window.astraEsc;
+          document.getElementById('p-summary').innerHTML = `
+            <p style="margin:0 0 0.4rem;"><strong>${esc(document.getElementById('p-name').value)}</strong> — ${esc(document.getElementById('p-company').value)}</p>
+            <p class="text-muted" style="margin:0 0 0.4rem;">${esc(document.getElementById('p-email').value)} · ${esc(document.getElementById('p-phone').value)}</p>
+            <p class="text-accent" style="margin:0 0 0.6rem;">${esc(document.getElementById('p-dept').value)} · ${esc(document.getElementById('p-budget').value)}</p>
+            <p class="text-secondary" style="margin:0;">${esc(document.getElementById('p-msg').value)}</p>`;
+        }
+      }
+
+      document.querySelectorAll('[data-next]').forEach(b => b.addEventListener('click', () => {
+        const lang = window.astraGetLang();
+        if (curStep === 1) {
+          const n = document.getElementById('p-name').value.trim();
+          const c = document.getElementById('p-company').value.trim();
+          const e = document.getElementById('p-email').value.trim();
+          const p = document.getElementById('p-phone').value.trim();
+          if (!n || !c || !e.includes('@') || p.length < 7) {
+            document.getElementById('err-1').textContent = lang === 'en' ? 'Please complete name, company, valid email, and phone.' : 'Mohon lengkapi nama, perusahaan, email valid, dan telepon.';
+            return;
+          }
+          document.getElementById('err-1').textContent = '';
+        }
+        if (curStep === 2) {
+          if (document.getElementById('p-msg').value.trim().length < 10) {
+            document.getElementById('err-2').textContent = lang === 'en' ? 'Please describe your proposal briefly (min. 10 characters).' : 'Mohon isi ringkasan proposal minimal 10 karakter.';
+            return;
+          }
+          document.getElementById('err-2').textContent = '';
+        }
+        showStep(Number(b.dataset.next));
+      }));
+      document.querySelectorAll('[data-prev]').forEach(b => b.addEventListener('click', () => showStep(Number(b.dataset.prev))));
+
+      document.getElementById('proposal-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (e.target.honeypot.value || (Date.now() - startTime) < 1000) {
+          document.getElementById('err-3').textContent = 'Terdeteksi aktivitas otomatis. Silakan ulangi.';
+          return;
+        }
+        const data = window.loadAstraData();
+        const recId = `PRP-2026-${String(data.leads.length + 1).padStart(3, '0')}`;
+        const lead = {
+          id: recId,
+          createdAt: new Date().toISOString().slice(0, 10),
+          name: document.getElementById('p-name').value.trim(),
+          company: document.getElementById('p-company').value.trim(),
+          email: document.getElementById('p-email').value.trim(),
+          phone: document.getElementById('p-phone').value.trim(),
+          department: document.getElementById('p-dept').value,
+          budget: document.getElementById('p-budget').value,
+          status: 'baru',
+          message: document.getElementById('p-msg').value.trim(),
+          notes: 'Masuk dari halaman Kontak & Kerja Sama (Mode Demo)'
+        };
+        data.leads.unshift(lead);
+        data.activityLog.unshift({ id: 'log-' + Date.now(), time: new Date().toISOString().slice(0, 16).replace('T', ' '), actor: 'Website Demo', action: `Proposal baru masuk: ${recId} (${lead.company})` });
+        window.saveAstraData(data);
+
+        const waMsg = `Halo Astra Nusa, saya ${lead.name} dari ${lead.company}. Kode Proposal: ${recId}. Tujuan: ${lead.department}. Skala: ${lead.budget}. Ringkasan: ${lead.message}`;
+        document.getElementById('p-ref-code').textContent = recId;
+        document.getElementById('p-wa-link').href = `https://wa.me/${data.company.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(waMsg)}`;
+        e.target.classList.add('hidden');
+        document.getElementById('step-indicator').classList.add('hidden');
+        document.getElementById('p-done').classList.remove('hidden');
+        window.astraToast(`Proposal ${recId} tersimpan di CRM Admin (Demo).`);
+      });
+
+      document.getElementById('p-reset').addEventListener('click', () => {
+        const f = document.getElementById('proposal-form');
+        f.reset(); f.classList.remove('hidden');
+        document.getElementById('step-indicator').classList.remove('hidden');
+        document.getElementById('p-done').classList.add('hidden');
+        showStep(1);
+      });
+
+      function renderBranches() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        document.getElementById('contact-branches').innerHTML = data.branches.map(b => `
+          <div style="border-bottom:1px solid var(--rule);padding-bottom:0.85rem;">
+            <p class="eyebrow" style="margin-bottom:0.2rem;">${esc(t(b.type))}</p>
+            <strong class="text-sm">${esc(t(b.name))}</strong>
+            <p class="text-xs text-secondary" style="margin:0.2rem 0;">${esc(b.address)}</p>
+            <p class="text-xs font-mono text-muted" style="margin:0;">${esc(b.phone)} · ${esc(b.email)}</p>
+          </div>`).join('');
+
+        document.getElementById('map-tabs').innerHTML = data.branches.map((b, i) =>
+          `<button type="button" class="filter-btn ${i === activeBranch ? 'active' : ''}" data-bi="${i}">${esc(t(b.name))}</button>`
+        ).join('');
+        document.querySelectorAll('#map-tabs button').forEach(btn => btn.addEventListener('click', () => {
+          activeBranch = Number(btn.dataset.bi);
+          renderBranches();
+        }));
+        const cur = data.branches[activeBranch];
+        document.getElementById('map-frame').src = cur.mapsUrl;
+      }
+      document.addEventListener('astra:ready', renderBranches);
+      document.addEventListener('astra:langchange', renderBranches);
+    })();
+  </script>
+</body>
+</html>

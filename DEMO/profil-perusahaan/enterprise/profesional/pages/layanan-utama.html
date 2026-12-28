@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Layanan Utama — Astra Nusa</title>
+  <meta name="description" content="Empat pilar layanan utama Astra Nusa: Infrastruktur & Konektivitas, Energi Bersih, Pengembangan Kawasan Industri, dan Konsultansi Tata Kelola." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/layanan-utama.html" />
+  <meta property="og:title" content="Layanan Utama — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Kapabilitas" data-i18n-en="Capabilities">Kapabilitas</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Layanan Utama" data-i18n-en="Core Services">Layanan Utama</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Halaman 04 · Kapabilitas Inti" data-i18n-en="Page 04 · Core Capabilities">Halaman 04 · Kapabilitas Inti</p>
+        <h1 class="page-title" data-i18n-id="Layanan Utama" data-i18n-en="Core Services">Layanan Utama</h1>
+        <p class="lead measure mt-2" data-i18n-id="Solusi rekayasa terpadu dari studi kelayakan, konstruksi EPC, transisi energi, hingga konsultansi tata kelola korporat." data-i18n-en="Integrated delivery spanning feasibility studies, EPC construction, clean energy transition, and corporate governance advisory.">Solusi rekayasa terpadu dari studi kelayakan, konstruksi EPC, transisi energi, hingga konsultansi tata kelola korporat.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-12" id="services-list"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        document.getElementById('services-list').innerHTML = data.services.filter(s => s.status !== 'draft').map(s => `
+          <article class="editorial-card col-span-6 lg-col-12">
+            <div class="editorial-card-media">
+              <img src="../assets/images/${esc(s.image)}" alt="${esc(t(s.title))}" loading="lazy" />
+            </div>
+            <div class="editorial-card-body">
+              <div class="meta-line">
+                <span class="font-mono text-accent">${esc(s.code)}</span><span class="meta-sep">·</span>
+                <span>${esc(t(s.category))}</span>
+              </div>
+              <h2 class="card-title" style="font-size:1.75rem;">${esc(t(s.title))}</h2>
+              <p class="text-secondary text-sm" style="margin:0;">${esc(t(s.summary))}</p>
+              <p class="text-xs text-muted mt-1"><strong>${lang === 'en' ? 'Target Segment:' : 'Segmen Pelanggan:'}</strong> ${esc(t(s.segment))}</p>
+              <p class="text-xs text-accent">${esc(t(s.benefits))}</p>
+              <div class="editorial-card-footer">
+                <a href="detail-layanan.html?slug=${encodeURIComponent(s.slug)}" class="btn btn-primary btn-sm">${lang === 'en' ? 'View Full Scope' : 'Lihat Ruang Lingkup'}</a>
+                <a href="kontak-kerja-sama.html#formulir-proposal" class="btn-ghost text-xs font-medium">${lang === 'en' ? 'Request Consultation →' : 'Konsultasi →'}</a>
+              </div>
+            </div>
+          </article>`).join('');
+      }
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

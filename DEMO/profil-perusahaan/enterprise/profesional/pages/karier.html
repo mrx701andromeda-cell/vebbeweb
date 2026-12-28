@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karier — Astra Nusa</title>
+  <meta name="description" content="Budaya kerja, posisi lowongan tersedia, kualifikasi, dan formulir lamaran kerja dengan unggah CV PDF privat di Astra Nusa." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/karier.html" />
+  <meta property="og:title" content="Karier — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Karier" data-i18n-en="Careers">Karier</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <div class="grid-12 items-end">
+          <div class="col-span-7 lg-col-12">
+            <p class="eyebrow" data-i18n-id="Halaman 14 · Talenta" data-i18n-en="Page 14 · Talent">Halaman 14 · Talenta</p>
+            <h1 class="page-title" data-i18n-id="Bergabung Bersama Astra Nusa" data-i18n-en="Build Your Career at Astra Nusa">Bergabung Bersama Astra Nusa</h1>
+            <p class="lead measure mt-2" data-i18n-id="Kami mencari profesional teknik, energi, dan keuangan yang menjunjung tinggi ketelitian, keselamatan, dan dampak jangka panjang." data-i18n-en="We welcome engineers, energy specialists, and finance leaders committed to precision, safety, and enduring impact.">Kami mencari profesional teknik, energi, dan keuangan yang menjunjung tinggi ketelitian, keselamatan, dan dampak jangka panjang.</p>
+          </div>
+          <div class="col-span-5 lg-col-12">
+            <img src="../assets/images/06-atrium-kantor-pusat.webp" alt="Suasana ruang kerja dan atrium kantor pusat Astra Nusa" style="width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--rule);" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-12">
+          <div class="col-span-7 lg-col-12">
+            <p class="eyebrow" data-i18n-id="Posisi Tersedia (Contoh)" data-i18n-en="Open Positions (Sample)">Posisi Tersedia (Contoh)</p>
+            <div class="flex flex-col gap-2" id="jobs-list"></div>
+          </div>
+          <div class="col-span-5 lg-col-12" id="form-lamaran">
+            <div class="admin-card">
+              <p class="eyebrow" data-i18n-id="Formulir Lamaran · CV Privat (PDF)" data-i18n-en="Application Form · Private PDF CV">Formulir Lamaran · CV Privat (PDF)</p>
+              <h2 class="card-title mb-2" data-i18n-id="Kirim Lamaran Anda" data-i18n-en="Submit Your Application">Kirim Lamaran Anda</h2>
+              <form id="career-form" class="flex flex-col gap-2" novalidate>
+                <div class="sr-only" aria-hidden="true"><label>Jangan diisi <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+                <div class="field">
+                  <label for="app-job" data-i18n-id="Posisi Dilamar *" data-i18n-en="Target Position *">Posisi Dilamar *</label>
+                  <select id="app-job" class="select" required></select>
+                </div>
+                <div class="field">
+                  <label for="app-name" data-i18n-id="Nama Lengkap *" data-i18n-en="Full Name *">Nama Lengkap *</label>
+                  <input type="text" id="app-name" class="input" required />
+                </div>
+                <div class="field">
+                  <label for="app-email">Email *</label>
+                  <input type="email" id="app-email" class="input" required />
+                </div>
+                <div class="field">
+                  <label for="app-phone" data-i18n-id="Nomor WhatsApp / Telepon *" data-i18n-en="Phone / WhatsApp *">Nomor WhatsApp / Telepon *</label>
+                  <input type="tel" id="app-phone" class="input" required />
+                </div>
+                <div class="field">
+                  <label for="app-cv" data-i18n-id="Unggah CV (PDF maks. 5 MB, privat) *" data-i18n-en="Upload CV (PDF max 5 MB, private) *">Unggah CV (PDF maks. 5 MB, privat) *</label>
+                  <input type="file" id="app-cv" class="input" accept="application/pdf,.pdf" required />
+                  <span class="field-hint" data-i18n-id="Pada mode produksi Supabase, CV disimpan di bucket privat yang hanya dapat diakses admin." data-i18n-en="In Supabase production, CVs are stored in an admin-only private bucket.">Pada mode produksi Supabase, CV disimpan di bucket privat yang hanya dapat diakses admin.</span>
+                </div>
+                <p class="field-error" id="app-error" role="alert"></p>
+                <button type="submit" class="btn btn-primary w-full" data-i18n-id="Kirim Lamaran (Mode Demo)" data-i18n-en="Submit Application (Demo Mode)">Kirim Lamaran (Mode Demo)</button>
+                <p class="text-xs text-muted" id="app-success" style="margin:0;color:var(--ok);"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      const formStart = Date.now();
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const jobs = data.jobs.filter(j => j.status !== 'draft');
+        document.getElementById('jobs-list').innerHTML = jobs.map(j => `
+          <article class="admin-card">
+            <div class="meta-line">
+              <span>${esc(t(j.department))}</span><span class="meta-sep">·</span>
+              <span>${esc(t(j.location))}</span><span class="meta-sep">·</span>
+              <span>${esc(t(j.type))}</span>
+            </div>
+            <h2 class="card-title mt-1">${esc(t(j.title))}</h2>
+            <ul class="text-sm text-secondary mt-2" style="padding-left:1.2rem;margin-bottom:0.75rem;">
+              ${t(j.qualifications).map(q => `<li>${esc(q)}</li>`).join('')}
+            </ul>
+            <div class="flex justify-between items-center border-top" style="padding-top:0.85rem;">
+              <span class="text-xs font-mono text-muted">${lang === 'en' ? 'Deadline:' : 'Batas:'} ${esc(j.deadline)}</span>
+              <button type="button" class="btn btn-outline btn-sm" data-pick="${esc(j.id)}">${lang === 'en' ? 'Apply Now' : 'Lamar Posisi'}</button>
+            </div>
+          </article>`).join('');
+
+        const sel = document.getElementById('app-job');
+        sel.innerHTML = jobs.map(j => `<option value="${esc(j.id)}">${esc(t(j.title))}</option>`).join('');
+        document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
+          sel.value = b.dataset.pick;
+          document.getElementById('form-lamaran').scrollIntoView({ behavior: 'smooth' });
+        }));
+      }
+
+      document.getElementById('career-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const lang = window.astraGetLang();
+        const err = document.getElementById('app-error');
+        const ok = document.getElementById('app-success');
+        err.textContent = ''; ok.textContent = '';
+
+        // Anti-spam check
+        if (e.target.website.value || (Date.now() - formStart) < 1200) {
+          err.textContent = lang === 'en' ? 'Spam check triggered. Please retry.' : 'Terdeteksi pengiriman tidak wajar. Silakan ulangi.';
+          return;
+        }
+        const name = document.getElementById('app-name').value.trim();
+        const email = document.getElementById('app-email').value.trim();
+        const phone = document.getElementById('app-phone').value.trim();
+        const file = document.getElementById('app-cv').files[0];
+        if (!name || !email.includes('@') || phone.length < 7) {
+          err.textContent = lang === 'en' ? 'Please complete all required fields accurately.' : 'Mohon lengkapi nama, email valid, dan nomor telepon.';
+          return;
+        }
+        if (!file || !file.name.toLowerCase().endsWith('.pdf')) {
+          err.textContent = lang === 'en' ? 'Please upload a CV in PDF format.' : 'Mohon unggah file CV dalam format PDF.';
+          return;
+        }
+        if (file.size > 5 * 1024 * 1024) {
+          err.textContent = lang === 'en' ? 'Maximum PDF file size is 5 MB.' : 'Ukuran maksimal file PDF adalah 5 MB.';
+          return;
+        }
+        const data = window.loadAstraData();
+        const jobId = document.getElementById('app-job').value;
+        const job = data.jobs.find(j => j.id === jobId);
+        const recId = `APL-2026-${String(data.applicants.length + 1).padStart(3, '0')}`;
+        data.applicants.unshift({
+          id: recId,
+          createdAt: new Date().toISOString().slice(0, 10),
+          jobId,
+          jobTitle: job ? job.title.id : 'Posisi Umum',
+          name, email, phone,
+          cvName: file.name,
+          cvSize: Math.max(1, Math.round(file.size / 1024)) + ' KB',
+          status: 'baru',
+          notes: 'Masuk dari halaman Karier (Mode Demo)'
+        });
+        data.activityLog.unshift({ id: 'log-' + Date.now(), time: new Date().toISOString().slice(0, 16).replace('T', ' '), actor: 'Website Demo', action: `Lamaran baru masuk: ${recId} (${name})` });
+        window.saveAstraData(data);
+        e.target.reset();
+        ok.textContent = lang === 'en'
+          ? `Application received (DEMO) — Reference: ${recId}. Visible in Admin Panel.`
+          : `Lamaran berhasil dicatat (DEMO) — Kode: ${recId}. Data langsung tampil di Panel Admin.`;
+        window.astraToast(ok.textContent);
+      });
+
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

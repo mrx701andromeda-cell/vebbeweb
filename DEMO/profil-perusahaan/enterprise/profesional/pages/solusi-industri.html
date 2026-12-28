@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solusi Industri — Astra Nusa</title>
+  <meta name="description" content="Pencari solusi strategis Astra Nusa berdasarkan sektor industri: maritim, energi, manufaktur, properti korporat, KPBU, dan hilirisasi." />
+  <link rel="canonical" href="https://www.contoh-astranusa.co.id/pages/solusi-industri.html" />
+  <meta property="og:title" content="Solusi Industri — Astra Nusa" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="astra-announcement"></div>
+  <div id="astra-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span data-i18n-id="Kapabilitas" data-i18n-en="Capabilities">Kapabilitas</span><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Solusi Industri" data-i18n-en="Industry Solutions">Solusi Industri</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <div class="grid-12 items-end">
+          <div class="col-span-7 lg-col-12">
+            <p class="eyebrow" data-i18n-id="Halaman 06 · Pencari Solusi" data-i18n-en="Page 06 · Solution Finder">Halaman 06 · Pencari Solusi</p>
+            <h1 class="page-title" data-i18n-id="Solusi Berdasarkan Sektor Industri" data-i18n-en="Solutions by Industry Sector">Solusi Berdasarkan Sektor Industri</h1>
+            <p class="lead measure mt-2" data-i18n-id="Temukan pendekatan rekayasa, energi, dan tata kelola yang dirancang khusus untuk tantangan sektor Anda." data-i18n-en="Discover engineering, energy, and governance frameworks tailored to your sector's operating reality.">Temukan pendekatan rekayasa, energi, dan tata kelola yang dirancang khusus untuk tantangan sektor Anda.</p>
+          </div>
+          <div class="col-span-5 lg-col-12">
+            <label for="ind-search" class="sr-only">Cari solusi industri</label>
+            <input type="search" id="ind-search" class="input" data-ph-id="Cari sektor, tantangan, atau solusi..." data-ph-en="Search sector, challenge, or solution..." placeholder="Cari sektor, tantangan, atau solusi..." />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="ind-filters"></div>
+        <div class="grid-12" id="ind-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="astra-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let sector = 'all';
+      let query = '';
+      function render() {
+        const data = window.loadAstraData();
+        const t = window.astraT;
+        const esc = window.astraEsc;
+        const lang = window.astraGetLang();
+        const sectors = [
+          { id: 'all', lbl: { id: 'Semua Sektor', en: 'All Sectors' } },
+          { id: 'maritim', lbl: { id: 'Maritim', en: 'Maritime' } },
+          { id: 'energi', lbl: { id: 'Energi', en: 'Energy' } },
+          { id: 'manufaktur', lbl: { id: 'Manufaktur', en: 'Manufacturing' } },
+          { id: 'properti', lbl: { id: 'Properti', en: 'Corporate Buildings' } },
+          { id: 'publik', lbl: { id: 'Sektor Publik', en: 'Public Sector' } },
+          { id: 'hilirisasi', lbl: { id: 'Hilirisasi', en: 'Downstream' } }
+        ];
+        document.getElementById('ind-filters').innerHTML = sectors.map(s =>
+          `<button type="button" class="filter-btn ${sector === s.id ? 'active' : ''}" data-s="${s.id}">${esc(t(s.lbl))}</button>`
+        ).join('');
+        document.querySelectorAll('#ind-filters button').forEach(b => b.addEventListener('click', () => { sector = b.dataset.s; render(); }));
+
+        const term = query.trim().toLowerCase();
+        const hits = data.industries.filter(i => {
+          const matchS = sector === 'all' || i.sector === sector;
+          const matchQ = !term || (t(i.name) + ' ' + t(i.challenge) + ' ' + t(i.solution)).toLowerCase().includes(term);
+          return matchS && matchQ;
+        });
+        const grid = document.getElementById('ind-grid');
+        if (!hits.length) {
+          grid.innerHTML = `<div class="col-span-12 admin-card"><p class="text-muted" style="margin:0;">${lang === 'en' ? 'No matching industry solutions. Try clearing your filter.' : 'Tidak ada solusi yang cocok. Coba ubah kata kunci atau filter.'}</p></div>`;
+          return;
+        }
+        grid.innerHTML = hits.map((i, idx) => `
+          <article class="col-span-6 lg-col-12 admin-card flex flex-col gap-2">
+            <span class="font-mono text-xs text-accent">0${idx + 1} · ${esc(i.sector.toUpperCase())}</span>
+            <h2 class="card-title">${esc(t(i.name))}</h2>
+            <p class="text-sm text-muted" style="margin:0;"><strong>${lang === 'en' ? 'Challenge:' : 'Tantangan:'}</strong> ${esc(t(i.challenge))}</p>
+            <p class="text-sm text-secondary" style="margin:0;"><strong>${lang === 'en' ? 'Solution:' : 'Solusi Astra Nusa:'}</strong> ${esc(t(i.solution))}</p>
+            <div class="editorial-card-footer" style="border-top:1px solid var(--rule);padding-top:1rem;margin-top:0.5rem;">
+              <span class="font-mono text-xs text-accent">${esc(t(i.impact))}</span>
+              <a href="detail-layanan.html?slug=${encodeURIComponent(i.recommendedService)}" class="btn-ghost text-xs font-medium">${lang === 'en' ? 'Recommended Service →' : 'Lihat Layanan Terkait →'}</a>
+            </div>
+          </article>`).join('');
+      }
+      document.getElementById('ind-search')?.addEventListener('input', (e) => { query = e.target.value; render(); });
+      document.addEventListener('astra:ready', render);
+      document.addEventListener('astra:langchange', render);
+    })();
+  </script>
+</body>
+</html>
