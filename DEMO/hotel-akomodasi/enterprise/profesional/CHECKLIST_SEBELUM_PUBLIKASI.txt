@@ -1,0 +1,12 @@
+CHECKLIST SEBELUM WEBSITE DIPUBLIKASIKAN
+========================================
+[ ] 1. Nama brand, alamat, telepon, email, dan WhatsApp sudah diganti milik klien.
+[ ] 2. Semua domain placeholder diganti domain produksi + HTTPS aktif.
+[ ] 3. Semua 15 halaman publik diuji di desktop, tablet, dan HP (tanpa scroll horizontal).
+[ ] 4. Seluruh foto asli sudah berformat WebP, total <= 30 foto unik, dan alt text terisi.
+[ ] 5. Harga kamar normal/akhir pekan/musim ramai sudah akurat & label "(contoh)" dihapus.
+[ ] 6. Testimoni hanya menampilkan ulasan asli yang telah diizinkan tamu.
+[ ] 7. Formulir reservasi diuji: kode unik muncul, anti-bentrok berjalan, link WA benar.
+[ ] 8. File sitemap.xml dan robots.txt diuji dan didaftarkan ke Google Search Console.
+[ ] 9. Admin login disambungkan ke Supabase Auth & RLS aktif (data tamu privat).
+[ ] 10. Backup JSON cadangan diunduh & disimpan setelah pengisian konten awal.

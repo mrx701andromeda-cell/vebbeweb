@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Panel Admin CMS – Kaluna Hideaway</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem">
+  <div class="kh-surface" style="width:100%;max-width:440px;border-radius:14px;padding:2rem">
+    <div style="text-align:center;margin-bottom:1.5rem">
+      <div style="display:inline-flex;color:var(--kh-text)"><svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="30" height="30" aria-hidden="true">
+  <path d="M12 54V29C12 17.402 20.954 8 32 8C43.046 8 52 17.402 52 29V54H12Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M19 48C19 40.82 24.82 35 32 35C39.18 35 45 40.82 45 48H19Z" fill="#C89B54"/>
+  <path d="M21 20V48M21 34L36 20M28 29L41 48" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+      <h1 class="font-display" style="font-size:2rem;margin:0.5rem 0 0.25rem">Panel Admin &amp; CMS</h1>
+      <p style="font-size:12px;color:var(--kh-muted);margin:0">Kelola 15 halaman, reservasi, kalender &amp; SEO.</p>
+    </div>
+    <div class="kh-surface-alt" style="border-radius:10px;padding:0.9rem;font-size:12px;margin-bottom:1.25rem">
+      <strong style="color:var(--kh-accent)">MODE DEMO (1 Akun Admin)</strong>
+      <div class="font-mono-data" style="margin:6px 0">Email: admin@kalunahideaway.com<br>Sandi: kaluna2026</div>
+      <button id="fill-demo-btn" type="button" style="background:none;border:none;color:var(--kh-accent);padding:0;font-weight:600;cursor:pointer;text-decoration:underline">Isi otomatis kredensial demo</button>
+    </div>
+    <form id="admin-login-form" style="display:grid;gap:0.9rem">
+      <label style="font-size:12px">Email Admin<input id="login-email" type="email" required class="kh-input" style="margin-top:4px"></label>
+      <label style="font-size:12px">Kata Sandi<input id="login-pass" type="password" required class="kh-input" style="margin-top:4px"></label>
+      <div id="login-err" style="font-size:12px;color:#9E2F2F"></div>
+      <button type="submit" class="kh-btn-primary" style="width:100%;padding:0.75rem">Masuk Dashboard</button>
+    </form>
+    <div style="display:flex;justify-content:space-between;font-size:12px;margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--kh-border)">
+      <a href="../index.html" style="color:var(--kh-muted);text-decoration:none">← Website Publik</a>
+      <a href="panduan.html" style="color:var(--kh-accent);text-decoration:none;font-weight:500">Buku Panduan CMS</a>
+    </div>
+  </div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

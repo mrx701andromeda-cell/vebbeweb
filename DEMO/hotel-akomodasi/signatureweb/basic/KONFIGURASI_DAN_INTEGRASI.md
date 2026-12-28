@@ -1,0 +1,16 @@
+# Konfigurasi dan Integrasi — Nirmala Inn (D075)
+
+| Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi | Langkah Aktivasi | Cara Menguji |
+| --- | --- | --- | --- | --- | --- |
+| **Navigasi & Dropdown 8 Halaman** | SUDAH AKTIF (Frontend) | Tidak ada | Semua file HTML | Siap pakai | Klik seluruh menu desktop, submenu, dan drawer HP |
+| **Bilingual ID / EN** | SUDAH AKTIF (Frontend + `localStorage`) | Teks resmi ID & EN | `assets/js/translations.js` (`NIRMALA_I18N`) | Sunting teks ID & EN sesuai bisnis asli | Klik tombol `ID`/`EN`, pindah halaman, lalu reload |
+| **Filter Kamar & Fasilitas** | SUDAH AKTIF (Frontend) | Tidak ada | `pages/tipe-kamar.html`, `pages/fasilitas-hotel.html`, `assets/js/main.js` | Siap pakai | Klik setiap pill filter dan pastikan kartu berubah |
+| **Simulator Detail Kamar & Estimasi** | SUDAH AKTIF (Frontend Demo) | Tarif kamar & biaya add-on resmi | `assets/js/translations.js` (`NIRMALA_ROOMS`) & `pages/detail-kamar.html` | Ganti `basePrice` dan `data-addon-price` | Pilih tiap kamar, ubah malam & centang add-on |
+| **Lightbox Galeri (10 Foto)** | SUDAH AKTIF (Frontend) | 10 foto properti resmi | `assets/images/` & `NIRMALA_GALLERY` | Ganti file JPEG & metadata judul/caption | Klik foto, tekan `ArrowLeft`/`ArrowRight`/`Escape` |
+| **Tab Menu Restoran & FAQ Accordion** | SUDAH AKTIF (Frontend) | Daftar menu & harga resmi | `pages/restoran-dining.html`, `pages/pengalaman-aktivitas.html` | Perbarui item menu dan jawaban FAQ | Klik tiap tab waktu makan & tiap pertanyaan FAQ |
+| **Tautan WhatsApp & Floating CTA** | FRONTEND-ONLY (Nomor Demo) | Nomor WA bisnis format internasional (`628...`) | `assets/js/translations.js` (`NIRMALA_CONFIG.whatsapp`) | Ganti nomor demo dengan nomor resmi | Klik tombol WA dan pastikan membuka `wa.me/` yang benar |
+| **Formulir Permintaan Reservasi** | BELUM AKTIF ke Backend (Frontend Handoff WA) | Endpoint Formspree / EmailJS / backend reservasi bila ingin kirim otomatis | `index.html#kontak`, `pages/pengalaman-aktivitas.html#kontak`, `assets/js/main.js` | Saat ini menyiapkan draf WA; hubungkan endpoint server jika butuh penyimpanan data | Isi nama & WA, submit, pastikan ringkasan dan link WA muncul |
+| **Google Maps Embed** | FRONTEND-ONLY (Lokasi Demo) | Alamat & URL embed resmi Google Maps | `index.html#kontak` & `pages/pengalaman-aktivitas.html#kontak` | Ganti URL `src` iframe sesuai petunjuk di `README_PANDUAN_PENGGANTIAN.md` | Gulir ke `#kontak` dan pastikan pin lokasi akurat |
+| **Booking Engine & Payment Gateway** | TIDAK DIGUNAKAN / TIDAK TERMASUK | Penyedia OTA/Booking Engine & Merchant Payment | Di luar paket Signature Web Basic | Pekerjaan tambahan / integrasi pihak ketiga | — |
+| **Analytics (GA4 / GTM / Pixel)** | TIDAK DIGUNAKAN | Measurement ID pemilik bisnis | Belum dipasang di `<head>` | Tambahkan snippet resmi pemilik bila disetujui | Verifikasi di dashboard analytics masing-masing |
+| **Google Search Console & Indexing** | BUTUH AKUN PEMILIK | Domain final + akses Google Search Console | `sitemap.xml`, `robots.txt`, canonical di 8 HTML | Ganti `nirmalainn.example` lalu submit `sitemap.xml` | Cek status indexing & Rich Results setelah deploy |

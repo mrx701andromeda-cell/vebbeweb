@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larasboutiquestay.example/sitemap.xml

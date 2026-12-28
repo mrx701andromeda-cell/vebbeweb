@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# After publication, add: Sitemap: https://YOUR-DOMAIN/sitemap.xml

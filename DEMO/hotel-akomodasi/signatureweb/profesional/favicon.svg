@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Omah Svarna">
+  <rect width="64" height="64" rx="10" fill="#1B242E"/>
+  <path d="M16 50V29C16 20.163 23.163 13 32 13s16 7.163 16 16v21" fill="none" stroke="#F6F8F9" stroke-width="3"/>
+  <path d="M23 50V30c0-4.97 4.03-9 9-9s9 4.03 9 9v20" fill="none" stroke="#C8F135" stroke-width="2.5"/>
+  <line x1="12" y1="50" x2="52" y2="50" stroke="#F6F8F9" stroke-width="2.5"/>
+  <circle cx="32" cy="13" r="2.2" fill="#C8F135"/>
+</svg>

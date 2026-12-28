@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morae Residence — Hotel Butik Urban Modern di Bandung Utara</title>
+  <meta name="description" content="Morae Residence adalah hotel butik urban bergaya arsitektur tenang dengan 4 kategori kamar, kolam courtyard, restoran Ruang Rimbun, dan spa sanctuary." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://GANTI-DOMAIN-FINAL.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Morae Residence — Hotel Butik Urban Modern di Bandung Utara" />
+  <meta property="og:description" content="Hotel butik urban bergaya arsitektur tenang dengan 4 kategori kamar, kolam courtyard, restoran Ruang Rimbun, dan spa sanctuary." />
+  <meta property="og:url" content="https://GANTI-DOMAIN-FINAL.com/" />
+  <meta property="og:image" content="https://GANTI-DOMAIN-FINAL.com/assets/images/01-lobby-utama.webp" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Morae Residence — Hotel Butik Urban Modern di Bandung Utara" />
+  <meta name="twitter:description" content="Hotel butik urban bergaya arsitektur tenang dengan 4 kategori kamar, kolam courtyard, restoran Ruang Rimbun, dan spa sanctuary." />
+  <meta name="twitter:image" content="https://GANTI-DOMAIN-FINAL.com/assets/images/01-lobby-utama.webp" />
+
+  <!-- Fonts & Tailwind CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Structured Data (JSON-LD Hotel — data demo, wajib disesuaikan sebelum rilis) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Morae Residence",
+    "description": "Hotel butik urban bergaya arsitektur tenang dengan 4 kategori kamar, kolam courtyard, restoran Ruang Rimbun, dan spa sanctuary.",
+    "url": "https://GANTI-DOMAIN-FINAL.com/",
+    "image": "https://GANTI-DOMAIN-FINAL.com/assets/images/01-lobby-utama.webp",
+    "telephone": "+62-812-3456-7890",
+    "email": "reservasi@moraeresidence-demo.id",
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Ciumbuleuit Tengah No. 48",
+      "addressLocality": "Bandung",
+      "addressRegion": "Jawa Barat",
+      "postalCode": "40142",
+      "addressCountry": "ID"
+    }
+  }
+  </script>
+</head>
+<body data-root="" data-page="home">
+  <a href="#mainContent" class="skip-link" data-i18n="skip.main">Loncat ke konten utama</a>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <div class="container-morae header-inner">
+      <a href="index.html" class="brand-link">
+        <span class="brand-monogram" aria-hidden="true">M</span>
+        <span>Morae Residence</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link" aria-current="page" data-i18n="nav.home">Beranda</a>
+        <a href="pages/tentang.html" class="nav-link" data-i18n="nav.about">Tentang</a>
+        <a href="pages/tipe-kamar.html" class="nav-link" data-i18n="nav.rooms">Kamar</a>
+        <a href="pages/detail-kamar.html" class="nav-link" data-i18n="nav.detail">Detail</a>
+        <a href="pages/fasilitas.html" class="nav-link" data-i18n="nav.facilities">Fasilitas</a>
+        <a href="pages/restoran.html" class="nav-link" data-i18n="nav.dining">Dining</a>
+        <a href="pages/paket.html" class="nav-link" data-i18n="nav.packages">Paket</a>
+        <a href="pages/pengalaman.html" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn btn-primary btn-sm header-cta" data-i18n="nav.reserve">Reservasi</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Menu mobile">
+    <div class="lang-switch drawer-lang" role="group" aria-label="Pilih bahasa">
+      <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link" aria-current="page" data-i18n="nav.home">Beranda</a></li>
+      <li><a href="pages/tentang.html" class="mobile-nav-link" data-i18n="nav.about">Tentang</a></li>
+      <li><a href="pages/tipe-kamar.html" class="mobile-nav-link" data-i18n="nav.rooms">Kamar</a></li>
+      <li><a href="pages/detail-kamar.html" class="mobile-nav-link" data-i18n="nav.detail">Detail</a></li>
+      <li><a href="pages/fasilitas.html" class="mobile-nav-link" data-i18n="nav.facilities">Fasilitas</a></li>
+      <li><a href="pages/restoran.html" class="mobile-nav-link" data-i18n="nav.dining">Dining</a></li>
+      <li><a href="pages/paket.html" class="mobile-nav-link" data-i18n="nav.packages">Paket</a></li>
+      <li><a href="pages/pengalaman.html" class="mobile-nav-link" data-i18n="nav.experience">Pengalaman</a></li>
+    </ul>
+    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn btn-primary" style="width:100%;" data-i18n="home.cta.wa">Chat Reservasi WhatsApp</a>
+  </div>
+
+  <main id="mainContent">
+    <!-- HERO SECTION (Asymmetric Neo-Brutalist Image-First Split) -->
+    <section class="bg-oat section-pad-sm" style="position:relative;overflow:hidden;">
+      <img src="assets/icons/botanical-mark.svg" alt="" class="botanical-accent" style="width:180px;right:-20px;bottom:10px;color:var(--moss);" />
+      <div class="container-morae" style="position:relative;z-index:1;">
+        <div class="hero-grid">
+          <div style="display:flex;flex-direction:column;justify-content:center;padding:0.5rem 0;">
+            <span class="kicker" data-i18n="home.hero.kicker">Hotel Butik Urban · Bandung Utara</span>
+            <h1 class="hero-title" data-i18n="home.hero.title" style="margin-bottom:1.25rem;">
+              Ruang menginap tenang di antara beton hangat dan taman lumut.
+            </h1>
+            <p class="lead-text" data-i18n="home.hero.lead" style="margin:0 0 1.85rem 0;">
+              Morae Residence menghadirkan pengalaman hotel kota yang terkurasi: proporsi ruang jujur, material batu travertine dan kayu espresso, serta ketenangan yang jarang ditemui di pusat aktivitas.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
+              <a href="pages/tipe-kamar.html" class="btn btn-primary" data-i18n="home.hero.ctaPrimary">Jelajahi Tipe Kamar</a>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn btn-outline" data-i18n="home.hero.ctaSecondary">Tanya Ketersediaan</a>
+            </div>
+          </div>
+
+          <figure style="margin:0;display:flex;flex-direction:column;">
+            <div class="media-frame aspect-16-9 frame-offset cutout-arch-tr" style="flex:1 1 auto;min-height:290px;">
+              <img src="assets/images/01-lobby-utama.webp" alt="Lobby utama Morae Residence dengan meja resepsionis walnut dan dinding plester moss green" data-i18n-alt="gal.01" width="1376" height="768" fetchpriority="high" />
+            </div>
+            <figcaption class="meta-line" style="margin-top:0.75rem;" data-i18n="home.hero.caption">
+              Lobby utama dengan meja resepsionis walnut &amp; dinding plester moss green.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Full-Width Facts Strip Below Hero Split -->
+        <div class="facts-strip" style="margin-top:2.25rem;">
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact1.val">38</div>
+            <div class="fact-label" data-i18n="home.fact1.lbl">Kamar &amp; Suite (data demo)</div>
+          </div>
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact2.val">14.00</div>
+            <div class="fact-label" data-i18n="home.fact2.lbl">Check-in · Check-out 12.00 WIB</div>
+          </div>
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact3.val">18 m</div>
+            <div class="fact-label" data-i18n="home.fact3.lbl">Kolam Courtyard Air Hangat</div>
+          </div>
+          <div class="fact-cell">
+            <div class="fact-value" data-i18n="home.fact4.val">24 Jam</div>
+            <div class="fact-label" data-i18n="home.fact4.lbl">Resepsionis &amp; Bantuan Tamu</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORIZONTAL CATEGORY STRIP -->
+    <nav class="category-strip" aria-label="Pintasan kategori hotel">
+      <div class="category-strip-inner">
+        <a href="pages/tipe-kamar.html" class="category-item"><span class="category-num">01</span><span data-i18n="strip.rooms">Tipe Kamar</span></a>
+        <a href="pages/detail-kamar.html" class="category-item"><span class="category-num">02</span><span data-i18n="strip.detail">Detail Suite</span></a>
+        <a href="pages/fasilitas.html" class="category-item"><span class="category-num">03</span><span data-i18n="strip.facilities">Kolam &amp; Spa</span></a>
+        <a href="pages/restoran.html" class="category-item"><span class="category-num">04</span><span data-i18n="strip.dining">Restoran &amp; Kopi</span></a>
+        <a href="pages/paket.html" class="category-item"><span class="category-num">05</span><span data-i18n="strip.packages">Paket Menginap</span></a>
+        <a href="pages/pengalaman.html" class="category-item"><span class="category-num">06</span><span data-i18n="strip.experience">Aktivitas &amp; Lokasi</span></a>
+      </div>
+    </nav>
+
+    <!-- BENTO GRID — KEUNGGULAN BISNIS -->
+    <section class="bg-oat-light section-pad divider-bottom reveal">
+      <div class="container-morae">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.25rem;margin-bottom:2.25rem;">
+          <div style="max-width:640px;">
+            <span class="kicker" data-i18n="home.bento.kicker">01. Keunggulan Utama</span>
+            <h2 class="section-title" data-i18n="home.bento.title">Dirancang untuk istirahat yang sungguh-sungguh terasa.</h2>
+          </div>
+          <p class="lead-text" style="font-size:0.95rem;max-width:42ch;margin:0;" data-i18n="home.bento.sub">
+            Setiap sudut properti menghindari keramaian visual. Yang tersisa hanya cahaya alami, akustik tenang, dan layanan yang hadir tepat waktu.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Large Feature Photo + Text Panel -->
+          <div class="col-span-7 frame-offset bg-moss" style="display:grid;grid-template-rows:auto 1fr;">
+            <div class="media-frame aspect-16-9" style="border-bottom:2px solid var(--espresso);">
+              <img src="assets/images/04-kolam-courtyard.webp" alt="Kolam renang courtyard Morae Residence dengan dinding vegetasi lumut" data-i18n-alt="gal.04" width="1376" height="768" loading="lazy" />
+            </div>
+            <div style="padding:1.65rem;">
+              <div class="meta-line meta-line-light tabular-nums" style="margin-bottom:0.45rem;" data-i18n="home.bento1.num">01</div>
+              <h3 style="font-size:1.55rem;margin-bottom:0.6rem;color:var(--oat-light);" data-i18n="home.bento1.title">Arsitektur Courtyard Bernapas</h3>
+              <p style="margin:0;color:rgba(244,240,231,0.88);max-width:56ch;" data-i18n="home.bento1.text">
+                Bangunan bertingkat rendah yang melingkupi taman lumut vertikal dan kolam renang tenang di tengah properti, melindungi tamu dari kebisingan jalan utama.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right stacked asymmetric panels -->
+          <div class="col-span-5" style="display:flex;flex-direction:column;gap:1.25rem;">
+            <div class="frame-hard bg-oat" style="padding:1.6rem;flex:1 1 auto;">
+              <div class="meta-line tabular-nums" style="margin-bottom:0.45rem;" data-i18n="home.bento2.num">02</div>
+              <h3 style="font-size:1.3rem;margin-bottom:0.5rem;" data-i18n="home.bento2.title">Material Jujur &amp; Akustik Kedap</h3>
+              <p style="margin:0;font-size:0.94rem;color:var(--espresso-soft);" data-i18n="home.bento2.text">
+                Dinding plester hangat, linen katun unbleached, dan kaca ganda menjaga kualitas tidur dari pagi hingga malam.
+              </p>
+            </div>
+
+            <div class="frame-hard bg-espresso" style="padding:1.6rem;flex:1 1 auto;">
+              <div class="meta-line meta-line-light tabular-nums" style="margin-bottom:0.45rem;" data-i18n="home.bento3.num">03</div>
+              <h3 style="font-size:1.3rem;margin-bottom:0.5rem;color:var(--oat-light);" data-i18n="home.bento3.title">Ruang Rimbun All-Day Dining</h3>
+              <p style="margin:0;font-size:0.94rem;color:rgba(244,240,231,0.84);" data-i18n="home.bento3.text">
+                Sarapan bergaya kurasi dan bar kopi sangrai lokal yang terbuka langsung ke teras taman.
+              </p>
+            </div>
+          </div>
+
+          <!-- Wide Bottom Bento Strip -->
+          <div class="col-span-5 frame-hard bg-oat-deep" style="padding:1.6rem;display:flex;flex-direction:column;justify-content:center;">
+            <div class="meta-line tabular-nums" style="margin-bottom:0.45rem;" data-i18n="home.bento4.num">04</div>
+            <h3 style="font-size:1.35rem;margin-bottom:0.55rem;" data-i18n="home.bento4.title">Akses Mudah ke Pusat Kreatif</h3>
+            <p style="margin:0;font-size:0.94rem;color:var(--espresso-soft);" data-i18n="home.bento4.text">
+              Berada di koridor sejuk Ciumbuleuit Tengah, berjarak 12–20 menit berkendara dari galeri, kafe, dan sentra bisnis kota.
+            </p>
+          </div>
+          <div class="col-span-7 media-frame aspect-16-9 frame-hard cutout-arch-br" style="max-height:240px;">
+            <img src="assets/images/05-restoran-utama.webp" alt="Suasana restoran Ruang Rimbun Morae Residence" data-i18n-alt="gal.05" width="1200" height="896" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED ROOMS -->
+    <section class="bg-oat section-pad divider-bottom reveal">
+      <div class="container-morae">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:2rem;">
+          <div>
+            <span class="kicker" data-i18n="home.rooms.kicker">02. Akomodasi Pilihan</span>
+            <h2 class="section-title" data-i18n="home.rooms.title">Empat kategori kamar dengan karakter ruang berbeda.</h2>
+          </div>
+          <a href="pages/tipe-kamar.html" class="btn btn-outline btn-sm" data-i18n="home.rooms.allBtn">Lihat Semua Tipe Kamar</a>
+        </div>
+
+        <!-- Populated dynamically by main.js in active language (ID / EN) -->
+        <div id="roomCardsGrid" data-limit="4" class="grid-2"></div>
+        <p class="meta-line" style="margin-top:1.1rem;" data-i18n="common.demoNote">Data demo indikatif — bukan sistem pemesanan otomatis aktif.</p>
+      </div>
+    </section>
+
+    <!-- STAY OFFER BANNER -->
+    <section class="bg-moss section-pad reveal">
+      <div class="container-morae">
+        <div class="hero-grid" style="align-items:center;">
+          <div>
+            <span class="kicker" data-i18n="home.offer.kicker">03. Penawaran Menginap</span>
+            <h2 class="section-title" style="color:var(--oat-light);margin-bottom:1rem;" data-i18n="home.offer.title">Rencanakan jeda singkat lebih hemat dan terencana.</h2>
+            <p class="lead-text" style="margin:0 0 0.85rem 0;" data-i18n="home.offer.desc">
+              Nikmati paket akhir pekan termasuk sarapan untuk 2 orang, voucher kopi sore, serta late check-out berdasarkan ketersediaan.
+            </p>
+            <p class="meta-line meta-line-light" style="margin-bottom:1.65rem;" data-i18n="home.offer.meta">
+              Berlaku untuk reservasi langsung melalui WhatsApp (contoh promo demo)
+            </p>
+            <a href="pages/paket.html" class="btn btn-light" data-i18n="home.offer.cta">Lihat Paket Menginap</a>
+          </div>
+          <div class="media-frame aspect-4-3 frame-offset cutout-leaf" style="border-color:var(--espresso);">
+            <img src="assets/images/06-spa-sanctuary.webp" alt="Ruang relaksasi Morae Spa Sanctuary" data-i18n-alt="gal.06" width="1200" height="896" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE GALLERY (Uses all 12 WebP photos once across Lightbox!) -->
+    <section class="bg-oat-light section-pad divider-bottom reveal">
+      <div class="container-morae">
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:2rem;">
+          <div>
+            <span class="kicker" data-i18n="home.gallery.kicker">04. Galeri Properti</span>
+            <h2 class="section-title" data-i18n="home.gallery.title">Potret suasana kamar, kolam, restoran, dan sudut relaksasi.</h2>
+          </div>
+          <p class="meta-line" style="margin:0;" data-i18n="home.gallery.hint">Klik foto mana pun untuk memperbesar tampilan Lightbox.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/01-lobby-utama.webp" data-lightbox-key="gal.01">
+            <img src="assets/images/01-lobby-utama.webp" alt="Lobby Utama & Meja Resepsionis Walnut" data-i18n-alt="gal.01" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.01">Lobby Utama &amp; Meja Resepsionis Walnut</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/02-kamar-signature.webp" data-lightbox-key="gal.02">
+            <img src="assets/images/02-kamar-signature.webp" alt="Kamar Morae Studio King" data-i18n-alt="gal.02" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.02">Kamar Morae Studio King</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/03-suite-eksekutif.webp" data-lightbox-key="gal.03">
+            <img src="assets/images/03-suite-eksekutif.webp" alt="Ruang Tamu Morae Corner Suite" data-i18n-alt="gal.03" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.03">Ruang Tamu Morae Corner Suite</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/04-kolam-courtyard.webp" data-lightbox-key="gal.04">
+            <img src="assets/images/04-kolam-courtyard.webp" alt="Kolam Renang Courtyard & Taman Vertikal" data-i18n-alt="gal.04" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.04">Kolam Renang Courtyard &amp; Taman Vertikal</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/05-restoran-utama.webp" data-lightbox-key="gal.05">
+            <img src="assets/images/05-restoran-utama.webp" alt="Restoran All-Day Dining Ruang Rimbun" data-i18n-alt="gal.05" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.05">Restoran All-Day Dining Ruang Rimbun</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/06-spa-sanctuary.webp" data-lightbox-key="gal.06">
+            <img src="assets/images/06-spa-sanctuary.webp" alt="Morae Spa Sanctuary & Bak Batu Alam" data-i18n-alt="gal.06" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.06">Morae Spa Sanctuary &amp; Bak Batu Alam</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/07-lounge-resepsionis.webp" data-lightbox-key="gal.07">
+            <img src="assets/images/07-lounge-resepsionis.webp" alt="Sudut Duduk Lounge Resepsionis" data-i18n-alt="gal.07" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.07">Sudut Duduk Lounge Resepsionis</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/08-detail-tempat-tidur.webp" data-lightbox-key="gal.08">
+            <img src="assets/images/08-detail-tempat-tidur.webp" alt="Detail Linen Oat & Lampu Keramik" data-i18n-alt="gal.08" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.08">Detail Linen Oat &amp; Lampu Keramik</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/09-sudut-baca-suite.webp" data-lightbox-key="gal.09">
+            <img src="assets/images/09-sudut-baca-suite.webp" alt="Rak Buku & Sudut Baca Suite" data-i18n-alt="gal.09" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.09">Rak Buku &amp; Sudut Baca Suite</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/10-fasad-balkon-hotel.webp" data-lightbox-key="gal.10">
+            <img src="assets/images/10-fasad-balkon-hotel.webp" alt="Fasad Balkon Kaca & Arsitektur Hotel" data-i18n-alt="gal.10" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.10">Fasad Balkon Kaca &amp; Arsitektur Hotel</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/11-bar-kopi-artisan.webp" data-lightbox-key="gal.11">
+            <img src="assets/images/11-bar-kopi-artisan.webp" alt="Bar Kopi Artisan & Lampu Kuningan" data-i18n-alt="gal.11" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.11">Bar Kopi Artisan &amp; Lampu Kuningan</span>
+          </button>
+          <button type="button" class="gallery-tile" data-lightbox-src="assets/images/12-ruang-relaksasi.webp" data-lightbox-key="gal.12">
+            <img src="assets/images/12-ruang-relaksasi.webp" alt="Ruang Relaksasi & Cahaya Alami" data-i18n-alt="gal.12" loading="lazy" />
+            <span class="gallery-caption" data-i18n="gal.12">Ruang Relaksasi &amp; Cahaya Alami</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (Sample Demo) -->
+    <section class="bg-oat section-pad divider-bottom reveal">
+      <div class="container-morae">
+        <span class="kicker" data-i18n="home.testi.kicker">05. Ulasan Tamu (Contoh Demo)</span>
+        <h2 class="section-title" style="margin-bottom:2rem;" data-i18n="home.testi.title">Catatan pengalaman tamu yang menginap bersama kami.</h2>
+        <div class="grid-3">
+          <article class="quote-card">
+            <p style="margin:0;font-size:0.98rem;" data-i18n="home.testi1.quote">“Pencahayaan kamar dan ketenangan courtyard-nya membuat perjalanan kerja dua malam terasa jauh lebih rileks. Kopi pagi di Ruang Rimbun juga sangat berkesan.”</p>
+            <div>
+              <strong style="display:block;" data-i18n="home.testi1.author">Nadia Prameswari</strong>
+              <span style="font-size:0.82rem;color:var(--espresso-soft);" data-i18n="home.testi1.role">Arsitek Interior · Jakarta (Ulasan contoh)</span>
+            </div>
+          </article>
+          <article class="quote-card">
+            <p style="margin:0;font-size:0.98rem;" data-i18n="home.testi2.quote">“Kami menginap di Family Residence Suite bersama dua anak. Ruang duduknya lega, bersih, dan staf resepsionis sangat sigap membantu kebutuhan perjalanan.”</p>
+            <div>
+              <strong style="display:block;" data-i18n="home.testi2.author">Bima Santosa</strong>
+              <span style="font-size:0.82rem;color:var(--espresso-soft);" data-i18n="home.testi2.role">Konsultan Bisnis · Surabaya (Ulasan contoh)</span>
+            </div>
+          </article>
+          <article class="quote-card">
+            <p style="margin:0;font-size:0.98rem;" data-i18n="home.testi3.quote">“Bukan hotel generik yang bising. Material kayu dan batu alamnya terasa hangat, kolamnya rapi, dan lokasinya memudahkan akses ke area utara kota.”</p>
+            <div>
+              <strong style="display:block;" data-i18n="home.testi3.author">Clara Wijaya</strong>
+              <span style="font-size:0.82rem;color:var(--espresso-soft);" data-i18n="home.testi3.role">Kurator Seni · Yogyakarta (Ulasan contoh)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="bg-oat-light section-pad divider-bottom reveal">
+      <div class="container-morae" style="max-width:920px;">
+        <span class="kicker" data-i18n="home.faq.kicker">06. Pertanyaan Umum</span>
+        <h2 class="section-title" style="margin-bottom:2rem;" data-i18n="home.faq.title">Informasi penting sebelum kedatangan Anda.</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel1">
+              <span data-i18n="faq1.q">Bagaimana cara melakukan reservasi di Morae Residence?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faqPanel1" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq1.a">Pada versi demo ini, reservasi diarahkan langsung melalui tombol WhatsApp atau formulir pertanyaan di halaman ini dan halaman Pengalaman &amp; Kontak. Tim reservasi akan mengonfirmasi ketersediaan dan total biaya.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel2">
+              <span data-i18n="faq2.q">Pukul berapa waktu check-in dan check-out?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faqPanel2" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq2.a">Check-in standar dimulai pukul 14.00 WIB dan check-out hingga pukul 12.00 WIB. Permintaan check-in awal atau check-out lebih siang bergantung pada ketersediaan kamar hari tersebut.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel3">
+              <span data-i18n="faq3.q">Apakah tarif sudah termasuk sarapan dan fasilitas kolam?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faqPanel3" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq3.a">Ya, seluruh kategori kamar pada paket demo ini sudah mencakup sarapan pagi di restoran Ruang Rimbun serta akses kolam courtyard dan studio kebugaran.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faqPanel4">
+              <span data-i18n="faq4.q">Apakah tersedia area parkir untuk tamu menginap?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faqPanel4" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq4.a">Tersedia area parkir bawah tanah dan valet terbatas khusus tamu menginap serta pengunjung restoran (konfirmasi terlebih dahulu untuk rombongan).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING RESERVATION CTA -->
+    <section class="bg-oat section-pad reveal">
+      <div class="container-morae">
+        <div class="frame-offset bg-espresso" style="padding:clamp(2rem, 5vw, 3.5rem);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem;">
+          <div style="max-width:600px;">
+            <span class="kicker" data-i18n="home.cta.kicker">07. Reservasi &amp; Lokasi</span>
+            <h2 class="section-title" style="color:var(--oat-light);margin-bottom:0.85rem;" data-i18n="home.cta.title">Siap menjadwalkan masa menginap berikutnya?</h2>
+            <p class="lead-text" style="margin:0;" data-i18n="home.cta.lead">Hubungi meja reservasi kami melalui WhatsApp untuk pengecekan tanggal, permintaan khusus, atau kebutuhan rombongan.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn btn-primary" data-i18n="home.cta.wa">Chat Reservasi WhatsApp</a>
+            <a href="pages/pengalaman.html#kontak" class="btn btn-light" data-i18n="home.cta.exp">Panduan Lokasi &amp; Kontak</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer section-pad-sm">
+    <div class="container-morae">
+      <div class="footer-grid" style="padding-bottom:2rem;border-bottom:1px solid rgba(244,240,231,0.18);">
+        <div>
+          <a href="index.html" class="brand-link" style="color:var(--oat-light);margin-bottom:0.85rem;">
+            <span class="brand-monogram" aria-hidden="true">M</span>
+            <span>Morae Residence</span>
+          </a>
+          <p style="font-size:0.88rem;color:rgba(244,240,231,0.78);margin:0 0 0.85rem 0;max-width:34ch;" data-i18n="footer.tagline">
+            Hotel butik urban berkarakter arsitektur tenang dengan sentuhan material alam, taman courtyard, dan layanan hangat di Bandung Utara.
+          </p>
+          <p style="font-size:0.78rem;color:rgba(244,240,231,0.62);margin:0;" data-i18n="footer.demoNotice">
+            Website ini merupakan demo portofolio. Alamat, harga, testimoni, dan nomor kontak adalah contoh ilustrasi yang perlu diganti data resmi klien.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading" data-i18n="footer.colPages">Halaman Utama</div>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="pages/tentang.html" data-i18n="nav.about">Tentang</a></li>
+            <li><a href="pages/tipe-kamar.html" data-i18n="nav.rooms">Kamar</a></li>
+            <li><a href="pages/detail-kamar.html" data-i18n="nav.detail">Detail</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading" data-i18n="footer.colStay">Akomodasi &amp; Layanan</div>
+          <ul class="footer-links">
+            <li><a href="pages/fasilitas.html" data-i18n="nav.facilities">Fasilitas</a></li>
+            <li><a href="pages/restoran.html" data-i18n="nav.dining">Dining</a></li>
+            <li><a href="pages/paket.html" data-i18n="nav.packages">Paket</a></li>
+            <li><a href="pages/pengalaman.html" data-i18n="nav.experience">Pengalaman</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading" data-i18n="footer.colContact">Kontak &amp; Lokasi</div>
+          <ul class="footer-links">
+            <li data-i18n="footer.address">Jl. Ciumbuleuit Tengah No. 48, Cidadap, Bandung 40142</li>
+            <li class="tabular-nums"><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg">+62 812-3456-7890</a></li>
+            <li><a href="mailto:reservasi@moraeresidence-demo.id">reservasi@moraeresidence-demo.id</a></li>
+            <li data-i18n="footer.hours">Resepsionis 24 jam · Check-in 14.00 · Check-out 12.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;padding-top:1.25rem;font-size:0.82rem;color:rgba(244,240,231,0.7);">
+        <span data-i18n="footer.rights">© 2026 Morae Residence. Hak cipta dilindungi.</span>
+        <div style="display:flex;gap:1rem;">
+          <a href="https://instagram.com/moraeresidence.demo" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://facebook.com/moraeresidence.demo" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="fab-group">
+    <button type="button" id="backToTopBtn" class="fab-top" data-i18n-aria="top.label" aria-label="Kembali ke atas">↑</button>
+    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="fab-wa" data-i18n="wa.float">WhatsApp</a>
+  </div>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

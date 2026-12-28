@@ -1,0 +1,5 @@
+# robots.txt untuk Kaluna Hideaway (ganti domain placeholder saat publikasi)
+User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://contoh-domain-kalunahideaway.com/sitemap.xml

@@ -1,0 +1,247 @@
+/* Kaluna Hideaway — Enterprise Hotel & Akomodasi Stylesheet */
+:root {
+  --kh-canvas: #F4F5F2;
+  --kh-surface: #FFFFFF;
+  --kh-surface-alt: #EAECE7;
+  --kh-border: #D5DBD3;
+  --kh-text: #161E1A;
+  --kh-muted: #526059;
+  --kh-accent: #8B5E22;
+  --kh-accent-hover: #734C1A;
+  --kh-brass: #C89B54;
+  --kh-ok: #1F6E4A;
+  --kh-warn: #9A6313;
+  --kh-danger: #9E2F2F;
+  --kh-font-display: 'Cormorant Garamond', Georgia, serif;
+  --kh-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --kh-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+html.dark {
+  --kh-canvas: #0F1412;
+  --kh-surface: #161E1B;
+  --kh-surface-alt: #1C2622;
+  --kh-border: #283630;
+  --kh-text: #EDF0EC;
+  --kh-muted: #9AA8A1;
+  --kh-accent: #D4A359;
+  --kh-accent-hover: #E0B572;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--kh-font-sans);
+  background: var(--kh-canvas);
+  color: var(--kh-text);
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--kh-font-display);
+  text-wrap: balance;
+}
+
+.font-mono-data {
+  font-family: var(--kh-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.kh-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+@media (min-width: 768px) {
+  .kh-container { padding-left: 2rem; padding-right: 2rem; }
+}
+
+.kh-surface {
+  background: var(--kh-surface);
+  border: 1px solid var(--kh-border);
+}
+
+.kh-surface-alt {
+  background: var(--kh-surface-alt);
+  border: 1px solid var(--kh-border);
+}
+
+.arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  overflow: hidden;
+}
+
+.arch-frame img, .kh-img-hover {
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .arch-frame img, .group:hover .kh-img-hover {
+  transform: scale(1.045);
+}
+
+/* Signature slow cross-fade hero */
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 1.3s cubic-bezier(0.22, 1, 0.36, 1), transform 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hero-slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Scroll reveal */
+.kh-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.kh-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Top nav & dropdown */
+.kh-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--kh-canvas) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--kh-border);
+}
+.kh-nav-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  margin-top: 0.5rem;
+  background: var(--kh-surface);
+  border: 1px solid var(--kh-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.14);
+  padding: 0.5rem;
+  z-index: 60;
+}
+.kh-nav-group.open .kh-nav-dropdown,
+.kh-nav-group:hover .kh-nav-dropdown {
+  display: block;
+}
+
+.kh-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.5rem;
+  background: #8B5E22;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.kh-btn-primary:hover { background: #734C1A; }
+.kh-btn-primary:active { transform: translateY(1px); }
+
+.kh-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--kh-text);
+  border: 1px solid var(--kh-border);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+.kh-btn-outline:hover { background: var(--kh-surface-alt); }
+
+.kh-input {
+  width: 100%;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--kh-border);
+  background: var(--kh-canvas);
+  color: var(--kh-text);
+  font-size: 0.875rem;
+  font-family: inherit;
+}
+.kh-input:focus {
+  outline: 2px solid #9E7334;
+  outline-offset: 1px;
+}
+
+.kh-footer {
+  background: #141B18;
+  color: #E5EAE6;
+  border-top: 1px solid #25312C;
+}
+.kh-footer a {
+  color: #C2CDC6;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.kh-footer a:hover { color: #FFFFFF; }
+
+.kh-mobile-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  z-index: 45;
+  background: var(--kh-surface);
+  border-top: 1px solid var(--kh-border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+@media (min-width: 1024px) {
+  .kh-mobile-bar { display: none; }
+}
+
+.kh-toast {
+  position: fixed;
+  top: 5rem;
+  right: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  border-radius: 0.6rem;
+  background: #161E1A;
+  color: #FFFFFF;
+  border: 1px solid #C89B54;
+  font-size: 0.8125rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  max-width: 340px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .kh-reveal { opacity: 1; transform: none; }
+}

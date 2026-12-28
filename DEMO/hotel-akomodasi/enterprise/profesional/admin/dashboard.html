@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard CMS – Kaluna Hideaway</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .adm-layout { display:grid; grid-template-columns:1fr; min-height:100vh; }
+    @media (min-width:960px) { .adm-layout { grid-template-columns:250px 1fr; } }
+    .adm-side { background:var(--kh-surface); border-right:1px solid var(--kh-border); padding:1rem; display:flex; flex-direction:column; gap:0.35rem; }
+    .adm-tab { text-align:left; padding:0.65rem 0.85rem; border-radius:8px; border:none; background:transparent; cursor:pointer; font-size:0.82rem; font-weight:500; color:var(--kh-text); }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:1rem; }
+    .hidden { display:none !important; }
+  </style>
+</head>
+<body>
+  <div id="admin-dashboard-root" class="adm-layout">
+    <aside class="adm-side">
+      <div style="display:flex;align-items:center;gap:8px;padding:0.5rem 0.5rem 1rem;border-bottom:1px solid var(--kh-border);margin-bottom:0.5rem">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" width="30" height="30" aria-hidden="true">
+  <path d="M12 54V29C12 17.402 20.954 8 32 8C43.046 8 52 17.402 52 29V54H12Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M19 48C19 40.82 24.82 35 32 35C39.18 35 45 40.82 45 48H19Z" fill="#C89B54"/>
+  <path d="M21 20V48M21 34L36 20M28 29L41 48" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><div><strong class="font-display" style="font-size:1.35rem;line-height:1">Kaluna CMS</strong><div style="font-size:10px;color:var(--kh-accent)">MODE DEMO · 1 Admin</div></div>
+      </div>
+      <button class="adm-tab" data-admin-tab="overview">1. Ringkasan</button>
+      <button class="adm-tab" data-admin-tab="reservations">2. Reservasi &amp; Tamu</button>
+      <button class="adm-tab" data-admin-tab="calendar">3. Blokir Tanggal</button>
+      <button class="adm-tab" data-admin-tab="rooms">4. Kamar &amp; Tarif</button>
+      <button class="adm-tab" data-admin-tab="gallery">5. Galeri (≤ 30 Foto)</button>
+      <button class="adm-tab" data-admin-tab="seo">6. SEO 15 Halaman</button>
+      <button class="adm-tab" data-admin-tab="settings">7. Backup &amp; Riwayat</button>
+      <a href="panduan.html" class="adm-tab" style="text-decoration:none;color:var(--kh-accent);font-weight:600">8. Buku Panduan CMS ↗</a>
+      <div style="margin-top:auto;padding-top:1rem;border-top:1px solid var(--kh-border);display:grid;gap:0.4rem">
+        <a href="../index.html" class="kh-btn-outline" style="font-size:12px">Lihat Website Publik</a>
+        <button id="admin-logout-btn" class="kh-btn-outline" style="font-size:12px;color:#9E2F2F">Keluar</button>
+      </div>
+    </aside>
+
+    <main style="padding:1.5rem 2rem;max-width:1200px;width:100%">
+      <div class="kh-surface-alt" style="border-radius:10px;padding:0.85rem 1rem;margin-bottom:1.5rem;font-size:12.5px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem">
+        <span><strong>Bingung mulai dari mana?</strong> Klik <a href="panduan.html" style="color:var(--kh-accent);font-weight:600">Buku Panduan CMS</a> untuk melihat fungsi tiap bagian &amp; kegunaannya.</span>
+        <span class="font-mono-data" style="font-size:11px;color:var(--kh-muted)">localStorage Demo</span>
+      </div>
+
+      <section data-admin-panel="overview">
+        <h1 class="font-display" style="font-size:2.2rem;margin:0 0 1rem">Ringkasan Operasional</h1>
+        <div class="kpi-grid">
+          <div class="kh-surface" style="border-radius:12px;padding:1.25rem"><div style="font-size:12px;color:var(--kh-muted)">Tamu Datang Hari Ini</div><div id="kpi-arrivals" class="font-mono-data" style="font-size:2rem;margin-top:6px">0</div></div>
+          <div class="kh-surface" style="border-radius:12px;padding:1.25rem"><div style="font-size:12px;color:var(--kh-muted)">Tamu Pulang Hari Ini</div><div id="kpi-departures" class="font-mono-data" style="font-size:2rem;margin-top:6px">0</div></div>
+          <div class="kh-surface" style="border-radius:12px;padding:1.25rem"><div style="font-size:12px;color:var(--kh-muted)">Kamar Terisi</div><div id="kpi-occupied" class="font-mono-data" style="font-size:2rem;margin-top:6px">0 / 0</div></div>
+          <div class="kh-surface" style="border-radius:12px;padding:1.25rem"><div style="font-size:12px;color:var(--kh-muted)">Tingkat Hunian</div><div id="kpi-rate" class="font-mono-data" style="font-size:2rem;margin-top:6px">0%</div></div>
+        </div>
+      </section>
+
+      <section data-admin-panel="reservations" class="hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1rem">
+          <h1 class="font-display" style="font-size:2.2rem;margin:0">Reservasi &amp; Tamu</h1>
+          <button id="btn-export-csv" class="kh-btn-primary" style="font-size:12px">Ekspor CSV</button>
+        </div>
+        <div class="kh-surface" style="border-radius:12px;overflow-x:auto">
+          <table style="width:100%;border-collapse:collapse;font-size:13px;min-width:720px">
+            <thead><tr style="background:var(--kh-surface-alt);border-bottom:1px solid var(--kh-border);text-align:left"><th style="padding:10px">Kode</th><th style="padding:10px">Tamu</th><th style="padding:10px">Kamar &amp; Tanggal</th><th style="padding:10px;text-align:right">Estimasi</th><th style="padding:10px">Status</th><th style="padding:10px">WA</th></tr></thead>
+            <tbody id="admin-res-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section data-admin-panel="calendar" class="hidden">
+        <h1 class="font-display" style="font-size:2.2rem;margin:0 0 1rem">Blokir Tanggal (Anti Bentrok)</h1>
+        <div class="kh-surface" style="border-radius:12px;padding:1.25rem;margin-bottom:1.25rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.75rem;align-items:end">
+          <label style="font-size:12px">Kamar<select id="blk-room" class="kh-input" style="margin-top:4px"><option value="all">Semua Kamar</option><option value="room-arch-suite">Kaluna Arch Suite</option><option value="room-valley-villa">Valley Mist Villa</option><option value="room-horizon-pool">Horizon Pool Villa</option><option value="room-canopy-loft">Canopy Loft</option><option value="room-garden-pavilion">Garden Courtyard Pavilion</option><option value="room-family-sanctuary">Family Sanctuary</option></select></label>
+          <label style="font-size:12px">Mulai<input id="blk-start" type="date" class="kh-input font-mono-data" style="margin-top:4px"></label>
+          <label style="font-size:12px">Sampai<input id="blk-end" type="date" class="kh-input font-mono-data" style="margin-top:4px"></label>
+          <label style="font-size:12px">Alasan<input id="blk-reason" class="kh-input" style="margin-top:4px" placeholder="Perawatan rutin"></label>
+          <button id="btn-add-block" class="kh-btn-primary" style="background:#9E2F2F">Simpan Blokir</button>
+        </div>
+        <div class="kh-surface" style="border-radius:12px;padding:1.25rem" id="admin-blk-list"></div>
+      </section>
+
+      <section data-admin-panel="rooms" class="hidden">
+        <h1 class="font-display" style="font-size:2.2rem;margin:0 0 1rem">Kamar &amp; Tarif Musiman</h1>
+        <div id="admin-rooms-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem"></div>
+      </section>
+
+      <section data-admin-panel="gallery" class="hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem">
+          <h1 class="font-display" style="font-size:2.2rem;margin:0">Galeri &amp; Batas Foto</h1>
+          <span id="admin-photo-count" class="font-mono-data" style="color:var(--kh-accent);font-weight:600"></span>
+        </div>
+        <div id="admin-gallery-list" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem"></div>
+      </section>
+
+      <section data-admin-panel="seo" class="hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1rem">
+          <h1 class="font-display" style="font-size:2.2rem;margin:0">Editor SEO Level Tinggi (15 Halaman)</h1>
+          <button id="btn-dl-sitemap" class="kh-btn-primary" style="font-size:12px">Unduh sitemap.xml</button>
+        </div>
+        <div id="admin-seo-list" style="display:grid;gap:0.9rem"></div>
+      </section>
+
+      <section data-admin-panel="settings" class="hidden">
+        <h1 class="font-display" style="font-size:2.2rem;margin:0 0 1rem">Backup Data &amp; Riwayat Aktivitas</h1>
+        <div class="kh-surface" style="border-radius:12px;padding:1.25rem;display:flex;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.5rem">
+          <button id="btn-dl-backup" class="kh-btn-primary">Unduh Backup JSON</button>
+          <button id="btn-reset-demo" class="kh-btn-outline" style="color:#9E2F2F">Reset Data Demo</button>
+        </div>
+        <div class="kh-surface" style="border-radius:12px;padding:1.25rem">
+          <h2 class="font-display" style="font-size:1.5rem;margin:0 0 0.75rem">Riwayat Aktivitas (Audit Log)</h2>
+          <div id="admin-audit-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

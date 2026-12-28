@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Morae Residence">
+  <rect width="64" height="64" fill="#3F523E"/>
+  <path d="M12 52V18C12 13.6 15.6 10 20 10H32C43 10 52 19 52 30V52H12Z" fill="#EAE4D7"/>
+  <path d="M20 46V23H26.5L32 33.5L37.5 23H44V46H38.2V32.5L32 43.2L25.8 32.5V46H20Z" fill="#231B16"/>
+  <rect x="44" y="10" width="8" height="8" fill="#231B16"/>
+</svg>

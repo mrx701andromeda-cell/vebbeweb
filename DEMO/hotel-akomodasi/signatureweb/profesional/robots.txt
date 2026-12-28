@@ -1,0 +1,7 @@
+# robots.txt — Omah Svarna (D099 Demo)
+# Ganti https://omahsvarna-demo.example dengan domain resmi hotel Anda sebelum publikasi.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://omahsvarna-demo.example/sitemap.xml

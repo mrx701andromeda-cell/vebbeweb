@@ -1,0 +1,21 @@
+KONFIGURASI & INTEGRASI SUPABASE (PRODUKSI)
+===========================================
+Status saat ini: MODE DEMO (tidak terhubung server database nyata).
+
+LANGKAH MENYAMBUNGKAN KE SUPABASE:
+1. Buat proyek baru di https://supabase.com
+2. Buka menu SQL Editor lalu jalankan berurutan:
+   - database/schema.sql
+   - database/policies.sql
+   - database/seed.sql
+3. Buka menu Authentication > Users lalu buat 1 akun Admin utama (email & sandi kuat).
+4. Salin assets/js/config.example.js menjadi assets/js/config.js.
+5. Isi SUPABASE_URL dan SUPABASE_ANON_KEY (hanya Public Anon Key, bukan Service Role Key!).
+6. Ubah MODE menjadi 'SUPABASE'.
+7. Hubungkan SDK @supabase/supabase-js CDN pada admin/login.html, admin/dashboard.html,
+   dan pages/kontak-reservasi.html agar login & data reservasi tersimpan terpusat.
+
+INTEGRASI GOOGLE SEARCH CONSOLE, GA4 & META PIXEL:
+- Verifikasi Search Console: tambahkan meta google-site-verification di <head>.
+- Daftarkan https://DOMAIN-ANDA/sitemap.xml ke Google Search Console.
+- Tempel kode GA4 (G-XXXXXXXX) dan Meta Pixel hanya bila dibutuhkan pelanggan.
