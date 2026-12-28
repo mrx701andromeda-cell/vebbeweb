@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paket Perawatan — Sela Wellness</title>
+  <meta name="description" content="Pilihan paket perawatan setengah hari, ritual malam, couple retreat, dan seri bulanan hemat di Sela Wellness.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/paket-perawatan.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Paket Perawatan — Sela Wellness">
+  <meta property="og:description" content="Kombinasi ritual menyeluruh dengan nilai hemat dan akses fasilitas termal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Paket Perawatan</span></nav>
+        <p class="eyebrow centered">Rangkaian Lengkap</p>
+        <h1>Paket Perawatan</h1>
+        <p class="lead">Dirancang untuk pengalaman pemulihan tanpa jeda—menggabungkan sauna cedar, terapi tubuh, perawatan wajah, hingga jamuan teh herbal.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="table-wrap">
+          <table class="luxury-table">
+            <thead>
+              <tr><th>Nama Paket</th><th>Durasi</th><th>Jumlah Tamu</th><th>Termasuk</th><th>Tarif</th><th>Nilai Hemat</th></tr>
+            </thead>
+            <tbody id="packages-body"></tbody>
+          </table>
+        </div>
+        <div style="text-align:center;margin-top:38px">
+          <a class="btn btn-primary" href="reservasi-kontak.html">Reservasi Paket Pilihan</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var store = window.SelaData.load();
+      var tbody = document.getElementById('packages-body');
+      tbody.innerHTML = store.packages.map(function (p) {
+        return '<tr><td><strong class="serif" style="font-size:1.25rem">' + p.name + '</strong></td>' +
+          '<td class="mono">' + p.duration + ' mnt</td>' +
+          '<td>' + p.guests + '</td>' +
+          '<td class="small muted">' + p.includes + '</td>' +
+          '<td class="mono">' + window.SelaWellnessCalc.formatIDR(p.price) + '</td>' +
+          '<td><span class="status-chip ok">' + p.savings + '</span></td></tr>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

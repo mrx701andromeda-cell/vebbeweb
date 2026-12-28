@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reservasi &amp; Kontak — Sela Wellness</title>
+  <meta name="description" content="Pesan treatment, pilih terapis tanpa bentrok jadwal, tambahkan add-on dengan total otomatis, dan cek status kode booking SW-2026-XXX.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/reservasi-kontak.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Reservasi & Cek Status — Sela Wellness">
+  <meta property="og:description" content="Sistem booking spa dengan pencegahan jadwal bentrok terapis dan estimasi harga otomatis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Reservasi &amp; Kontak</span></nav>
+        <p class="eyebrow centered">Booking Sanctuary</p>
+        <h1>Reservasi &amp; Cek Status</h1>
+        <p class="lead">Slot terapis yang telah terisi akan dinonaktifkan otomatis agar tidak terjadi pemesanan ganda. Total biaya dihitung langsung beserta add-on dan voucher.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="booking-card">
+            <p class="eyebrow plain" style="margin-bottom:8px">Formulir Reservasi</p>
+            <h2 style="font-size:2.1rem;margin-bottom:22px">Pilih Ritual &amp; Jadwal</h2>
+
+            <form id="booking-form" class="form-grid">
+              <div class="hp-field"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+              <div class="form-field full">
+                <label for="bk-treatment">1. Pilih Treatment</label>
+                <select class="select" id="bk-treatment"></select>
+              </div>
+              <div class="form-field">
+                <label for="bk-therapist">2. Pilih Terapis</label>
+                <select class="select" id="bk-therapist"></select>
+              </div>
+              <div class="form-field">
+                <label for="bk-date">3. Tanggal Kunjungan</label>
+                <input class="input" type="date" id="bk-date" required>
+              </div>
+
+              <div class="form-field full">
+                <label>4. Pilih Jam Tersedia (Anti-Bentrok Otomatis)</label>
+                <div class="slot-grid" id="bk-slots"></div>
+                <div id="bk-conflict"></div>
+              </div>
+
+              <div class="form-field full">
+                <label>5. Tambahan Add-on (Opsional)</label>
+                <div id="bk-addons" style="display:grid;gap:10px"></div>
+              </div>
+
+              <div class="form-field full">
+                <label for="bk-voucher">Kode Voucher (Coba: SELA10 atau DAMAI150K)</label>
+                <input class="input mono" id="bk-voucher" placeholder="SELA10">
+              </div>
+
+              <div class="form-field">
+                <label for="bk-name">Nama Lengkap</label>
+                <input class="input" id="bk-name" required placeholder="Nama Anda">
+              </div>
+              <div class="form-field">
+                <label for="bk-phone">Nomor WhatsApp</label>
+                <input class="input" id="bk-phone" required placeholder="0812-xxxx-xxxx">
+              </div>
+              <div class="form-field full">
+                <label for="bk-notes">Catatan Preferensi / Alergi</label>
+                <textarea class="textarea" id="bk-notes" placeholder="Contoh: tekanan sedang di area bahu, alergi aroma sitrus kuat..."></textarea>
+              </div>
+              <div class="form-field full">
+                <button class="btn btn-primary" type="submit">Konfirmasi Reservasi (Mode Demo)</button>
+              </div>
+            </form>
+            <div id="bk-success"></div>
+          </div>
+
+          <aside class="summary-card" id="bk-summary" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container-narrow">
+        <div class="section-head centered">
+          <p class="eyebrow centered">Lacak Reservasi</p>
+          <h2>Cek Status Kode Booking</h2>
+          <p class="lead">Masukkan kode reservasi unik Anda. Contoh demo aktif: <span class="mono">SW-2026-001</span>, <span class="mono">SW-2026-003</span>, atau <span class="mono">SW-2026-005</span>.</p>
+        </div>
+        <form id="lookup-form" style="display:flex;gap:12px;max-width:520px;margin-inline:auto">
+          <input class="input mono" id="lookup-code" placeholder="SW-2026-001" required>
+          <button class="btn btn-bronze" type="submit">Cek Status</button>
+        </form>
+        <div id="lookup-result" style="max-width:520px;margin-inline:auto"></div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

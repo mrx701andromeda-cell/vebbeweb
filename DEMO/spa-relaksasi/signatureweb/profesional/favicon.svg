@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Loka Pulih">
+  <rect width="64" height="64" fill="#241D17"/>
+  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#F4F0E8" stroke-width="1" opacity="0.55"/>
+  <line x1="8" y1="16" x2="12" y2="16" stroke="#F4F0E8" stroke-width="1" opacity="0.55"/>
+  <line x1="52" y1="48" x2="56" y2="48" stroke="#F4F0E8" stroke-width="1" opacity="0.55"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="2" fill="#F4F0E8">LP</text>
+</svg>

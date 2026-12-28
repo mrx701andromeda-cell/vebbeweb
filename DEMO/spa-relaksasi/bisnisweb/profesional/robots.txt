@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti domain demo di bawah dengan domain produksi final
+Sitemap: https://nadiwellness-demo.id/sitemap.xml

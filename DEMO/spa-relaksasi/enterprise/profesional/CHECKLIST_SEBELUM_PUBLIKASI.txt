@@ -1,0 +1,13 @@
+CHECKLIST SEBELUM PUBLIKASI — SELA WELLNESS
+===========================================
+
+[ ] Ganti domain https://contoh-selawellness.id di seluruh HTML, robots.txt, dan sitemap.xml
+[ ] Perbarui nomor WhatsApp, alamat cabang, dan email resmi di assets/js/config.example.js
+[ ] Ganti kredensial admin demo / aktifkan Supabase Auth untuk produksi
+[ ] Jalankan database/schema.sql, policies.sql, dan seed.sql di PostgreSQL/Supabase
+[ ] Pastikan foto final sudah terkompresi WebP dan sesuai kuota (<= 30 foto)
+[ ] Uji alur reservasi lengkap: pilih treatment, terapis, anti-bentrok, add-on, voucher, dan cek kode SW-2026-XXX
+[ ] Uji formulir permintaan gift voucher dan tautan WhatsApp
+[ ] Uji tombol Admin di tampilan desktop, tablet, dan mobile
+[ ] Hapus/sembunyikan data dummy sebelum menerima reservasi asli
+[ ] Daftarkan sitemap.xml ke Google Search Console

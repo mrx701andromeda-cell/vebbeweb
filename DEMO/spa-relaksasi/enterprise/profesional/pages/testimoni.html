@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Testimoni Tamu — Sela Wellness</title>
+  <meta name="description" content="Ulasan autentik para tamu mengenai pijat holistik, batu basal, facial botanikal, dan suite pasangan di Sela Wellness.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/testimoni.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Testimoni Tamu — Sela Wellness">
+  <meta property="og:description" content="Refleksi hangat para tamu setelah menikmati ritual di Sela Wellness.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Testimoni</span></nav>
+        <p class="eyebrow centered">Cerita Tamu</p>
+        <h1>Refleksi Setelah Sesi</h1>
+        <p class="lead">Kumpulan kesan dari tamu yang memilih meluangkan waktu jeda bersama Sela Wellness.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="testimonials-grid" id="testimonials-list"></div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var store = window.SelaData.load();
+      document.getElementById('testimonials-list').innerHTML = store.testimonials.map(function (t) {
+        return '<article class="testimonial-card">' +
+          '<div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>' +
+          '<blockquote>“' + t.text + '”</blockquote>' +
+          '<p class="quote-author">' + t.name + ' · ' + t.city + ' · ' + t.treatment + '</p>' +
+        '</article>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

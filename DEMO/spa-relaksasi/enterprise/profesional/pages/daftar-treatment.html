@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Daftar Treatment — Sela Wellness</title>
+  <meta name="description" content="Jelajahi menu lengkap pijat holistik, ritual batu basal, body scrub kamboja, facial botanikal, dan couple suite Sela Wellness.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/daftar-treatment.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Daftar Treatment — Sela Wellness">
+  <meta property="og:description" content="Filter perawatan berdasarkan kategori, simpan favorit, atau bandingkan hingga 3 treatment sekaligus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Daftar Treatment</span></nav>
+        <p class="eyebrow centered">Menu Sanctuary</p>
+        <h1>Daftar Treatment</h1>
+        <p class="lead">Pilih kategori yang paling sesuai dengan kebutuhan tubuh Anda. Simpan favorit atau tandai hingga tiga perawatan untuk dibandingkan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-group" role="tablist" aria-label="Filter kategori treatment">
+            <button type="button" class="filter-btn is-active" data-filter-cat="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter-cat="massage">Pijat</button>
+            <button type="button" class="filter-btn" data-filter-cat="herbal">Ritual Herbal</button>
+            <button type="button" class="filter-btn" data-filter-cat="facial">Facial</button>
+            <button type="button" class="filter-btn" data-filter-cat="scrub">Body Scrub</button>
+            <button type="button" class="filter-btn" data-filter-cat="couple">Couple</button>
+            <button type="button" class="filter-btn" data-filter-cat="fav">Favorit</button>
+          </div>
+          <select class="select" id="catalog-sort" style="width:auto;min-width:190px" aria-label="Urutkan treatment">
+            <option value="popular">Urutkan: Terpopuler</option>
+            <option value="price-asc">Harga: Terendah</option>
+            <option value="price-desc">Harga: Tertinggi</option>
+            <option value="duration">Durasi: Terpendek</option>
+          </select>
+        </div>
+
+        <div class="treatments-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+
+    <div class="compare-bar" id="compare-bar">
+      <span class="mono tiny" id="compare-count">0 treatment dipilih</span>
+      <button type="button" class="btn btn-bronze btn-sm" id="compare-open">Bandingkan</button>
+    </div>
+
+    <div class="overlay" id="compare-overlay">
+      <div class="modal-box" style="width:min(100%,860px)">
+        <button type="button" class="modal-close" data-compare-close aria-label="Tutup perbandingan">×</button>
+        <p class="eyebrow plain" style="margin-bottom:6px">Perbandingan Treatment</p>
+        <h3 style="margin-bottom:18px">Bandingkan Durasi, Tarif &amp; Area Fokus</h3>
+        <div id="compare-table-wrap"></div>
+      </div>
+    </div>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

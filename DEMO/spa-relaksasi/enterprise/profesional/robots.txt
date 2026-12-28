@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /database/
+
+Sitemap: https://contoh-selawellness.id/sitemap.xml

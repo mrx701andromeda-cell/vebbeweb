@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Terapis &amp; Keahlian — Sela Wellness</title>
+  <meta name="description" content="Kenali empat terapis bersertifikat Sela Wellness lengkap dengan spesialisasi, sertifikasi, dan jadwal shift harian.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/terapis-keahlian.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Terapis & Keahlian — Sela Wellness">
+  <meta property="og:description" content="Praktisi holistik berpengalaman di Ubud dan Kemang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Terapis &amp; Keahlian</span></nav>
+        <p class="eyebrow centered">Tim Praktisi</p>
+        <h1>Terapis &amp; Keahlian</h1>
+        <p class="lead">Anda bebas memilih terapis sesuai kebutuhan tubuh. Sistem reservasi kami otomatis mencegah jadwal bentrok untuk setiap praktisi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="therapists-grid" id="therapists-grid"></div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var store = window.SelaData.load();
+      document.getElementById('therapists-grid').innerHTML = store.therapists.map(function (th) {
+        return '<article class="therapist-card">' +
+          '<div class="therapist-monogram">' + th.initials + '</div>' +
+          '<span class="therapist-role">' + th.role + '</span>' +
+          '<h3 style="font-size:1.55rem">' + th.name + '</h3>' +
+          '<p class="small muted">' + th.experience + ' · ' + th.location + '</p>' +
+          '<p class="small">' + th.specialty + '</p>' +
+          '<p class="tiny mono muted" style="margin-top:auto;padding-top:12px;border-top:1px solid var(--line-soft)">' + th.certifications + '<br>Shift: ' + th.shift + '</p>' +
+          '<a class="btn btn-outline btn-sm" style="margin-top:12px" href="reservasi-kontak.html">Pilih Terapis Ini</a>' +
+        '</article>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-label="Monogram Santiara Spa">
+  <rect x="6" y="6" width="108" height="108" rx="34" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="60" cy="60" r="40" stroke="currentColor" stroke-width="1.25" stroke-opacity="0.45"/>
+  <circle cx="60" cy="60" r="28" stroke="currentColor" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.35"/>
+  <path d="M74 42c-5-5-24-6-27 5s30 8 27 25c-3 15-25 15-31 7" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

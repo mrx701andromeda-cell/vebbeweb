@@ -1,0 +1,22 @@
+KONFIGURASI & INTEGRASI — SELA WELLNESS
+========================================
+
+1. Mode Demo vs Produksi (Supabase)
+   - Default berjalan pada MODE: 'DEMO' (localStorage) agar langsung siap diuji.
+   - Untuk produksi:
+     a. Buat proyek Supabase baru.
+     b. Jalankan database/schema.sql, database/policies.sql, lalu database/seed.sql di SQL Editor.
+     c. Salin assets/js/config.example.js menjadi config.js dan isi SUPABASE_URL & SUPABASE_ANON_KEY (kunci publik saja).
+     d. JANGAN PERNAH menaruh service_role key di frontend statis.
+
+2. WhatsApp Resepsionis
+   - Ubah WA_MAIN dan WA_SECONDARY di config.example.js (format internasional tanpa +, contoh: 6281200001201).
+
+3. Peta Lokasi Cabang
+   - Perbarui koordinat bbox/marker OpenStreetMap atau embed Google Maps di array MAP_LOCATIONS.
+
+4. Video Galeri (Maks. 3 Slot)
+   - Saat ini berupa facade ringan (poster WebP). Hubungkan URL YouTube/Vimeo atau MP4 di halaman pages/galeri-spa.html saat aset final siap.
+
+5. SEO & Domain
+   - Ganti domain contoh https://contoh-selawellness.id pada tag <link rel="canonical">, sitemap.xml, dan robots.txt.

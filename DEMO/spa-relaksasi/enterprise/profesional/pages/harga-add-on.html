@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Harga &amp; Add-on — Sela Wellness</title>
+  <meta name="description" content="Daftar lengkap tarif treatment, durasi, dan pilihan peningkatan add-on Sela Wellness tanpa biaya tersembunyi.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/harga-add-on.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Harga & Add-on — Sela Wellness">
+  <meta property="og:description" content="Transparansi tarif perawatan dan add-on yang dihitung otomatis saat reservasi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Harga &amp; Add-on</span></nav>
+        <p class="eyebrow centered">Transparansi Tarif</p>
+        <h1>Harga &amp; Add-on</h1>
+        <p class="lead">Seluruh tarif sudah termasuk welcome drink, foot bath pembuka, dan teh herbal penutup di lounge taman.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:grid;gap:48px">
+        <div>
+          <h2 style="margin-bottom:20px">Menu Perawatan Utama</h2>
+          <div class="table-wrap">
+            <table class="luxury-table">
+              <thead><tr><th>Kode</th><th>Treatment</th><th>Kategori</th><th>Durasi</th><th>Tarif</th></tr></thead>
+              <tbody id="rates-treatments-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h2 style="margin-bottom:20px">Pilihan Add-on / Peningkatan Sesi</h2>
+          <div class="table-wrap">
+            <table class="luxury-table">
+              <thead><tr><th>Tambahan Ritual</th><th>Durasi Tambahan</th><th>Tarif</th></tr></thead>
+              <tbody id="rates-addons-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div style="text-align:center">
+          <a class="btn btn-primary" href="reservasi-kontak.html">Hitung Total &amp; Reservasi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var store = window.SelaData.load();
+      var fmt = window.SelaWellnessCalc.formatIDR;
+      document.getElementById('rates-treatments-body').innerHTML = store.treatments.map(function (t) {
+        return '<tr><td class="mono tiny">' + t.code + '</td><td><strong>' + t.name + '</strong></td><td>' + t.categoryLabel + '</td><td class="mono">' + t.duration + ' mnt</td><td class="mono">' + fmt(t.price) + '</td></tr>';
+      }).join('');
+      document.getElementById('rates-addons-body').innerHTML = store.addons.map(function (a) {
+        return '<tr><td><strong>' + a.name + '</strong></td><td class="mono">+' + a.duration + ' mnt</td><td class="mono">' + fmt(a.price) + '</td></tr>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

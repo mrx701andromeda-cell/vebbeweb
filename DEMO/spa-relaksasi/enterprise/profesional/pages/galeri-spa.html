@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Galeri Spa — Sela Wellness</title>
+  <meta name="description" content="Galeri fotografi arsitektur, kolam termal, sauna kayu cedar, dan suasana ruang perawatan Sela Wellness.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/galeri-spa.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Galeri Spa — Sela Wellness">
+  <meta property="og:description" content="Lihat atmosfer ruang jeda kami melalui 7 foto pilihan dan 3 video pratinjau.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Galeri Spa</span></nav>
+        <p class="eyebrow centered">Atmosfer Ruang</p>
+        <h1>Galeri Sela Wellness</h1>
+        <p class="lead">Klik setiap foto untuk melihat tampilan penuh. Saat ini 7 dari 30 slot foto WebP aktif digunakan—menyisakan 23 slot ekspansi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-grid" id="gallery-photos">
+          <div class="gallery-card" data-lightbox-src="../assets/images/01-hero-sanctuary-pool.webp" data-lightbox-cap="Kolam Termal Batu Basalt & Kelopak Kamboja"><img src="../assets/images/01-hero-sanctuary-pool.webp" alt="Kolam termal batu basal Sela Wellness" loading="lazy"><div class="gallery-caption">Kolam Termal Batu Basalt</div></div>
+          <div class="gallery-card" data-lightbox-src="../assets/images/02-ruang-treatment-kayu.webp" data-lightbox-cap="Private Sanctuary Suite Kayu Jati"><img src="../assets/images/02-ruang-treatment-kayu.webp" alt="Ruang treatment kayu jati" loading="lazy"><div class="gallery-caption">Private Sanctuary Suite</div></div>
+          <div class="gallery-card" data-lightbox-src="../assets/images/03-ritual-pijat-herbal.webp" data-lightbox-cap="Batu Basal & Kompres Rempah Kukus"><img src="../assets/images/03-ritual-pijat-herbal.webp" alt="Ritual pijat herbal" loading="lazy"><div class="gallery-caption">Ritual Batu &amp; Herbal</div></div>
+          <div class="gallery-card" data-lightbox-src="../assets/images/04-facial-botanical-glow.webp" data-lightbox-cap="Set Masker Clay Botanikal & Gua Sha Giok"><img src="../assets/images/04-facial-botanical-glow.webp" alt="Set facial botanikal" loading="lazy"><div class="gallery-caption">Botanical Clay Facial</div></div>
+          <div class="gallery-card" data-lightbox-src="../assets/images/05-sauna-kayu-cedar.webp" data-lightbox-cap="Sauna Kayu Cedar & Rain Shower"><img src="../assets/images/05-sauna-kayu-cedar.webp" alt="Sauna kayu cedar" loading="lazy"><div class="gallery-caption">Sauna Kayu Cedar</div></div>
+          <div class="gallery-card" data-lightbox-src="../assets/images/06-lounge-teh-herbal.webp" data-lightbox-cap="Quiet Botanical Tea Lounge"><img src="../assets/images/06-lounge-teh-herbal.webp" alt="Lounge teh herbal" loading="lazy"><div class="gallery-caption">Tea Lounge Taman</div></div>
+          <div class="gallery-card" data-lightbox-src="../assets/images/07-gift-voucher-sela.webp" data-lightbox-cap="Gift Voucher Katun Bersegel Pita Sage"><img src="../assets/images/07-gift-voucher-sela.webp" alt="Gift voucher Sela Wellness" loading="lazy"><div class="gallery-caption">Gift Voucher Sela</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Video Suasana (3 / 3 Slot)</p>
+          <h2>Pratinjau Video Sanctuary</h2>
+          <p class="lead">Tiga slot video lazy-load siap dihubungkan ke URL video resmi atau MP4 hosting Anda.</p>
+        </div>
+        <div class="treatments-grid" id="gallery-videos"></div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var store = window.SelaData.load();
+      document.getElementById('gallery-videos').innerHTML = store.videos.map(function (v) {
+        return '<div class="video-facade" data-video-play data-video-note="' + v.note + '">' +
+          '<img src="../assets/images/' + v.poster + '" alt="' + v.title + '" loading="lazy">' +
+          '<span class="video-play" aria-label="Putar pratinjau">▶</span>' +
+          '<span class="video-overlay-label">' + v.duration + ' · ' + v.title + '</span></div>';
+      }).join('');
+      document.querySelectorAll('[data-video-play]').forEach(function (el) {
+        el.addEventListener('click', function () { window.SelaUI.toast(el.getAttribute('data-video-note')); });
+      });
+    });
+  </script>
+</body>
+</html>

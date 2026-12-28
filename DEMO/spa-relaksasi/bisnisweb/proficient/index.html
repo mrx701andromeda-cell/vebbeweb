@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santiara Spa — Ruang Relaksasi &amp; Wellness Kontemporer di Jakarta</title>
+  <meta name="description" content="Santiara Spa menghadirkan pijat aromaterapi, terapi batu hangat, facial botanical, dan ritual berendam melati di suasana tenang berpalet midnight navy." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://GANTI-DOMAIN-FINAL.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Santiara Spa — Ruang Relaksasi & Wellness Kontemporer di Jakarta" />
+  <meta property="og:description" content="Pijat aromaterapi, terapi batu hangat, facial botanical, dan ritual berendam melati di suasana tenang Jakarta Selatan." />
+  <meta property="og:url" content="https://GANTI-DOMAIN-FINAL.com/" />
+  <meta property="og:image" content="https://GANTI-DOMAIN-FINAL.com/assets/images/01-hero-santiara-sanctuary.webp" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Santiara Spa — Ruang Relaksasi & Wellness Kontemporer di Jakarta" />
+  <meta name="twitter:description" content="Pijat aromaterapi, terapi batu hangat, facial botanical, dan ritual berendam melati di suasana tenang Jakarta Selatan." />
+  <meta name="twitter:image" content="https://GANTI-DOMAIN-FINAL.com/assets/images/01-hero-santiara-sanctuary.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Structured Data (JSON-LD DaySpa — data demo) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DaySpa",
+    "name": "Santiara Spa",
+    "description": "Ruang spa dan relaksasi kontemporer di Jakarta Selatan yang menawarkan pijat aromaterapi, terapi batu hangat, facial botanical, dan ritual berendam melati.",
+    "url": "https://GANTI-DOMAIN-FINAL.com/",
+    "image": "https://GANTI-DOMAIN-FINAL.com/assets/images/01-hero-santiara-sanctuary.webp",
+    "telephone": "+62-812-7700-8890",
+    "email": "halo@santiaraspa-demo.id",
+    "openingHours": "Mo-Su 10:00-21:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Kemang Selatan Raya No. 48",
+      "addressLocality": "Jakarta Selatan",
+      "addressRegion": "DKI Jakarta",
+      "postalCode": "12730",
+      "addressCountry": "ID"
+    }
+  }
+  </script>
+</head>
+<body data-root="" data-page="home">
+  <a href="#mainContent" class="skip-link" data-i18n="skip.main">Loncat ke konten utama</a>
+
+  <header class="santiara-header">
+    <div class="santiara-wrap header-bar">
+      <a href="index.html" class="brand-lock">
+        <span class="brand-monogram" aria-hidden="true">S</span>
+        <span>Santiara Spa</span>
+      </a>
+
+      <nav class="nav-row" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link" aria-current="page" data-i18n="nav.home">Beranda</a>
+        <a href="pages/tentang.html" class="nav-link" data-i18n="nav.about">Tentang</a>
+        <a href="pages/treatment.html" class="nav-link" data-i18n="nav.treatments">Treatment</a>
+        <a href="pages/detail-treatment.html" class="nav-link" data-i18n="nav.detail">Detail</a>
+        <a href="pages/paket.html" class="nav-link" data-i18n="nav.packages">Paket</a>
+        <a href="pages/terapis.html" class="nav-link" data-i18n="nav.therapists">Terapis</a>
+        <a href="pages/fasilitas.html" class="nav-link" data-i18n="nav.facilities">Fasilitas</a>
+        <a href="pages/pengalaman.html" class="nav-link" data-i18n="nav.experience">Ritual &amp; Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn-spa btn-pale btn-spa-sm header-cta" data-i18n="nav.book">Reservasi</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-trigger" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Menu mobile">
+    <ul class="drawer-nav">
+      <li><a href="index.html" class="drawer-item" aria-current="page" data-i18n="nav.home">Beranda</a></li>
+      <li><a href="pages/tentang.html" class="drawer-item" data-i18n="nav.about">Tentang</a></li>
+      <li><a href="pages/treatment.html" class="drawer-item" data-i18n="nav.treatments">Treatment</a></li>
+      <li><a href="pages/detail-treatment.html" class="drawer-item" data-i18n="nav.detail">Detail</a></li>
+      <li><a href="pages/paket.html" class="drawer-item" data-i18n="nav.packages">Paket</a></li>
+      <li><a href="pages/terapis.html" class="drawer-item" data-i18n="nav.therapists">Terapis</a></li>
+      <li><a href="pages/fasilitas.html" class="drawer-item" data-i18n="nav.facilities">Fasilitas</a></li>
+      <li><a href="pages/pengalaman.html" class="drawer-item" data-i18n="nav.experience">Ritual &amp; Kontak</a></li>
+    </ul>
+    <a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn-spa btn-pale" style="width:100%;" data-i18n="home.cta.wa">Chat via WhatsApp</a>
+  </div>
+
+  <main id="mainContent">
+    <!-- IMMERSIVE COLOR-FIELD HERO (D060 Signature) -->
+    <section class="hero-field">
+      <img src="assets/icons/santiara-mark.svg" alt="" class="monogram-watermark" />
+      <div class="santiara-wrap" style="position:relative;z-index:1;">
+        <div class="hero-split">
+          <div>
+            <span class="kicker" data-i18n="home.hero.kicker">Wellness Sanctuary · Kemang Selatan, Jakarta</span>
+            <h1 class="hero-display" style="margin-bottom:1.25rem;" data-i18n="home.hero.title">Ruang hening untuk memperlambat napas dan meredakan lelah.</h1>
+            <p class="lead-copy" style="margin:0 0 2rem 0;" data-i18n="home.hero.lead">
+              Perawatan tubuh, pijat aromaterapi, serta ritual rendam hangat di dalam suite privat berdesain tenang — dirancang tanpa keramaian dan tanpa tergesa-gesa.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
+              <a href="pages/treatment.html" class="btn-spa btn-pale" data-i18n="home.hero.ctaPrimary">Jelajahi Treatment</a>
+              <a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn-spa btn-silver-outline" data-i18n="home.hero.ctaSecondary">Tanya Jadwal</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="media-box ratio-16-9">
+              <img src="assets/images/01-hero-santiara-sanctuary.webp" alt="Kolam Refleksi dan Lounge Midnight Navy Santiara Spa" data-i18n-alt="gal.01" width="1376" height="768" fetchpriority="high" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACKED LAYER 1: METRICS + FEATURED TREATMENTS -->
+    <section class="layer-pale layer-curve-top layer-pad">
+      <div class="santiara-wrap">
+        <div class="calm-stats" style="margin-top:-4.25rem;margin-bottom:4rem;position:relative;z-index:3;">
+          <div class="calm-stat">
+            <div class="calm-stat-val" data-i18n="home.stat1.val">6 Ritual</div>
+            <div class="calm-stat-lbl" data-i18n="home.stat1.lbl">Massage, Body, Facial &amp; Soak</div>
+          </div>
+          <div class="calm-stat">
+            <div class="calm-stat-val" data-i18n="home.stat2.val">60–120 mnt</div>
+            <div class="calm-stat-lbl" data-i18n="home.stat2.lbl">Durasi Fokus per Sesi</div>
+          </div>
+          <div class="calm-stat">
+            <div class="calm-stat-val" data-i18n="home.stat3.val">Suite Privat</div>
+            <div class="calm-stat-lbl" data-i18n="home.stat3.lbl">Kamar Individu &amp; Couple</div>
+          </div>
+          <div class="calm-stat">
+            <div class="calm-stat-val" data-i18n="home.stat4.val">10.00–21.00</div>
+            <div class="calm-stat-lbl" data-i18n="home.stat4.lbl">Buka Setiap Hari (WIB)</div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.2rem;margin-bottom:2.25rem;">
+          <div>
+            <span class="kicker" data-i18n="home.feat.kicker">Treatment Unggulan</span>
+            <h2 class="section-heading" data-i18n="home.feat.title">Pilihan perawatan untuk mengembalikan rasa ringan.</h2>
+          </div>
+          <a href="pages/treatment.html" class="btn-spa btn-soft btn-spa-sm" data-i18n="home.feat.allBtn">Lihat Semua Treatment</a>
+        </div>
+
+        <div id="treatmentsGrid" data-mode="home" class="grid-3"></div>
+        <p class="meta-line" style="margin-top:1.15rem;" data-i18n="common.demoNote">Data tarif, profil terapis, ulasan, dan alamat pada situs ini adalah contoh demo untuk diganti data resmi pemilik.</p>
+      </div>
+    </section>
+
+    <!-- STACKED LAYER 2: BENEFITS (BENTO + RESTRAINED ICONS) -->
+    <section class="layer-pure layer-pad calm-reveal">
+      <div class="santiara-wrap">
+        <div style="max-width:650px;margin-bottom:2.75rem;">
+          <span class="kicker" data-i18n="home.ben.kicker">Mengapa Santiara Spa</span>
+          <h2 class="section-heading" data-i18n="home.ben.title">Setiap detail ruang disusun untuk menenangkan indera.</h2>
+        </div>
+
+        <div class="bento-spa">
+          <div class="col-7 surface-panel" style="display:flex;flex-direction:column;overflow:hidden;">
+            <div class="media-box ratio-16-9">
+              <img src="assets/images/02-ruang-treatment-suite.webp" alt="Couple Treatment Suite Berdinding Lengkung" data-i18n-alt="gal.02" loading="lazy" />
+            </div>
+            <div style="padding:1.8rem;">
+              <h3 style="font-size:1.35rem;font-weight:600;margin-bottom:0.5rem;" data-i18n="home.ben1.t">Ketenangan Suite Privat</h3>
+              <p style="margin:0;color:var(--ink-soft);" data-i18n="home.ben1.p">Tidak ada bilik tirai tipis. Seluruh sesi berlangsung di ruang tertutup dengan tata cahaya lembut dan peredam suara.</p>
+            </div>
+          </div>
+
+          <div class="col-5" style="display:flex;flex-direction:column;gap:1.35rem;">
+            <article class="surface-panel" style="padding:1.65rem;flex:1;">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3s6 6.2 6 11a6 6 0 1 1-12 0c0-4.8 6-11 6-11z"></path></svg>
+              </div>
+              <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:0.4rem;" data-i18n="home.ben2.t">Racikan Minyak Terukur</h3>
+              <p style="margin:0;font-size:0.93rem;color:var(--ink-soft);" data-i18n="home.ben2.p">Tiga pilihan minyak aromaterapi botanical bebas pewangi tajam yang dapat disesuaikan dengan kebutuhan tubuh.</p>
+            </article>
+            <article class="surface-panel" style="padding:1.65rem;flex:1;">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+              </div>
+              <h3 style="font-size:1.18rem;font-weight:600;margin-bottom:0.4rem;" data-i18n="home.ben4.t">Alur Tanpa Tergesa</h3>
+              <p style="margin:0;font-size:0.93rem;color:var(--ink-soft);" data-i18n="home.ben4.p">Setiap sesi dilengkapi konsultasi singkat di awal dan waktu istirahat di tea lounge setelah perawatan.</p>
+            </article>
+          </div>
+
+          <div class="col-5 layer-silver" style="border-radius:var(--radius-card);padding:1.85rem;border:1px solid var(--line-dark);display:flex;flex-direction:column;justify-content:center;">
+            <div class="icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 4v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V7l8-4z"></path></svg>
+            </div>
+            <h3 style="font-size:1.25rem;font-weight:600;margin-bottom:0.45rem;" data-i18n="home.ben3.t">Higienitas Linen &amp; Alat</h3>
+            <p style="margin:0;font-size:0.94rem;color:var(--ink-soft);" data-i18n="home.ben3.p">Linen katun, jubah mandi, dan batu vulkanik selalu disterilisasi ulang di setiap pergantian tamu.</p>
+          </div>
+
+          <div class="col-7 media-box rounded-soft ratio-16-9" style="max-height:260px;">
+            <img src="assets/images/04-sauna-hydro-lounge.webp" alt="Ruang Uap Kaca Kabut dan Sauna Kayu" data-i18n-alt="gal.04" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACKED LAYER 3: IMMERSIVE MIDNIGHT NAVY PROMO BAND -->
+    <section class="layer-navy layer-pad calm-reveal">
+      <div class="santiara-wrap">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <span class="kicker" data-i18n="home.promo.kicker">Paket Perawatan (Demo)</span>
+            <h2 class="section-heading" style="color:var(--pure);margin-bottom:1rem;" data-i18n="home.promo.title">Jeda dua jam berdua atau paket signature pribadi.</h2>
+            <p class="lead-copy" style="margin:0 0 1.85rem 0;" data-i18n="home.promo.lead">
+              Hemat waktu memilih dengan rangkaian paket terkurasi mulai dari sesi pijat 90 menit hingga ritual mandi melati couple.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
+              <a href="pages/paket.html" class="btn-spa btn-pale" data-i18n="home.promo.btn">Lihat Paket Perawatan</a>
+              <a href="pages/fasilitas.html" class="btn-spa btn-silver-outline" data-i18n="home.fac.btn">Lihat Fasilitas Spa</a>
+            </div>
+          </div>
+          <div class="media-box ratio-4-3 rounded-lg-layer" style="border:1px solid var(--line-light);">
+            <img src="assets/images/06-ritual-mandi-bunga.webp" alt="Bak Rendam Batu dengan Kelopak Melati" data-i18n-alt="gal.06" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACKED LAYER 4: 12-PHOTO INTERACTIVE GALLERY -->
+    <section class="layer-mist layer-pad calm-reveal">
+      <div class="santiara-wrap">
+        <div style="text-align:center;max-width:640px;margin:0 auto 2.5rem;">
+          <span class="kicker" data-i18n="home.gal.kicker">Galeri Suasana</span>
+          <h2 class="section-heading" style="margin-bottom:0.5rem;" data-i18n="home.gal.title">Sudut ruang treatment, fasilitas, dan detail ritual.</h2>
+          <p class="meta-line" style="justify-content:center;margin:0;" data-i18n="home.gal.hint">Klik foto mana pun untuk membuka tampilan Lightbox.</p>
+        </div>
+
+        <div class="gal-grid">
+          <button type="button" class="gal-tile" data-lb-src="assets/images/01-hero-santiara-sanctuary.webp" data-lb-key="gal.01">
+            <img src="assets/images/01-hero-santiara-sanctuary.webp" alt="Kolam Refleksi & Lounge Midnight Navy" data-i18n-alt="gal.01" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.01">Kolam Refleksi &amp; Lounge Midnight Navy</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/02-ruang-treatment-suite.webp" data-lb-key="gal.02">
+            <img src="assets/images/02-ruang-treatment-suite.webp" alt="Couple Treatment Suite Berdinding Lengkung" data-i18n-alt="gal.02" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.02">Couple Treatment Suite Berdinding Lengkung</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/03-pijat-aromaterapi.webp" data-lb-key="gal.03">
+            <img src="assets/images/03-pijat-aromaterapi.webp" alt="Baki Perak Aromaterapi & Batu Basalt" data-i18n-alt="gal.03" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.03">Baki Perak Aromaterapi &amp; Batu Basalt</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/04-sauna-hydro-lounge.webp" data-lb-key="gal.04">
+            <img src="assets/images/04-sauna-hydro-lounge.webp" alt="Ruang Uap Kaca Kabut & Sauna Kayu" data-i18n-alt="gal.04" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.04">Ruang Uap Kaca Kabut &amp; Sauna Kayu</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/05-facial-botanical-care.webp" data-lb-key="gal.05">
+            <img src="assets/images/05-facial-botanical-care.webp" alt="Meja Perawatan Facial Botanical" data-i18n-alt="gal.05" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.05">Meja Perawatan Facial Botanical</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/06-ritual-mandi-bunga.webp" data-lb-key="gal.06">
+            <img src="assets/images/06-ritual-mandi-bunga.webp" alt="Bak Rendam Batu dengan Kelopak Melati" data-i18n-alt="gal.06" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.06">Bak Rendam Batu dengan Kelopak Melati</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/07-detail-kolam-refleksi.webp" data-lb-key="gal.07">
+            <img src="assets/images/07-detail-kolam-refleksi.webp" alt="Pantulan Tenang di Tepi Kolam Dalam" data-i18n-alt="gal.07" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.07">Pantulan Tenang di Tepi Kolam Dalam</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/08-lengkungan-suite-privat.webp" data-lb-key="gal.08">
+            <img src="assets/images/08-lengkungan-suite-privat.webp" alt="Detail Lengkungan Cahaya Suite Privat" data-i18n-alt="gal.08" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.08">Detail Lengkungan Cahaya Suite Privat</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/09-minyak-esensial-pijat.webp" data-lb-key="gal.09">
+            <img src="assets/images/09-minyak-esensial-pijat.webp" alt="Minyak Esensial & Batu Pijat Vulkanik" data-i18n-alt="gal.09" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.09">Minyak Esensial &amp; Batu Pijat Vulkanik</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/10-sudut-teh-relaksasi.webp" data-lb-key="gal.10">
+            <img src="assets/images/10-sudut-teh-relaksasi.webp" alt="Layanan Teh Herbal di Bangku Perak" data-i18n-alt="gal.10" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.10">Layanan Teh Herbal di Bangku Perak</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/11-serum-botanical-silver.webp" data-lb-key="gal.11">
+            <img src="assets/images/11-serum-botanical-silver.webp" alt="Mangkuk Serum Perak & Pipet Botanical" data-i18n-alt="gal.11" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.11">Mangkuk Serum Perak &amp; Pipet Botanical</span>
+          </button>
+          <button type="button" class="gal-tile" data-lb-src="assets/images/12-baskom-batu-kelopak.webp" data-lb-key="gal.12">
+            <img src="assets/images/12-baskom-batu-kelopak.webp" alt="Tekstur Air Melati & Pancuran Brushed Silver" data-i18n-alt="gal.12" loading="lazy" />
+            <span class="gal-caption" data-i18n="gal.12">Tekstur Air Melati &amp; Pancuran Brushed Silver</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACKED LAYER 5: TESTIMONIALS -->
+    <section class="layer-pale layer-pad calm-reveal">
+      <div class="santiara-wrap">
+        <div style="text-align:center;max-width:620px;margin:0 auto 2.5rem;">
+          <span class="kicker" data-i18n="home.rev.kicker">Cerita Tamu (Ulasan Contoh Demo)</span>
+          <h2 class="section-heading" data-i18n="home.rev.title">Kesan setelah meluangkan waktu beristirahat.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="quote-card">
+            <p style="margin:0;color:var(--ink-soft);" data-i18n="rev1.q">“Pencahayaannya lembut sekali dan ruangannya benar-benar sunyi. Bahu saya terasa jauh lebih ringan setelah pijat aromaterapi 90 menit.”</p>
+            <div>
+              <strong style="display:block;" data-i18n="rev1.a">Nadia Prameswari</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);" data-i18n="rev1.r">Tamu Signature Massage · Jakarta (Contoh)</span>
+            </div>
+          </article>
+          <article class="quote-card">
+            <p style="margin:0;color:var(--ink-soft);" data-i18n="rev2.q">“Menyukai fakta bahwa terapis selalu menanyakan tekanan pijat dan tidak banyak bicara saat sesi dimulai. Teh jahenya enak.”</p>
+            <div>
+              <strong style="display:block;" data-i18n="rev2.a">Dimas Aryanto</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);" data-i18n="rev2.r">Tamu Batu Basalt · Tangerang (Contoh)</span>
+            </div>
+          </article>
+          <article class="quote-card">
+            <p style="margin:0;color:var(--ink-soft);" data-i18n="rev3.q">“Paket couple sangat nyaman dan privat. Mulai dari pembersihan kaki sampai berendam melati terasa tertata rapi.”</p>
+            <div>
+              <strong style="display:block;" data-i18n="rev3.a">Laras &amp; Bima</strong>
+              <span style="font-size:0.82rem;color:var(--silver-muted);" data-i18n="rev3.r">Paket Couple Suite · Bekasi (Contoh)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACKED LAYER 6: FAQ -->
+    <section id="faq" class="layer-pure layer-pad calm-reveal">
+      <div class="santiara-wrap" style="max-width:860px;">
+        <div style="text-align:center;margin-bottom:2.25rem;">
+          <span class="kicker" data-i18n="home.faq.kicker">Pertanyaan Umum</span>
+          <h2 class="section-heading" data-i18n="home.faq.title">Informasi praktis sebelum kunjungan Anda.</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="spaFaq1">
+              <span data-i18n="faq1.q">Apakah harus melakukan reservasi sebelum datang?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="spaFaq1" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq1.a">Sangat disarankan agar suite privat dan terapis dapat disiapkan terlebih dahulu. Anda dapat mengecek slot jadwal langsung melalui tombol WhatsApp.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="spaFaq2">
+              <span data-i18n="faq2.q">Bagaimana cara memilih tingkat tekanan pijat?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="spaFaq2" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq2.a">Sebelum treatment dimulai, terapis akan melakukan konsultasi singkat mengenai area tubuh yang pegal, preferensi tekanan, dan pilihan minyak aromaterapi.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="spaFaq3">
+              <span data-i18n="faq3.q">Apakah tersedia ruang perawatan untuk pasangan (couple)?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="spaFaq3" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq3.a">Ya, kami memiliki Couple Suite tertutup dengan dua ranjang pijat dan fasilitas bak rendam batu untuk paket pasangan.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="spaFaq4">
+              <span data-i18n="faq4.q">Apakah formulir di website ini langsung mengunci jadwal?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="spaFaq4" class="faq-panel">
+              <p style="margin:0;" data-i18n="faq4.a">Belum. Website ini adalah demo statis frontend; formulir akan memvalidasi data dan menyiapkan pesan WhatsApp agar dikonfirmasi tim resepsionis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="layer-mist layer-pad calm-reveal">
+      <div class="santiara-wrap">
+        <div class="layer-navy rounded-lg-layer" style="padding:clamp(2.5rem,5vw,4.25rem);text-align:center;">
+          <div style="max-width:620px;margin:0 auto;">
+            <span class="kicker" data-i18n="home.cta.kicker">Reservasi Langsung</span>
+            <h2 class="section-heading" style="color:var(--pure);margin-bottom:0.85rem;" data-i18n="home.cta.title">Luangkan satu jeda tenang minggu ini.</h2>
+            <p class="lead-copy" style="margin:0 auto 1.9rem;" data-i18n="home.cta.lead">Hubungi tim Santiara Spa untuk memastikan jam tersedia atau menanyakan rekomendasi treatment sesuai kebutuhan tubuh.</p>
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.85rem;">
+              <a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="btn-spa btn-pale" data-i18n="home.cta.wa">Chat via WhatsApp</a>
+              <a href="pages/pengalaman.html#lokasi" class="btn-spa btn-silver-outline" data-i18n="home.cta.map">Lokasi &amp; Jam Buka</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="santiara-footer layer-pad-sm">
+    <div class="santiara-wrap">
+      <div class="footer-grid" style="padding-bottom:2rem;border-bottom:1px solid var(--line-light);">
+        <div>
+          <a href="index.html" class="brand-lock" style="margin-bottom:0.9rem;">
+            <span class="brand-monogram" aria-hidden="true">S</span>
+            <span>Santiara Spa</span>
+          </a>
+          <p style="font-size:0.88rem;color:rgba(230,239,248,0.78);margin:0 0 0.7rem 0;max-width:34ch;" data-i18n="footer.tagline">Ruang spa dan relaksasi kontemporer di Jakarta Selatan — mengutamakan keheningan, sentuhan tenang, dan ritme perawatan yang tidak tergesa-gesa.</p>
+          <p style="font-size:0.78rem;color:rgba(230,239,248,0.58);margin:0;" data-i18n="footer.demoNote">Website portofolio demo. Harga, profil, testimoni, serta kontak merupakan data ilustrasi contoh.</p>
+        </div>
+        <div>
+          <div class="footer-head" data-i18n="footer.colExplore">Halaman</div>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="pages/tentang.html" data-i18n="nav.about">Tentang</a></li>
+            <li><a href="pages/terapis.html" data-i18n="nav.therapists">Terapis</a></li>
+            <li><a href="pages/fasilitas.html" data-i18n="nav.facilities">Fasilitas</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-head" data-i18n="footer.colCare">Perawatan</div>
+          <ul class="footer-links">
+            <li><a href="pages/treatment.html" data-i18n="nav.treatments">Treatment</a></li>
+            <li><a href="pages/detail-treatment.html" data-i18n="nav.detail">Detail</a></li>
+            <li><a href="pages/paket.html" data-i18n="nav.packages">Paket</a></li>
+            <li><a href="pages/pengalaman.html" data-i18n="nav.experience">Ritual &amp; Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-head" data-i18n="footer.colContact">Kontak &amp; Jam Buka</div>
+          <ul class="footer-links">
+            <li data-i18n="footer.address">Jl. Kemang Selatan Raya No. 48, Jakarta Selatan 12730</li>
+            <li class="tabular-nums"><a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg">+62 812-7700-8890</a></li>
+            <li><a href="mailto:halo@santiaraspa-demo.id">halo@santiaraspa-demo.id</a></li>
+            <li data-i18n="footer.hours">Setiap hari, 10.00 – 21.00 WIB (reservasi terakhir 19.30 WIB)</li>
+          </ul>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;padding-top:1.25rem;font-size:0.82rem;color:rgba(230,239,248,0.68);">
+        <span data-i18n="footer.rights">© 2026 Santiara Spa. Hak cipta dilindungi.</span>
+        <div style="display:flex;gap:1.1rem;">
+          <a href="https://instagram.com/santiaraspa.demo" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://facebook.com/santiaraspa.demo" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="dock-wrap">
+    <button type="button" id="backToTopBtn" class="dock-top" data-i18n-aria="top.label" aria-label="Kembali ke atas">↑</button>
+    <a href="https://wa.me/6281277008890" target="_blank" rel="noopener noreferrer" data-wa-key="wa.defaultMsg" class="dock-wa" data-i18n="wa.float">WhatsApp</a>
+  </div>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

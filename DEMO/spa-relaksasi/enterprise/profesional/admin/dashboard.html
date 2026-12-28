@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard Admin CMS — Sela Wellness</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="admin-body" data-admin-page="dashboard">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <a href="../index.html" style="display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid rgba(240,236,228,0.1)">
+        <img src="../assets/icons/sela-mark-dark.svg" alt="Sela Wellness" width="32" height="32">
+        <div><div class="serif" style="font-size:1.3rem;line-height:1;color:#F5F2EC">Sela Wellness</div><div class="mono" style="font-size:0.62rem;color:#C9A46B;margin-top:3px">ADMIN CMS · DEMO</div></div>
+      </a>
+
+      <nav class="admin-nav" aria-label="Menu Panel Admin">
+        <button type="button" class="is-active" data-panel-target="panel-overview">Ringkasan</button>
+        <button type="button" data-panel-target="panel-bookings">Booking &amp; Jadwal</button>
+        <button type="button" data-panel-target="panel-calendar">Kalender Terapis</button>
+        <button type="button" data-panel-target="panel-treatments">Treatment &amp; Harga</button>
+        <button type="button" data-panel-target="panel-vouchers">Voucher &amp; Promo</button>
+        <button type="button" data-panel-target="panel-media">Media &amp; Kompres WebP</button>
+        <button type="button" data-panel-target="panel-settings">Pengaturan &amp; SEO</button>
+        <button type="button" data-panel-target="panel-guide">Panduan Penggunaan</button>
+      </nav>
+
+      <div style="margin-top:auto;padding-top:16px;border-top:1px solid rgba(240,236,228,0.1);display:grid;gap:10px">
+        <div class="mono" style="font-size:0.7rem;color:#A8A196">Sesi berakhir: <strong id="session-timer" style="color:#DFC08E">30:00</strong></div>
+        <a class="btn btn-outline-light btn-sm" href="../index.html">Lihat Website</a>
+        <button class="btn btn-bronze btn-sm" type="button" id="admin-logout">Keluar</button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <div>
+          <span class="mono" style="font-size:0.68rem;letter-spacing:0.16em;color:#C9A46B">PANEL KENDALI SPA</span>
+          <h1 style="font-size:1.55rem;color:#F5F2EC;line-height:1.1">Sela Wellness Sanctuary</h1>
+        </div>
+        <span class="admin-tag">MODE DEMO · LOCALSTORAGE</span>
+      </header>
+
+      <div class="admin-content">
+        <!-- Ringkasan -->
+        <section class="admin-panel is-active" id="panel-overview">
+          <div class="kpi-grid">
+            <div class="kpi-card"><div class="kpi-label">Jadwal Terapis Hari Ini</div><div class="kpi-val" id="kpi-schedule">-</div><div class="kpi-sub">2026-12-26</div></div>
+            <div class="kpi-card"><div class="kpi-label">Treatment Terlaris</div><div class="kpi-val" id="kpi-best">-</div><div class="kpi-sub" id="kpi-best-sub">-</div></div>
+            <div class="kpi-card"><div class="kpi-label">Voucher Aktif</div><div class="kpi-val" id="kpi-vouchers">-</div><div class="kpi-sub">Siap dipakai tamu</div></div>
+            <div class="kpi-card"><div class="kpi-label">Kuota Foto WebP</div><div class="kpi-val" id="kpi-photos">7 / 30</div><div class="kpi-sub">23 slot tersisa</div></div>
+          </div>
+
+          <div class="admin-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+              <h2 style="font-size:1.45rem;color:#F5F2EC">Aktivitas Reservasi 30 Hari</h2>
+              <span class="mono tiny" style="color:#A8A196">Data Simulasi Demo</span>
+            </div>
+            <div id="overview-chart"></div>
+          </div>
+
+          <div class="admin-card">
+            <h2 style="font-size:1.45rem;color:#F5F2EC;margin-bottom:14px">Alur Layanan (Booking → Selesai)</h2>
+            <div class="kpi-grid" id="workflow-summary"></div>
+          </div>
+
+          <div class="admin-card">
+            <h2 style="font-size:1.45rem;color:#F5F2EC;margin-bottom:10px">Log Aktivitas Terbaru</h2>
+            <div id="activity-log"></div>
+          </div>
+        </section>
+
+        <!-- Booking & Jadwal -->
+        <section class="admin-panel" id="panel-bookings">
+          <div class="admin-card">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px">
+              <h2 style="font-size:1.6rem;color:#F5F2EC">Booking &amp; Jadwal Terapis</h2>
+              <div style="display:flex;flex-wrap:wrap;gap:10px">
+                <input class="input" id="adm-bk-search" placeholder="Cari kode / nama tamu..." style="width:220px;padding:9px 12px">
+                <select class="select" id="adm-bk-filter" style="width:160px;padding:9px 12px">
+                  <option value="all">Semua Status</option>
+                  <option value="Booking">Booking</option>
+                  <option value="Konfirmasi">Konfirmasi</option>
+                  <option value="Treatment">Treatment</option>
+                  <option value="Selesai">Selesai</option>
+                  <option value="Batal">Batal</option>
+                </select>
+                <button class="btn btn-bronze btn-sm" type="button" id="export-csv-btn">Ekspor CSV</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="luxury-table">
+                <thead><tr><th>Kode</th><th>Tamu</th><th>Treatment &amp; Terapis</th><th>Jadwal</th><th>Total</th><th>Status</th></tr></thead>
+                <tbody id="adm-bk-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kalender Terapis -->
+        <section class="admin-panel" id="panel-calendar">
+          <div class="admin-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px">
+              <div>
+                <h2 style="font-size:1.6rem;color:#F5F2EC">Kalender Terapis Bebas Bentrok</h2>
+                <p class="small" style="color:#A8A196;margin:4px 0 0">Pantau slot terisi per praktisi pada tanggal pilihan Anda.</p>
+              </div>
+              <input class="input mono" type="date" id="cal-date" value="2026-12-26" style="width:180px">
+            </div>
+            <div class="cal-grid" id="cal-grid"></div>
+          </div>
+        </section>
+
+        <!-- Treatment & Harga -->
+        <section class="admin-panel" id="panel-treatments">
+          <div class="admin-card">
+            <h2 style="font-size:1.6rem;color:#F5F2EC;margin-bottom:16px">Tambah Treatment Baru</h2>
+            <form id="add-treatment-form" class="form-grid">
+              <div class="form-field"><label for="tr-new-name">Nama Treatment</label><input class="input" id="tr-new-name" required placeholder="Contoh: Warm Bamboo Release"></div>
+              <div class="form-field"><label for="tr-new-cat">Kategori</label><select class="select" id="tr-new-cat"><option value="massage">Pijat &amp; Tubuh</option><option value="herbal">Ritual Herbal</option><option value="facial">Perawatan Wajah</option></select></div>
+              <div class="form-field"><label for="tr-new-dur">Durasi (menit)</label><input class="input mono" id="tr-new-dur" type="number" value="90" required></div>
+              <div class="form-field"><label for="tr-new-price">Tarif (Rp)</label><input class="input mono" id="tr-new-price" type="number" value="820000" required></div>
+              <div class="form-field full"><button class="btn btn-bronze btn-sm" type="submit" style="width:fit-content">Simpan Treatment</button></div>
+            </form>
+          </div>
+          <div class="admin-card">
+            <h2 style="font-size:1.45rem;color:#F5F2EC;margin-bottom:12px">Daftar Treatment Aktif</h2>
+            <div class="table-wrap"><table class="luxury-table"><thead><tr><th>Kode</th><th>Nama</th><th>Durasi</th><th>Tarif</th><th>Aksi</th></tr></thead><tbody id="adm-tr-body"></tbody></table></div>
+          </div>
+          <div class="admin-card">
+            <h2 style="font-size:1.45rem;color:#F5F2EC;margin-bottom:10px">Sampah &amp; Pemulihan</h2>
+            <div id="adm-trash-list"></div>
+          </div>
+        </section>
+
+        <!-- Voucher & Promo -->
+        <section class="admin-panel" id="panel-vouchers">
+          <div class="admin-card">
+            <h2 style="font-size:1.6rem;color:#F5F2EC;margin-bottom:16px">Buat Voucher Baru</h2>
+            <form id="add-voucher-form" class="form-grid">
+              <div class="form-field"><label for="vc-new-code">Kode Voucher</label><input class="input mono" id="vc-new-code" required placeholder="NYAMAN20"></div>
+              <div class="form-field"><label for="vc-new-title">Judul Promo</label><input class="input" id="vc-new-title" required placeholder="Diskon Akhir Pekan"></div>
+              <div class="form-field"><label for="vc-new-val">Nilai (≤100 = %, &gt;100 = Rp)</label><input class="input mono" id="vc-new-val" type="number" value="15" required></div>
+              <div class="form-field" style="justify-content:flex-end"><button class="btn btn-bronze btn-sm" type="submit" style="width:fit-content">Tambahkan Voucher</button></div>
+            </form>
+          </div>
+          <div class="admin-card">
+            <h2 style="font-size:1.45rem;color:#F5F2EC;margin-bottom:12px">Daftar Voucher</h2>
+            <div class="table-wrap"><table class="luxury-table"><thead><tr><th>Kode</th><th>Judul</th><th>Potongan</th><th>Pemakaian</th><th>Status</th></tr></thead><tbody id="adm-vc-body"></tbody></table></div>
+          </div>
+        </section>
+
+        <!-- Media & WebP -->
+        <section class="admin-panel" id="panel-media">
+          <div class="admin-card">
+            <h2 style="font-size:1.6rem;color:#F5F2EC;margin-bottom:8px">Kompresor Foto WebP (Client-Side)</h2>
+            <p class="small" style="color:#A8A196;margin-bottom:18px">Kuota saat ini: <strong>7 / 30 foto WebP</strong>. Unggah gambar JPG/PNG untuk mengompresnya menjadi WebP 1200px secara instan di browser tanpa mengirim file ke server luar.</p>
+            <input class="input" type="file" id="webp-upload" accept="image/*" style="max-width:420px">
+            <div id="webp-output" style="margin-top:16px"></div>
+          </div>
+        </section>
+
+        <!-- Pengaturan & SEO -->
+        <section class="admin-panel" id="panel-settings">
+          <div class="admin-card">
+            <h2 style="font-size:1.6rem;color:#F5F2EC;margin-bottom:16px">Pengaturan Website &amp; SEO</h2>
+            <form id="settings-form" class="form-grid">
+              <div class="form-field full"><label for="set-ann-id">Pita Pengumuman Atas</label><input class="input" id="set-ann-id"></div>
+              <div class="form-field"><label for="set-wa">Nomor WhatsApp Utama</label><input class="input mono" id="set-wa"></div>
+              <div class="form-field"><label for="set-seo-title">Meta Title SEO</label><input class="input" id="set-seo-title"></div>
+              <div class="form-field full"><label for="set-seo-desc">Meta Description SEO</label><textarea class="textarea" id="set-seo-desc"></textarea></div>
+              <div class="form-field full" style="display:flex;flex-direction:row;flex-wrap:wrap;gap:12px">
+                <button class="btn btn-bronze btn-sm" type="submit">Simpan Pengaturan</button>
+                <button class="btn btn-outline-light btn-sm" type="button" id="backup-json-btn">Backup Data JSON</button>
+                <button class="btn btn-outline-light btn-sm" type="button" id="reset-demo-btn">Reset Data Demo</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Panduan Penggunaan -->
+        <section class="admin-panel" id="panel-guide">
+          <div class="admin-card">
+            <h2 style="font-size:1.7rem;color:#F5F2EC;margin-bottom:8px">Panduan Penggunaan Panel Admin</h2>
+            <p class="small" style="color:#A8A196;margin-bottom:20px">Penjelasan singkat setiap bagian di dalam sistem CMS Sela Wellness agar mudah dioperasikan oleh pemilik maupun resepsionis.</p>
+            <div class="guide-grid">
+              <div class="guide-box"><h4>1. Ringkasan</h4><p>Menampilkan metrik harian: jumlah jadwal terapis, treatment terlaris, voucher aktif, kuota foto WebP (7/30), grafik reservasi, dan log aktivitas.</p></div>
+              <div class="guide-box"><h4>2. Booking &amp; Jadwal</h4><p>Pusat pemrosesan reservasi masuk dengan kode SW-2026-XXX. Ubah status alur dari Booking → Konfirmasi → Treatment → Selesai, cari tamu, atau ekspor CSV.</p></div>
+              <div class="guide-box"><h4>3. Kalender Terapis</h4><p>Melihat beban jadwal masing-masing praktisi berdasarkan tanggal. Membantu memastikan tidak ada jadwal tumpang tindih atau kelelahan jam kerja.</p></div>
+              <div class="guide-box"><h4>4. Treatment &amp; Harga</h4><p>Menambah menu baru, mengatur durasi menit serta tarif. Menu yang dihapus masuk ke Sampah sehingga tetap aman dipulihkan kapan saja.</p></div>
+              <div class="guide-box"><h4>5. Voucher &amp; Promo</h4><p>Membuat kode potongan persen (≤100) atau nominal rupiah (&gt;100) dan mengaktifkan/menonaktifkan promo sesuai kampanye musiman.</p></div>
+              <div class="guide-box"><h4>6. Media, SEO &amp; Backup</h4><p>Kompres foto ke format WebP langsung dari browser agar halaman tetap cepat, ubah pengumuman atas, atur meta SEO, dan unduh backup JSON berkala.</p></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

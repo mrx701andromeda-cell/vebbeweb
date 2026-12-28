@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login Admin Demo — Sela Wellness</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="admin-body" data-admin-page="login">
+  <main class="admin-login-wrap">
+    <section class="admin-login-art">
+      <img src="../assets/images/01-hero-sanctuary-pool.webp" alt="Sela Wellness Sanctuary">
+      <div>
+        <p class="eyebrow" style="color:#DFC08E">Sanctuary Operations</p>
+        <h1 style="font-size:clamp(2.2rem,3.6vw,3.3rem);margin:14px 0 12px;color:#F5F2EC">Panel Kendali Sela Wellness</h1>
+        <p style="color:#CFC9BE;font-size:0.95rem">Kelola jadwal terapis bebas bentrok, durasi &amp; tarif treatment, voucher aktif, kompresi foto WebP, dan alur reservasi dalam satu tempat.</p>
+      </div>
+    </section>
+
+    <section class="admin-login-form-side">
+      <div class="admin-login-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:26px">
+          <a href="../index.html" style="display:inline-flex;align-items:center;gap:10px">
+            <img src="../assets/icons/sela-mark-dark.svg" alt="Sela Wellness" width="32" height="32">
+            <span class="serif" style="font-size:1.35rem;color:#F5F2EC">Sela Wellness</span>
+          </a>
+          <span class="admin-tag">DEMO</span>
+        </div>
+
+        <h2 style="font-size:1.95rem;margin-bottom:8px;color:#F5F2EC">Masuk Panel Admin</h2>
+        <p style="font-size:0.86rem;color:#B8B1A5;margin-bottom:22px">Mode pratinjau berjalan lokal di browser Anda (<span class="mono">localStorage</span>). Gunakan tombol masuk cepat untuk menguji seluruh modul.</p>
+
+        <button class="btn btn-bronze" type="button" id="quick-demo" style="width:100%;margin-bottom:22px">Masuk Langsung (Demo)</button>
+
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;color:#7A746B;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase">
+          <span style="flex:1;height:1px;background:rgba(240,236,228,0.12)"></span>
+          <span>atau kredensial demo</span>
+          <span style="flex:1;height:1px;background:rgba(240,236,228,0.12)"></span>
+        </div>
+
+        <form id="admin-login-form" style="display:grid;gap:14px">
+          <div class="form-field">
+            <label for="login-email">Email Admin</label>
+            <input class="input" id="login-email" type="email" value="admin@contoh-selawellness.id" required>
+          </div>
+          <div class="form-field">
+            <label for="login-password">Kata Sandi</label>
+            <input class="input" id="login-password" type="password" value="SelaDemo2026!" required>
+          </div>
+          <button class="btn btn-outline-light" type="submit" style="width:100%;margin-top:4px">Masuk dengan Email</button>
+        </form>
+
+        <div id="login-error" style="margin-top:14px"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid rgba(240,236,228,0.1);font-size:0.78rem;color:#A8A196">
+          <a href="../index.html" style="color:#DFC08E">← Kembali ke Website</a>
+          <span class="mono" style="font-size:0.7rem">Sesi 30 menit</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fasilitas Spa — Sela Wellness</title>
+  <meta name="description" content="Kolam termal batu basal, private sanctuary suites, sauna kayu cedar, apothecary bar, dan botanical tea lounge di Sela Wellness.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://contoh-selawellness.id/pages/fasilitas-spa.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="Fasilitas Spa — Sela Wellness">
+  <meta property="og:description" content="Fasilitas termal dan ruang privat dirancang untuk ketenangan penuh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container-narrow">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>Fasilitas Spa</span></nav>
+        <p class="eyebrow centered">Arsitektur Termal</p>
+        <h1>Fasilitas Sanctuary</h1>
+        <p class="lead">Setiap ruang dibangun dari material alami dengan pengaturan cahaya hangat dan suhu terukur untuk menjaga kenyamanan tubuh Anda.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" id="facilities-list" style="display:grid;gap:64px"></div>
+    </section>
+  </main>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var store = window.SelaData.load();
+      document.getElementById('facilities-list').innerHTML = store.facilities.map(function (f, i) {
+        return '<div class="split-grid' + (i % 2 === 1 ? ' reverse' : '') + '">' +
+          '<div class="arch-frame landscape"><img src="../assets/images/' + f.image + '" alt="' + f.name + '" loading="lazy"></div>' +
+          '<div><p class="eyebrow plain" style="margin-bottom:10px">Fasilitas 0' + (i + 1) + ' · ' + f.temp + '</p>' +
+          '<h2 style="margin-bottom:14px">' + f.name + '</h2>' +
+          '<p class="lead">' + f.desc + '</p>' +
+          '<a class="btn-link" style="margin-top:20px;display:inline-flex" href="reservasi-kontak.html">Jadwalkan Kunjungan</a></div>' +
+        '</div>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>
