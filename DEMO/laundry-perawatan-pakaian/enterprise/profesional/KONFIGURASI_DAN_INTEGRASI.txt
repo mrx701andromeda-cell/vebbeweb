@@ -1,0 +1,13 @@
+=====================================================================
+KONFIGURASI & INTEGRASI SUPABASE — CUCI CERITA
+=====================================================================
+
+1. Buat project baru di https://supabase.com
+2. Jalankan SQL berurutan:
+   - database/schema.sql
+   - database/policies.sql (ganti email admin Anda)
+   - database/seed.sql
+3. Buat 1 akun Admin di Authentication -> Users.
+4. Salin assets/js/config.example.js -> config.js dan isi SUPABASE_URL
+   serta SUPABASE_ANON_KEY (jangan gunakan service_role key!).
+5. Aktifkan HTTPS pada hosting produksi Anda.

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Serat Studio">
+  <rect width="64" height="64" rx="16" fill="#1F2B33"/>
+  <path d="M16 24c4-7 13-9 22-6l10 3" fill="none" stroke="#F4F7F8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M14 34c7 2 14 2 22-1s11-3 14-1" fill="none" stroke="#C8F135" stroke-width="4" stroke-linecap="round"/>
+  <path d="M16 44c9 3 18 1 28-6l4-2" fill="none" stroke="#F4F7F8" stroke-width="4" stroke-linecap="round"/>
+</svg>

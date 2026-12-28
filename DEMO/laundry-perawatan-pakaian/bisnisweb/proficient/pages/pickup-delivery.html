@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pickup &amp; Delivery — Rapi Kembali Tebet</title>
+  <meta name="description" content="Area jangkauan jemput-antar, jadwal kurir harian, peta Google Maps demo, dan formulir permintaan pickup ke WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://rapikembali.example/pages/pickup-delivery.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rapi Kembali">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:url" content="https://rapikembali.example/pages/pickup-delivery.html">
+  <meta property="og:title" content="Pickup &amp; Delivery — Rapi Kembali Tebet">
+  <meta property="og:description" content="Area jangkauan jemput-antar, jadwal kurir harian, peta Google Maps demo, dan formulir permintaan pickup ke WhatsApp.">
+  <meta property="og:image" content="https://rapikembali.example/assets/images/service-pickup-bags.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pickup &amp; Delivery — Rapi Kembali Tebet">
+  <meta name="twitter:description" content="Area jangkauan jemput-antar, jadwal kurir harian, peta Google Maps demo, dan formulir permintaan pickup ke WhatsApp.">
+  <meta name="twitter:image" content="https://rapikembali.example/assets/images/service-pickup-bags.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Pickup & Delivery — Rapi Kembali",
+    "url": "https://rapikembali.example/pages/pickup-delivery.html",
+    "description": "Jadwal jemput-antar harian, zona radius layanan, lokasi peta, dan formulir pickup Rapi Kembali."
+  }
+  </script>
+</head>
+<body data-page="pickup" class="bp-grid">
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="../index.html" aria-label="Rapi Kembali Beranda">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="4" fill="#1D4ED8"/>
+          <circle cx="18" cy="20" r="8" stroke="#F5F7FA" stroke-width="2.2"/>
+          <path d="M12.5 20c1.8-2 3.8 2 5.5 0s3.7-2 5.5 0" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round"/>
+          <rect x="11" y="7" width="8" height="2.4" fill="#F5F7FA"/>
+          <circle cx="24" cy="8.2" r="1.4" fill="#93C5FD"/>
+        </svg>
+        <span>RAPI KEMBALI<span class="brand-sub">LAUNDRY · D059</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a class="nav-link" href="../index.html" data-i18n="nav.home">Beranda</a>
+        <a class="nav-link" href="tentang.html" data-i18n="nav.about">Tentang</a>
+        <a class="nav-link" href="layanan.html" data-i18n="nav.services">Layanan</a>
+        <a class="nav-link" href="detail-perawatan.html" data-i18n="nav.detail">Detail</a>
+        <a class="nav-link" href="harga.html" data-i18n="nav.pricing">Harga</a>
+        <a class="nav-link" href="alur-pemesanan.html" data-i18n="nav.flow">Alur Order</a>
+        <a class="nav-link active" href="pickup-delivery.html" data-i18n="nav.pickup">Pickup</a>
+        <a class="nav-link" href="standar-penanganan.html" data-i18n="nav.standards">Standar &amp; FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilihan bahasa">
+          <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-cobalt btn-sm header-cta" href="#form-pickup" data-i18n="nav.cta">Pesan Pickup</a>
+        <button type="button" id="mobileToggle" class="mobile-toggle" data-i18n-aria="nav.menuLabel" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel" role="dialog" aria-label="Menu navigasi">
+      <div class="mobile-drawer-top">
+        <span style="font-weight:800;letter-spacing:-0.02em;">RAPI KEMBALI</span>
+        <button type="button" id="mobileClose" class="mobile-close" data-i18n-aria="nav.closeLabel" aria-label="Tutup menu navigasi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Navigasi seluler">
+        <a class="mobile-nav-link" href="../index.html"><span class="code">01</span><span data-i18n="nav.home">Beranda</span></a>
+        <a class="mobile-nav-link" href="tentang.html"><span class="code">02</span><span data-i18n="nav.about">Tentang</span></a>
+        <a class="mobile-nav-link" href="layanan.html"><span class="code">03</span><span data-i18n="nav.services">Layanan</span></a>
+        <a class="mobile-nav-link" href="detail-perawatan.html"><span class="code">04</span><span data-i18n="nav.detail">Detail</span></a>
+        <a class="mobile-nav-link" href="harga.html"><span class="code">05</span><span data-i18n="nav.pricing">Harga</span></a>
+        <a class="mobile-nav-link" href="alur-pemesanan.html"><span class="code">06</span><span data-i18n="nav.flow">Alur Order</span></a>
+        <a class="mobile-nav-link active" href="pickup-delivery.html"><span class="code">07</span><span data-i18n="nav.pickup">Pickup</span></a>
+        <a class="mobile-nav-link" href="standar-penanganan.html"><span class="code">08</span><span data-i18n="nav.standards">Standar &amp; FAQ</span></a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a class="btn btn-cobalt btn-full" href="#form-pickup" data-i18n="nav.cta">Pesan Pickup</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="subpage-head section-surface">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html" data-i18n="common.home">Beranda</a>
+          <span>/</span>
+          <span class="current" data-i18n="nav.pickup">Pickup</span>
+        </nav>
+        <span class="mono-label" data-i18n="pickup.tag">LOGISTICS // 07</span>
+        <h1 class="page-title" data-i18n="pickup.title">Pickup &amp; delivery terjadwal di area Jakarta Selatan</h1>
+        <p class="page-lead" data-i18n="pickup.lead">Kurir kami beroperasi dalam tiga jendela waktu setiap hari agar Anda dapat menyesuaikan penjemputan dengan jam kerja.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="bento-grid bento-grid-12 reveal" style="margin-bottom:28px;">
+          <div class="table-wrap span-8">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="pickup.thZone">Area / Zona (Demo)</th>
+                  <th data-i18n="pickup.thRadius">Radius Est.</th>
+                  <th data-i18n="pickup.thFee">Ongkir PP (Demo)</th>
+                  <th data-i18n="pickup.thNote">Ketentuan</th>
+                </tr>
+              </thead>
+              <tbody id="pickupZoneBody"></tbody>
+            </table>
+          </div>
+          <div class="panel panel-cobalt span-4">
+            <div class="panel-head"><span class="mono-label" data-i18n="pickup.schedTitle">Jadwal Sesi Kurir Harian</span></div>
+            <div class="panel-body" style="display:flex;flex-direction:column;gap:12px;font-family:var(--font-mono);font-size:0.82rem;">
+              <div style="padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.2);" data-i18n="pickup.sc1">Sesi 01 — Pagi: 08.30 – 11.30 WIB</div>
+              <div style="padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,0.2);" data-i18n="pickup.sc2">Sesi 02 — Siang: 13.00 – 15.30 WIB</div>
+              <div data-i18n="pickup.sc3">Sesi 03 — Sore: 16.00 – 19.00 WIB</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-grid reveal" id="form-pickup">
+          <form id="pickupForm" class="panel" novalidate>
+            <div class="panel-head"><span class="mono-label" data-i18n="pickup.formTitle">Ajukan Permintaan Pickup (Frontend Demo)</span></div>
+            <div class="panel-body form-grid">
+              <div class="form-grid form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="pickupName" data-i18n="pickup.fName">Nama Lengkap</label>
+                  <input id="pickupName" type="text" class="field-input" required data-i18n-placeholder="pickup.fNamePh" placeholder="Contoh: Nadia Putri">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="pickupPhone" data-i18n="pickup.fPhone">Nomor WhatsApp</label>
+                  <input id="pickupPhone" type="tel" class="field-input" required data-i18n-placeholder="pickup.fPhonePh" placeholder="08xxxxxxxxxx">
+                </div>
+              </div>
+
+              <div class="form-grid form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="pickupService" data-i18n="pickup.fService">Pilih Layanan</label>
+                  <select id="pickupService" class="field-select"></select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="pickupSlot" data-i18n="pickup.fSlot">Pilih Sesi Jemput</label>
+                  <select id="pickupSlot" class="field-select">
+                    <option value="08.30–11.30 WIB" data-i18n="pickup.sc1">Sesi 01 — Pagi: 08.30 – 11.30 WIB</option>
+                    <option value="13.00–15.30 WIB" data-i18n="pickup.sc2">Sesi 02 — Siang: 13.00 – 15.30 WIB</option>
+                    <option value="16.00–19.00 WIB" data-i18n="pickup.sc3">Sesi 03 — Sore: 16.00 – 19.00 WIB</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="pickupAddr" data-i18n="pickup.fAddr">Alamat Lengkap Penjemputan</label>
+                <input id="pickupAddr" type="text" class="field-input" required data-i18n-placeholder="pickup.fAddrPh" placeholder="Nama jalan, nomor rumah/apartemen, patokan...">
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="pickupNote" data-i18n="pickup.fNote">Catatan Tambahan (Opsional)</label>
+                <textarea id="pickupNote" class="field-textarea" data-i18n-placeholder="pickup.fNotePh" placeholder="Jumlah perkiraan kg, bahan khusus, atau info noda..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-cobalt btn-full" data-i18n="pickup.fSubmit">Buat Ringkasan &amp; Kirim ke WhatsApp</button>
+              <div id="pickupNotice" class="form-notice" hidden></div>
+              <p class="demo-note" data-i18n="pickup.fDisclaimer">Formulir demo sisi klien: data divalidasi di browser dan tidak disimpan ke database otomatis. Klik tautan WhatsApp yang muncul untuk mengirim permintaan ke admin.</p>
+            </div>
+          </form>
+
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="panel">
+              <div class="panel-head"><span class="mono-label" data-i18n="pickup.mapTitle">Lokasi Workshop (Demo)</span></div>
+              <div class="panel-body">
+                <p style="font-size:0.9rem;font-weight:600;margin-bottom:6px;" data-i18n="footer.address">Jl. Tebet Barat Dalam Raya No. 28, Tebet, Jakarta Selatan 12810 (Demo)</p>
+                <p class="mono-muted" style="margin-bottom:14px;">+62 815-0000-0590 · halo@rapikembali.example</p>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;font-family:var(--font-mono);font-size:0.75rem;">
+                  <a href="https://instagram.com/rapikembali.demo" target="_blank" rel="noopener noreferrer" style="color:var(--cobalt-primary);text-decoration:underline;">Instagram</a>
+                  <a href="https://tiktok.com/@rapikembali.demo" target="_blank" rel="noopener noreferrer" style="color:var(--cobalt-primary);text-decoration:underline;">TikTok</a>
+                  <a href="https://maps.google.com/?q=-6.2297,106.8473" target="_blank" rel="noopener noreferrer" style="color:var(--cobalt-primary);text-decoration:underline;">Google Maps</a>
+                </div>
+                <div class="map-frame">
+                  <iframe
+                    src="https://maps.google.com/maps?q=-6.2297,106.8473&z=15&output=embed"
+                    title="Peta Workshop Demo Rapi Kembali Tebet"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="../index.html" style="color:#fff;margin-bottom:12px;">
+            <svg width="26" height="26" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#1D4ED8"/>
+              <circle cx="18" cy="20" r="8" stroke="#F5F7FA" stroke-width="2.2"/>
+              <path d="M12.5 20c1.8-2 3.8 2 5.5 0s3.7-2 5.5 0" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span>RAPI KEMBALI</span>
+          </a>
+          <p style="font-size:0.88rem;line-height:1.65;margin-bottom:12px;" data-i18n="footer.tagline">Studio laundry dan perawatan pakaian dengan prinsip 1 drum 1 pelanggan, pencatatan rapi, dan jadwal antar-jemput transparan di Tebet.</p>
+          <p class="mono-muted" style="color:#94a3b8;font-size:0.72rem;" data-i18n="footer.demoNote">Seluruh alamat, tarif, radius antar-jemput, testimoni, dan kontak pada situs ini adalah data demonstrasi portofolio.</p>
+        </div>
+        <div>
+          <div class="footer-heading" data-i18n="footer.colNav">NAVIGASI UTAMA</div>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="tentang.html" data-i18n="nav.about">Tentang</a></li>
+            <li><a href="layanan.html" data-i18n="nav.services">Layanan</a></li>
+            <li><a href="detail-perawatan.html" data-i18n="nav.detail">Detail</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading" data-i18n="footer.colOps">OPERASIONAL</div>
+          <ul class="footer-links">
+            <li><a href="harga.html" data-i18n="nav.pricing">Harga</a></li>
+            <li><a href="alur-pemesanan.html" data-i18n="nav.flow">Alur Order</a></li>
+            <li><a href="pickup-delivery.html" data-i18n="nav.pickup">Pickup</a></li>
+            <li><a href="standar-penanganan.html" data-i18n="nav.standards">Standar &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading" data-i18n="footer.colContact">KONTAK &amp; WORKSHOP</div>
+          <ul class="footer-links">
+            <li data-i18n="footer.address">Jl. Tebet Barat Dalam Raya No. 28, Tebet, Jakarta Selatan 12810 (Demo)</li>
+            <li><a href="https://wa.me/6281500000590" data-wa-default target="_blank" rel="noopener noreferrer">+62 815-0000-0590</a></li>
+            <li><a href="mailto:halo@rapikembali.example">halo@rapikembali.example</a></li>
+            <li><a href="https://maps.google.com/?q=-6.2297,106.8473" target="_blank" rel="noopener noreferrer" data-i18n="footer.linkMap">Lihat Peta Lokasi</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Rapi Kembali — Demo Situs Laundry</span>
+        <span data-i18n="footer.disclaimer">Situs statis frontend · Tanpa backend otomatis atau database.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-stack">
+    <button type="button" id="fabTop" class="fab-top" data-i18n-aria="nav.topFab" aria-label="Kembali ke atas">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7"/>
+      </svg>
+    </button>
+    <a class="fab-wa" href="https://wa.me/6281500000590" data-wa-default target="_blank" rel="noopener noreferrer" data-i18n-aria="nav.waFab" aria-label="Order via WA">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span data-i18n="nav.waFab">Order via WA</span>
+    </a>
+  </div>
+
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

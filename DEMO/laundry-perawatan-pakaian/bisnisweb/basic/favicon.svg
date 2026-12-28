@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Putih Pualam">
+  <rect width="64" height="64" rx="18" fill="#0F474C"/>
+  <path d="M12 42C22 30 34 46 52 24" fill="none" stroke="#C98A6B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#FBF7F1" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-style="italic" fill="#FBF7F1">pp</text>
+</svg>

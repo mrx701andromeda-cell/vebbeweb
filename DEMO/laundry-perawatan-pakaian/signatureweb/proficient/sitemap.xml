@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://beninglaundry.example/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://beninglaundry.example/pages/tentang.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/layanan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/detail-perawatan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/harga.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/alur-pemesanan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/pickup-delivery.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/standar-penanganan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/paket-langganan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://beninglaundry.example/pages/galeri-fasilitas.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

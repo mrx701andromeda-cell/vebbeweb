@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Klin Laundry monogram">
+  <rect width="64" height="64" rx="16" fill="#4B1E34"/>
+  <path d="M10 42C19 36 27 46 36 39C44 33 50 37 54 34" stroke="#D9A6B2" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round"/>
+  <path d="M10 49C20 43 29 52 38 46C45 41 50 44 54 41" stroke="#D9A6B2" stroke-width="1.1" stroke-opacity="0.3" stroke-linecap="round"/>
+  <path d="M21 15V47" stroke="#F7F2ED" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M41 16L25 31L42 46" stroke="#F7F2ED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43.5" cy="17.5" r="3" fill="#D9A6B2"/>
+</svg>

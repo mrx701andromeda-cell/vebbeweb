@@ -1,0 +1,10 @@
+=====================================================================
+CHECKLIST SEBELUM PUBLIKASI — CUCI CERITA
+=====================================================================
+
+[ ] Ganti domain "contoh-domain-anda.com" di seluruh halaman, sitemap.xml & robots.txt.
+[ ] Ganti nomor WhatsApp, alamat cabang, dan jam operasional.
+[ ] Verifikasi tarif kiloan/satuan/express & promo aktif.
+[ ] Hapus label "DEMO / Contoh" setelah diganti data asli.
+[ ] Uji kalkulator biaya, order kode CC-XXXXXX, lacak cucian & cetak nota admin.
+[ ] Daftarkan sitemap.xml di Google Search Console.

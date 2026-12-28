@@ -1,0 +1,5 @@
+# Ganti https://www.putihpualam.example dengan domain final Anda sebelum publikasi.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.putihpualam.example/sitemap.xml

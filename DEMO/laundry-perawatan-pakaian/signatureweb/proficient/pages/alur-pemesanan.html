@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alur Pemesanan — Bening Laundry</title>
+  <meta name="description" content="Enam langkah mudah pemesanan laundry dari permintaan jemput hingga pengantaran rapi, dilengkapi tanya jawab dan simulasi formulir pemesanan.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://beninglaundry.example/pages/alur-pemesanan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bening Laundry">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Alur Pemesanan — Bening Laundry">
+  <meta property="og:description" content="Enam langkah mudah pemesanan laundry dari permintaan jemput hingga pengantaran rapi, dilengkapi tanya jawab dan simulasi formulir pemesanan.">
+  <meta property="og:url" content="https://beninglaundry.example/pages/alur-pemesanan.html">
+  <meta property="og:image" content="https://beninglaundry.example/assets/images/01-hero-ruang-cuci.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alur Pemesanan — Bening Laundry">
+  <meta name="twitter:description" content="Enam langkah mudah pemesanan laundry dari permintaan jemput hingga pengantaran rapi, dilengkapi tanya jawab dan simulasi formulir pemesanan.">
+  <meta name="twitter:image" content="https://beninglaundry.example/assets/images/01-hero-ruang-cuci.webp">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="alur">
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Lewati ke konten utama</a>
+  <header class="site-header site-header--solid" role="banner">
+    <div class="container header-inner">
+      <nav aria-label="Navigasi utama kiri">
+        <ul class="nav-split">
+          <li><a class="nav-link" href="../index.html" data-i18n="nav.home">Beranda</a></li>
+          <li><a class="nav-link" href="tentang.html" data-i18n="nav.about">Tentang</a></li>
+          <li class="nav-item--has-drop">
+            <button type="button" class="nav-link nav-drop-btn" aria-expanded="false" aria-haspopup="true">
+              <span data-i18n="nav.services">Layanan</span><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="nav-dropdown">
+              <li><a class="" href="layanan.html" data-i18n="nav.servicesList">Daftar Layanan</a></li>
+              <li><a class="" href="detail-perawatan.html" data-i18n="nav.careDetail">Detail Perawatan</a></li>
+              <li><a class="" href="standar-penanganan.html" data-i18n="nav.standards">Standar &amp; Penanganan</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="harga.html" data-i18n="nav.pricing">Harga</a></li>
+        </ul>
+      </nav>
+
+      <a class="brand-mark" href="../index.html" data-i18n-aria="a11y.home" aria-label="Beranda Bening Laundry">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 9.5c0-2 1.6-3.5 3.6-3.5 1.7 0 3 1.1 3.3 2.7" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/><path d="M20 9.5v3.8L6.8 22.7c-1.1.8-.5 2.5.8 2.5h24.8c1.3 0 1.9-1.7.8-2.5L20 13.3" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30.2c3-1.7 6-1.7 9 0s6 1.7 9 0" stroke="#9C6644" stroke-width="1.35" stroke-linecap="round"/><path d="M14.5 34.4c1.8-1 3.7-1 5.5 0s3.7 1 5.5 0" stroke="#9C6644" stroke-width="1.1" stroke-linecap="round" opacity="0.75"/></svg>
+        <span class="brand-text">
+          <span class="brand-name">Bening Laundry</span>
+          <span class="brand-sub" data-i18n="brand.sub">Garment Care</span>
+        </span>
+      </a>
+
+      <nav aria-label="Navigasi utama kanan">
+        <ul class="nav-split nav-split--right">
+          <li class="nav-item--has-drop">
+            <button type="button" class="nav-link nav-drop-btn is-active" aria-expanded="false" aria-haspopup="true">
+              <span data-i18n="nav.process">Proses</span><svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="nav-dropdown">
+              <li><a class=" is-active" href="alur-pemesanan.html" data-i18n="nav.orderFlow">Alur Pemesanan</a></li>
+              <li><a class="" href="pickup-delivery.html" data-i18n="nav.pickup">Pickup &amp; Delivery</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="paket-langganan.html" data-i18n="nav.packages">Langganan</a></li>
+          <li><a class="nav-link" href="galeri-fasilitas.html" data-i18n="nav.gallery">Galeri</a></li>
+          <li class="lang-switch" role="group" aria-label="Pilihan bahasa">
+            <button type="button" class="lang-btn is-active" data-lang-btn="id" data-i18n-aria="a11y.langId" aria-label="Ganti ke Bahasa Indonesia" aria-pressed="true">ID</button>
+            <span class="lang-sep" aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-lang-btn="en" data-i18n-aria="a11y.langEn" aria-label="Switch to English" aria-pressed="false">EN</button>
+          </li>
+        </ul>
+      </nav>
+
+      <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="a11y.menuOpen" aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Menu navigasi seluler">
+    <button type="button" class="mobile-drawer-close" data-i18n-aria="a11y.menuClose" aria-label="Tutup menu navigasi">&times;</button>
+    <ul class="mobile-nav-list">
+      <li><a class="" href="../index.html"><span data-i18n="nav.home">Beranda</span><span class="mobile-nav-num">01</span></a></li>
+      <li><a class="" href="tentang.html"><span data-i18n="nav.about">Tentang</span><span class="mobile-nav-num">02</span></a></li>
+      <li><a class="" href="layanan.html"><span data-i18n="nav.servicesList">Daftar Layanan</span><span class="mobile-nav-num">03</span></a></li>
+      <li><a class="" href="detail-perawatan.html"><span data-i18n="nav.careDetail">Detail Perawatan</span><span class="mobile-nav-num">04</span></a></li>
+      <li><a class="" href="harga.html"><span data-i18n="nav.pricing">Harga</span><span class="mobile-nav-num">05</span></a></li>
+      <li><a class=" is-active" href="alur-pemesanan.html"><span data-i18n="nav.orderFlow">Alur Pemesanan</span><span class="mobile-nav-num">06</span></a></li>
+      <li><a class="" href="pickup-delivery.html"><span data-i18n="nav.pickup">Pickup &amp; Delivery</span><span class="mobile-nav-num">07</span></a></li>
+      <li><a class="" href="standar-penanganan.html"><span data-i18n="nav.standards">Standar &amp; Penanganan</span><span class="mobile-nav-num">08</span></a></li>
+      <li><a class="" href="paket-langganan.html"><span data-i18n="nav.packages">Langganan</span><span class="mobile-nav-num">09</span></a></li>
+      <li><a class="" href="galeri-fasilitas.html"><span data-i18n="nav.gallery">Galeri</span><span class="mobile-nav-num">10</span></a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <div class="mobile-lang-row">
+        <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">Bahasa Indonesia</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">English</button>
+      </div>
+      <p class="mobile-contact-line">+62 813-9000-2410 · halo@beninglaundry.example</p>
+    </div>
+  </aside>
+  <main id="main-content">
+    
+    <section class="page-hero">
+      <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n="crumb.home">Beranda</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" data-i18n="nav.orderFlow">Alur Pemesanan</span>
+      </nav>
+      <span class="eyebrow" data-i18n="flow.eyebrow">Alur Kerja Sederhana</span>
+      <h1 class="page-hero-title" data-i18n="flow.title">Enam langkah dari keranjang hingga lemari Anda.</h1>
+      <p class="page-hero-lead" data-i18n="flow.lead">Setiap tahap dirancang agar Anda selalu tahu status berat, estimasi biaya, dan jadwal selesai tanpa perlu menebak.</p>
+      </div>
+    </section>
+
+    <section class="section section--pure">
+      <div class="container">
+        <div class="process-grid reveal">
+          <article class="process-step"><span class="serif-index">01</span><h3 data-i18n="flow.s1T">Ajukan Pesanan</h3><p data-i18n="flow.s1D">Isi formulir simulasi atau kirim pesan WhatsApp berisi perkiraan jenis cucian dan alamat penjemputan.</p></article>
+          <article class="process-step"><span class="serif-index">02</span><h3 data-i18n="flow.s2T">Konfirmasi Slot Kurir</h3><p data-i18n="flow.s2D">Admin mengonfirmasi jadwal kedatangan kurir pada pagi, siang, atau sore hari sesuai rute terdekat.</p></article>
+          <article class="process-step"><span class="serif-index">03</span><h3 data-i18n="flow.s3T">Pilah &amp; Timbang</h3><p data-i18n="flow.s3D">Di gerai, pakaian dipisah per warna dan bahan, ditimbang, lalu nota digital dikirim sebelum dicuci.</p></article>
+          <article class="process-step"><span class="serif-index">04</span><h3 data-i18n="flow.s4T">Pencucian &amp; Pengeringan</h3><p data-i18n="flow.s4D">Proses cuci dilakukan satu mesin per pelanggan dengan deterjen lembut dan suhu sesuai jenis kain.</p></article>
+          <article class="process-step"><span class="serif-index">05</span><h3 data-i18n="flow.s5T">Setrika &amp; Inspeksi Akhir</h3><p data-i18n="flow.s5D">Setiap item dirapikan dengan uap, diperiksa kancing serta kelengkapan jumlahnya sebelum dikemas.</p></article>
+          <article class="process-step"><span class="serif-index">06</span><h3 data-i18n="flow.s6T">Pengantaran Rapi</h3><p data-i18n="flow.s6D">Pesanan selesai diantar kembali dalam kemasan bersih ke alamat Anda beserta ringkasan pembayaran.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--limestone">
+      <div class="container">
+        <div class="reading-col reveal">
+          <span class="eyebrow" data-i18n="flow.formEyebrow">Simulasi Pemesanan · Frontend</span>
+          <h2 class="section-title" data-i18n="flow.formTitle">Buat draf pesanan laundry Anda.</h2>
+          <p class="section-lead" data-i18n="flow.formLead">Formulir ini hanya memvalidasi input dan menyusun ringkasan lokal di browser (tidak mengirim ke server backend). Anda juga dapat melanjutkannya ke WhatsApp demo.</p>
+          
+      <form class="mt-3" data-sim-form="order" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="ord-name" data-i18n="form.name">Nama Lengkap</label>
+            <input id="ord-name" name="name" type="text" required autocomplete="name" placeholder="Contoh: Nadia Pratama" data-i18n-placeholder="form.namePh">
+          </div>
+          <div class="form-field">
+            <label for="ord-phone" data-i18n="form.phone">Nomor WhatsApp</label>
+            <input id="ord-phone" name="phone" type="tel" required autocomplete="tel" placeholder="Contoh: 0813-xxxx-xxxx" data-i18n-placeholder="form.phonePh">
+          </div>
+          <div class="form-field">
+            <label for="ord-service" data-i18n="form.service">Kategori Layanan</label>
+            <select id="ord-service" name="service">
+              <option value="kiloan-lipat" data-i18n="form.srvOpt1">Laundry Kiloan — Cuci Lipat</option>
+              <option value="kiloan-setrika" data-i18n="form.srvOpt2">Laundry Kiloan — Cuci Setrika Uap</option>
+              <option value="satuan" data-i18n="form.srvOpt3">Satuan — Kemeja / Celana</option>
+              <option value="dry-clean" data-i18n="form.srvOpt4">Dry Clean — Jas / Gaun</option>
+              <option value="sepatu-linen" data-i18n="form.srvOpt5">Perawatan Sepatu / Linen Rumah</option>
+              <option value="langganan" data-i18n="form.srvOpt6">Paket Langganan</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="ord-est" data-i18n="form.est">Perkiraan Berat / Jumlah</label>
+            <input id="ord-est" name="est" type="text" placeholder="Contoh: 5 kg atau 2 jas" data-i18n-placeholder="form.estPh">
+          </div>
+          <div class="form-field">
+            <label for="ord-date" data-i18n="form.date">Tanggal Rencana Jemput / Antar</label>
+            <input id="ord-date" name="date" type="date">
+          </div>
+          <div class="form-field">
+            <label for="ord-slot" data-i18n="form.slot">Pilihan Waktu</label>
+            <select id="ord-slot" name="slot">
+              <option value="pagi" data-i18n="form.slot1">Pagi (09.00–12.00 WIB)</option>
+              <option value="siang" data-i18n="form.slot2">Siang (12.00–15.00 WIB)</option>
+              <option value="sore" data-i18n="form.slot3">Sore (15.00–18.30 WIB)</option>
+            </select>
+          </div>
+          <div class="form-field form-field--full">
+            <label for="ord-address" data-i18n="form.address">Alamat Singkat / Patokan</label>
+            <input id="ord-address" name="address" type="text" required placeholder="Jalan, nomor rumah, kelurahan" data-i18n-placeholder="form.addressPh">
+          </div>
+          <div class="form-field form-field--full">
+            <label for="ord-notes" data-i18n="form.notes">Catatan Tambahan (Opsional)</label>
+            <textarea id="ord-notes" name="notes" placeholder="Misal: ada kemeja putih baru, noda kopi di lengan, atau minta digantung" data-i18n-placeholder="form.notesPh"></textarea>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary" data-i18n="form.submitOrder">Buat Ringkasan Pesanan</button>
+          <a class="btn btn--outline" href="https://wa.me/6281390002410" data-wa-submit data-wa-link="general" target="_blank" rel="noopener noreferrer" data-i18n="form.waBtn">Lanjut ke WhatsApp Demo</a>
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container">
+        <div class="reading-col reveal">
+          <span class="eyebrow" data-i18n="flow.faqEyebrow">Tanya Jawab</span>
+          <h2 class="section-title" data-i18n="flow.faqTitle">Pertanyaan yang sering diajukan.</h2>
+          <div class="faq-list mt-2">
+            
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q1">Apakah pakaian saya dicampur dengan pelanggan lain?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a1">Tidak. Setiap nota kiloan diproses menggunakan mesin terpisah untuk menjaga kebersihan dan menghindari pakaian tertukar.</div></div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q2">Bagaimana cara mengetahui total biaya sebelum dicuci?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a2">Setelah cucian tiba di gerai dan ditimbang, staf mengirimkan rincian berat aktual, jumlah item satuan, serta estimasi waktu selesai untuk Anda konfirmasi.</div></div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q3">Metode pembayaran apa saja yang tersedia?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a3">Dalam skenario demo, pembayaran dapat dilakukan melalui transfer bank, QRIS, atau tunai saat pengantaran setelah nota final terbit.</div></div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span data-i18n="faq.q4">Bagaimana jika ada pakaian bernoda membandel?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a4">Tim akan menandai noda tersebut dan mengonfirmasi apakah perlu penanganan tambahan. Kami tidak memaksakan pemutih keras yang berisiko merusak serat kain.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="../index.html" data-i18n-aria="a11y.home" aria-label="Beranda Bening Laundry">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 9.5c0-2 1.6-3.5 3.6-3.5 1.7 0 3 1.1 3.3 2.7" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/><path d="M20 9.5v3.8L6.8 22.7c-1.1.8-.5 2.5.8 2.5h24.8c1.3 0 1.9-1.7.8-2.5L20 13.3" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 30.2c3-1.7 6-1.7 9 0s6 1.7 9 0" stroke="#9C6644" stroke-width="1.35" stroke-linecap="round"/><path d="M14.5 34.4c1.8-1 3.7-1 5.5 0s3.7 1 5.5 0" stroke="#9C6644" stroke-width="1.1" stroke-linecap="round" opacity="0.75"/></svg>
+            <span class="brand-text">
+              <span class="brand-name">Bening Laundry</span>
+              <span class="brand-sub" data-i18n="brand.sub">Garment Care</span>
+            </span>
+          </a>
+          <p data-i18n="footer.desc">Rumah perawatan pakaian harian dan kain sensitif dengan pengerjaan teratur, pemisahan warna yang disiplin, serta layanan antar-jemput terjadwal.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading" data-i18n="footer.colNav">Navigasi</h2>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="tentang.html" data-i18n="nav.about">Tentang</a></li>
+            <li><a href="layanan.html" data-i18n="nav.servicesList">Daftar Layanan</a></li>
+            <li><a href="harga.html" data-i18n="nav.pricing">Harga</a></li>
+            <li><a href="paket-langganan.html" data-i18n="nav.packages">Langganan</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading" data-i18n="footer.colCare">Perawatan &amp; Info</h2>
+          <ul class="footer-links">
+            <li><a href="detail-perawatan.html" data-i18n="nav.careDetail">Detail Perawatan</a></li>
+            <li><a href="standar-penanganan.html" data-i18n="nav.standards">Standar &amp; Penanganan</a></li>
+            <li><a href="alur-pemesanan.html" data-i18n="nav.orderFlow">Alur Pemesanan</a></li>
+            <li><a href="pickup-delivery.html" data-i18n="nav.pickup">Pickup &amp; Delivery</a></li>
+            <li><a href="galeri-fasilitas.html" data-i18n="nav.gallery">Galeri</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading" data-i18n="footer.colContact">Kontak Demo</h2>
+          <div class="footer-contact-item">
+            <strong data-i18n="footer.lblAddress">Alamat</strong>
+            <span data-i18n="footer.address">Jl. Cipete Raya No. 18, Cilandak, Jakarta Selatan 12410</span>
+          </div>
+          <div class="footer-contact-item">
+            <strong data-i18n="footer.lblHours">Jam Layanan</strong>
+            <span data-i18n="footer.hours">Senin–Sabtu 08.00–20.00 · Minggu 09.00–17.00 WIB</span>
+          </div>
+          <div class="footer-contact-item">
+            <strong data-i18n="footer.lblWa">WhatsApp</strong>
+            <a href="https://wa.me/6281390002410" data-wa-link="general" target="_blank" rel="noopener noreferrer">+62 813-9000-2410</a>
+          </div>
+          <div class="footer-contact-item">
+            <strong data-i18n="footer.lblEmail">Email</strong>
+            <a href="mailto:halo@beninglaundry.example">halo@beninglaundry.example</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copy">© 2026 Bening Laundry. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-demo-tag" data-i18n="footer.demoTag">Situs Demo · Data &amp; tarif perlu disesuaikan sebelum publikasi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" data-i18n-aria="a11y.backTop" aria-label="Kembali ke atas">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M8 3L3.5 7.5M8 3L12.5 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="../assets/js/translations.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
