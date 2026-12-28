@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Admin CMS — Rendra Aji</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){ try { if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark'); } catch(e){} })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="border-b border-hairline bg-[var(--bg-surface)]">
+    <div class="ra-container py-4 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../assets/icons/logo-mark.svg" alt="Rendra Aji" class="w-8 h-8" />
+        <div>
+          <span class="font-display text-2xl leading-none block">Rendra Aji</span>
+          <span class="font-mono-idx text-[10px] uppercase tracking-widest text-muted">Panel Admin &amp; CMS</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-2">
+        <a href="panduan.html" class="px-3 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline hover:border-[var(--accent)]">Panduan Admin</a>
+        <a href="../index.html" class="px-3 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline hover:border-[var(--accent)]">← Ke Web</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center p-5 py-12">
+    <div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-12 border border-hairline bg-[var(--bg-surface)] overflow-hidden">
+      <div class="md:col-span-5 bg-[#141210] text-[#F6F3EE] p-8 flex flex-col justify-between">
+        <div class="space-y-4">
+          <div class="font-mono-idx text-[10px] uppercase tracking-[0.18em] text-[#E05D47]">Studio CMS · v1.0</div>
+          <h1 class="font-display text-4xl leading-tight">Kelola Karya, CV &amp; Tawaran Kolaborasi.</h1>
+          <p class="text-xs text-[#C8C0B6] leading-relaxed">
+            Panel terpadu untuk memperbarui portofolio, studi kasus, keahlian, pengalaman, status ketersediaan proyek, serta menindaklanjuti brief klien yang masuk.
+          </p>
+        </div>
+        <div class="pt-6 border-t border-white/15 space-y-2 font-mono-idx text-[11px] text-[#EDE8E0]">
+          <div>01 · CMS Proyek &amp; Studi Kasus</div>
+          <div>02 · Status Ketersediaan &amp; CV Live</div>
+          <div>03 · Kompresor Foto WebP &amp; Buku Panduan</div>
+        </div>
+      </div>
+
+      <div class="md:col-span-7 p-8 md:p-10 space-y-5">
+        <div>
+          <h2 class="font-display text-3xl">Masuk Panel Admin</h2>
+          <p class="text-xs text-secondary mt-1">Gunakan akun demo untuk menguji seluruh fitur manajemen portofolio.</p>
+        </div>
+
+        <div id="login-error" class="hidden p-3 border border-[var(--danger)] bg-[var(--danger)]/10 text-[var(--danger)] text-xs"></div>
+
+        <form id="ra-login-form" class="space-y-4">
+          <div>
+            <label for="admin-email" class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Email Admin</label>
+            <input id="admin-email" type="email" required value="admin@rendraaji.id" class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none" />
+          </div>
+          <div>
+            <div class="flex justify-between mb-1">
+              <label for="admin-password" class="font-mono-idx text-[10px] uppercase text-muted">Kata Sandi</label>
+              <button type="button" id="toggle-pw" class="font-mono-idx text-[10px] uppercase text-accent cursor-pointer">Tampilkan</button>
+            </div>
+            <input id="admin-password" type="password" required value="demo1234" class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none" />
+          </div>
+          <button type="submit" class="btn-primary w-full">Masuk ke Dashboard</button>
+        </form>
+
+        <div class="p-4 border border-[var(--accent)]/40 bg-[var(--accent-soft)] text-xs space-y-1">
+          <div class="font-mono-idx text-[10px] uppercase text-accent font-bold">Kredensial Demo Lokal (Browser)</div>
+          <div class="font-mono-idx">Email: <strong>admin@rendraaji.id</strong> · Sandi: <strong>demo1234</strong></div>
+          <p class="text-muted text-[11px] pt-1">Mode demo tersimpan di browser (<code class="font-mono-idx">localStorage</code>) dengan batas sesi 30 menit. Untuk produksi, hubungkan Supabase Auth &amp; folder <code class="font-mono-idx">database/</code>.</p>
+        </div>
+
+        <div class="flex justify-between text-xs">
+          <a href="panduan.html" class="text-accent hover:underline font-medium">Baca Panduan Penggunaan →</a>
+          <button type="button" id="login-theme" class="font-mono-idx text-[11px] text-muted hover:text-primary cursor-pointer">Ganti Tema</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/config.example.js"></script>
+  <script>
+    (function(){
+      var KEY = 'ra_admin_session';
+      var TIMEOUT = ((window.RA_CONFIG && window.RA_CONFIG.SESSION_TIMEOUT_MINUTES) || 30) * 60000;
+      try {
+        var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+        if (s && s.expiresAt && Date.now() < s.expiresAt) { location.href = 'dashboard.html'; return; }
+      } catch(e){}
+      var pw = document.getElementById('admin-password');
+      var tg = document.getElementById('toggle-pw');
+      tg.addEventListener('click', function(){ var p = pw.type === 'password'; pw.type = p ? 'text' : 'password'; tg.textContent = p ? 'Sembunyikan' : 'Tampilkan'; });
+      document.getElementById('login-theme').addEventListener('click', function(){
+        var d = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('ra_theme', d ? 'dark' : 'light'); } catch(e){}
+      });
+      document.getElementById('ra-login-form').addEventListener('submit', function(e){
+        e.preventDefault();
+        var em = document.getElementById('admin-email').value.trim().toLowerCase();
+        var err = document.getElementById('login-error');
+        if (em === 'admin@rendraaji.id' && pw.value === 'demo1234') {
+          localStorage.setItem(KEY, JSON.stringify({ email: em, expiresAt: Date.now() + TIMEOUT }));
+          location.href = 'dashboard.html';
+        } else {
+          err.textContent = 'Email atau kata sandi demo tidak sesuai (admin@rendraaji.id / demo1234).';
+          err.classList.remove('hidden');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

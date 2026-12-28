@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Alif Mahendra">
+  <rect width="64" height="64" rx="8" fill="#5C1D24"/>
+  <rect x="6" y="6" width="52" height="52" rx="4" fill="none" stroke="#B39252" stroke-width="1.5"/>
+  <path d="M6 16h6M52 16h6M6 48h6M52 48h6" stroke="#B39252" stroke-width="1.5"/>
+  <text x="32" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="#FAF6F0">AM</text>
+</svg>

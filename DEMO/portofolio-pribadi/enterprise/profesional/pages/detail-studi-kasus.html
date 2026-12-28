@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Studi Kasus — Rendra Aji</title>
+  <meta name="description" content="Analisis studi kasus proyek lengkap dengan tantangan, pendekatan visual, perbandingan sebelum-sesudah, dan hasil terukur." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/detail-studi-kasus.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Detail Studi Kasus — Rendra Aji" />
+  <meta property="og:description" content="Analisis studi kasus proyek lengkap dengan tantangan, pendekatan visual, perbandingan sebelum-sesudah, dan hasil terukur." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/detail-studi-kasus.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Detail Studi Kasus — Rendra Aji" />
+  <meta name="twitter:description" content="Analisis studi kasus proyek lengkap dengan tantangan, pendekatan visual, perbandingan sebelum-sesudah, dan hasil terukur." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    <div id="cs-root" class="ra-container py-12 lg:py-20"><div class="text-sm text-muted">Memuat studi kasus...</div></div>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      function draw(){
+        var d = window.RA_STORE.load();
+        var lang = window.RA.getLang();
+        var params = new URLSearchParams(window.location.search);
+        var id = params.get('id');
+        var list = d.projects || [];
+        var p = list.find(function(x){ return x.id === id; }) || list[0];
+        if (!p) return;
+        var idx = list.indexOf(p);
+        var nextP = list[(idx + 1) % list.length];
+        document.getElementById('cs-root').innerHTML =
+          '<div class="space-y-12">' +
+            '<div class="space-y-5 border-b border-hairline pb-10">' +
+              '<div class="font-mono-idx text-xs uppercase text-accent">' + p.num + ' · ' + p.categoryLabel[lang] + ' · ' + p.year + '</div>' +
+              '<h1 class="display-section max-w-4xl">' + (p.title[lang] || p.title.id) + '</h1>' +
+              '<p class="text-base text-secondary max-w-2xl">' + (p.summary[lang] || p.summary.id) + '</p>' +
+              '<div class="grid grid-cols-2 sm:grid-cols-4 gap-5 pt-4 font-mono-idx text-xs">' +
+                '<div><span class="text-muted block">Klien</span><strong>' + p.client + '</strong></div>' +
+                '<div><span class="text-muted block">Peran</span><strong>' + (p.role[lang] || p.role.id) + '</strong></div>' +
+                '<div><span class="text-muted block">Durasi</span><strong>' + p.duration + '</strong></div>' +
+                '<div><span class="text-muted block">Dampak</span><strong class="text-accent">' + (p.metric[lang] || p.metric.id) + '</strong></div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="overflow-hidden border border-hairline"><img src="../assets/images/' + p.image + '" alt="' + p.title.id + '" class="w-full max-h-[560px] object-cover" /></div>' +
+            '<div class="grid grid-cols-1 md:grid-cols-2 gap-8">' +
+              '<div class="surface-card p-7 space-y-3"><div class="font-mono-idx text-xs text-accent">01 · TANTANGAN</div><h2 class="font-display text-2xl">Latar Belakang Masalah</h2><p class="text-sm text-secondary leading-relaxed">' + (p.challenge[lang] || p.challenge.id) + '</p></div>' +
+              '<div class="surface-card p-7 space-y-3"><div class="font-mono-idx text-xs text-accent">02 · PENDEKATAN</div><h2 class="font-display text-2xl">Solusi &amp; Eksekusi</h2><p class="text-sm text-secondary leading-relaxed">' + (p.approach[lang] || p.approach.id) + '</p></div>' +
+            '</div>' +
+            '<div class="space-y-4">' +
+              '<div class="flex flex-wrap items-baseline justify-between gap-2">' +
+                '<h2 class="font-display text-3xl">Perbandingan Sebelum &amp; Sesudah</h2>' +
+                '<span class="font-mono-idx text-[11px] uppercase text-muted">Geser slider untuk membandingkan</span>' +
+              '</div>' +
+              '<div class="ba-slider aspect-[16/8]" id="ba-box">' +
+                '<img src="../assets/images/' + p.image + '" alt="Sesudah" class="w-full h-full object-cover" />' +
+                '<div class="ba-after" id="ba-after">' +
+                  '<img src="../assets/images/' + p.image + '" alt="Sebelum" class="w-full h-full object-cover grayscale contrast-75 brightness-90" style="min-width:100vw;max-width:none;width:100%" />' +
+                '</div>' +
+                '<div class="ba-handle" id="ba-handle">⇄</div>' +
+              '</div>' +
+              '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">' +
+                '<div class="p-4 border border-hairline bg-[var(--bg-surface)]"><strong>SEBELUM:</strong> ' + (p.beforeNote[lang] || p.beforeNote.id) + '</div>' +
+                '<div class="p-4 border border-[var(--accent)]/40 bg-[var(--accent-soft)]"><strong>SESUDAH:</strong> ' + (p.afterNote[lang] || p.afterNote.id) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="pt-8 border-t border-hairline flex flex-wrap items-center justify-between gap-4">' +
+              '<a href="portofolio-proyek.html" class="btn-outline">← Kembali ke Indeks</a>' +
+              '<a href="detail-studi-kasus.html?id=' + nextP.id + '" class="btn-primary">Studi Kasus Berikutnya: ' + nextP.num + ' →</a>' +
+            '</div>' +
+          '</div>';
+
+        var box = document.getElementById('ba-box');
+        var after = document.getElementById('ba-after');
+        var handle = document.getElementById('ba-handle');
+        var afterImg = after.querySelector('img');
+        function syncW(){ afterImg.style.width = box.offsetWidth + 'px'; }
+        syncW();
+        window.addEventListener('resize', syncW);
+        function move(clientX){
+          var r = box.getBoundingClientRect();
+          var pct = Math.max(8, Math.min(92, ((clientX - r.left) / r.width) * 100));
+          after.style.width = pct + '%';
+          handle.style.left = pct + '%';
+        }
+        box.addEventListener('pointermove', function(e){ if (e.buttons === 1 || e.pointerType === 'touch') move(e.clientX); });
+        box.addEventListener('click', function(e){ move(e.clientX); });
+      }
+      document.addEventListener('DOMContentLoaded', draw);
+      document.addEventListener('ra:langchange', draw);
+    })();
+  </script>
+</body>
+</html>

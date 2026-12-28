@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengalaman Kerja — Rendra Aji</title>
+  <meta name="description" content="Lini masa perjalanan karier, jabatan, tanggung jawab, dan pencapaian profesional Rendra Aji." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/pengalaman-kerja.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Pengalaman Kerja — Rendra Aji" />
+  <meta property="og:description" content="Lini masa perjalanan karier, jabatan, tanggung jawab, dan pencapaian profesional Rendra Aji." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/pengalaman-kerja.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pengalaman Kerja — Rendra Aji" />
+  <meta name="twitter:description" content="Lini masa perjalanan karier, jabatan, tanggung jawab, dan pencapaian profesional Rendra Aji." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">07 · <span data-i18n-id="Pengalaman" data-i18n-en="Experience">Pengalaman</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Lini Masa Perjalanan Karier" data-i18n-en="Career Timeline">Lini Masa Perjalanan Karier</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Rekam jejak peran kepemimpinan kreatif dari studio editorial hingga praktik independen." data-i18n-en="Leadership roles spanning editorial design studios to independent creative direction.">Rekam jejak peran kepemimpinan kreatif dari studio editorial hingga praktik independen.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20"><div id="exp-list" class="max-w-4xl border-l-2 border-[var(--accent)] pl-8 space-y-12"></div></section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      var lang = window.RA.getLang();
+      document.getElementById('exp-list').innerHTML = (d.experiences || []).map(function(e){
+        return '<article class="relative space-y-2">' +
+          '<span class="absolute -left-[41px] top-1.5 w-4 h-4 rounded-full bg-[var(--accent)] border-4 border-[var(--bg-canvas)]"></span>' +
+          '<div class="font-mono-idx text-xs uppercase text-accent">' + e.period + '</div>' +
+          '<h2 class="font-display text-3xl">' + e.role + '</h2>' +
+          '<div class="text-sm font-semibold text-primary">' + e.org + '</div>' +
+          '<p class="text-sm text-secondary leading-relaxed">' + (e.summary[lang] || e.summary.id) + '</p>' +
+        '</article>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

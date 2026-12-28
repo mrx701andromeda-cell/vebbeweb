@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimoni Klien — Rendra Aji</title>
+  <meta name="description" content="Rekomendasi dan umpan balik dari kurator galeri, pendiri produk, dan studio arsitektur (data contoh)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/testimoni.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Testimoni Klien — Rendra Aji" />
+  <meta property="og:description" content="Rekomendasi dan umpan balik dari kurator galeri, pendiri produk, dan studio arsitektur (data contoh)." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/testimoni.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Testimoni Klien — Rendra Aji" />
+  <meta name="twitter:description" content="Rekomendasi dan umpan balik dari kurator galeri, pendiri produk, dan studio arsitektur (data contoh)." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">12 · <span data-i18n-id="Testimoni" data-i18n-en="Testimonials">Testimoni</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Umpan Balik Klien & Mitra" data-i18n-en="Client Endorsements">Umpan Balik Klien & Mitra</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Seluruh kutipan di bawah merupakan contoh (DEMO) yang dapat disunting melalui panel admin." data-i18n-en="All quotes below are illustrative DEMO testimonials editable via the admin CMS.">Seluruh kutipan di bawah merupakan contoh (DEMO) yang dapat disunting melalui panel admin.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20 space-y-12">
+      <div class="surface-card p-8 lg:p-14 space-y-6">
+        <div class="flex justify-between font-mono-idx text-xs text-accent">
+          <span id="testi-idx">01 / 03</span>
+          <div class="flex gap-2">
+            <button id="testi-prev" class="px-3 py-1 border border-hairline cursor-pointer">←</button>
+            <button id="testi-next" class="px-3 py-1 border border-hairline cursor-pointer">→</button>
+          </div>
+        </div>
+        <blockquote id="testi-quote" class="font-display text-3xl lg:text-5xl italic leading-tight"></blockquote>
+        <div id="testi-author" class="font-mono-idx text-xs uppercase text-muted"></div>
+      </div>
+      <div id="testi-all" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      var lang = window.RA.getLang();
+      var list = d.testimonials || [];
+      var cur = 0;
+      function show(){
+        var item = list[cur];
+        if (!item) return;
+        document.getElementById('testi-idx').textContent = '0' + (cur+1) + ' / 0' + list.length;
+        document.getElementById('testi-quote').textContent = '“' + (item.quote[lang] || item.quote.id) + '”';
+        document.getElementById('testi-author').textContent = item.name + ' — ' + item.role;
+      }
+      document.getElementById('testi-prev').addEventListener('click', function(){ cur = (cur - 1 + list.length) % list.length; show(); });
+      document.getElementById('testi-next').addEventListener('click', function(){ cur = (cur + 1) % list.length; show(); });
+      document.getElementById('testi-all').innerHTML = list.map(function(t){
+        return '<div class="border border-hairline p-6 bg-[var(--bg-surface)] space-y-4"><p class="text-sm text-secondary italic">“' + (t.quote[lang] || t.quote.id) + '”</p><div class="text-xs font-semibold">' + t.name + '<span class="block text-muted font-normal">' + t.role + '</span></div></div>';
+      }).join('');
+      show();
+    });
+  </script>
+</body>
+</html>

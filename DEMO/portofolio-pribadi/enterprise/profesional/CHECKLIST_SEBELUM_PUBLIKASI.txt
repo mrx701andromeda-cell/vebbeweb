@@ -1,0 +1,15 @@
+==============================================================================
+CHECKLIST SEBELUM PUBLIKASI — RENDRA AJI
+==============================================================================
+
+[ ] Ganti seluruh data berlabel "(Contoh)" / "(DEMO)" dengan data asli.
+[ ] Perbarui logo monogram RA jika memakai logo pribadi klien.
+[ ] Verifikasi nomor WhatsApp, email, tautan sosial media, dan tautan PDF CV.
+[ ] Ganti domain `https://contoh-rendraaji.id` di canonical, OG, sitemap, robots.
+[ ] Uji filter portofolio, perbandingan 3 proyek, slider sebelum-sesudah,
+    dan formulir brief kolaborasi.
+[ ] Jalankan SQL Supabase (schema, policies, seed) dan pastikan RLS aktif.
+[ ] Ganti login demo `admin@rendraaji.id / demo1234` dengan Supabase Auth.
+[ ] Pastikan tidak ada kunci rahasia (service_role) di frontend.
+[ ] Uji tampilan ponsel, tablet, laptop, serta tombol "Admin" di header atas.
+[ ] Daftarkan `sitemap.xml` ke Google Search Console.

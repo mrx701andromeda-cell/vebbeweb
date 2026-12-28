@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keahlian & Kompetensi — Rendra Aji</title>
+  <meta name="description" content="Daftar disiplin keahlian, perangkat desain, strategi visual, dan penguasaan teknis Rendra Aji." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/keahlian-kompetensi.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Keahlian & Kompetensi — Rendra Aji" />
+  <meta property="og:description" content="Daftar disiplin keahlian, perangkat desain, strategi visual, dan penguasaan teknis Rendra Aji." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/keahlian-kompetensi.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Keahlian & Kompetensi — Rendra Aji" />
+  <meta name="twitter:description" content="Daftar disiplin keahlian, perangkat desain, strategi visual, dan penguasaan teknis Rendra Aji." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">03 · <span data-i18n-id="Keahlian" data-i18n-en="Expertise">Keahlian</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Keahlian & Perangkat Kerja" data-i18n-en="Skills & Craft Tools">Keahlian & Perangkat Kerja</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Kombinasi strategi komunikasi, kepekaan tipografi, dan pemahaman implementasi front-end." data-i18n-en="A blend of strategic direction, typographic rigor, and practical front-end understanding.">Kombinasi strategi komunikasi, kepekaan tipografi, dan pemahaman implementasi front-end.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20 space-y-12">
+      <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      document.getElementById('skills-grid').innerHTML = (d.skills || []).map(function(s, i){
+        return '<div class="surface-card p-6 space-y-3">' +
+          '<div class="flex justify-between items-baseline">' +
+            '<span class="font-mono-idx text-[11px] uppercase text-accent">0' + (i+1) + ' · ' + s.group + '</span>' +
+            '<span class="font-mono-idx text-xs font-bold">' + s.level + '%</span>' +
+          '</div>' +
+          '<h2 class="font-display text-2xl">' + s.name + '</h2>' +
+          '<div class="h-1.5 w-full bg-[var(--bg-surface-alt)] overflow-hidden"><div class="h-full bg-[var(--accent)]" style="width:' + s.level + '%"></div></div>' +
+          '<p class="font-mono-idx text-[11px] text-muted">Tools: ' + s.tools + '</p>' +
+        '</div>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# GANTI https://bimasantosa.example dengan domain final Anda
+User-agent: *
+Allow: /
+
+Sitemap: https://bimasantosa.example/sitemap.xml

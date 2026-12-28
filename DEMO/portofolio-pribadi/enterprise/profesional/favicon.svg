@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#141210"/>
+  <!-- One-stroke geometric RA monogram signature -->
+  <path d="M12 50V14H26C32.5 14 36 17.5 36 23C36 28.5 32.5 32 26 32H12M24 32L37 50L44 16L53 50M39.5 39H50.5"
+        stroke="#F6F3EE" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="53" cy="14" r="3" fill="#B83B28"/>
+</svg>

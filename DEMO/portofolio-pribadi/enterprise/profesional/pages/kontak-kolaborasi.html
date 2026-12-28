@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak & Brief Kolaborasi — Rendra Aji</title>
+  <meta name="description" content="Kirim brief proyek baru untuk identitas brand, web editorial, atau retainer kreatif. Terintegrasi CRM demo dan WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/kontak-kolaborasi.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Kontak & Brief Kolaborasi — Rendra Aji" />
+  <meta property="og:description" content="Kirim brief proyek baru untuk identitas brand, web editorial, atau retainer kreatif. Terintegrasi CRM demo dan WhatsApp." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/kontak-kolaborasi.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kontak & Brief Kolaborasi — Rendra Aji" />
+  <meta name="twitter:description" content="Kirim brief proyek baru untuk identitas brand, web editorial, atau retainer kreatif. Terintegrasi CRM demo dan WhatsApp." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">15 · <span data-i18n-id="Kontak" data-i18n-en="Contact">Kontak</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Mulai Percakapan Baru" data-i18n-en="Start a Conversation">Mulai Percakapan Baru</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Isi ringkasan proyek di bawah untuk mendapatkan kode pelacakan pesan dan lanjut ke WhatsApp." data-i18n-en="Share your project brief below to receive an inquiry tracking code and continue via WhatsApp.">Isi ringkasan proyek di bawah untuk mendapatkan kode pelacakan pesan dan lanjut ke WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 space-y-6">
+        <div class="surface-card p-6 space-y-3 text-sm">
+          <div class="font-mono-idx text-xs uppercase text-accent">Jalur Komunikasi Langsung</div>
+          <div><strong class="block">Email</strong><span class="text-secondary">halo@contoh-rendraaji.id</span></div>
+          <div><strong class="block">WhatsApp Studio</strong><span class="text-secondary font-mono-idx">+62 812-3456-7890</span></div>
+          <div><strong class="block">Lokasi (Contoh)</strong><span class="text-secondary">Kemang, Jakarta Selatan</span></div>
+          <div><strong class="block">Jam Kerja</strong><span class="text-secondary">Senin – Jumat, 09.30 – 18.00 WIB</span></div>
+        </div>
+        <div class="border border-hairline p-5 text-xs text-secondary space-y-1">
+          <strong class="text-primary block">Alur Respons Pesan:</strong>
+          <div>Pesan masuk → Dibalas (≤ 2 hari kerja) → Diskusi → Kerja sama.</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 surface-card p-7 lg:p-9">
+        <div id="brief-success" class="hidden space-y-4">
+          <div class="font-mono-idx text-xs uppercase text-[var(--success)]">✓ Brief Berhasil Tercatat (Mode DEMO)</div>
+          <h2 class="font-display text-3xl">Terima kasih! Kode Anda: <span id="brief-code" class="text-accent"></span></h2>
+          <p class="text-sm text-secondary">Pesan tersimpan ke daftar CRM Admin Demo di browser ini. Anda juga bisa langsung meneruskannya ke WhatsApp dengan pesan terisi otomatis.</p>
+          <div class="flex flex-wrap gap-3">
+            <a id="brief-wa-link" target="_blank" rel="noopener noreferrer" class="btn-primary">Lanjutkan ke WhatsApp →</a>
+            <button type="button" onclick="location.reload()" class="btn-outline">Kirim Brief Lain</button>
+          </div>
+        </div>
+
+        <form id="ra-brief-form" class="space-y-4">
+          <!-- Anti-spam honeypot -->
+          <input type="text" name="website_url" class="hidden" tabindex="-1" autocomplete="off" />
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div><label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Nama Lengkap *</label><input name="name" required class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none" /></div>
+            <div><label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Brand / Perusahaan</label><input name="company" class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none" /></div>
+            <div><label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Email *</label><input name="email" type="email" required class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none" /></div>
+            <div><label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">No. WhatsApp *</label><input name="phone" required class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none" /></div>
+            <div>
+              <label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Kebutuhan Layanan</label>
+              <select name="service" id="brief-service" class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline">
+                <option value="Identitas Brand">Identitas Brand</option>
+                <option value="Web Editorial & Produk Digital">Web Editorial &amp; Produk Digital</option>
+                <option value="Retainer Creative Director">Retainer Creative Director</option>
+                <option value="Kemasan & Pameran">Kemasan &amp; Pameran</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Estimasi Anggaran (Contoh)</label>
+              <select name="budget" class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline">
+                <option value="Rp 25 – 40 jt">Rp 25 – 40 jt</option>
+                <option value="Rp 40 – 75 jt">Rp 40 – 75 jt</option>
+                <option value="Rp 75 jt+">Rp 75 jt+</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block font-mono-idx text-[10px] uppercase text-muted mb-1">Target Waktu &amp; Ringkasan Proyek *</label>
+            <textarea name="notes" rows="4" required placeholder="Ceritakan singkat tujuan proyek, ruang lingkup, dan target peluncuran..." class="w-full px-3.5 py-2.5 text-sm bg-[var(--bg-canvas)] border border-hairline focus:border-[var(--accent)] focus:outline-none"></textarea>
+          </div>
+          <button type="submit" class="btn-primary w-full sm:w-auto">Kirim Brief Kolaborasi →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var p = new URLSearchParams(window.location.search).get('layanan');
+      if (p) { var sel = document.getElementById('brief-service'); if (sel) sel.value = p; }
+      document.getElementById('ra-brief-form').addEventListener('submit', function(e){
+        e.preventDefault();
+        var fd = new FormData(e.target);
+        if (fd.get('website_url')) return; // Honeypot anti-spam
+        var code = 'RA-2026-' + Math.floor(4200 + Math.random() * 5500);
+        var d = window.RA_STORE.load();
+        var entry = {
+          code: code,
+          name: String(fd.get('name')).trim(),
+          company: String(fd.get('company') || '-').trim(),
+          email: String(fd.get('email')).trim(),
+          phone: String(fd.get('phone')).trim(),
+          service: String(fd.get('service')),
+          budget: String(fd.get('budget')),
+          timeline: 'Diskusi Awal',
+          status: 'masuk',
+          notes: String(fd.get('notes')).trim(),
+          createdAt: new Date().toISOString()
+        };
+        d.inquiries = d.inquiries || [];
+        d.inquiries.unshift(entry);
+        d.activityLog = d.activityLog || [];
+        d.activityLog.unshift({ time: new Date().toISOString().slice(0,16).replace('T',' '), text: 'Brief baru masuk: ' + code + ' (' + entry.name + ')' });
+        window.RA_STORE.save(d);
+
+        var msg = 'Halo Rendra Aji, saya baru mengirim brief (' + code + '). Nama: ' + entry.name + ', Layanan: ' + entry.service + ', Estimasi: ' + entry.budget + '. Ringkasan: ' + entry.notes;
+        document.getElementById('brief-code').textContent = code;
+        document.getElementById('brief-wa-link').href = 'https://wa.me/' + (d.meta.whatsapp || '6281234567890') + '?text=' + encodeURIComponent(msg);
+        e.target.classList.add('hidden');
+        document.getElementById('brief-success').classList.remove('hidden');
+      });
+    });
+  </script>
+</body>
+</html>

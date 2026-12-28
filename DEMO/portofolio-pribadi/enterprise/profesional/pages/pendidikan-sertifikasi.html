@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pendidikan & Sertifikasi — Rendra Aji</title>
+  <meta name="description" content="Latar belakang pendidikan, sertifikasi tipografi lanjutan, dan penghargaan publikasi seni." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/pendidikan-sertifikasi.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Pendidikan & Sertifikasi — Rendra Aji" />
+  <meta property="og:description" content="Latar belakang pendidikan, sertifikasi tipografi lanjutan, dan penghargaan publikasi seni." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/pendidikan-sertifikasi.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pendidikan & Sertifikasi — Rendra Aji" />
+  <meta name="twitter:description" content="Latar belakang pendidikan, sertifikasi tipografi lanjutan, dan penghargaan publikasi seni." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">08 · <span data-i18n-id="Pendidikan" data-i18n-en="Education">Pendidikan</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Pendidikan, Sertifikasi & Penghargaan" data-i18n-en="Education, Certifications & Awards">Pendidikan, Sertifikasi & Penghargaan</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Catatan akademik dan apresiasi pameran desain (seluruh entri berstatus contoh demo)." data-i18n-en="Academic foundation and exhibition recognitions (sample demo records).">Catatan akademik dan apresiasi pameran desain (seluruh entri berstatus contoh demo).</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20"><div id="edu-list" class="divide-y divide-hairline border-t border-b border-hairline"></div></section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      document.getElementById('edu-list').innerHTML = (d.education || []).map(function(ed){
+        return '<div class="py-8 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline">' +
+          '<div class="md:col-span-3 font-mono-idx text-xs text-accent">' + ed.period + '</div>' +
+          '<div class="md:col-span-5 font-display text-2xl">' + ed.title + '</div>' +
+          '<div class="md:col-span-4 text-xs text-secondary"><strong class="text-primary block mb-1">' + ed.org + '</strong>' + ed.note + '</div>' +
+        '</div>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

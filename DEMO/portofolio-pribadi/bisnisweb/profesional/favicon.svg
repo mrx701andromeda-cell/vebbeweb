@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bima Santosa Monogram">
+  <rect width="64" height="64" rx="14" fill="#242920"/>
+  <!-- Architectural Arch & Plinth Monogram (BS) -->
+  <path d="M18 46V24C18 16.268 24.268 10 32 10C39.732 10 46 16.268 46 24V46" fill="none" stroke="#F4EFE6" stroke-width="2.75" stroke-linecap="square"/>
+  <path d="M25 46V26C25 22.134 28.134 19 32 19C35.866 19 39 22.134 39 26V31.5C39 34.5 36.5 36.5 32 36.5H25" fill="none" stroke="#D9A796" stroke-width="2.5"/>
+  <path d="M32 36.5C36.8 36.5 40 38.8 40 42.2C40 44.5 38 46 34.5 46H25" fill="none" stroke="#A64B32" stroke-width="2.75"/>
+  <line x1="14" y1="51" x2="50" y2="51" stroke="#A64B32" stroke-width="2.5"/>
+</svg>

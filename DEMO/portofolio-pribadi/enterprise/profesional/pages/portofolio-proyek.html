@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Proyek — Rendra Aji</title>
+  <meta name="description" content="Arsip lengkap proyek identitas brand, produk digital, kemasan, dan pameran tipografi. Filter berdasarkan disiplin dan bandingkan hingga 3 proyek." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/portofolio-proyek.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Portofolio Proyek — Rendra Aji" />
+  <meta property="og:description" content="Arsip lengkap proyek identitas brand, produk digital, kemasan, dan pameran tipografi. Filter berdasarkan disiplin dan bandingkan hingga 3 proyek." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/portofolio-proyek.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portofolio Proyek — Rendra Aji" />
+  <meta name="twitter:description" content="Arsip lengkap proyek identitas brand, produk digital, kemasan, dan pameran tipografi. Filter berdasarkan disiplin dan bandingkan hingga 3 proyek." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">05 · <span data-i18n-id="Portofolio" data-i18n-en="Portfolio">Portofolio</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Indeks Proyek & Arsip Karya" data-i18n-en="Project Index & Archive">Indeks Proyek & Arsip Karya</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Filter berdasarkan kategori, urutkan tahun, atau pilih hingga 3 karya untuk dibandingkan berdampingan." data-i18n-en="Filter by discipline, sort by year, or compare up to 3 projects side by side.">Filter berdasarkan kategori, urutkan tahun, atau pilih hingga 3 karya untuk dibandingkan berdampingan.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-12 lg:py-16 space-y-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-hairline">
+        <div class="flex flex-wrap gap-2" id="pf-filters">
+          <button data-cat="all" class="px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-[var(--ink-primary)] bg-[var(--ink-primary)] text-[var(--bg-canvas)] cursor-pointer">Semua</button>
+          <button data-cat="branding" class="px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline cursor-pointer">Identitas</button>
+          <button data-cat="digital" class="px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline cursor-pointer">Digital</button>
+          <button data-cat="packaging" class="px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline cursor-pointer">Kemasan</button>
+          <button data-cat="exhibition" class="px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline cursor-pointer">Pameran</button>
+        </div>
+        <select id="pf-sort" class="px-3 py-1.5 font-mono-idx text-xs bg-[var(--bg-surface)] border border-hairline">
+          <option value="newest">Terbaru (2026 → 2024)</option>
+          <option value="oldest">Terlama (2024 → 2026)</option>
+          <option value="title">Abjad (A–Z)</option>
+        </select>
+      </div>
+
+      <div id="pf-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+      <div id="pf-compare-modal" class="hidden fixed inset-0 z-[85] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="w-full max-w-4xl bg-[var(--bg-surface)] border border-hairline p-6 max-h-[85vh] overflow-y-auto space-y-4">
+          <div class="flex justify-between items-center border-b border-hairline pb-3">
+            <h2 class="font-display text-2xl">Perbandingan Proyek Terpilih</h2>
+            <button id="pf-comp-close" class="font-mono-idx text-xs border border-hairline px-3 py-1 cursor-pointer">TUTUP</button>
+          </div>
+          <div id="pf-comp-body" class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs"></div>
+        </div>
+      </div>
+      <div id="pf-compare-bar" class="hidden ra-compare-bar flex items-center gap-4 text-xs font-mono-idx">
+        <span id="pf-comp-count">0/3 dipilih</span>
+        <button id="pf-comp-open" class="px-3 py-1 bg-[var(--accent)] text-white cursor-pointer">BANDINGKAN</button>
+        <button id="pf-comp-clear" class="text-white/70 hover:text-white cursor-pointer">RESET</button>
+      </div>
+    </section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function(){
+      var cat = 'all', sort = 'newest';
+      function render(){
+        var d = window.RA_STORE.load();
+        var lang = window.RA.getLang();
+        var comp = window.RA.getCompare();
+        var list = (d.projects || []).filter(function(p){ return cat === 'all' || p.category === cat; });
+        if (sort === 'newest') list.sort(function(a,b){ return b.year.localeCompare(a.year); });
+        else if (sort === 'oldest') list.sort(function(a,b){ return a.year.localeCompare(b.year); });
+        else list.sort(function(a,b){ return a.title.id.localeCompare(b.title.id); });
+
+        document.getElementById('pf-grid').innerHTML = list.map(function(p){
+          var active = comp.includes(p.id);
+          return '<article class="space-y-3 group">' +
+            '<a href="detail-studi-kasus.html?id=' + p.id + '" class="block overflow-hidden border border-hairline" data-preview-img="../assets/images/' + p.image + '" data-preview-caption="' + p.num + ' · ' + p.year + '">' +
+              '<img src="../assets/images/' + p.image + '" alt="' + p.title.id + '" class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />' +
+            '</a>' +
+            '<div class="flex justify-between font-mono-idx text-[11px] uppercase text-muted">' +
+              '<span>' + p.num + ' · ' + (p.categoryLabel[lang] || p.categoryLabel.id) + '</span><span>' + p.year + '</span>' +
+            '</div>' +
+            '<h2 class="font-display text-2xl leading-snug"><a href="detail-studi-kasus.html?id=' + p.id + '" class="hover:text-accent">' + (p.title[lang] || p.title.id) + '</a></h2>' +
+            '<p class="text-xs text-secondary line-clamp-2">' + (p.summary[lang] || p.summary.id) + '</p>' +
+            '<div class="flex items-center justify-between pt-2 border-t border-hairline text-[11px] font-mono-idx">' +
+              '<a href="detail-studi-kasus.html?id=' + p.id + '" class="text-accent hover:underline">Studi Kasus →</a>' +
+              '<button data-comp="' + p.id + '" class="cursor-pointer ' + (active ? 'text-accent font-bold' : 'text-muted hover:text-primary') + '">' + (active ? '✓ Bandingkan' : '+ Bandingkan') + '</button>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+
+        document.querySelectorAll('[data-comp]').forEach(function(btn){
+          btn.addEventListener('click', function(){ window.RA.toggleCompare(btn.getAttribute('data-comp')); render(); });
+        });
+        var bar = document.getElementById('pf-compare-bar');
+        if (comp.length > 0) {
+          bar.classList.remove('hidden');
+          document.getElementById('pf-comp-count').textContent = comp.length + '/3 proyek dipilih';
+        } else {
+          bar.classList.add('hidden');
+        }
+        if (window.RA_BIND_PREVIEWS) window.RA_BIND_PREVIEWS();
+      }
+
+      document.addEventListener('DOMContentLoaded', function(){
+        document.querySelectorAll('#pf-filters button').forEach(function(b){
+          b.addEventListener('click', function(){
+            cat = b.getAttribute('data-cat');
+            document.querySelectorAll('#pf-filters button').forEach(function(x){
+              x.className = 'px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-hairline cursor-pointer';
+            });
+            b.className = 'px-3.5 py-1.5 font-mono-idx text-[11px] uppercase border border-[var(--ink-primary)] bg-[var(--ink-primary)] text-[var(--bg-canvas)] cursor-pointer';
+            render();
+          });
+        });
+        document.getElementById('pf-sort').addEventListener('change', function(e){ sort = e.target.value; render(); });
+        document.getElementById('pf-comp-clear').addEventListener('click', function(){ localStorage.removeItem('ra_compare_ids'); render(); });
+        document.getElementById('pf-comp-open').addEventListener('click', function(){
+          var d = window.RA_STORE.load();
+          var comp = window.RA.getCompare();
+          document.getElementById('pf-comp-body').innerHTML = comp.map(function(id){
+            var p = d.projects.find(function(x){ return x.id === id; });
+            if (!p) return '';
+            return '<div class="border border-hairline p-4 space-y-2">' +
+              '<img src="../assets/images/' + p.image + '" class="w-full h-32 object-cover" />' +
+              '<div class="font-display text-xl">' + p.title.id + '</div>' +
+              '<div><strong>Klien:</strong> ' + p.client + '</div>' +
+              '<div><strong>Durasi:</strong> ' + p.duration + '</div>' +
+              '<div><strong>Peran:</strong> ' + p.role.id + '</div>' +
+              '<div><strong>Hasil:</strong> ' + p.metric.id + '</div>' +
+            '</div>';
+          }).join('');
+          document.getElementById('pf-compare-modal').classList.remove('hidden');
+        });
+        document.getElementById('pf-comp-close').addEventListener('click', function(){
+          document.getElementById('pf-compare-modal').classList.add('hidden');
+        });
+        render();
+      });
+      document.addEventListener('ra:langchange', render);
+    })();
+  </script>
+</body>
+</html>

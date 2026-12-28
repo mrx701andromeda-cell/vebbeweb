@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rafi Wiratama Monogram">
+  <rect width="64" height="64" fill="#F6F2EB"/>
+  <path d="M12 56V32C12 20.954 20.954 12 32 12C43.046 12 52 20.954 52 32V56Z" fill="#0E3B3E"/>
+  <path d="M17 52V32C17 23.716 23.716 17 32 17C40.284 17 47 23.716 47 32V52" fill="none" stroke="#A9684E" stroke-width="1.5"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="600" letter-spacing="1.5" fill="#F6F2EB">RW</text>
+</svg>

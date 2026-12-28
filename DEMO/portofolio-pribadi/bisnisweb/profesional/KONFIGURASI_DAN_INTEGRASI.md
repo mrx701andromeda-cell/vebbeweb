@@ -1,0 +1,18 @@
+# Konfigurasi & Integrasi — Website Bima Santosa (D070)
+
+Dokumen ini membedakan secara transparan antara fitur yang **sudah berjalan aktif di frontend**, fitur **membutuhkan konfigurasi data pemilik**, dan fitur **membutuhkan layanan pihak ketiga/backend**.
+
+| Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi Aktual | Langkah Aktivasi | Cara Menguji |
+|---|---|---|---|---|---|
+| **Navigasi 10 Halaman, Rail & Mobile Drawer** | SUDAH DIKONFIGURASI (Aktif) | Tidak ada | `index.html` & `pages/*.html`, `assets/js/main.js` | Langsung aktif | Klik semua 10 menu pada desktop & mobile |
+| **Sistem Bahasa ID / EN (`localStorage`)** | SUDAH DIKONFIGURASI (Aktif) | Konten terjemahan final pemilik | `assets/js/translations.js` & atribut `data-lang` pada HTML | Edit teks pada objek `id` dan `en` | Klik `EN`, pindah halaman, refresh browser |
+| **Filter Portofolio, Tab, Slider, Accordion, Lightbox** | SUDAH DIKONFIGURASI (Aktif) | Tidak ada | `assets/js/main.js` | Langsung aktif | Klik filter di `portofolio.html`, zoom foto, uji tombol panah & `ESC` |
+| **Nomor & Pesan Awal WhatsApp** | WAJIB DIGANTI (Placeholder Demo) | Nomor WA aktif format internasional (mis. `6281122334455`) | `assets/js/main.js` (variabel `WA_PHONE`), seluruh atribut `href="https://wa.me/6281234567890"` di 10 HTML, teks `ui.waMsg` di `translations.js` | Ganti angka `6281234567890` di semua lokasi tersebut | Klik tombol WhatsApp dan pastikan mengarah ke chat nomor asli dengan pesan sesuai bahasa |
+| **Email & Media Sosial** | WAJIB DIGANTI (Placeholder Demo) | Email aktif, URL Instagram & LinkedIn asli | Footer pada 10 HTML & kartu kontak di `pages/klien.html` | Ganti `halo@bimasantosa.example`, `@bimasantosa.studio`, dan link LinkedIn | Klik setiap tautan email dan sosmed |
+| **Google Maps Embed** | WAJIB DIGANTI (Alamat Demo) | Alamat/koordinat studio sebenarnya | `pages/klien.html` (tag `<iframe src="https://www.google.com/maps?q=...">`) | Buka Google Maps > Bagikan > Sematkan peta > ganti URL `src` | Muat `pages/klien.html` dan pastikan titik pin sesuai lokasi |
+| **Formulir Diskusi Proyek (`#inquiry-form`)** | FRONTEND-ONLY (Belum Mengirim Pesan) | Akun layanan form (Formspree / Web3Forms / endpoint backend sendiri) | `pages/klien.html` & fungsi `initContactForm()` di `assets/js/main.js` | Pasang atribut `action="URL_ENDPOINT"` atau kirim via `fetch()` ke endpoint resmi dan hapus teks disclaimer demo | Kirim data uji dan pastikan email masuk ke kotak masuk pemilik |
+| **Domain, Canonical, Sitemap & Robots** | WAJIB DIGANTI (Domain Demo) | Domain final HTTPS (mis. `https://namadomain.id`) | Seluruh 10 HTML (`canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD), `sitemap.xml`, `robots.txt` | Cari `bimasantosa.example` (Ctrl+Shift+F) lalu ganti dengan domain final | Cek source halaman & buka `/sitemap.xml` setelah hosting aktif |
+| **Google Fonts (`Urbanist`, `DM Sans`, `IBM Plex Mono`)** | SUDAH DIKONFIGURASI (Eksternal Publik) | Koneksi internet pengunjung | `<link>` di `<head>` seluruh 10 HTML | Opsional: unduh font ke `assets/fonts/` jika ingin 100% offline | Periksa tab Network browser agar font status `200` |
+| **Google Search Console** | BUTUH AKUN PEMILIK (Belum Terhubung) | Akun Google & kepemilikan domain | Verifikasi DNS atau file HTML di root hosting | Verifikasi domain lalu kirim `sitemap.xml` | Cek status `Success` pada panel Sitemaps GSC |
+| **Analytics (GA4 / GTM / Meta Pixel)** | TIDAK DIGUNAKAN | Tidak ada | Tidak dipasang pada proyek ini | Tambahkan script resmi di `<head>` hanya bila pemilik menginginkan pelacakan | — |
+| **CMS, Login Admin, Database, Payment Gateway** | TIDAK DIGUNAKAN / TIDAK TERMASUK | — | — | Di luar cakupan paket statis Business Web Professional | — |

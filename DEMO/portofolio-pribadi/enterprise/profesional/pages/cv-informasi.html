@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV & Informasi Profesional — Rendra Aji</title>
+  <meta name="description" content="Ringkasan kurikulum vitae, status ketersediaan proyek terbaru, serta tombol cetak atau unduh PDF CV." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/cv-informasi.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="CV & Informasi Profesional — Rendra Aji" />
+  <meta property="og:description" content="Ringkasan kurikulum vitae, status ketersediaan proyek terbaru, serta tombol cetak atau unduh PDF CV." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/cv-informasi.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CV & Informasi Profesional — Rendra Aji" />
+  <meta name="twitter:description" content="Ringkasan kurikulum vitae, status ketersediaan proyek terbaru, serta tombol cetak atau unduh PDF CV." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">14 · <span data-i18n-id="CV & Dossier" data-i18n-en="CV & Dossier">CV & Dossier</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Ringkasan Profil & Unduh CV" data-i18n-en="Curriculum Vitae & Availability">Ringkasan Profil & Unduh CV</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Halaman ramah cetak untuk tim rekrutmen, kurator, dan calon mitra strategis." data-i18n-en="Print-ready dossier for curators, hiring leads, and prospective partners.">Halaman ramah cetak untuk tim rekrutmen, kurator, dan calon mitra strategis.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20 space-y-10">
+      <div class="no-print surface-card p-6 flex flex-wrap items-center justify-between gap-4">
+        <div id="cv-meta" class="space-y-1 text-xs"></div>
+        <div class="flex gap-2">
+          <button type="button" onclick="window.print()" class="btn-primary">Cetak / Simpan PDF CV</button>
+          <a href="kontak-kolaborasi.html" class="btn-outline">Kirim Tawaran</a>
+        </div>
+      </div>
+      <div id="cv-sheet" class="surface-card p-8 lg:p-12 space-y-10"></div>
+    </section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      var lang = window.RA.getLang();
+      var cv = d.meta.cv || {};
+      var av = d.meta.availability || {};
+      document.getElementById('cv-meta').innerHTML =
+        '<div class="font-mono-idx text-accent uppercase">Status: ' + ((av.label && av.label[lang]) || 'Tersedia') + '</div>' +
+        '<div class="font-semibold text-sm">' + (cv.title || 'CV Rendra Aji') + '</div>' +
+        '<div class="text-muted">' + (cv.size || '') + ' · Diperbarui ' + (cv.updated || '') + '</div>';
+      document.getElementById('cv-sheet').innerHTML =
+        '<div class="grid grid-cols-1 md:grid-cols-12 gap-8 border-b border-hairline pb-8">' +
+          '<div class="md:col-span-8 space-y-2"><h2 class="font-display text-4xl">' + d.meta.brandName + '</h2><p class="text-sm text-secondary">' + d.meta.role[lang] + '</p><p class="font-mono-idx text-xs text-muted">' + d.meta.location + ' · ' + d.meta.email + ' · ' + d.meta.phone + '</p></div>' +
+          '<div class="md:col-span-4"><img src="../assets/images/01-rendra-aji-portrait.jpg" alt="Foto CV" class="w-28 aspect-[3/4] object-cover border border-hairline md:ml-auto" /></div>' +
+        '</div>' +
+        '<div class="grid grid-cols-1 md:grid-cols-2 gap-10 text-sm">' +
+          '<div class="space-y-4"><h3 class="font-mono-idx text-xs uppercase text-accent">Pengalaman</h3>' + d.experiences.map(function(e){ return '<div><strong>' + e.role + '</strong><div class="text-xs text-muted">' + e.org + ' · ' + e.period + '</div></div>'; }).join('') + '</div>' +
+          '<div class="space-y-4"><h3 class="font-mono-idx text-xs uppercase text-accent">Pendidikan &amp; Penghargaan</h3>' + d.education.map(function(e){ return '<div><strong>' + e.title + '</strong><div class="text-xs text-muted">' + e.org + ' · ' + e.period + '</div></div>'; }).join('') + '</div>' +
+        '</div>';
+    });
+  </script>
+</body>
+</html>

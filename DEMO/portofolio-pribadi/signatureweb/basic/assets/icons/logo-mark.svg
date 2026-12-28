@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Monogram MA Mira Anindya">
+  <rect x="1.5" y="1.5" width="45" height="45" stroke="#261D18" stroke-width="1.5"/>
+  <rect x="5.5" y="5.5" width="37" height="37" stroke="#3B4D36" stroke-width="1" stroke-opacity="0.55"/>
+  <path d="M10 33V15h2.8l4.7 10.6L22.2 15H25v18h-2.5V19.6l-4.2 9.4h-1.6l-4.2-9.4V33H10z" fill="#261D18"/>
+  <path d="M32.4 15L27.2 33h2.7l1.2-4.4h5.1l1.2 4.4H40L34.9 15h-2.5zm-.6 11.2l1.9-7 1.9 7h-3.8z" fill="#3B4D36"/>
+</svg>

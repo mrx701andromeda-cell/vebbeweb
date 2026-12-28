@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Karya & Video Showreel — Rendra Aji</title>
+  <meta name="description" content="Dokumentasi visual karya cetak, digital, kemasan, studio, serta maksimal 3 video showreel proyek." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/galeri-karya.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Galeri Karya & Video Showreel — Rendra Aji" />
+  <meta property="og:description" content="Dokumentasi visual karya cetak, digital, kemasan, studio, serta maksimal 3 video showreel proyek." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/galeri-karya.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Galeri Karya & Video Showreel — Rendra Aji" />
+  <meta name="twitter:description" content="Dokumentasi visual karya cetak, digital, kemasan, studio, serta maksimal 3 video showreel proyek." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Galeri Karya Rendra Aji",
+  "url": "https://contoh-rendraaji.id/pages/galeri-karya.html"
+}</script>
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">11 · <span data-i18n-id="Galeri" data-i18n-en="Gallery">Galeri</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Galeri Visual & Showreel" data-i18n-en="Visual Archive & Reels">Galeri Visual & Showreel</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Klik foto untuk memperbesar di lightbox. Menampilkan 6 foto unik (kuota maks. 30) dan 3 slot video embed." data-i18n-en="Click any frame for lightbox view. Displays 6 unique photos (max 30 quota) and 3 video slots.">Klik foto untuk memperbesar di lightbox. Menampilkan 6 foto unik (kuota maks. 30) dan 3 slot video embed.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20 space-y-16">
+      <div id="gal-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <div class="space-y-6">
+        <h2 class="font-display text-3xl">Video Showreel &amp; Dokumentasi (3 Slot)</h2>
+        <div id="gal-videos" class="grid grid-cols-1 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      var lang = window.RA.getLang();
+      document.getElementById('gal-grid').innerHTML = (d.images || []).map(function(im){
+        return '<button type="button" data-lb="../assets/images/' + im.file + '" data-cap="' + (im.title[lang] || im.title.id) + '" class="group text-left border border-hairline overflow-hidden bg-[var(--bg-surface)] cursor-pointer">' +
+          '<img src="../assets/images/' + im.file + '" alt="' + (im.alt[lang] || im.alt.id) + '" class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />' +
+          '<div class="p-3 font-mono-idx text-[11px] flex justify-between"><span>' + im.id + ' · ' + (im.title[lang] || im.title.id) + '</span><span>⊕</span></div>' +
+        '</button>';
+      }).join('');
+      document.querySelectorAll('[data-lb]').forEach(function(b){
+        b.addEventListener('click', function(){ window.RA.openLightbox(b.getAttribute('data-lb'), b.getAttribute('data-cap')); });
+      });
+      document.getElementById('gal-videos').innerHTML = (d.videos || []).map(function(v){
+        return '<div class="surface-card overflow-hidden">' +
+          '<div class="aspect-video bg-black"><iframe src="' + v.embedUrl + '" title="' + v.title.id + '" class="w-full h-full border-0" loading="lazy" allowfullscreen></iframe></div>' +
+          '<div class="p-4"><div class="font-mono-idx text-[10px] text-accent">' + v.id + ' · ' + v.provider + ' · ' + v.duration + '</div><div class="font-semibold text-sm mt-1">' + (v.title[lang] || v.title.id) + '</div></div>' +
+        '</div>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>

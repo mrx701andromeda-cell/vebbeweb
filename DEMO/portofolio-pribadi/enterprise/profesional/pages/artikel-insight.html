@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel & Insight — Rendra Aji</title>
+  <meta name="description" content="Esai desain, opini tipografi, catatan proses kreatif, dan panduan menyusun brief proyek." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://contoh-rendraaji.id/pages/artikel-insight.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rendra Aji" />
+  <meta property="og:title" content="Artikel & Insight — Rendra Aji" />
+  <meta property="og:description" content="Esai desain, opini tipografi, catatan proses kreatif, dan panduan menyusun brief proyek." />
+  <meta property="og:url" content="https://contoh-rendraaji.id/pages/artikel-insight.html" />
+  <meta property="og:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Artikel & Insight — Rendra Aji" />
+  <meta name="twitter:description" content="Esai desain, opini tipografi, catatan proses kreatif, dan panduan menyusun brief proyek." />
+  <meta name="twitter:image" content="https://contoh-rendraaji.id/assets/images/01-rendra-aji-portrait.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('ra_theme') === 'dark') document.documentElement.classList.add('dark');
+        var l = localStorage.getItem('ra_lang'); if (l) document.documentElement.lang = l;
+      } catch(e){}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  
+</head>
+<body>
+  <div id="ra-announcement"></div>
+  <header id="ra-header"></header>
+  <main>
+    
+  <section class="border-b border-hairline">
+    <div class="ra-container py-12 lg:py-20">
+      <div class="flex items-center gap-3 font-mono-idx text-[11px] uppercase tracking-[0.16em] text-muted mb-5">
+        <a href="../index.html" class="hover:text-accent">Beranda</a>
+        <span>/</span>
+        <span class="text-accent">13 · <span data-i18n-id="Jurnal" data-i18n-en="Journal">Jurnal</span></span>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <h1 class="lg:col-span-8 display-section balance" data-i18n-id="Artikel, Esai & Catatan Studio" data-i18n-en="Essays & Studio Notes">Artikel, Esai & Catatan Studio</h1>
+        <p class="lg:col-span-4 text-sm text-secondary leading-relaxed" data-i18n-id="Tulisan singkat mengenai tipografi, identitas visual, dan manajemen kolaborasi kreatif." data-i18n-en="Short essays on typography, visual systems, and creative collaboration.">Tulisan singkat mengenai tipografi, identitas visual, dan manajemen kolaborasi kreatif.</p>
+      </div>
+    </div>
+  </section>
+    <section class="ra-container py-14 lg:py-20"><div id="art-list" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div></section>
+    <div id="art-modal" class="hidden fixed inset-0 z-[85] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+      <div class="w-full max-w-2xl bg-[var(--bg-surface)] border border-hairline p-7 max-h-[85vh] overflow-y-auto space-y-4">
+        <div class="flex justify-between items-center border-b border-hairline pb-3">
+          <span id="art-m-cat" class="font-mono-idx text-xs text-accent uppercase"></span>
+          <button id="art-m-close" class="font-mono-idx text-xs border border-hairline px-3 py-1 cursor-pointer">TUTUP</button>
+        </div>
+        <h2 id="art-m-title" class="font-display text-3xl"></h2>
+        <p id="art-m-body" class="text-sm text-secondary leading-relaxed"></p>
+      </div>
+    </div>
+  </main>
+  <footer id="ra-footer"></footer>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var d = window.RA_STORE.load();
+      var lang = window.RA.getLang();
+      var list = d.articles || [];
+      document.getElementById('art-list').innerHTML = list.map(function(a, i){
+        return '<article class="space-y-3 border border-hairline bg-[var(--bg-surface)]">' +
+          '<img src="../assets/images/' + a.image + '" alt="' + a.title.id + '" class="w-full aspect-[16/10] object-cover" loading="lazy" />' +
+          '<div class="p-5 space-y-2">' +
+            '<div class="font-mono-idx text-[10px] uppercase text-accent">' + a.date + ' · ' + a.category + '</div>' +
+            '<h2 class="font-display text-2xl leading-snug">' + (a.title[lang] || a.title.id) + '</h2>' +
+            '<p class="text-xs text-secondary">' + (a.excerpt[lang] || a.excerpt.id) + '</p>' +
+            '<button data-read="' + i + '" class="pt-2 font-mono-idx text-[11px] uppercase text-accent hover:underline cursor-pointer">Baca Selengkapnya →</button>' +
+          '</div>' +
+        '</article>';
+      }).join('');
+      document.querySelectorAll('[data-read]').forEach(function(b){
+        b.addEventListener('click', function(){
+          var a = list[Number(b.getAttribute('data-read'))];
+          document.getElementById('art-m-cat').textContent = a.date + ' · ' + a.category;
+          document.getElementById('art-m-title').textContent = a.title[lang] || a.title.id;
+          document.getElementById('art-m-body').textContent = (a.body && (a.body[lang] || a.body.id)) || a.excerpt.id;
+          document.getElementById('art-modal').classList.remove('hidden');
+        });
+      });
+      document.getElementById('art-m-close').addEventListener('click', function(){ document.getElementById('art-modal').classList.add('hidden'); });
+    });
+  </script>
+</body>
+</html>

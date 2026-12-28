@@ -1,0 +1,21 @@
+==============================================================================
+KONFIGURASI PRODUKSI & SUPABASE — RENDRA AJI
+==============================================================================
+
+1. AKTIVASI DATABASE & LOGIN ASLI (SUPABASE)
+   a. Buat proyek di https://supabase.com
+   b. Jalankan berurutan di SQL Editor:
+      1) database/schema.sql
+      2) database/policies.sql
+      3) database/seed.sql
+   c. Buat satu akun admin melalui Authentication > Users.
+   d. Daftarkan UUID user tersebut ke tabel `public.admin_profiles`:
+      INSERT INTO public.admin_profiles (id, full_name, role)
+      VALUES ('UUID_ADMIN', 'Rendra Aji', 'admin');
+
+2. KEAMANAN
+   - Salin `assets/js/config.example.js` menjadi `config.js`.
+   - Isi hanya `SUPABASE_URL` dan `SUPABASE_ANON_KEY`.
+   - JANGAN PERNAH menyimpan `service_role` key di file HTML/JS frontend.
+   - Policy RLS memastikan tabel `inquiries` hanya bisa ditulis publik
+     (INSERT-ONLY) dan hanya bisa dibaca/diubah oleh admin terautentikasi.

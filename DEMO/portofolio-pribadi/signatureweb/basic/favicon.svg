@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mira Anindya Monogram">
+  <rect width="64" height="64" fill="#261D18"/>
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#F3EFE7" stroke-width="1.5" stroke-opacity="0.72"/>
+  <path d="M16 44V20h3.6l7.8 14.2L35.2 20H39v24h-3.6V26.8L28.5 39h-2.2l-6.9-12.2V44H16z" fill="#F3EFE7"/>
+  <path d="M40.5 44L47.2 20h3.2l-6.7 24h-3.2z" fill="#8EA284"/>
+  <rect x="40" y="42" width="11" height="2" fill="#8EA284"/>
+</svg>

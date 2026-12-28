@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" width="40" height="48" aria-hidden="true">
+  <path d="M2 46V20C2 10.059 10.059 2 20 2C29.941 2 38 10.059 38 20V46Z" fill="#0E3B3E"/>
+  <path d="M7 42V20C7 12.82 12.82 7 20 7C27.18 7 33 12.82 33 20V42" fill="none" stroke="#A9684E" stroke-width="1.2"/>
+  <text x="20" y="33" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" letter-spacing="1" fill="#F6F2EB">RW</text>
+</svg>
