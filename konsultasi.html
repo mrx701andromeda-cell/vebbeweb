@@ -278,7 +278,19 @@
 </button>
 <div class="nav-dropdown-menu" role="menu"><a data-vbw-en="Website Categories" data-vbw-id="Kategori Website" href="layanan.html#kategori-website" role="menuitem">Kategori Website</a><a data-vbw-en="Website Examples" data-vbw-id="Contoh Website" href="contoh-website.html" role="menuitem">Contoh Website</a></div>
 </div>
-<a data-vbw-en="Packages" data-vbw-id="Paket" href="paket.html">Paket</a>
+<div class="nav-dropdown">
+<button aria-expanded="false" aria-haspopup="true" class="nav-drop-toggle" type="button">
+<span data-vbw-en="Packages" data-vbw-id="Paket">Paket</span><span aria-hidden="true" class="nav-drop-arrow">⌄</span>
+</button>
+<div class="nav-dropdown-menu" role="menu">
+<a data-vbw-en="All Package Choices" data-vbw-id="Semua Pilihan Paket" href="paket.html" role="menuitem">Semua Pilihan Paket</a>
+<a data-vbw-en="Landing Page Package (Static Web)" data-vbw-id="Paket Landing Page (Web Statis)" href="paket.html?jenis=landing" role="menuitem">Paket Landing Page (Web Statis)</a>
+<a data-vbw-en="Business Web Package (Static Web)" data-vbw-id="Paket Bisnis Web (Web Statis)" href="paket.html?jenis=business" role="menuitem">Paket Bisnis Web (Web Statis)</a>
+<a data-vbw-en="Signature Web Package (Static Web)" data-vbw-id="Paket Signature Web (Web Statis)" href="paket.html?jenis=signature" role="menuitem">Paket Signature Web (Web Statis)</a>
+<a data-vbw-en="Enterprise Package (Web + System)" data-vbw-id="Paket Enterprise (Web + Sistem)" href="paket.html?jenis=enterprise" role="menuitem">Paket Enterprise (Web + Sistem)</a>
+<a data-vbw-en="Custom Package" data-vbw-id="Paket Custom" href="paket.html?jenis=custom" role="menuitem">Paket Custom</a>
+</div>
+</div>
 <a data-vbw-en="Features" data-vbw-id="Fitur" href="fitur.html">Fitur</a>
 <a data-vbw-en="Domain &amp; Hosting" data-vbw-id="Domain &amp; Hosting" href="domain-hosting.html">Domain &amp; Hosting</a>
 <a data-vbw-en="How It Works" data-vbw-id="Cara Kerja" href="cara-kerja.html">Cara Kerja</a>
@@ -592,8 +604,10 @@ Kirim Konsultasi via WhatsApp
  header.topbar nav.links.vbw-open{display:flex!important;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:100%;left:0;right:0;width:auto;max-height:calc(100dvh - 90px);overflow-y:auto;margin:0;padding:8px 20px 20px;background:#0d0d0d;border-bottom:1px solid rgba(212,175,101,.35);z-index:9999}
  header.topbar nav.links a,header.topbar .nav-drop-toggle{display:block;width:100%;padding:12px 0;text-align:left;color:#f3ead2}
  header.topbar .nav-dropdown{display:block;width:100%}
- header.topbar .nav-drop-arrow{display:none}
- header.topbar .nav-dropdown-menu{display:block!important;position:static!important;opacity:1!important;visibility:visible!important;transform:none!important;box-shadow:none;background:none;border:0;padding:0 0 0 14px;min-width:0}
+ header.topbar .nav-drop-arrow{display:inline-block;float:right;font-size:18px;transition:transform .2s ease}
+ header.topbar .nav-dropdown.vbw-sub .nav-drop-arrow{transform:rotate(180deg)}
+ header.topbar .nav-dropdown:not(.vbw-sub) .nav-dropdown-menu{display:none!important}
+ header.topbar .nav-dropdown.vbw-sub .nav-dropdown-menu{display:block!important;position:static!important;opacity:1!important;visibility:visible!important;transform:none!important;box-shadow:none;background:none;border:0;padding:0 0 0 14px;min-width:0}
  header.topbar nav.links .vbw-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0 0;padding-top:16px;border-top:1px solid rgba(212,175,101,.25)}
 }
 </style>
@@ -608,7 +622,7 @@ Kirim Konsultasi via WhatsApp
    sw.innerHTML="<i></i><span>ID</span><span>EN</span>";
    sel.after(sw);
    var paint=function(){sw.setAttribute("aria-checked",String(sel.value==="en"))};
-   var apply=function(v){sel.value=v;sel.dispatchEvent(new Event("change",{bubbles:true}));paint()};
+   var apply=function(v){sel.value=v;sel.dispatchEvent(new Event("change",{bubbles:true}));document.querySelectorAll("header nav [data-vbw-id][data-vbw-en]").forEach(function(el){el.textContent=el.getAttribute("data-vbw-"+v)});paint()};
    sw.onclick=function(){var v=sel.value==="en"?"id":"en";try{localStorage.setItem(KEY,v)}catch(e){}apply(v)};
    var restore=function(){var v=get();if(v==="en"||v==="id")apply(v);else paint()};
    setTimeout(restore,0);
@@ -620,6 +634,7 @@ Kirim Konsultasi via WhatsApp
   function place(){if(tools){if(mq.matches)nav.appendChild(tools);else home.insertBefore(tools,next)}open(false)}
   window.addEventListener("click",function(e){
    if(mq.matches&&btn.contains(e.target)){e.stopPropagation();open(!nav.classList.contains("vbw-open"))}
+   else if(mq.matches&&e.target.closest("header .nav-drop-toggle")){e.stopPropagation();var t=e.target.closest(".nav-drop-toggle");t.setAttribute("aria-expanded",String(t.parentNode.classList.toggle("vbw-sub")))}
    else if(e.target.closest("a,#vbwPreviewOpen")||!e.target.closest("header"))open(false)
   },true);
   mq.addEventListener("change",place);place();
