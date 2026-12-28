@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promo & Penawaran — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Kode promo aktif RUPA10 dan HAMPERS15 serta paket bundling hadiah Rupa Pilihan (data contoh)." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/promo-penawaran.html" />
+  <meta property="og:title" content="Promo & Penawaran — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Promo & Penawaran" data-en="Promos & Offers">Promo & Penawaran</span></nav>
+        <h1 class="page-title" data-id="Kode Promo & Paket Hadiah" data-en="Promo Codes & Gift Bundles">Kode Promo & Paket Hadiah</h1>
+        <p class="lead" data-id="Masukkan kode promo langsung di dalam laci keranjang belanja untuk menghitung potongan otomatis (data contoh)." data-en="Apply promo codes directly inside the cart drawer for instant sample discounts.">Masukkan kode promo langsung di dalam laci keranjang belanja untuk menghitung potongan otomatis (data contoh).</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" id="promo-grid"></div>
+      </div>
+    </section>
+    <section class="section surface-band">
+      <div class="container">
+        <p class="eyebrow" data-id="Bundling Contoh" data-en="Sample Bundles">Bundling Contoh</p>
+        <h2 class="section-title" data-id="Perbandingan Paket Hadiah" data-en="Gift Bundle Comparison">Perbandingan Paket Hadiah</h2>
+        <div class="table-wrap" style="margin-top:20px;">
+          <table class="data-table">
+            <thead><tr><th>Paket</th><th>Isi Produk</th><th>Kemasan</th><th>Harga Normal</th><th>Harga Paket (Contoh)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Set Sudut Tenang</strong></td><td>1× Lilin Amber + 1× Serbet Linen</td><td>Kotak Lipat Kraft</td><td class="font-mono">Rp760.000</td><td class="font-mono"><strong>Rp684.000</strong></td></tr>
+              <tr><td><strong>Set Jamuan Sore</strong></td><td>1× Set Teh Arang + 1× Nampan Jati 42 cm</td><td>Kotak Lipat Arang + Pita</td><td class="font-mono">Rp1.635.000</td><td class="font-mono"><strong>Rp1.389.750</strong></td></tr>
+              <tr><td><strong>Set Rumah Baru</strong></td><td>1× Vas Amfora + 1× Lampu Alabaster</td><td>Kotak Kaku + Peti Kayu</td><td class="font-mono">Rp2.530.000</td><td class="font-mono"><strong>Rp2.150.500</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      document.getElementById('promo-grid').innerHTML = db.promos.map((pr) => `
+        <div class="card-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <span class="tag tag-accent" style="font-size:13px;padding:6px 12px;">${pr.code}</span>
+            <span class="mono-meta">${pr.period}</span>
+          </div>
+          <h2 class="font-serif" style="margin:0 0 8px;font-size:28px;font-weight:400;">${ui.t(pr.titleId, pr.titleEn)}</h2>
+          <p class="small muted" style="margin:0 0 16px;">${ui.t(pr.descId, pr.descEn)}</p>
+          <p class="xs font-mono" style="margin:0 0 16px;">Minimal: ${ui.formatIDR(pr.minSubtotal)} · Diskon ${pr.value}%</p>
+          <button type="button" class="btn btn-primary btn-sm" data-copy-code="${pr.code}">${ui.t('Salin Kode Promo', 'Copy Promo Code')}</button>
+        </div>
+      `).join('');
+      document.querySelectorAll('[data-copy-code]').forEach((b) => {
+        b.onclick = () => {
+          navigator.clipboard?.writeText(b.dataset.copyCode).catch(() => {});
+          ui.showToast(`Kode ${b.dataset.copyCode} disalin.`);
+        };
+      });
+    };
+  </script>
+</body>
+</html>

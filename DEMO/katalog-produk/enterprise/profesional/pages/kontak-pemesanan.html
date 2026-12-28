@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak & Pemesanan — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Cek status pesanan & nomor resi, formulir pertanyaan pelanggan, lokasi galeri Jakarta & Bandung, dan kontak WhatsApp Rupa Pilihan." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/kontak-pemesanan.html" />
+  <meta property="og:title" content="Kontak & Pemesanan — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Kontak & Pemesanan" data-en="Contact & Order">Kontak & Pemesanan</span></nav>
+        <h1 class="page-title" data-id="Cek Resi, Konsultasi & Lokasi" data-en="Order Tracking, Inquiries & Locations">Cek Resi, Konsultasi & Lokasi</h1>
+        <p class="lead" data-id="Lacak nomor resi pengiriman Anda menggunakan kode pesanan (contoh demo: RP-2026-004) atau kirim pertanyaan ke tim kami." data-en="Track your airway bill with an order code (demo sample: RP-2026-004) or send an inquiry.">Lacak nomor resi pengiriman Anda menggunakan kode pesanan (contoh demo: RP-2026-004) atau kirim pertanyaan ke tim kami.</p>
+      </div>
+    </section>
+
+    <section class="section" id="cek-resi">
+      <div class="container">
+        <div class="card-box">
+          <p class="eyebrow" data-id="Pelacakan Pesanan (Demo)" data-en="Order Tracking (Demo)">Pelacakan Pesanan (Demo)</p>
+          <h2 class="font-serif" style="margin:0 0 12px;font-size:30px;font-weight:400;" data-id="Cek Status & Nomor Resi" data-en="Check Status & Airway Bill">Cek Status & Nomor Resi</h2>
+          <form id="track-form" style="display:flex;flex-wrap:wrap;gap:10px;max-width:520px;">
+            <input id="track-input" class="input font-mono" style="flex:1;min-width:200px;" placeholder="RP-2026-004" />
+            <button type="submit" class="btn btn-primary" data-id="Cek Pesanan" data-en="Track Order">Cek Pesanan</button>
+          </form>
+          <p class="xs muted" style="margin:8px 0 0;">Kode contoh: <code class="font-mono">RP-2026-001</code> (Pesanan) · <code class="font-mono">RP-2026-003</code> (Dikemas) · <code class="font-mono">RP-2026-004</code> (Dikirim + Resi) · <code class="font-mono">RP-2026-005</code> (Selesai)</p>
+          <div id="track-result" style="margin-top:20px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-band" id="lokasi">
+      <div class="container grid-2" style="align-items:start;">
+        <div class="card-box">
+          <p class="eyebrow" data-id="Formulir Pertanyaan" data-en="Inquiry Form">Formulir Pertanyaan</p>
+          <h2 class="font-serif" style="margin:0 0 14px;font-size:28px;font-weight:400;" data-id="Kirim Pesan ke Kurator" data-en="Message Our Curators">Kirim Pesan ke Kurator</h2>
+          <form id="contact-form">
+            <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-row">
+              <div class="field"><label>Nama Lengkap</label><input class="input" id="cf-name" required /></div>
+              <div class="field"><label>WhatsApp / Telepon</label><input class="input" id="cf-phone" required /></div>
+            </div>
+            <div class="field"><label>Topik</label><select class="select" id="cf-topic"><option>Tanya Stok & Varian</option><option>Pesanan Hampers / Korporasi</option><option>Pengiriman Luar Kota</option></select></div>
+            <div class="field"><label>Pesan</label><textarea class="textarea" id="cf-msg" required></textarea></div>
+            <button type="submit" class="btn btn-primary btn-block" data-id="Kirim & Teruskan ke WhatsApp" data-en="Submit & Open WhatsApp">Kirim & Teruskan ke WhatsApp</button>
+          </form>
+        </div>
+        <div class="card-box">
+          <p class="eyebrow" data-id="Multi-Lokasi Galeri (Contoh)" data-en="Gallery Locations (Sample)">Multi-Lokasi Galeri (Contoh)</p>
+          <div style="display:flex;gap:8px;margin-bottom:14px;">
+            <button type="button" class="filter-pill active" id="loc-jkt">Jakarta Selatan</button>
+            <button type="button" class="filter-pill" id="loc-bdg">Bandung Studio</button>
+          </div>
+          <p id="loc-address" class="small muted" style="margin:0 0 12px;"></p>
+          <div style="border:1px solid var(--line);aspect-ratio:16/10;background:var(--surface);overflow:hidden;">
+            <iframe id="loc-map" title="Peta Lokasi Rupa Pilihan" style="width:100%;height:100%;border:0;" loading="lazy" src="https://maps.google.com/maps?q=Kemang%20Timur%20Jakarta%20Selatan&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      const calc = window.RupaPilihanCalc;
+      const FLOW = ['Pesanan', 'Konfirmasi', 'Dikemas', 'Dikirim', 'Selesai'];
+
+      const renderTrack = (code) => {
+        const order = calc.findOrderByCode(code, db.orders);
+        const out = document.getElementById('track-result');
+        if (!order) {
+          out.innerHTML = `<p class="small" style="color:var(--danger);">Kode pesanan "${code}" tidak ditemukan. Coba gunakan RP-2026-004.</p>`;
+          return;
+        }
+        const activeIdx = FLOW.indexOf(order.status);
+        out.innerHTML = `
+          <div class="order-stepper" style="margin-bottom:14px;">
+            ${FLOW.map((step, i) => `<div class="order-step ${i < activeIdx ? 'done' : i === activeIdx ? 'active' : ''}"><strong>0${i + 1}</strong>${step}</div>`).join('')}
+          </div>
+          <div class="grid-3">
+            <div class="card-box" style="padding:14px;"><span class="mono-meta">Kode & Penerima</span><p style="margin:6px 0 0;"><strong>${order.code}</strong> · ${order.customer} (${order.city})</p></div>
+            <div class="card-box" style="padding:14px;"><span class="mono-meta">Kurir & Nomor Resi</span><p class="font-mono" style="margin:6px 0 0;"><strong>${order.resi}</strong><br><span class="xs muted">${order.courier}</span></p></div>
+            <div class="card-box" style="padding:14px;"><span class="mono-meta">Total & Ringkasan</span><p style="margin:6px 0 0;"><strong>${ui.formatIDR(order.total)}</strong><br><span class="xs muted">${order.itemsSummary}</span></p></div>
+          </div>
+        `;
+      };
+
+      const urlTrack = new URLSearchParams(window.location.search).get('track');
+      if (urlTrack) {
+        document.getElementById('track-input').value = urlTrack;
+        renderTrack(urlTrack);
+      }
+      document.getElementById('track-form').onsubmit = (e) => {
+        e.preventDefault();
+        renderTrack(document.getElementById('track-input').value);
+      };
+
+      document.getElementById('contact-form').onsubmit = (e) => {
+        e.preventDefault();
+        if (e.target.website.value) return; // honeypot
+        const name = document.getElementById('cf-name').value.trim();
+        const topic = document.getElementById('cf-topic').value;
+        const msg = document.getElementById('cf-msg').value.trim();
+        const waText = `Halo Rupa Pilihan (${topic}), saya ${name}. ${msg}`;
+        ui.showToast('Pesan siap dikirim melalui WhatsApp.');
+        window.open(`https://wa.me/${db.settings.whatsapp}?text=${encodeURIComponent(waText)}`, '_blank', 'noopener');
+      };
+
+      const addrEl = document.getElementById('loc-address');
+      const mapEl = document.getElementById('loc-map');
+      const bJkt = document.getElementById('loc-jkt');
+      const bBdg = document.getElementById('loc-bdg');
+      const setLoc = (which) => {
+        const isJkt = which === 'jkt';
+        bJkt.classList.toggle('active', isJkt);
+        bBdg.classList.toggle('active', !isJkt);
+        addrEl.textContent = isJkt ? db.settings.address : db.settings.studioAddress;
+        mapEl.src = isJkt
+          ? 'https://maps.google.com/maps?q=Kemang%20Timur%20Jakarta%20Selatan&t=&z=14&ie=UTF8&iwloc=&output=embed'
+          : 'https://maps.google.com/maps?q=Ciumbuleuit%20Bandung&t=&z=14&ie=UTF8&iwloc=&output=embed';
+      };
+      bJkt.onclick = () => setLoc('jkt');
+      bBdg.onclick = () => setLoc('bdg');
+      setLoc('jkt');
+    };
+  </script>
+</body>
+</html>

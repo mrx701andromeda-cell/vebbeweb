@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Ordering &amp; Confirmation Flow">
+  <defs>
+    <pattern id="dg_PB-12" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#DDD6C7" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="640" fill="#F4F1EA"/>
+  <rect width="960" height="640" fill="url(#dg_PB-12)"/>
+  <rect x="40" y="40" width="880" height="560" fill="none" stroke="#C7BFAE" stroke-width="1"/>
+  <!-- Corner technical registration marks -->
+  <g stroke="#A86A45" stroke-width="1.2">
+    <line x1="28" y1="40" x2="52" y2="40"/><line x1="40" y1="28" x2="40" y2="52"/>
+    <line x1="908" y1="40" x2="932" y2="40"/><line x1="920" y1="28" x2="920" y2="52"/>
+    <line x1="28" y1="600" x2="52" y2="600"/><line x1="40" y1="588" x2="40" y2="612"/>
+    <line x1="908" y1="600" x2="932" y2="600"/><line x1="920" y1="588" x2="920" y2="612"/>
+  </g>
+  <line x1="40" y1="112" x2="920" y2="112" stroke="#C7BFAE" stroke-width="1"/>
+  <line x1="40" y1="548" x2="920" y2="548" stroke="#C7BFAE" stroke-width="1"/>
+  <text x="68" y="76" font-family="Georgia, serif" font-size="24" fill="#142821">Ordering &amp; Confirmation Flow</text>
+  <text x="68" y="97" font-family="monospace" font-size="11" fill="#5C635D" letter-spacing="1.2">FOUR-STEP CONSULTATION PROCESS · NO ONLINE CHECKOUT</text>
+  <text x="892" y="82" text-anchor="end" font-family="monospace" font-size="11.5" fill="#A86A45" letter-spacing="1.4">PB-12</text>
+  <text x="68" y="578" font-family="monospace" font-size="10.5" fill="#5C635D" letter-spacing="1">POLA &amp; BAHAN · ARCHIVE SPECIFICATION PLATE (DEMO)</text>
+  <text x="892" y="578" text-anchor="end" font-family="monospace" font-size="10.5" fill="#5C635D" letter-spacing="1">TOLERANCE ±2 MM</text>
+  <line x1="120" y1="322" x2="840" y2="322" stroke="#142821" stroke-width="1.4"/>
+  <g>
+    <rect x="76" y="206" width="176" height="90" fill="#E8E3D8" stroke="#C7BFAE"/>
+    <text x="164" y="238" text-anchor="middle" font-family="monospace" font-size="11" fill="#A86A45">STEP 01</text>
+    <text x="164" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#142821">Select SKU</text>
+    <circle cx="164" cy="322" r="7" fill="#A86A45"/>
+
+    <rect x="292" y="348" width="176" height="90" fill="#E8E3D8" stroke="#C7BFAE"/>
+    <text x="380" y="380" text-anchor="middle" font-family="monospace" font-size="11" fill="#A86A45">STEP 02</text>
+    <text x="380" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#142821">Ask &amp; Verify</text>
+    <circle cx="380" cy="322" r="7" fill="#142821"/>
+
+    <rect x="508" y="206" width="176" height="90" fill="#E8E3D8" stroke="#C7BFAE"/>
+    <text x="596" y="238" text-anchor="middle" font-family="monospace" font-size="11" fill="#A86A45">STEP 03</text>
+    <text x="596" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#142821">Invoice Sent</text>
+    <circle cx="596" cy="322" r="7" fill="#142821"/>
+
+    <rect x="724" y="348" width="176" height="90" fill="#142821"/>
+    <text x="812" y="380" text-anchor="middle" font-family="monospace" font-size="11" fill="#A86A45">STEP 04</text>
+    <text x="812" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#F4F1EA">Dispatch</text>
+    <circle cx="812" cy="322" r="7" fill="#A86A45"/>
+  </g>
+
+</svg>

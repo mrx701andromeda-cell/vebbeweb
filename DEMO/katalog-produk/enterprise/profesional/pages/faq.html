@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Pertanyaan umum seputar pemesanan, kode promo, konfirmasi pembayaran manual, stok, pengiriman, dan retur." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/faq.html" />
+  <meta property="og:title" content="FAQ — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Bagaimana cara memesan produk di Rupa Pilihan?", "acceptedAnswer": { "@type": "Answer", "text": "Tambahkan produk ke keranjang, masukkan kode promo jika ada, lalu klik Checkout via WhatsApp untuk konfirmasi manual." } },
+      { "@type": "Question", "name": "Bagaimana cara mengecek resi pesanan?", "acceptedAnswer": { "@type": "Answer", "text": "Masukkan kode pesanan Anda di halaman Kontak & Pemesanan bagian Cek Status & Resi." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span>FAQ</span></nav>
+        <h1 class="page-title" data-id="Pertanyaan yang Sering Diajukan" data-en="Frequently Asked Questions">Pertanyaan yang Sering Diajukan</h1>
+        <p class="lead" data-id="Jawaban ringkas mengenai stok varian, pembayaran manual, kemasan luar kota, dan kebijakan retur." data-en="Concise answers about variant stock, manual confirmation, inter-island crating, and returns.">Jawaban ringkas mengenai stok varian, pembayaran manual, kemasan luar kota, dan kebijakan retur.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container" style="max-width:860px;">
+        <div class="faq-list" id="faq-mount"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      document.getElementById('faq-mount').innerHTML = db.faqs.map((f, i) => `
+        <div class="faq-item ${i === 0 ? 'open' : ''}">
+          <button type="button" class="faq-q" aria-expanded="${i === 0}">
+            <span>${ui.t(f.qId, f.qEn)}</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">${ui.t(f.aId, f.aEn)}</div>
+        </div>
+      `).join('');
+      ui.initAccordions();
+    };
+  </script>
+</body>
+</html>

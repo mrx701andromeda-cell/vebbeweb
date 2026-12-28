@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ulasan Pelanggan — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Kumpulan ulasan dan testimoni pelanggan terhadap produk serta pengemasan Rupa Pilihan (data contoh)." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/ulasan-pelanggan.html" />
+  <meta property="og:title" content="Ulasan Pelanggan — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Ulasan Pelanggan" data-en="Customer Reviews">Ulasan Pelanggan</span></nav>
+        <h1 class="page-title" data-id="Ulasan & Pengalaman Pembeli" data-en="Verified Buyer Impressions">Ulasan & Pengalaman Pembeli</h1>
+        <p class="lead" data-id="Testimoni contoh untuk menunjukkan tata letak ulasan yang disetujui admin sebelum ditampilkan." data-en="Sample testimonials illustrating how admin-approved buyer reviews appear on the site.">Testimoni contoh untuk menunjukkan tata letak ulasan yang disetujui admin sebelum ditampilkan.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" id="reviews-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      document.getElementById('reviews-grid').innerHTML = db.reviews.map((r) => `
+        <article class="card-box">
+          <div style="display:flex;justify-content:space-between;margin-bottom:12px;">
+            <span class="mono-meta">${r.product}</span>
+            <span style="color:var(--accent);">${'★'.repeat(r.rating)}</span>
+          </div>
+          <blockquote class="font-serif" style="font-size:24px;line-height:1.28;margin:0 0 14px;">“${ui.t(r.quoteId, r.quoteEn)}”</blockquote>
+          <p class="small" style="margin:0;"><strong>${r.name}</strong> <span class="muted">· ${r.city}</span></p>
+        </article>
+      `).join('');
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produk Unggulan — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Pilihan produk prioritas dan paling diminati pelanggan Rupa Pilihan." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/produk-unggulan.html" />
+  <meta property="og:title" content="Produk Unggulan — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Produk Unggulan" data-en="Featured Products">Produk Unggulan</span></nav>
+        <h1 class="page-title" data-id="Pilihan Kurator & Terlaris" data-en="Curator Picks & Bestsellers">Pilihan Kurator & Terlaris</h1>
+        <p class="lead" data-id="Empat hingga lima objek prioritas yang paling sering dipilih untuk ruang tamu maupun hadiah rumah baru." data-en="Our highest-requested pieces chosen for living rooms and housewarming gifts.">Empat hingga lima objek prioritas yang paling sering dipilih untuk ruang tamu maupun hadiah rumah baru.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="product-grid" id="feat-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      const feat = db.products.filter((p) => p.featured);
+      const wrap = document.getElementById('feat-grid');
+      wrap.innerHTML = feat.map((p) => ui.renderProductCard(p)).join('');
+      ui.bindProductCards(wrap);
+      ui.initReveal();
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Produk — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Galeri foto objek rumah, detail material, kemasan lipat, dan 3 video proses kurasi Rupa Pilihan." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/galeri-produk.html" />
+  <meta property="og:title" content="Galeri Produk — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Galeri Produk" data-en="Product Gallery">Galeri Produk</span></nav>
+        <h1 class="page-title" data-id="Galeri Visual & 3 Video Proses" data-en="Lookbook & 3 Process Films">Galeri Visual & 3 Video Proses</h1>
+        <p class="lead" data-id="Klik foto mana pun untuk membuka tampilan layar penuh (lightbox). Seluruh foto diambil ulang dari 8 aset WebP unik." data-en="Click any photograph to open the fullscreen lightbox. Reuses our 8 unique WebP assets.">Klik foto mana pun untuk membuka tampilan layar penuh (lightbox). Seluruh foto diambil ulang dari 8 aset WebP unik.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-4" id="gallery-grid"></div>
+      </div>
+    </section>
+    <section class="section surface-band">
+      <div class="container">
+        <p class="eyebrow" data-id="Maks. 3 Video Embed" data-en="Max 3 Embedded Films">Maks. 3 Video Embed</p>
+        <h2 class="section-title" data-id="Di Balik Workshop & Kemasan" data-en="Inside the Workshop & Packing">Di Balik Workshop & Kemasan</h2>
+        <div class="grid-3" id="video-grid" style="margin-top:24px;"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      const gWrap = document.getElementById('gallery-grid');
+      gWrap.innerHTML = db.meta.usedPhotos.map((m) => `
+        <button type="button" class="card-box" style="padding:8px;text-align:left;" data-lb="../assets/images/${m.file}" data-cap="${m.label}">
+          <img src="../assets/images/${m.file}" alt="${m.label}" style="width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:8px;border:1px solid var(--line);" loading="lazy" />
+          <span class="xs" style="font-weight:600;display:block;">${m.label}</span>
+          <span class="mono-meta" style="font-size:10px;">${m.page}</span>
+        </button>
+      `).join('');
+      gWrap.querySelectorAll('[data-lb]').forEach((b) => {
+        b.onclick = () => ui.openLightbox(b.dataset.lb, b.dataset.cap);
+      });
+
+      const vWrap = document.getElementById('video-grid');
+      vWrap.innerHTML = db.videos.map((v) => `
+        <div class="video-card">
+          <div class="video-facade" data-video-embed="${v.embedUrl}">
+            <img src="../assets/images/${v.thumb}" alt="${ui.t(v.titleId, v.titleEn)}" loading="lazy" />
+            <span class="video-play" aria-hidden="true">▶</span>
+          </div>
+          <div style="padding:14px;">
+            <span class="mono-meta">${v.duration} · CONTOH</span>
+            <h3 class="font-serif" style="margin:6px 0 4px;font-size:22px;font-weight:400;">${ui.t(v.titleId, v.titleEn)}</h3>
+            <p class="xs muted" style="margin:0;">${v.noteId}</p>
+          </div>
+        </div>
+      `).join('');
+      ui.initVideoFacades();
+    };
+  </script>
+</body>
+</html>

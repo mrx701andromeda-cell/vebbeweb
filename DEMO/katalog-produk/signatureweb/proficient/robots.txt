@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti https://merekala.example.com dengan domain final sebelum publikasi.
+Sitemap: https://merekala.example.com/sitemap.xml

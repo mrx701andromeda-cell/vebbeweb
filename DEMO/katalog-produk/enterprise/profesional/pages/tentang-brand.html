@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Brand — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Cerita kurasi, nilai kerajinan, filosofi kemasan lipat R/P, dan tim kurator Rupa Pilihan (data contoh)." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/tentang-brand.html" />
+  <meta property="og:title" content="Tentang Brand — Rupa Pilihan" />
+  <meta property="og:description" content="Mengenal filosofi benda tenang dan proses kurasi dari pengrajin lokal." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Tentang Brand" data-en="About Brand">Tentang Brand</span></nav>
+        <h1 class="page-title" data-id="Kurasi Benda Harian yang Bertahan Lama" data-en="Curating Everyday Objects Built to Last">Kurasi Benda Harian yang Bertahan Lama</h1>
+        <p class="lead" data-id="Rupa Pilihan lahir dari keinginan menghadirkan objek rumah tangga berkarakter jujur—mudah dipadukan, tidak berisik, dan menghormati tangan pembuatnya." data-en="Rupa Pilihan began with a quiet aim: bringing honest domestic objects that pair effortlessly and honor the craftspeople behind them.">Rupa Pilihan lahir dari keinginan menghadirkan objek rumah tangga berkarakter jujur—mudah dipadukan, tidak berisik, dan menghormati tangan pembuatnya.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:center;">
+        <div style="border:1px solid var(--line);overflow:hidden;">
+          <img src="../assets/images/01-hero-koleksi-utama.webp" alt="Koleksi kurasi Rupa Pilihan" style="width:100%;aspect-ratio:4/3;object-fit:cover;" loading="lazy" />
+        </div>
+        <div class="card-box">
+          <p class="eyebrow" data-id="Filosofi Kemasan & Logo R/P" data-en="Packaging & R/P Mark Philosophy">Filosofi Kemasan & Logo R/P</p>
+          <h2 class="section-title" data-id="Satu Kotak Lipat, Nol Plastik Berlebih" data-en="One Folded Box, Minimal Plastic">Satu Kotak Lipat, Nol Plastik Berlebih</h2>
+          <p class="muted" data-id="Bentuk simbol huruf R dan P terinspirasi langsung dari garis lipatan kotak kaku pengiriman kami. Setiap keramik, teko teh, dan lampu diperiksa tiga tahap sebelum diikat pita katun alami." data-en="Our geometric R/P emblem echoes the dieline folds of our protective shipping boxes. Every ceramic, tea vessel, and lamp passes a 3-point check before tying with raw cotton twine.">Bentuk simbol huruf R dan P terinspirasi langsung dari garis lipatan kotak kaku pengiriman kami. Setiap keramik, teko teh, dan lampu diperiksa tiga tahap sebelum diikat pita katun alami.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface-band">
+      <div class="container">
+        <p class="eyebrow" data-id="Lini Masa Kurasi (Contoh)" data-en="Curation Timeline (Sample)">Lini Masa Kurasi (Contoh)</p>
+        <h2 class="section-title" data-id="Dari Sketsa ke Meja Rumah Anda" data-en="From Sketch to Your Table">Dari Sketsa ke Meja Rumah Anda</h2>
+        <div class="grid-4" style="margin-top:24px;">
+          <div class="card-box"><span class="mono-meta">TAHAP 01</span><h3 class="font-serif" style="margin:8px 0 6px;font-size:24px;">Riset Material</h3><p class="small muted" style="margin:0;">Pemilihan tanah liat stoneware, kayu jati tua, alabaster, dan linen alami.</p></div>
+          <div class="card-box"><span class="mono-meta">TAHAP 02</span><h3 class="font-serif" style="margin:8px 0 6px;font-size:24px;">Uji Proporsi</h3><p class="small muted" style="margin:0;">Pembuatan sampel fisik untuk menguji keseimbangan berat dan tekstur.</p></div>
+          <div class="card-box"><span class="mono-meta">TAHAP 03</span><h3 class="font-serif" style="margin:8px 0 6px;font-size:24px;">Produksi Terbatas</h3><p class="small muted" style="margin:0;">Setiap batch diberi nomor edisi koleksi dan SKU terpantau.</p></div>
+          <div class="card-box"><span class="mono-meta">TAHAP 04</span><h3 class="font-serif" style="margin:8px 0 6px;font-size:24px;">Pengemasan Aman</h3><p class="small muted" style="margin:0;">Lolos uji jatuh ringan dalam kotak lipat sebelum diberi nomor resi.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow" data-id="Tim Kurator (Contoh)" data-en="Curation Team (Sample)">Tim Kurator (Contoh)</p>
+        <h2 class="section-title" data-id="Orang-Orang di Balik Koleksi" data-en="People Behind the Archive">Orang-Orang di Balik Koleksi</h2>
+        <div class="grid-3" id="curators-grid" style="margin-top:24px;"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      document.getElementById('curators-grid').innerHTML = db.curators.map((c, i) => `
+        <div class="card-box">
+          <span class="mono-meta">0${i + 1} · KURATOR</span>
+          <h3 class="font-serif" style="margin:8px 0 4px;font-size:26px;">${c.name}</h3>
+          <p class="xs" style="color:var(--accent);margin:0 0 10px;">${ui.t(c.roleId, c.roleEn)}</p>
+          <p class="small muted" style="margin:0;">${ui.t(c.bioId, c.bioEn)}</p>
+        </div>
+      `).join('');
+    };
+  </script>
+</body>
+</html>

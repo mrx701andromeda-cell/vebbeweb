@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kategori Produk — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Jelajahi 5 kategori utama Rupa Pilihan: Keramik & Meja, Kayu & Kuningan, Lampu & Objek, Aroma Ruang, dan Tekstil Linen." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/kategori-produk.html" />
+  <meta property="og:title" content="Kategori Produk — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Kategori Produk" data-en="Product Categories">Kategori Produk</span></nav>
+        <h1 class="page-title" data-id="Lima Kategori Kurasi" data-en="Five Curated Categories">Lima Kategori Kurasi</h1>
+        <p class="lead" data-id="Pilih disiplin material untuk langsung melihat ketersediaan varian, dimensi, serta harga contoh pada katalog." data-en="Select a material discipline to browse available variants, dimensions, and sample pricing.">Pilih disiplin material untuk langsung melihat ketersediaan varian, dimensi, serta harga contoh pada katalog.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-3" id="all-cats"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      document.getElementById('all-cats').innerHTML = db.categories.map((c) => {
+        const count = db.products.filter((p) => p.category === c.id).length;
+        return `
+          <a href="katalog-produk.html?cat=${c.id}" class="cat-card reveal">
+            <div class="cat-card-img"><img src="../assets/images/${c.image}" alt="${ui.t(c.nameId, c.nameEn)}" loading="lazy" /></div>
+            <div class="cat-card-body">
+              <div style="display:flex;justify-content:space-between;"><span class="mono-meta">NO. ${c.no}</span><span class="mono-meta">${count} SKU</span></div>
+              <h3>${ui.t(c.nameId, c.nameEn)}</h3>
+              <p>${ui.t(c.descId, c.descEn)}</p>
+            </div>
+          </a>
+        `;
+      }).join('');
+      ui.initReveal();
+    };
+  </script>
+</body>
+</html>

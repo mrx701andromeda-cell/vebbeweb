@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Dimension &amp; Cut-Length Guide">
+  <defs>
+    <pattern id="dg_PB-09" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#DDD6C7" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="640" fill="#F4F1EA"/>
+  <rect width="960" height="640" fill="url(#dg_PB-09)"/>
+  <rect x="40" y="40" width="880" height="560" fill="none" stroke="#C7BFAE" stroke-width="1"/>
+  <!-- Corner technical registration marks -->
+  <g stroke="#A86A45" stroke-width="1.2">
+    <line x1="28" y1="40" x2="52" y2="40"/><line x1="40" y1="28" x2="40" y2="52"/>
+    <line x1="908" y1="40" x2="932" y2="40"/><line x1="920" y1="28" x2="920" y2="52"/>
+    <line x1="28" y1="600" x2="52" y2="600"/><line x1="40" y1="588" x2="40" y2="612"/>
+    <line x1="908" y1="600" x2="932" y2="600"/><line x1="920" y1="588" x2="920" y2="612"/>
+  </g>
+  <line x1="40" y1="112" x2="920" y2="112" stroke="#C7BFAE" stroke-width="1"/>
+  <line x1="40" y1="548" x2="920" y2="548" stroke="#C7BFAE" stroke-width="1"/>
+  <text x="68" y="76" font-family="Georgia, serif" font-size="24" fill="#142821">Dimension &amp; Cut-Length Guide</text>
+  <text x="68" y="97" font-family="monospace" font-size="11" fill="#5C635D" letter-spacing="1.2">STANDARD FABRIC ROLLS, THROWS &amp; HARDWARE SIZING</text>
+  <text x="892" y="82" text-anchor="end" font-family="monospace" font-size="11.5" fill="#A86A45" letter-spacing="1.4">PB-09</text>
+  <text x="68" y="578" font-family="monospace" font-size="10.5" fill="#5C635D" letter-spacing="1">POLA &amp; BAHAN · ARCHIVE SPECIFICATION PLATE (DEMO)</text>
+  <text x="892" y="578" text-anchor="end" font-family="monospace" font-size="10.5" fill="#5C635D" letter-spacing="1">TOLERANCE ±2 MM</text>
+  <rect x="80" y="160" width="220" height="320" fill="#E8E3D8" stroke="#142821" stroke-width="1.4"/>
+  <text x="190" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#142821">Sample Cut</text>
+  <text x="190" y="340" text-anchor="middle" font-family="monospace" font-size="11" fill="#A86A45">15 × 15 CM / 0.5 M</text>
+  <text x="190" y="508" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#5C635D">MOODBOARD &amp; TESTING</text>
+
+  <rect x="348" y="160" width="250" height="320" fill="#142821" fill-opacity="0.1" stroke="#142821" stroke-width="1.4"/>
+  <text x="473" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#142821">Cut Length</text>
+  <text x="473" y="340" text-anchor="middle" font-family="monospace" font-size="11" fill="#A86A45">1.0 M – 15.0 M</text>
+  <text x="473" y="508" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#5C635D">RESIDENTIAL PROJECTS</text>
+
+  <rect x="646" y="160" width="234" height="320" fill="#142821" stroke="#142821" stroke-width="1.4"/>
+  <text x="763" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#F4F1EA">Full Bolt</text>
+  <text x="763" y="340" text-anchor="middle" font-family="monospace" font-size="11" fill="#E8E3D8">30.0 M ROLL (DEMO)</text>
+  <text x="763" y="508" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#5C635D">TRADE &amp; HOSPITALITY</text>
+
+</svg>

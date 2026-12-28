@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koleksi & Varian — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Perbandingan lengkap koleksi warna, ukuran, SKU, bahan, dan stok setiap varian Rupa Pilihan." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/koleksi-varian.html" />
+  <meta property="og:title" content="Koleksi & Varian — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Koleksi & Varian" data-en="Collections & Variants">Koleksi & Varian</span></nav>
+        <h1 class="page-title" data-id="Indeks Koleksi, Warna & SKU" data-en="Edition, Palette & SKU Index">Indeks Koleksi, Warna & SKU</h1>
+        <p class="lead" data-id="Seluruh pilihan warna glasir, ukuran nampan, dan jenis aroma disajikan dalam satu tabel terukur." data-en="Compare glaze palettes, tray sizes, and fragrance variants inside one clear index.">Seluruh pilihan warna glasir, ukuran nampan, dan jenis aroma disajikan dalam satu tabel terukur.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>No</th><th>Produk</th><th>Varian</th><th>SKU</th><th>Material</th><th>Harga Contoh</th><th>Stok</th></tr></thead>
+            <tbody id="var-table"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      const rows = [];
+      db.products.forEach((p) => {
+        p.variants.forEach((v) => {
+          rows.push(`
+            <tr>
+              <td class="font-mono small">${p.no}</td>
+              <td><a href="detail-produk.html?slug=${p.slug}" style="text-decoration:underline;font-weight:600;">${ui.t(p.nameId, p.nameEn)}</a></td>
+              <td><span class="swatch-dot" style="background:${v.color};vertical-align:middle;margin-right:6px;"></span>${v.name}</td>
+              <td class="font-mono small">${v.sku}</td>
+              <td class="small">${ui.t(p.materialId, p.materialEn)}</td>
+              <td class="font-mono small">${ui.formatIDR(p.price + v.priceDelta)}</td>
+              <td class="font-mono small">${v.stock} unit</td>
+            </tr>
+          `);
+        });
+      });
+      document.getElementById('var-table').innerHTML = rows.join('');
+    };
+  </script>
+</body>
+</html>

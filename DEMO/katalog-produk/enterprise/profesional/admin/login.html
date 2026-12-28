@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Panel Admin — Rupa Pilihan (DEMO)</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <main style="min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--surface);">
+    <div class="card-box" style="width:min(100%,460px);padding:34px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+        <a href="../index.html" class="brand-link">
+          <img src="../assets/icons/rupa-pilihan-mark.svg" alt="Logo Rupa Pilihan" class="brand-logo logo-light" width="30" height="30" />
+          <img src="../assets/icons/rupa-pilihan-mark-dark.svg" alt="Logo Rupa Pilihan" class="brand-logo logo-dark" width="30" height="30" />
+          <span class="brand-name">Rupa Pilihan</span>
+        </a>
+        <span class="tag tag-accent">MODE DEMO</span>
+      </div>
+      <h1 class="font-serif" style="margin:0 0 6px;font-size:32px;font-weight:400;">Login Panel Admin</h1>
+      <p class="small muted" style="margin:0 0 22px;">Kelola produk, SKU, peringatan stok menipis, kode promo, nomor resi, dan panduan penggunaan CMS (disimpan lokal di browser pada mode demo).</p>
+
+      <button type="button" id="quick-demo" class="btn btn-accent btn-block" style="margin-bottom:18px;">Masuk Langsung (Demo)</button>
+
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;">
+        <div style="flex:1;height:1px;background:var(--line);"></div>
+        <span class="mono-meta" style="font-size:10px;">ATAU GUNAKAN KREDENSIAL CONTOH</span>
+        <div style="flex:1;height:1px;background:var(--line);"></div>
+      </div>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="adm-email">Email Admin</label>
+          <input id="adm-email" type="email" class="input" value="admin@contoh-rupapilihan.id" required />
+        </div>
+        <div class="field">
+          <label for="adm-pass">Password</label>
+          <input id="adm-pass" type="password" class="input" value="RupaDemo2026!" required />
+        </div>
+        <p id="login-err" class="xs" style="color:var(--danger);margin:0 0 10px;display:none;"></p>
+        <button type="submit" class="btn btn-primary btn-block">Masuk ke Dashboard</button>
+      </form>
+
+      <div style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;">
+        <button type="button" id="forgot-btn" class="xs muted" style="text-decoration:underline;">Lupa password?</button>
+        <a href="../index.html" class="xs muted" style="text-decoration:underline;">← Kembali ke Etalase</a>
+      </div>
+      <p id="forgot-msg" class="xs muted" style="display:none;margin:10px 0 0;padding:10px;background:var(--surface);border:1px solid var(--line);">Pada mode produksi Supabase, tautan reset password dikirim aman ke email admin terdaftar. Untuk demo, cukup klik <strong>Masuk Langsung (Demo)</strong>.</p>
+    </div>
+  </main>
+  <script>
+    const SESSION_KEY = 'rupa_pilihan_admin_session';
+    function createSession(email) {
+      const payload = { email, role: 'admin', expiresAt: Date.now() + 30 * 60 * 1000 };
+      sessionStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+      localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+      window.location.href = 'dashboard.html';
+    }
+    if (localStorage.getItem('rupa_pilihan_theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+    document.getElementById('quick-demo').onclick = () => createSession('admin@contoh-rupapilihan.id');
+    document.getElementById('login-form').onsubmit = (e) => {
+      e.preventDefault();
+      const email = document.getElementById('adm-email').value.trim();
+      const pass = document.getElementById('adm-pass').value;
+      if (email === 'admin@contoh-rupapilihan.id' && pass === 'RupaDemo2026!') {
+        createSession(email);
+      } else {
+        const err = document.getElementById('login-err');
+        err.style.display = 'block';
+        err.textContent = 'Gunakan admin@contoh-rupapilihan.id / RupaDemo2026! atau klik Masuk Langsung (Demo).';
+      }
+    };
+    document.getElementById('forgot-btn').onclick = () => {
+      document.getElementById('forgot-msg').style.display = 'block';
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan & Artikel — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Artikel perawatan keramik stoneware, panduan proporsi meja, karakter serat linen, dan sistem kemasan lipat." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/panduan-artikel.html" />
+  <meta property="og:title" content="Panduan & Artikel — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Panduan & Artikel" data-en="Guides & Journal">Panduan & Artikel</span></nav>
+        <h1 class="page-title" data-id="Panduan Ukuran & Perawatan" data-en="Sizing & Material Care Journal">Panduan Ukuran & Perawatan</h1>
+        <p class="lead" data-id="Catatan praktis agar keramik, kayu jati, alabaster, dan linen tenun tetap awet bertahun-tahun." data-en="Practical notes to keep your ceramics, teakwood, alabaster, and woven linen enduring gracefully.">Catatan praktis agar keramik, kayu jati, alabaster, dan linen tenun tetap awet bertahun-tahun.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" id="articles-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      document.getElementById('articles-grid').innerHTML = db.articles.map((a) => `
+        <article class="card-box" style="padding:0;overflow:hidden;">
+          <img src="../assets/images/${a.image}" alt="${ui.t(a.titleId, a.titleEn)}" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line);" loading="lazy" />
+          <div style="padding:22px;">
+            <span class="mono-meta">${ui.t(a.tagId, a.tagEn)} · ${a.date} · ${a.readTime}</span>
+            <h2 class="font-serif" style="margin:8px 0 8px;font-size:28px;font-weight:400;line-height:1.15;">${ui.t(a.titleId, a.titleEn)}</h2>
+            <p class="small muted" style="margin:0;">${ui.t(a.excerptId, a.excerptEn)}</p>
+          </div>
+        </article>
+      `).join('');
+    };
+  </script>
+</body>
+</html>

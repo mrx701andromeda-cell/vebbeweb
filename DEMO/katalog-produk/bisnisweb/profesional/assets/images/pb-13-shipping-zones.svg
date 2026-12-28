@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Shipping Zones &amp; Estimates">
+  <defs>
+    <pattern id="dg_PB-13" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#DDD6C7" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="640" fill="#F4F1EA"/>
+  <rect width="960" height="640" fill="url(#dg_PB-13)"/>
+  <rect x="40" y="40" width="880" height="560" fill="none" stroke="#C7BFAE" stroke-width="1"/>
+  <!-- Corner technical registration marks -->
+  <g stroke="#A86A45" stroke-width="1.2">
+    <line x1="28" y1="40" x2="52" y2="40"/><line x1="40" y1="28" x2="40" y2="52"/>
+    <line x1="908" y1="40" x2="932" y2="40"/><line x1="920" y1="28" x2="920" y2="52"/>
+    <line x1="28" y1="600" x2="52" y2="600"/><line x1="40" y1="588" x2="40" y2="612"/>
+    <line x1="908" y1="600" x2="932" y2="600"/><line x1="920" y1="588" x2="920" y2="612"/>
+  </g>
+  <line x1="40" y1="112" x2="920" y2="112" stroke="#C7BFAE" stroke-width="1"/>
+  <line x1="40" y1="548" x2="920" y2="548" stroke="#C7BFAE" stroke-width="1"/>
+  <text x="68" y="76" font-family="Georgia, serif" font-size="24" fill="#142821">Shipping Zones &amp; Estimates</text>
+  <text x="68" y="97" font-family="monospace" font-size="11" fill="#5C635D" letter-spacing="1.2">INDICATIVE TRANSIT TIMES · VERIFY COURIER FEES BEFORE PAY</text>
+  <text x="892" y="82" text-anchor="end" font-family="monospace" font-size="11.5" fill="#A86A45" letter-spacing="1.4">PB-13</text>
+  <text x="68" y="578" font-family="monospace" font-size="10.5" fill="#5C635D" letter-spacing="1">POLA &amp; BAHAN · ARCHIVE SPECIFICATION PLATE (DEMO)</text>
+  <text x="892" y="578" text-anchor="end" font-family="monospace" font-size="10.5" fill="#5C635D" letter-spacing="1">TOLERANCE ±2 MM</text>
+  <rect x="68" y="156" width="824" height="52" fill="#142821"/>
+  <text x="94" y="187" font-family="monospace" font-size="11" fill="#F4F1EA" letter-spacing="1.2">ZONE</text>
+  <text x="360" y="187" font-family="monospace" font-size="11" fill="#F4F1EA" letter-spacing="1.2">COVERAGE</text>
+  <text x="640" y="187" font-family="monospace" font-size="11" fill="#F4F1EA" letter-spacing="1.2">EST. TRANSIT</text>
+  <text x="866" y="187" text-anchor="end" font-family="monospace" font-size="11" fill="#A86A45" letter-spacing="1.2">PACKING</text>
+  <g font-family="monospace" font-size="12">
+    <rect x="68" y="208" width="824" height="72" fill="#F4F1EA" stroke="#C7BFAE" stroke-width="0.8"/>
+    <text x="94" y="249" fill="#142821" font-weight="600">Zone A — Local</text>
+    <text x="360" y="249" fill="#1D2420">Bandung Raya / Cimahi</text>
+    <text x="640" y="249" fill="#5C635D">1 – 2 work days</text>
+    <text x="866" y="249" text-anchor="end" fill="#142821">Kraft wrap</text>
+
+    <rect x="68" y="280" width="824" height="72" fill="#E8E3D8" stroke="#C7BFAE" stroke-width="0.8"/>
+    <text x="94" y="321" fill="#142821" font-weight="600">Zone B — Java</text>
+    <text x="360" y="321" fill="#1D2420">Jabodetabek, Yogya, SBY</text>
+    <text x="640" y="321" fill="#5C635D">2 – 4 work days</text>
+    <text x="866" y="321" text-anchor="end" fill="#142821">Double tube</text>
+
+    <rect x="68" y="352" width="824" height="72" fill="#F4F1EA" stroke="#C7BFAE" stroke-width="0.8"/>
+    <text x="94" y="393" fill="#142821" font-weight="600">Zone C — Islands</text>
+    <text x="360" y="393" fill="#1D2420">Bali, Sumatra, Sulawesi</text>
+    <text x="640" y="393" fill="#5C635D">4 – 7 work days</text>
+    <text x="866" y="393" text-anchor="end" fill="#142821">Crate option</text>
+
+    <rect x="68" y="424" width="824" height="72" fill="#E8E3D8" stroke="#C7BFAE" stroke-width="0.8"/>
+    <text x="94" y="465" fill="#142821" font-weight="600">Fragile Ceramics</text>
+    <text x="360" y="465" fill="#1D2420">Stoneware &amp; marble chips</text>
+    <text x="640" y="465" fill="#5C635D">Add +1 day pack</text>
+    <text x="866" y="465" text-anchor="end" fill="#A86A45">Wood box</text>
+  </g>
+
+</svg>

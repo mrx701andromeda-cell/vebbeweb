@@ -1,0 +1,18 @@
+======================================================================
+CHECKLIST SEBELUM PUBLIKASI — RUPA PILIHAN
+======================================================================
+
+[ ] Seluruh nama, alamat, nomor WhatsApp, dan email contoh telah diganti.
+[ ] Harga, stok, SKU, dan deskripsi seluruh produk telah diverifikasi.
+[ ] Foto produk asli klien telah dikompres ke WebP (total <= 30 foto unik).
+[ ] URL video YouTube/Vimeo placeholder (maks. 3) telah diganti.
+[ ] Domain placeholder `contoh-rupapilihan.id` diganti pada canonical,
+    og:image, robots.txt, dan sitemap.xml.
+[ ] Skema SQL (`schema.sql`, `policies.sql`, `seed.sql`) telah dijalankan
+    dan RLS dipastikan aktif.
+[ ] Tombol "Masuk Langsung (Demo)" di `admin/login.html` telah dihapus
+    atau dinonaktifkan sebelum situs produksi dibuka ke publik.
+[ ] Kode promo contoh (`RUPA10`, `HAMPERS15`) disesuaikan dengan promo resmi.
+[ ] Uji checkout keranjang ke WhatsApp & pelacakan resi di HP serta desktop.
+[ ] Pastikan tidak ada fitur di luar ruang lingkup (payment gateway otomatis,
+    akun pelanggan, atau multi-peran).

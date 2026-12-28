@@ -1,0 +1,19 @@
+# Konfigurasi & Integrasi — Arunika Supply (D057)
+
+Tabel berikut membedakan secara jelas antara fitur yang sudah berjalan penuh, fitur *frontend-only* (tanpa server), serta layanan yang memerlukan data atau akun milik pemilik bisnis sebelum rilis produksi.
+
+| Nama Layanan / Fitur | Status Implementasi | Data / Akun yang Dibutuhkan | Lokasi Konfigurasi | Langkah Aktivasi | Cara Menguji |
+|---|---|---|---|---|---|
+| Navigasi Multipage (8 Halaman) | Sudah bekerja penuh | Tidak ada | `index.html`, `pages/*.html` | Langsung aktif | Klik semua menu desktop & drawer HP, pastikan tidak ada tautan rusak. |
+| Saklar Bahasa ID / EN | Sudah bekerja penuh (`localStorage`) | Teks final bisnis (opsional) | `assets/js/translations.js` (`arunika_supply_lang`) | Ubah nilai teks di objek `id` dan `en` secara seimbang | Tekan tombol `EN` lalu muat ulang halaman; teks dan `<title>` tetap berbahasa Inggris. |
+| Filter Rail, Cari SKU & Urutkan Katalog | Sudah bekerja penuh (client-side) | Data SKU & harga final | `pages/katalog.html`, `assets/js/main.js` | Sesuaikan atribut `data-cat`, `data-price`, `data-sku` | Pilih kategori, ketik `oak`, atau urutkan harga di `pages/katalog.html`. |
+| Lightbox 12 Foto Studio | Sudah bekerja penuh | 12 foto WebP final | `assets/images/*.webp`, `assets/js/main.js` (`PLATES`) | Timpa file WebP dengan nama sama atau perbarui array `PLATES` | Klik foto mana pun, tekan panah kiri/kanan dan tombol `Escape`. |
+| Varian Finishing & Tab Detail Produk | Frontend-only | Opsi varian asli | `pages/detail-produk.html`, `assets/js/translations.js` | Edit tombol swatch & isi tabel tab | Pilih finishing berbeda lalu periksa teks pesan di tombol WhatsApp. |
+| Formulir Konsultasi Katalog | Frontend-only (tanpa server) | Nomor WhatsApp bisnis | `pages/promo.html`, `assets/js/main.js` (`WA_NUMBER`) | Ganti `WA_NUMBER` dari nomor demo ke nomor aktif | Isi nama & kontak, klik *Buat Ringkasan Pesan*, cek link WA yang terbentuk. |
+| Tombol WhatsApp (`wa.me`) | Aktif dengan **nomor demo** | Nomor WhatsApp Business aktif | `assets/js/main.js` (`WA_NUMBER`) + `href="https://wa.me/..."` di 8 HTML | Ganti `6281200000570` menjadi nomor resmi Anda (format kode negara tanpa `+`) | Klik tombol WA mengambang di HP/desktop dan pastikan chat tujuan benar. |
+| Peta Showroom (OpenStreetMap + Google Maps) | Aktif dengan **koordinat demo** | Alamat & koordinat bisnis asli | `pages/promo.html` (`<iframe>` & tautan `maps.google.com`) | Ganti `bbox`/`marker` & query lat,lng di `maps.google.com` | Muat `pages/promo.html`, pastikan peta tampil dan tautan membuka lokasi tepat. |
+| Google Fonts (`Bodoni Moda`, `Manrope`, `IBM Plex Mono`) | Aktif via CDN eksternal | Koneksi internet pengunjung | `<link>` di `<head>` ke-8 file HTML | Langsung aktif; fallback font sistem otomatis bekerja saat offline | Periksa tab Network di DevTools atau tampilan judul serif. |
+| SEO Meta, OG, Canonical, Schema & Sitemap | Aktif dengan **domain demo** | Domain HTTPS produksi | ke-8 file HTML + `sitemap.xml` + `robots.txt` | Ganti `https://arunikasupply-demo.id` dengan domain final (lihat `README_PANDUAN_PENGGANTIAN.md`) | Uji dengan Google Rich Results Test dan inspeksi `sitemap.xml`. |
+| Google Search Console | Membutuhkan akun pelanggan | Akun Google + domain aktif | Verifikasi DNS atau meta tag di `index.html` | Tambahkan properti domain setelah hosting aktif lalu kirim `sitemap.xml` | Cek status verifikasi & pengindeksan di Search Console. |
+| Analitik (GA4 / Plausible) | Tidak digunakan pada website ini | Akun analytics (opsional) | Tidak dipasang | Jika dibutuhkan di masa depan, tambahkan skrip di `<head>` sebelum rilis | Verifikasi event real-time setelah skrip terpasang. |
+| Pembayaran / Keranjang Belanja / CMS / Backend | Tidak digunakan pada website ini | Tidak termasuk paket | — | Paket ini khusus katalog statis presentasi | Tidak ada endpoint checkout atau login. |

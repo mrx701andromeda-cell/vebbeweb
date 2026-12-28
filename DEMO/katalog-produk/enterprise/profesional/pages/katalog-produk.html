@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Produk — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Katalog lengkap objek rumah Rupa Pilihan dengan filter kategori, urutan harga, pencarian SKU, daftar favorit, dan perbandingan hingga 3 produk." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/katalog-produk.html" />
+  <meta property="og:title" content="Katalog Produk — Rupa Pilihan" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><span data-id="Katalog Produk" data-en="Product Catalog">Katalog Produk</span></nav>
+        <h1 class="page-title" data-id="Etalase Katalog Produk" data-en="Full Product Catalog">Etalase Katalog Produk</h1>
+        <p class="lead" data-id="Gunakan filter kategori, pencarian SKU, atau tombol bandingkan (⇄) untuk meninjau hingga 3 produk berdampingan." data-en="Filter by category, search SKU, or click compare (⇄) to review up to 3 pieces side by side.">Gunakan filter kategori, pencarian SKU, atau tombol bandingkan (⇄) untuk meninjau hingga 3 produk berdampingan.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills" id="cat-pills"></div>
+          <div class="filter-controls">
+            <input type="search" id="cat-search" class="input" style="max-width:210px;min-height:36px;" data-ph-id="Cari produk / SKU..." data-ph-en="Search item / SKU..." placeholder="Cari produk / SKU..." />
+            <select id="cat-sort" class="select" style="max-width:170px;min-height:36px;">
+              <option value="no">Urutan Koleksi</option>
+              <option value="price-asc">Harga Terendah</option>
+              <option value="price-desc">Harga Tertinggi</option>
+              <option value="popular">Terlaris</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      const params = new URLSearchParams(window.location.search);
+      let activeCat = params.get('cat') || 'all';
+
+      const pillsWrap = document.getElementById('cat-pills');
+      const renderPills = () => {
+        pillsWrap.innerHTML = [
+          `<button type="button" class="filter-pill ${activeCat === 'all' ? 'active' : ''}" data-c="all">${ui.t('Semua', 'All')}</button>`,
+          ...db.categories.map((c) => `<button type="button" class="filter-pill ${activeCat === c.id ? 'active' : ''}" data-c="${c.id}">${ui.t(c.nameId, c.nameEn)}</button>`)
+        ].join('');
+        pillsWrap.querySelectorAll('[data-c]').forEach((b) => {
+          b.onclick = () => { activeCat = b.dataset.c; renderPills(); draw(); };
+        });
+      };
+
+      const draw = () => {
+        const q = document.getElementById('cat-search').value.trim().toLowerCase();
+        const sort = document.getElementById('cat-sort').value;
+        let list = db.products.filter((p) => (activeCat === 'all' || p.category === activeCat) && (!q || `${p.nameId} ${p.nameEn} ${p.sku} ${p.materialId}`.toLowerCase().includes(q)));
+        if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+        if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+        if (sort === 'popular') list.sort((a, b) => (b.soldCount || 0) - (a.soldCount || 0));
+        const grid = document.getElementById('catalog-grid');
+        grid.innerHTML = list.map((p) => ui.renderProductCard(p)).join('') || `<p class="muted">${ui.t('Belum ada produk sesuai filter.', 'No matching items found.')}</p>`;
+        ui.bindProductCards(grid);
+        ui.initReveal();
+      };
+
+      renderPills();
+      draw();
+      document.getElementById('cat-search').oninput = draw;
+      document.getElementById('cat-sort').onchange = draw;
+    };
+  </script>
+</body>
+</html>

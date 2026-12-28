@@ -1,0 +1,29 @@
+======================================================================
+KONFIGURASI & INTEGRASI SUPABASE / ANALYTICS — RUPA PILIHAN
+======================================================================
+
+STATUS SAAT INI: MODE DEMO (localStorage)
+Pada paket demo ini, kredensial database belum disambungkan sehingga
+seluruh fitur berjalan lokal di browser menggunakan data contoh.
+
+LANGKAH MENGHUBUNGKAN KE SUPABASE (PRODUKSI):
+1. Buat project baru di https://supabase.com
+2. Buka SQL Editor, lalu jalankan secara berurutan:
+   a. database/schema.sql
+   b. database/policies.sql
+   c. database/seed.sql
+3. Buat SATU akun admin di menu Authentication > Users (Add user).
+4. Salin `assets/js/config.example.js` menjadi `assets/js/config.js`.
+5. Isi:
+   - MODE: 'LIVE'
+   - SUPABASE_URL: URL project Supabase Anda
+   - SUPABASE_ANON_KEY: Public anon key (aman di frontend selama RLS aktif)
+   JANGAN pernah menaruh `service_role` key di file HTML/JS frontend!
+6. Hubungkan panggilan baca/tulis pada `data.js` dan `admin.js` ke REST
+   atau `@supabase/supabase-js` menggunakan session Auth admin.
+
+INTEGRASI OPSIONAL SEO & ANALYTICS:
+- Google Search Console: tambahkan meta tag verifikasi pada `<head>`.
+- Google Analytics 4   : isi `GA4_MEASUREMENT_ID` dan muat tag gtag.js.
+- Meta Pixel           : isi `META_PIXEL_ID` sesuai kebutuhan iklan.
+- Google Maps          : ganti URL embed iframe pada `pages/kontak-pemesanan.html`.

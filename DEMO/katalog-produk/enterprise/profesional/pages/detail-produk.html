@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Produk — Rupa Pilihan (Contoh)</title>
+  <meta name="description" content="Spesifikasi lengkap, pilihan varian warna/ukuran, SKU dinamis, zoom foto, serta panduan perawatan produk Rupa Pilihan." />
+  <link rel="canonical" href="https://www.contoh-rupapilihan.id/pages/detail-produk.html" />
+  <meta property="og:title" content="Detail Produk — Rupa Pilihan" />
+  <meta property="og:type" content="product" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Beranda</a><span>/</span><a href="katalog-produk.html">Katalog</a><span>/</span><span id="dp-crumb">Detail Produk</span></nav>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container" id="dp-mount"></div>
+    </section>
+    <section class="section surface-band">
+      <div class="container">
+        <h2 class="section-title" data-id="Lengkapi Penataan Ruang" data-en="Pair With These Pieces">Lengkapi Penataan Ruang</h2>
+        <div class="product-grid" id="dp-related" style="margin-top:24px;"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    window.initRupaPage = function () {
+      const db = window.RupaPilihanDB.load();
+      const ui = window.RupaPilihanUI;
+      const slug = new URLSearchParams(window.location.search).get('slug');
+      const product = db.products.find((p) => p.slug === slug) || db.products[0];
+      let selectedVar = product.variants[0];
+      let selectedImg = product.images[0];
+      let qty = 1;
+
+      document.getElementById('dp-crumb').textContent = ui.t(product.nameId, product.nameEn);
+      document.title = `${ui.t(product.nameId, product.nameEn)} — Rupa Pilihan`;
+
+      const mount = document.getElementById('dp-mount');
+      const render = () => {
+        const unitPrice = product.price + (selectedVar ? selectedVar.priceDelta : 0);
+        const stockNow = selectedVar ? selectedVar.stock : product.stock;
+        mount.innerHTML = `
+          <div class="detail-grid">
+            <div>
+              <div class="product-zoom-wrap" id="dp-zoom">
+                <img src="../assets/images/${selectedImg}" alt="${ui.t(product.nameId, product.nameEn)}" id="dp-main-img" />
+                <span class="zoom-hint">${ui.t('Klik untuk Zoom', 'Click to Zoom')}</span>
+              </div>
+              <div class="detail-thumbs">
+                ${product.images.map((im) => `<button type="button" class="detail-thumb ${im === selectedImg ? 'active' : ''}" data-thumb="${im}"><img src="../assets/images/${im}" alt="Foto produk" /></button>`).join('')}
+              </div>
+            </div>
+            <div>
+              <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
+                <span class="tag">${product.no}</span>
+                <span class="mono-meta" id="dp-sku">${selectedVar ? selectedVar.sku : product.sku}</span>
+                ${stockNow <= product.lowStockThreshold ? `<span class="tag tag-low">${ui.t(`Sisa ${stockNow} unit`, `${stockNow} left`)}</span>` : `<span class="tag tag-ok">${ui.t('Tersedia', 'In Stock')}</span>`}
+              </div>
+              <h1 class="page-title" style="margin-bottom:10px;">${ui.t(product.nameId, product.nameEn)}</h1>
+              <p class="font-mono" style="font-size:24px;margin:0 0 14px;">${ui.formatIDR(unitPrice)} ${product.comparePrice ? `<span class="small muted" style="text-decoration:line-through;margin-left:8px;">${ui.formatIDR(product.comparePrice)}</span>` : ''}</p>
+              <p class="muted" style="margin:0 0 22px;">${ui.t(product.descId, product.descEn)}</p>
+              <div style="margin-bottom:20px;">
+                <p class="mono-meta" style="margin:0 0 6px;">${ui.t('Pilih Varian', 'Select Variant')}</p>
+                <div class="variant-group">
+                  ${product.variants.map((v) => `
+                    <button type="button" class="variant-btn ${selectedVar && v.id === selectedVar.id ? 'active' : ''}" data-var="${v.id}">
+                      <span class="swatch-dot" style="background:${v.color};"></span>
+                      <span>${v.name}</span>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+              <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:24px;">
+                <div class="qty-control" style="height:44px;">
+                  <button type="button" id="dp-minus" style="height:42px;width:36px;">−</button>
+                  <span id="dp-qty">${qty}</span>
+                  <button type="button" id="dp-plus" style="height:42px;width:36px;">+</button>
+                </div>
+                <button type="button" class="btn btn-primary" id="dp-add" style="flex:1;min-width:200px;">${ui.t('Tambah ke Keranjang', 'Add to Cart')}</button>
+              </div>
+              <table class="spec-table">
+                <tbody>
+                  <tr><th>${ui.t('Material', 'Material')}</th><td>${ui.t(product.materialId, product.materialEn)}</td></tr>
+                  <tr><th>${ui.t('Dimensi', 'Dimensions')}</th><td>${product.dimensions}</td></tr>
+                  <tr><th>${ui.t('Berat Kemasan', 'Weight')}</th><td>${product.weight}</td></tr>
+                  <tr><th>${ui.t('Perawatan', 'Care')}</th><td>${ui.t(product.careId, product.careEn)}</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+
+        // Interactive hover/click zoom
+        const zoomWrap = document.getElementById('dp-zoom');
+        const mainImg = document.getElementById('dp-main-img');
+        let zoomed = false;
+        zoomWrap.onclick = () => {
+          zoomed = !zoomed;
+          zoomWrap.classList.toggle('zoomed', zoomed);
+          mainImg.style.transform = zoomed ? 'scale(1.85)' : 'scale(1)';
+        };
+        zoomWrap.onmousemove = (e) => {
+          if (!zoomed) return;
+          const r = zoomWrap.getBoundingClientRect();
+          const x = ((e.clientX - r.left) / r.width) * 100;
+          const y = ((e.clientY - r.top) / r.height) * 100;
+          mainImg.style.transformOrigin = `${x}% ${y}%`;
+        };
+
+        mount.querySelectorAll('[data-thumb]').forEach((b) => {
+          b.onclick = () => { selectedImg = b.dataset.thumb; render(); };
+        });
+        mount.querySelectorAll('[data-var]').forEach((b) => {
+          b.onclick = () => { selectedVar = product.variants.find((v) => v.id === b.dataset.var); render(); };
+        });
+        document.getElementById('dp-minus').onclick = () => { qty = Math.max(1, qty - 1); document.getElementById('dp-qty').textContent = qty; };
+        document.getElementById('dp-plus').onclick = () => { qty = Math.min(20, qty + 1); document.getElementById('dp-qty').textContent = qty; };
+        document.getElementById('dp-add').onclick = () => ui.addToCart(product.id, selectedVar.id, qty, document.getElementById('dp-main-img'));
+      };
+      render();
+
+      const rel = document.getElementById('dp-related');
+      rel.innerHTML = db.products.filter((p) => p.id !== product.id).slice(0, 3).map((p) => ui.renderProductCard(p)).join('');
+      ui.bindProductCards(rel);
+      ui.initReveal();
+    };
+  </script>
+</body>
+</html>

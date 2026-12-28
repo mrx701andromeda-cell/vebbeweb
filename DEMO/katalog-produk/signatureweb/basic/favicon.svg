@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Katalog Karsa">
+  <rect width="64" height="64" fill="#0B1526"/>
+  <path d="M8 8h8v2H10v6H8V8zm40 0h8v8h-2v-6h-6V8zM8 48h2v6h6v2H8v-8zm46 0h2v8h-8v-2h6v-6z" fill="#9CC4E4"/>
+  <path d="M18 18h5.5v13L35 18h6.8L29.2 31.8 42.5 46h-7L23.5 33v13H18V18z" fill="#F4F6F9"/>
+  <path d="M40 33.5L47.5 18H53l-7.8 16L53 46h-5.8L40 33.5z" fill="#9CC4E4"/>
+</svg>

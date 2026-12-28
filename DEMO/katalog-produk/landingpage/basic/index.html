@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20201e">
+
+<!-- =========================================================
+     VEBBEWEB - SEO BASIC (EDIT BAGIAN INI SAAT ADA PELANGGAN)
+     Ganti semua data contoh di bawah dengan data pelanggan.
+
+     1) TITLE:
+        Nama bisnis + jenis layanan + lokasi (jika relevan).
+     2) META DESCRIPTION:
+        Ringkasan asli tentang bisnis, layanan, dan lokasi.
+     3) ROBOTS:
+        index,follow untuk website pelanggan yang sudah siap online.
+        Jika ini hanya demo publik dan tidak ingin diindeks,
+        ubah sementara menjadi noindex,follow.
+     4) CANONICAL / SEO URL:
+        Ganti domainpelanggan.com dengan domain resmi pelanggan.
+        Untuk landing page satu halaman di halaman utama,
+        akhiri URL dengan garis miring (/).
+     5) H1, H2, H3 dan ALT TEXT:
+        Letaknya di bagian BODY, bukan di HEAD. Cari penanda
+        SEO BASIC di bawah dan sesuaikan dengan konten pelanggan.
+
+     Jangan menambahkan meta keywords. Google tidak menggunakan
+     meta keywords sebagai faktor pengindeksan/peringkat.
+========================================================= -->
+<title>KALA GOODS | Katalog Produk Pilihan</title>
+<meta name="description" content="Jelajahi katalog KALA GOODS untuk melihat pilihan produk, informasi singkat, dan cara menghubungi toko untuk pemesanan.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://domainpelanggan.com/">
+<!-- ===== AKHIR BLOK SEO BASIC ===== -->
+
+<!-- SEO PROFICIENT (OPSIONAL - AKTIFKAN HANYA JIKA MASUK RUANG LINGKUP)
+     Open Graph mengatur tampilan pratinjau tautan saat dibagikan.
+     Ganti domain dan gambar dengan aset milik pelanggan sebelum mengaktifkan.
+<meta property="og:type" content="website">
+<meta property="og:title" content="KALA GOODS | Katalog Produk Pilihan">
+<meta property="og:description" content="Jelajahi katalog KALA GOODS untuk melihat pilihan produk, informasi singkat, dan cara menghubungi toko untuk pemesanan.">
+<meta property="og:url" content="https://domainpelanggan.com/">
+<meta property="og:image" content="https://domainpelanggan.com/gambar-pratinjau.jpg">
+-->
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root{
+ --bg:#f8f7f4;
+ --white:#fff;
+ --dark:#20201e;
+ --muted:#77756f;
+ --accent:#a77b4d;
+ --soft:#eeeae3;
+ --line:#e8e4dc;
+ --serif:'Playfair Display',serif;
+ --sans:'DM Sans',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);background:var(--bg);color:var(--dark);line-height:1.6;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+button{cursor:pointer}
+.container{width:min(1160px,calc(100% - 48px));margin:auto}
+img{display:block;width:100%;object-fit:cover}
+
+.demo-label{
+ position:fixed;z-index:1000;left:18px;bottom:18px;
+ background:#20201e;color:#fff;padding:9px 14px;border-radius:4px;
+ font-size:10px;font-weight:700;letter-spacing:1.3px;
+ box-shadow:0 5px 20px #0002
+}
+
+/* NAVIGATION */
+header{
+ position:sticky;top:0;z-index:100;
+ background:#f8f7f4ed;backdrop-filter:blur(14px);
+ border-bottom:1px solid var(--line)
+}
+.navbar{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.logo{font-size:24px;font-weight:800;letter-spacing:-1px}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:12px;font-weight:600;color:#555;transition:.2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.lang-btn,.menu-btn{
+ background:transparent;border:1px solid var(--line);
+ padding:9px 12px;border-radius:4px;font-size:11px;font-weight:700
+}
+.menu-btn{display:none;font-size:17px}
+
+/* COMMON */
+.section{padding:90px 0}
+.eyebrow{
+ display:flex;align-items:center;gap:10px;
+ color:var(--accent);font-size:10px;font-weight:700;
+ letter-spacing:2px;text-transform:uppercase
+}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--accent)}
+.heading{
+ font-family:var(--serif);font-size:clamp(34px,5vw,52px);
+ font-weight:500;line-height:1.15;letter-spacing:-1px
+}
+.section-desc{font-size:14px;color:var(--muted);max-width:550px;margin-top:15px}
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:10px;
+ background:var(--dark);color:#fff;border:1px solid var(--dark);
+ padding:14px 21px;font-size:11px;font-weight:700;transition:.25s
+}
+.btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.btn-light{background:transparent;color:var(--dark);border-color:#c9c4bb}
+.btn-light:hover{color:#fff}
+
+/* PREVIEW LAUNCH */
+.preview-launch{
+ display:inline-flex;align-items:center;justify-content:center;
+ gap:10px;padding:14px 20px;
+ background:transparent;color:var(--dark);
+ border:1px solid #c9c4bb;
+ font-size:11px;font-weight:700;transition:.25s
+}
+.preview-launch:hover{
+ background:var(--accent);border-color:var(--accent);
+ color:#fff;transform:translateY(-2px)
+}
+
+/* HERO */
+.hero{padding:70px 0 85px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}
+.hero-copy{padding:20px 0;min-width:0}
+.hero h1{
+ font-family:var(--serif);font-size:clamp(48px,6.3vw,76px);
+ font-weight:500;line-height:1.08;letter-spacing:-2px;margin:22px 0
+}
+.hero h1 em{color:var(--accent);font-weight:500}
+.hero-copy>p{font-size:14px;color:var(--muted);line-height:1.9;max-width:480px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-note{display:flex;align-items:center;gap:12px;margin-top:38px}
+.hero-note-icon{
+ width:39px;height:39px;background:var(--soft);color:var(--accent);
+ display:grid;place-items:center;border-radius:50%;flex:none
+}
+.hero-note small{display:block;font-size:10px;color:var(--muted)}
+.hero-note strong{font-size:12px}
+.hero-visual{position:relative;padding:0 18px 22px 0;min-width:0}
+.hero-image{height:500px;background:#e4ded4;overflow:hidden}
+.hero-image img{height:100%;object-position:center}
+.hero-image-label{
+ position:absolute;bottom:0;right:0;background:var(--white);
+ padding:18px 23px;min-width:190px
+}
+.hero-image-label small{font-size:9px;letter-spacing:1.5px;color:var(--accent);font-weight:700}
+.hero-image-label strong{display:block;font-family:var(--serif);font-size:20px;font-weight:500}
+
+/* TRUST STRIP */
+.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.trust-item{
+ display:flex;align-items:center;justify-content:center;gap:13px;
+ padding:23px 10px;border-right:1px solid var(--line);min-width:0
+}
+.trust-item:last-child{border-right:0}
+.trust-item i{font-size:19px;color:var(--accent);flex:none}
+.trust-item strong{display:block;font-size:11px}
+.trust-item span{display:block;font-size:9px;color:var(--muted)}
+
+/* CATALOG */
+.catalog-section{padding-top:100px}
+.catalog-heading{
+ display:flex;justify-content:space-between;align-items:end;gap:25px;
+ margin-bottom:35px
+}
+.catalog-tools{
+ display:flex;align-items:center;gap:12px;margin-bottom:28px;flex-wrap:wrap
+}
+.search-wrap{position:relative;flex:1;min-width:220px}
+.search-wrap i{
+ position:absolute;left:15px;top:50%;transform:translateY(-50%);
+ color:#999;font-size:13px
+}
+.search-input{
+ width:100%;height:45px;padding:0 15px 0 42px;
+ border:1px solid var(--line);background:#fff;outline:none;
+ font-size:12px;color:var(--dark)
+}
+.search-input:focus{border-color:var(--accent)}
+.category-list{display:flex;gap:8px;flex-wrap:wrap}
+.category-btn{
+ border:1px solid var(--line);background:transparent;
+ padding:11px 16px;font-size:10px;font-weight:700;color:#666;
+ transition:.2s
+}
+.category-btn:hover,.category-btn.active{
+ background:var(--dark);color:#fff;border-color:var(--dark)
+}
+.product-count{font-size:10px;color:var(--muted);margin-bottom:18px}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px}
+.product-card{
+ background:#fff;border:1px solid var(--line);
+ min-width:0;transition:.25s;overflow:hidden
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:0 13px 35px #0000000c}
+.product-image{height:275px;position:relative;overflow:hidden;background:#e8e3db}
+.product-image img{height:100%;transition:transform .5s}
+.product-card:hover .product-image img{transform:scale(1.045)}
+.product-badge{
+ position:absolute;top:13px;left:13px;background:#fff;
+ padding:6px 10px;font-size:9px;font-weight:700;letter-spacing:.5px
+}
+.product-content{padding:19px}
+.product-category{
+ color:var(--accent);font-size:9px;font-weight:700;letter-spacing:1.4px
+}
+.product-content h3{
+ font-family:var(--serif);font-size:23px;font-weight:500;margin:7px 0 6px
+}
+.product-description{font-size:11px;color:var(--muted);line-height:1.8;min-height:42px}
+.product-bottom{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:12px;border-top:1px solid var(--line);margin-top:17px;padding-top:15px
+}
+.product-price{font-size:15px;font-weight:700}
+.product-order{
+ width:38px;height:38px;display:grid;place-items:center;
+ background:var(--dark);color:#fff;transition:.2s;flex:none
+}
+.product-order:hover{background:var(--accent)}
+.no-results{
+ display:none;text-align:center;padding:55px 20px;
+ background:#fff;border:1px solid var(--line);grid-column:1/-1
+}
+.no-results i{font-size:30px;color:#bbb;margin-bottom:12px}
+.no-results p{font-size:13px;color:var(--muted)}
+
+/* ABOUT STORE */
+.about-section{background:#eeece6}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:75px;align-items:center}
+.about-image{height:440px;background:#e2ddd4;overflow:hidden}
+.about-image img{height:100%}
+.about-copy{min-width:0}
+.about-copy .heading{margin-top:18px}
+.about-copy>p{font-size:13px;color:var(--muted);line-height:1.95;margin-top:20px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.about-point{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600}
+.about-point i{color:var(--accent);font-size:14px;flex:none}
+
+/* CTA */
+.cta-section{padding:90px 0;background:#20201e;color:#fff;text-align:center}
+.cta-section .eyebrow{justify-content:center;color:#c9a77d}
+.cta-section .eyebrow:before{background:#c9a77d}
+.cta-section .heading{max-width:700px;margin:20px auto}
+.cta-section p{font-size:13px;color:#bbb;max-width:520px;margin:0 auto 28px}
+.cta-section .btn{background:var(--accent);border-color:var(--accent)}
+.cta-section .btn:hover{background:#fff;color:var(--dark);border-color:#fff}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:center}
+.contact-copy{min-width:0}
+.contact-copy .heading{margin-top:18px}
+.contact-copy>p{font-size:13px;color:var(--muted);margin-top:18px;max-width:470px}
+.contact-details{display:grid;gap:17px;margin-top:30px}
+.contact-item{display:flex;align-items:center;gap:13px}
+.contact-icon{
+ width:40px;height:40px;background:var(--soft);color:var(--accent);
+ display:grid;place-items:center;flex:none
+}
+.contact-item small{display:block;font-size:10px;color:var(--muted)}
+.contact-item strong{font-size:12px;overflow-wrap:anywhere}
+.contact-box{background:#eeece6;padding:33px;min-width:0}
+.contact-box h3{font-family:var(--serif);font-size:27px;font-weight:500}
+.contact-box p{font-size:12px;color:var(--muted);margin:12px 0 24px}
+.contact-box .btn{width:100%}
+
+/* STORE LOCATION */
+.location-section{padding:0 0 90px}
+.location-heading{margin-bottom:25px}
+.location-grid{
+ display:grid;grid-template-columns:1fr 1.5fr;
+ gap:25px;align-items:stretch
+}
+.location-info{
+ background:#eeece6;padding:30px;
+ display:flex;flex-direction:column;justify-content:center;min-width:0
+}
+.location-info-icon{
+ width:45px;height:45px;display:grid;place-items:center;
+ background:#fff;color:var(--accent);margin-bottom:20px;font-size:18px;flex:none
+}
+.location-info h3{font-family:var(--serif);font-size:27px;font-weight:500}
+.location-info p{font-size:12px;color:var(--muted);line-height:1.9;margin-top:12px}
+.location-info .btn{margin-top:23px;align-self:flex-start}
+.location-map{min-height:350px;background:#e8e3db;overflow:hidden;min-width:0}
+.location-map iframe{display:block;width:100%;height:100%;min-height:350px;border:0}
+
+/* FOOTER */
+footer{background:#191919;color:#fff;padding:26px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.footer-logo{font-size:20px;font-weight:800}
+.footer-logo span{color:var(--accent)}
+.footer-inner p{font-size:10px;color:#aaa}
+
+/* FLOATING WHATSAPP */
+.whatsapp-float{
+ position:fixed;right:23px;bottom:23px;z-index:900;
+ width:55px;height:55px;border-radius:50%;
+ background:#25d366;color:#fff;display:grid;place-items:center;
+ font-size:27px;box-shadow:0 7px 25px #0003;transition:.25s
+}
+.whatsapp-float:hover{transform:translateY(-4px)}
+
+/* PREVIEW */
+.preview-modal{
+ position:fixed;inset:0;z-index:2000;background:#000b;
+ display:none;align-items:center;justify-content:center;padding:20px
+}
+.preview-modal.active{display:flex}
+.preview-box{
+ width:min(1100px,100%);height:min(800px,92dvh);
+ display:flex;flex-direction:column;background:var(--bg);
+ border-radius:6px;overflow:hidden
+}
+.preview-toolbar{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:12px;padding:12px 17px;background:#20201e;color:#fff;flex-wrap:wrap
+}
+.preview-title{font-size:11px;font-weight:700}
+.preview-controls{display:flex;gap:7px;flex-wrap:wrap}
+.preview-controls button,.preview-close{
+ background:#373735;color:#fff;border:0;padding:8px 11px;
+ font-size:10px;border-radius:3px
+}
+.preview-controls button.active{background:var(--accent)}
+.preview-close{font-size:16px}
+.preview-stage{
+ flex:1;min-height:0;background:#d6d6d6;display:flex;
+ justify-content:center;align-items:flex-start;overflow:auto;padding:15px
+}
+#previewFrame{
+ width:100%;max-width:100%;height:100%;border:0;background:var(--bg);
+ box-shadow:0 3px 15px #0002;transition:width .2s;flex-shrink:0
+}
+#previewFrame.tablet{width:min(768px,100%)}
+#previewFrame.mobile{width:min(390px,100%)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+ .hero-grid{gap:35px}
+ .hero-image{height:430px}
+ .product-grid{grid-template-columns:repeat(2,1fr)}
+ .product-image{height:250px}
+ .about-grid{gap:40px}
+ .location-grid{grid-template-columns:1fr 1.2fr}
+}
+@media(max-width:700px){
+ .container{width:min(100% - 34px,560px)}
+ .navbar{height:68px}
+ .menu-btn{display:block}
+ .nav-links{
+  display:none;position:absolute;top:68px;left:0;right:0;
+  padding:20px 25px 25px;background:var(--bg);
+  border-bottom:1px solid var(--line);
+  flex-direction:column;align-items:flex-start;gap:18px
+ }
+ .nav-links.open{display:flex}
+ .nav-actions{margin-left:auto}
+ .hero{padding:45px 0 65px}
+ .hero-grid{grid-template-columns:1fr;gap:35px}
+ .hero-copy{padding:0}
+ .hero h1{font-size:clamp(45px,11vw,64px)}
+ .hero-image{height:390px}
+ .section{padding:70px 0}
+ .trust-grid{grid-template-columns:1fr}
+ .trust-item{justify-content:flex-start;padding:16px 10px;border-right:0;border-bottom:1px solid var(--line)}
+ .trust-item:last-child{border-bottom:0}
+ .catalog-heading{display:block}
+ .catalog-heading .section-desc{margin-bottom:0}
+ .catalog-tools{align-items:stretch}
+ .category-list{width:100%}
+ .category-btn{flex:1}
+ .product-grid{grid-template-columns:1fr 1fr;gap:15px}
+ .product-image{height:210px}
+ .product-content{padding:14px}
+ .product-content h3{font-size:19px}
+ .product-description{font-size:10px;min-height:56px}
+ .product-bottom{margin-top:12px;padding-top:12px}
+ .product-price{font-size:12px}
+ .product-order{width:34px;height:34px}
+ .about-grid{grid-template-columns:1fr;gap:35px}
+ .about-image{height:330px}
+ .about-points{grid-template-columns:1fr}
+ .contact-grid{grid-template-columns:1fr;gap:35px}
+ .contact-box{padding:27px}
+ .location-section{padding-bottom:70px}
+ .location-grid{grid-template-columns:1fr}
+ .location-map,.location-map iframe{min-height:300px}
+ .footer-inner{flex-direction:column;align-items:flex-start}
+ .preview-launch{width:100%}
+ .preview-modal{padding:10px}
+ .preview-box{height:94dvh}
+ .preview-stage{padding:10px}
+}
+@media(max-width:390px){
+ .hero-image{height:330px}
+ .product-grid{grid-template-columns:1fr}
+ .product-image{height:270px}
+ .product-description{min-height:0}
+ .catalog-tools{gap:10px}
+ .category-btn{padding:10px 8px;font-size:9px}
+ .preview-modal{padding:7px}
+ .preview-box{height:96dvh}
+ .preview-toolbar{padding:10px}
+ .preview-controls{gap:4px}
+ .preview-controls button{padding:8px 7px;font-size:9px}
+}
+@media(min-width:1500px){
+ .container{width:min(1320px,calc(100% - 100px))}
+ .hero-image{height:590px}
+ .product-image{height:320px}
+}
+</style>
+
+<style id="vbw-return-examples-style">
+.vbw-return-examples{
+  position:fixed;left:16px;bottom:18px;z-index:9998;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:96px;min-height:42px;padding:0 18px;
+  border:1px solid rgba(228,199,127,.82);border-radius:999px;
+  background:#171717;color:#f0d99b;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+  font-family:inherit;font-size:13px;font-weight:700;line-height:1.2;text-decoration:none;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.vbw-return-examples:hover{transform:translateY(-2px);background:#302819;box-shadow:0 11px 28px rgba(0,0,0,.3)}
+.vbw-return-examples:focus-visible{outline:3px solid #e4c77f;outline-offset:3px}
+.vbw-return-examples-raised{bottom:68px}
+@media(max-width:600px){
+  .vbw-return-examples{left:12px;bottom:12px;min-height:40px;min-width:88px;padding:0 16px;font-size:12px}
+  .vbw-return-examples.vbw-return-examples-raised{bottom:66px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="demo-label">DEMO PAKET SILVER - VEBBEWEB</div>
+
+<header>
+ <div class="container navbar">
+  <a href="#home" class="logo">KALA<span>.</span>GOODS</a>
+
+  <nav class="nav-links" id="navLinks">
+   <a href="#home" data-id="navHome">Beranda</a>
+   <a href="#catalog" data-id="navCatalog">Katalog</a>
+   <a href="#about" data-id="navAbout">Tentang Kami</a>
+   <a href="#contact" data-id="navContact">Kontak</a>
+  </nav>
+
+  <div class="nav-actions">
+   <button class="lang-btn" id="langBtn">EN</button>
+   <button class="menu-btn" id="menuBtn" aria-label="Buka menu">
+    <i class="fa-solid fa-bars"></i>
+   </button>
+  </div>
+ </div>
+</header>
+
+<main id="siteContent">
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow" data-id="heroEyebrow">Pilihan untuk keseharian</div>
+   
+<!-- =========================================================
+     SEO BASIC - KONTEN HALAMAN (EDIT SESUAI BISNIS PELANGGAN)
+     - H1: judul utama; gunakan satu H1 yang menjelaskan bisnis.
+     - H2/H3: susun sebagai judul bagian dan subbagian.
+     - ALT TEXT: sesuaikan atribut alt pada SETIAP <img> dengan
+       isi foto yang sebenarnya; jangan menumpuk kata kunci.
+     - Pastikan lokasi, nama usaha, layanan, harga, dan kontak
+       sesuai informasi asli dari pelanggan.
+========================================================= -->
+<h1 data-id="heroTitle">Temukan produk yang <em>sesuai denganmu.</em></h1>
+   <p data-id="heroDesc">
+    Jelajahi koleksi produk pilihan kami. Temukan berbagai kebutuhan dengan desain menarik, kualitas terpilih, dan harga yang bersahabat.
+   </p>
+
+   <div class="hero-buttons">
+    <a href="#catalog" class="btn">
+     <span data-id="heroButton">Jelajahi Produk</span>
+     <i class="fa-solid fa-arrow-right"></i>
+    </a>
+    <a href="#about" class="btn btn-light" data-id="aboutButton">Tentang Toko</a>
+    <button type="button" class="preview-launch" id="previewBtn">
+     <i class="fa-solid fa-eye"></i>
+     <span data-id="previewButton">Pratinjau Website</span>
+    </button>
+   </div>
+
+   <div class="hero-note">
+    <div class="hero-note-icon"><i class="fa-solid fa-box-open"></i></div>
+    <div>
+     <small data-id="heroNoteSmall">Koleksi pilihan</small>
+     <strong data-id="heroNoteStrong">Produk untuk kebutuhan sehari-hari</strong>
+    </div>
+   </div>
+  </div>
+
+  <div class="hero-visual">
+   <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85"
+     alt="Suasana toko produk dengan penataan koleksi yang rapi"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1100&q=80'">
+   </div>
+   <div class="hero-image-label">
+    <small data-id="heroLabelSmall">KALA GOODS COLLECTION</small>
+    <strong data-id="heroLabelTitle">Pilihan Terbaik</strong>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust-strip">
+ <div class="container trust-grid">
+  <div class="trust-item">
+   <i class="fa-solid fa-box"></i>
+   <div><strong data-id="trust1Title">Produk Pilihan</strong><span data-id="trust1Desc">Koleksi terkurasi</span></div>
+  </div>
+  <div class="trust-item">
+   <i class="fa-solid fa-tags"></i>
+   <div><strong data-id="trust2Title">Harga Transparan</strong><span data-id="trust2Desc">Informasi harga jelas</span></div>
+  </div>
+  <div class="trust-item">
+   <i class="fa-brands fa-whatsapp"></i>
+   <div><strong data-id="trust3Title">Pemesanan Mudah</strong><span data-id="trust3Desc">Langsung melalui WhatsApp</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- PRODUCT CATALOG -->
+<section class="section catalog-section" id="catalog">
+ <div class="container">
+  <div class="catalog-heading">
+   <div>
+    <div class="eyebrow" data-id="catalogEyebrow">Temukan pilihanmu</div>
+    <h2 class="heading" data-id="catalogTitle" style="margin-top:17px">Katalog Produk</h2>
+    <p class="section-desc" data-id="catalogDesc">
+     Lihat koleksi produk kami dan pilih barang yang sesuai dengan kebutuhan Anda.
+    </p>
+   </div>
+  </div>
+
+  <div class="catalog-tools">
+   <div class="search-wrap">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" class="search-input" id="searchInput"
+     placeholder="Cari nama produk..." data-id-placeholder="searchPlaceholder">
+   </div>
+   <div class="category-list" id="categoryList">
+    <button class="category-btn active" data-category="all" data-id="catAll">Semua</button>
+    <button class="category-btn" data-category="fashion" data-id="catFashion">Fashion</button>
+    <button class="category-btn" data-category="accessories" data-id="catAccessories">Aksesori</button>
+    <button class="category-btn" data-category="lifestyle" data-id="catLifestyle">Gaya Hidup</button>
+   </div>
+  </div>
+
+  <div class="product-count" id="productCount">Menampilkan 6 produk</div>
+
+  <div class="product-grid" id="productGrid">
+
+   <article class="product-card" data-category="fashion" data-search="kemeja linen pria pakaian fashion">
+    <div class="product-image">
+     <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85"
+      alt="Kemeja linen berwarna netral"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=900&q=80'">
+     <span class="product-badge" data-id="badgePopular">POPULER</span>
+    </div>
+    <div class="product-content">
+     <span class="product-category" data-id="productCatFashion">FASHION</span>
+     <h3 data-id="product1Name">Kemeja Linen</h3>
+     <p class="product-description" data-id="product1Desc">Kemeja kasual dengan bahan nyaman untuk aktivitas sehari-hari.</p>
+     <div class="product-bottom">
+      <span class="product-price">Rp185.000</span>
+      <a class="product-order" href="#" data-product="Kemeja Linen" aria-label="Pesan Kemeja Linen">
+       <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+     </div>
+    </div>
+   </article>
+
+   <article class="product-card" data-category="accessories" data-search="tas selempang sling bag tas aksesori">
+    <div class="product-image">
+     <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85"
+      alt="Tas selempang berwarna cokelat"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80'">
+     <span class="product-badge" data-id="badgeNew">BARU</span>
+    </div>
+    <div class="product-content">
+     <span class="product-category" data-id="productCatAccessories">AKSESORI</span>
+     <h3 data-id="product2Name">Tas Selempang</h3>
+     <p class="product-description" data-id="product2Desc">Tas praktis dengan desain sederhana untuk menemani perjalanan.</p>
+     <div class="product-bottom">
+      <span class="product-price">Rp220.000</span>
+      <a class="product-order" href="#" data-product="Tas Selempang" aria-label="Pesan Tas Selempang">
+       <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+     </div>
+    </div>
+   </article>
+
+   <article class="product-card" data-category="lifestyle" data-search="botol minum tumbler lifestyle">
+    <div class="product-image">
+     <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+      alt="Botol minum untuk aktivitas sehari-hari"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=900&q=80'">
+    </div>
+    <div class="product-content">
+     <span class="product-category" data-id="productCatLifestyle">GAYA HIDUP</span>
+     <h3 data-id="product3Name">Botol Minum</h3>
+     <p class="product-description" data-id="product3Desc">Botol minum praktis untuk menemani aktivitas di rumah maupun luar ruangan.</p>
+     <div class="product-bottom">
+      <span class="product-price">Rp95.000</span>
+      <a class="product-order" href="#" data-product="Botol Minum" aria-label="Pesan Botol Minum">
+       <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+     </div>
+    </div>
+   </article>
+
+   <article class="product-card" data-category="fashion" data-search="sepatu sneakers alas kaki fashion">
+    <div class="product-image">
+     <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+      alt="Sepatu sneakers merah dengan desain kasual"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=80'">
+    </div>
+    <div class="product-content">
+     <span class="product-category" data-id="productCatFashion">FASHION</span>
+     <h3 data-id="product4Name">Sneakers Casual</h3>
+     <p class="product-description" data-id="product4Desc">Sepatu kasual dengan tampilan modern untuk gaya sehari-hari.</p>
+     <div class="product-bottom">
+      <span class="product-price">Rp325.000</span>
+      <a class="product-order" href="#" data-product="Sneakers Casual" aria-label="Pesan Sneakers Casual">
+       <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+     </div>
+    </div>
+   </article>
+
+   <article class="product-card" data-category="accessories" data-search="jam tangan watch aksesori">
+    <div class="product-image">
+     <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+      alt="Jam tangan dengan desain minimalis"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=900&q=80'">
+    </div>
+    <div class="product-content">
+     <span class="product-category" data-id="productCatAccessories">AKSESORI</span>
+     <h3 data-id="product5Name">Jam Tangan Minimalis</h3>
+     <p class="product-description" data-id="product5Desc">Jam tangan bergaya sederhana yang cocok untuk berbagai kesempatan.</p>
+     <div class="product-bottom">
+      <span class="product-price">Rp275.000</span>
+      <a class="product-order" href="#" data-product="Jam Tangan Minimalis" aria-label="Pesan Jam Tangan Minimalis">
+       <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+     </div>
+    </div>
+   </article>
+
+   <article class="product-card" data-category="lifestyle" data-search="parfum fragrance wewangian lifestyle">
+    <div class="product-image">
+     <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85"
+      alt="Botol parfum dengan tampilan elegan"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=80'">
+     <span class="product-badge" data-id="badgeFavorite">FAVORIT</span>
+    </div>
+    <div class="product-content">
+     <span class="product-category" data-id="productCatLifestyle">GAYA HIDUP</span>
+     <h3 data-id="product6Name">Parfum Daily</h3>
+     <p class="product-description" data-id="product6Desc">Aroma pilihan untuk melengkapi penampilan dan aktivitas harian.</p>
+     <div class="product-bottom">
+      <span class="product-price">Rp150.000</span>
+      <a class="product-order" href="#" data-product="Parfum Daily" aria-label="Pesan Parfum Daily">
+       <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+     </div>
+    </div>
+   </article>
+
+   <div class="no-results" id="noResults">
+    <i class="fa-solid fa-box-open"></i>
+    <p data-id="noResultsText">Produk tidak ditemukan. Coba kata kunci lain.</p>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT STORE -->
+<section class="section about-section" id="about">
+ <div class="container about-grid">
+  <div class="about-image">
+   <img src="https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=1000&q=85"
+    alt="Suasana toko dengan koleksi produk yang tertata"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1000&q=80'">
+  </div>
+
+  <div class="about-copy">
+   <div class="eyebrow" data-id="aboutEyebrow">Tentang toko kami</div>
+   <h2 class="heading" data-id="aboutTitle">Pilihan sederhana untuk kebutuhan yang berarti.</h2>
+   <p data-id="aboutDesc">
+    KALA GOODS hadir untuk menyediakan koleksi produk pilihan dengan desain menarik dan fungsi yang bermanfaat. Kami ingin membantu Anda menemukan produk yang tepat dengan proses pemesanan yang mudah.
+   </p>
+
+   <div class="about-points">
+    <div class="about-point"><i class="fa-solid fa-check"></i><span data-id="point1">Koleksi pilihan</span></div>
+    <div class="about-point"><i class="fa-solid fa-check"></i><span data-id="point2">Informasi produk jelas</span></div>
+    <div class="about-point"><i class="fa-solid fa-check"></i><span data-id="point3">Pemesanan praktis</span></div>
+    <div class="about-point"><i class="fa-solid fa-check"></i><span data-id="point4">Layanan ramah</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+ <div class="container">
+  <div class="eyebrow" data-id="ctaEyebrow">Sudah menemukan pilihanmu?</div>
+  <h2 class="heading" data-id="ctaTitle">Produk pilihanmu hanya sejauh satu pesan.</h2>
+  <p data-id="ctaDesc">Hubungi kami untuk bertanya tentang produk, ketersediaan barang, dan proses pemesanan.</p>
+  <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="btn">
+   <i class="fa-brands fa-whatsapp"></i><span data-id="ctaButton">Tanya melalui WhatsApp</span>
+  </a>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+ <div class="container contact-grid">
+  <div class="contact-copy">
+   <div class="eyebrow" data-id="contactEyebrow">Hubungi kami</div>
+   <h2 class="heading" data-id="contactTitle">Kami siap membantu Anda.</h2>
+   <p data-id="contactDesc">Ada pertanyaan mengenai produk atau ingin melakukan pemesanan? Silakan hubungi kami melalui kontak berikut.</p>
+
+   <div class="contact-details">
+    <div class="contact-item">
+     <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+     <div><small data-id="contactWaLabel">WhatsApp</small><strong>+62 812-3456-7890</strong></div>
+    </div>
+    <div class="contact-item">
+     <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+     <div><small data-id="contactEmailLabel">Email</small><strong>hello@kalagoods.com</strong></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="contact-box">
+   <h3 data-id="contactBoxTitle">Ada yang ingin ditanyakan?</h3>
+   <p data-id="contactBoxDesc">Kami siap membantu memberikan informasi produk dan panduan pemesanan.</p>
+   <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="btn">
+    <i class="fa-brands fa-whatsapp"></i><span data-id="contactButton">Hubungi via WhatsApp</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<!-- STORE LOCATION MAP -->
+<section class="location-section" id="location">
+ <div class="container">
+  <div class="location-heading">
+   <div class="eyebrow" data-id="locationEyebrow">Temukan toko kami</div>
+   <h2 class="heading" data-id="locationTitle" style="margin-top:17px">Lokasi KALA GOODS</h2>
+   <p class="section-desc" data-id="locationDesc">Kunjungi lokasi toko kami atau lihat petunjuk arah melalui peta.</p>
+  </div>
+
+  <div class="location-grid">
+   <div class="location-info">
+    <div class="location-info-icon">
+     <i class="fa-solid fa-location-dot"></i>
+    </div>
+    <h3 data-id="locationStoreName">KALA GOODS Store</h3>
+    <p data-id="locationAddress">Denpasar, Bali, Indonesia. Lokasi ini merupakan titik contoh untuk demonstrasi website.</p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Denpasar%2C+Bali%2C+Indonesia" target="_blank" rel="noopener">
+     <i class="fa-solid fa-diamond-turn-right"></i>
+     <span data-id="locationDirection">Petunjuk Arah</span>
+    </a>
+   </div>
+
+   <div class="location-map">
+    <iframe
+     title="Peta lokasi contoh KALA GOODS di Denpasar Bali"
+     src="https://maps.google.com/maps?q=Denpasar%2C%20Bali%2C%20Indonesia&t=&z=14&ie=UTF8&iwloc=&output=embed"
+     loading="lazy"
+     referrerpolicy="no-referrer-when-downgrade"
+     allowfullscreen>
+    </iframe>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container footer-inner">
+  <a href="#home" class="footer-logo">KALA<span>.</span>GOODS</a>
+  <p data-id="footerText">© 2026 KALA GOODS. Seluruh hak cipta dilindungi.</p>
+ </div>
+</footer>
+
+<a href="https://wa.me/6281234567890" target="_blank" rel="noopener"
+ class="whatsapp-float" aria-label="Hubungi melalui WhatsApp">
+ <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- PREVIEW MODAL -->
+<div class="preview-modal" id="previewModal">
+ <div class="preview-box">
+  <div class="preview-toolbar">
+   <span class="preview-title" data-id="previewTitle">Pratinjau Tampilan Website</span>
+   <div class="preview-controls">
+    <button class="active" data-size="desktop"><i class="fa-solid fa-desktop"></i> Desktop</button>
+    <button data-size="tablet"><i class="fa-solid fa-tablet-screen-button"></i> Tablet</button>
+    <button data-size="mobile"><i class="fa-solid fa-mobile-screen-button"></i> HP</button>
+   </div>
+   <button class="preview-close" id="previewClose" aria-label="Tutup pratinjau">
+    <i class="fa-solid fa-xmark"></i>
+   </button>
+  </div>
+  <div class="preview-stage">
+   <iframe id="previewFrame" title="Pratinjau katalog produk"></iframe>
+  </div>
+ </div>
+</div>
+
+<script>
+const WHATSAPP_NUMBER = "6281234567890";
+
+const translations = {
+ id:{
+  navHome:"Beranda",navCatalog:"Katalog",navAbout:"Tentang Kami",navContact:"Kontak",
+  heroEyebrow:"Pilihan untuk keseharian",
+  heroTitle:'Temukan produk yang <em>sesuai denganmu.</em>',
+  heroDesc:"Jelajahi koleksi produk pilihan kami. Temukan berbagai kebutuhan dengan desain menarik, kualitas terpilih, dan harga yang bersahabat.",
+  heroButton:"Jelajahi Produk",aboutButton:"Tentang Toko",
+  previewButton:"Pratinjau Website",
+  heroNoteSmall:"Koleksi pilihan",heroNoteStrong:"Produk untuk kebutuhan sehari-hari",
+  heroLabelSmall:"KALA GOODS COLLECTION",heroLabelTitle:"Pilihan Terbaik",
+  trust1Title:"Produk Pilihan",trust1Desc:"Koleksi terkurasi",
+  trust2Title:"Harga Transparan",trust2Desc:"Informasi harga jelas",
+  trust3Title:"Pemesanan Mudah",trust3Desc:"Langsung melalui WhatsApp",
+  catalogEyebrow:"Temukan pilihanmu",catalogTitle:"Katalog Produk",
+  catalogDesc:"Lihat koleksi produk kami dan pilih barang yang sesuai dengan kebutuhan Anda.",
+  searchPlaceholder:"Cari nama produk...",
+  catAll:"Semua",catFashion:"Fashion",catAccessories:"Aksesori",catLifestyle:"Gaya Hidup",
+  badgePopular:"POPULER",badgeNew:"BARU",badgeFavorite:"FAVORIT",
+  productCatFashion:"FASHION",productCatAccessories:"AKSESORI",productCatLifestyle:"GAYA HIDUP",
+  product1Name:"Kemeja Linen",product1Desc:"Kemeja kasual dengan bahan nyaman untuk aktivitas sehari-hari.",
+  product2Name:"Tas Selempang",product2Desc:"Tas praktis dengan desain sederhana untuk menemani perjalanan.",
+  product3Name:"Botol Minum",product3Desc:"Botol minum praktis untuk menemani aktivitas di rumah maupun luar ruangan.",
+  product4Name:"Sneakers Casual",product4Desc:"Sepatu kasual dengan tampilan modern untuk gaya sehari-hari.",
+  product5Name:"Jam Tangan Minimalis",product5Desc:"Jam tangan bergaya sederhana yang cocok untuk berbagai kesempatan.",
+  product6Name:"Parfum Daily",product6Desc:"Aroma pilihan untuk melengkapi penampilan dan aktivitas harian.",
+  noResultsText:"Produk tidak ditemukan. Coba kata kunci lain.",
+  aboutEyebrow:"Tentang toko kami",
+  aboutTitle:"Pilihan sederhana untuk kebutuhan yang berarti.",
+  aboutDesc:"KALA GOODS hadir untuk menyediakan koleksi produk pilihan dengan desain menarik dan fungsi yang bermanfaat. Kami ingin membantu Anda menemukan produk yang tepat dengan proses pemesanan yang mudah.",
+  point1:"Koleksi pilihan",point2:"Informasi produk jelas",
+  point3:"Pemesanan praktis",point4:"Layanan ramah",
+  ctaEyebrow:"Sudah menemukan pilihanmu?",
+  ctaTitle:"Produk pilihanmu hanya sejauh satu pesan.",
+  ctaDesc:"Hubungi kami untuk bertanya tentang produk, ketersediaan barang, dan proses pemesanan.",
+  ctaButton:"Tanya melalui WhatsApp",
+  contactEyebrow:"Hubungi kami",contactTitle:"Kami siap membantu Anda.",
+  contactDesc:"Ada pertanyaan mengenai produk atau ingin melakukan pemesanan? Silakan hubungi kami melalui kontak berikut.",
+  contactWaLabel:"WhatsApp",contactEmailLabel:"Email",
+  contactBoxTitle:"Ada yang ingin ditanyakan?",
+  contactBoxDesc:"Kami siap membantu memberikan informasi produk dan panduan pemesanan.",
+  contactButton:"Hubungi via WhatsApp",
+  locationEyebrow:"Temukan toko kami",
+  locationTitle:"Lokasi KALA GOODS",
+  locationDesc:"Kunjungi lokasi toko kami atau lihat petunjuk arah melalui peta.",
+  locationStoreName:"KALA GOODS Store",
+  locationAddress:"Denpasar, Bali, Indonesia. Lokasi ini merupakan titik contoh untuk demonstrasi website.",
+  locationDirection:"Petunjuk Arah",
+  footerText:"© 2026 KALA GOODS. Seluruh hak cipta dilindungi.",
+  previewTitle:"Pratinjau Tampilan Website"
+ },
+ en:{
+  navHome:"Home",navCatalog:"Catalog",navAbout:"About Us",navContact:"Contact",
+  heroEyebrow:"Everyday essentials",
+  heroTitle:'Find products that <em>suit your style.</em>',
+  heroDesc:"Explore our curated collection. Discover useful everyday products with appealing designs, selected quality, and friendly prices.",
+  heroButton:"Explore Products",aboutButton:"About Our Store",
+  previewButton:"Website Preview",
+  heroNoteSmall:"Curated collection",heroNoteStrong:"Products for everyday needs",
+  heroLabelSmall:"KALA GOODS COLLECTION",heroLabelTitle:"Our Best Picks",
+  trust1Title:"Selected Products",trust1Desc:"Curated collection",
+  trust2Title:"Clear Pricing",trust2Desc:"Transparent product prices",
+  trust3Title:"Easy Ordering",trust3Desc:"Directly through WhatsApp",
+  catalogEyebrow:"Find your favorites",catalogTitle:"Product Catalog",
+  catalogDesc:"Explore our collection and find products that match your needs.",
+  searchPlaceholder:"Search products...",
+  catAll:"All",catFashion:"Fashion",catAccessories:"Accessories",catLifestyle:"Lifestyle",
+  badgePopular:"POPULAR",badgeNew:"NEW",badgeFavorite:"FAVORITE",
+  productCatFashion:"FASHION",productCatAccessories:"ACCESSORIES",productCatLifestyle:"LIFESTYLE",
+  product1Name:"Linen Shirt",product1Desc:"A casual shirt made with comfortable fabric for everyday activities.",
+  product2Name:"Sling Bag",product2Desc:"A practical bag with a simple design for your daily journeys.",
+  product3Name:"Water Bottle",product3Desc:"A practical water bottle for home and outdoor activities.",
+  product4Name:"Casual Sneakers",product4Desc:"Modern casual shoes for your everyday style.",
+  product5Name:"Minimalist Watch",product5Desc:"A simple watch design suitable for different occasions.",
+  product6Name:"Daily Perfume",product6Desc:"A selected fragrance to complement your everyday style.",
+  noResultsText:"No products found. Try another keyword.",
+  aboutEyebrow:"About our store",
+  aboutTitle:"Simple choices for meaningful needs.",
+  aboutDesc:"KALA GOODS offers a curated collection of products with appealing designs and useful functions. We want to help you find the right products with an easy ordering process.",
+  point1:"Curated collection",point2:"Clear product information",
+  point3:"Easy ordering",point4:"Friendly service",
+  ctaEyebrow:"Found your favorite?",
+  ctaTitle:"Your chosen product is just one message away.",
+  ctaDesc:"Contact us to ask about products, availability, and ordering procedures.",
+  ctaButton:"Ask via WhatsApp",
+  contactEyebrow:"Get in touch",contactTitle:"We're here to help.",
+  contactDesc:"Have a question about a product or want to place an order? Contact us through the details below.",
+  contactWaLabel:"WhatsApp",contactEmailLabel:"Email",
+  contactBoxTitle:"Have a question?",
+  contactBoxDesc:"We're ready to help with product information and ordering guidance.",
+  contactButton:"Contact via WhatsApp",
+  locationEyebrow:"Find our store",
+  locationTitle:"KALA GOODS Location",
+  locationDesc:"Visit our store location or get directions using the map.",
+  locationStoreName:"KALA GOODS Store",
+  locationAddress:"Denpasar, Bali, Indonesia. This is a sample location for website demonstration purposes.",
+  locationDirection:"Get Directions",
+  footerText:"© 2026 KALA GOODS. All rights reserved.",
+  previewTitle:"Website Preview"
+ }
+};
+
+let currentLang = "id";
+let activeCategory = "all";
+
+function setLanguage(lang){
+ currentLang = lang;
+ document.documentElement.lang = lang;
+
+ document.querySelectorAll("[data-id]").forEach(el=>{
+  const key = el.dataset.id;
+  if(translations[lang][key] !== undefined){
+   el.innerHTML = translations[lang][key];
+  }
+ });
+
+ const search = document.getElementById("searchInput");
+ search.placeholder = translations[lang].searchPlaceholder;
+
+ document.getElementById("langBtn").textContent = lang === "id" ? "EN" : "ID";
+ updateProductCount();
+}
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click",()=>{
+ navLinks.classList.toggle("open");
+ menuBtn.querySelector("i").className = navLinks.classList.contains("open")
+  ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+});
+
+navLinks.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navLinks.classList.remove("open");
+  menuBtn.querySelector("i").className = "fa-solid fa-bars";
+ });
+});
+
+document.getElementById("langBtn").addEventListener("click",()=>{
+ setLanguage(currentLang === "id" ? "en" : "id");
+});
+
+/* PRODUCT FILTER AND SEARCH */
+const productCards = [...document.querySelectorAll(".product-card")];
+const searchInput = document.getElementById("searchInput");
+const noResults = document.getElementById("noResults");
+const productCount = document.getElementById("productCount");
+
+function filterProducts(){
+ const keyword = searchInput.value.trim().toLowerCase();
+ let visible = 0;
+
+ productCards.forEach(card=>{
+  const category = card.dataset.category;
+  const searchable = (card.dataset.search + " " + card.textContent).toLowerCase();
+
+  const matchesCategory = activeCategory === "all" || category === activeCategory;
+  const matchesSearch = searchable.includes(keyword);
+  const show = matchesCategory && matchesSearch;
+
+  card.style.display = show ? "" : "none";
+  if(show) visible++;
+ });
+
+ noResults.style.display = visible === 0 ? "block" : "none";
+ updateProductCount(visible);
+}
+
+function updateProductCount(total){
+ if(total === undefined){
+  total = productCards.filter(card=>card.style.display !== "none").length;
+ }
+ productCount.textContent = currentLang === "id"
+  ? `Menampilkan ${total} produk`
+  : `Showing ${total} products`;
+}
+
+document.querySelectorAll(".category-btn").forEach(button=>{
+ button.addEventListener("click",()=>{
+  document.querySelectorAll(".category-btn").forEach(b=>b.classList.remove("active"));
+  button.classList.add("active");
+  activeCategory = button.dataset.category;
+  filterProducts();
+ });
+});
+
+searchInput.addEventListener("input",filterProducts);
+
+/* WHATSAPP PRODUCT ORDER */
+document.querySelectorAll(".product-order").forEach(link=>{
+ link.addEventListener("click",event=>{
+  event.preventDefault();
+  const productName = link.dataset.product;
+  const message = currentLang === "id"
+   ? `Halo KALA GOODS, saya tertarik dengan produk ${productName}. Apakah produk ini masih tersedia?`
+   : `Hello KALA GOODS, I'm interested in ${productName}. Is this product available?`;
+
+  window.open(
+   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,
+   "_blank",
+   "noopener"
+  );
+ });
+});
+
+/* PREVIEW */
+const previewModal = document.getElementById("previewModal");
+const previewFrame = document.getElementById("previewFrame");
+const previewButtons = document.querySelectorAll(".preview-controls button");
+
+document.getElementById("previewBtn").addEventListener("click",openPreview);
+
+function openPreview(){
+ const header = document.querySelector("header").cloneNode(true);
+ const page = document.getElementById("siteContent").cloneNode(true);
+ const footer = document.querySelector("footer").cloneNode(true);
+
+ [header, page, footer].forEach(root=>{
+  root.querySelectorAll("#vbwReturnExamples, .vbw-return-examples, .preview-launch").forEach(el=>el.remove());
+ });
+
+ const styles = [...document.querySelectorAll("style:not(#vbw-return-examples-style)")]
+  .map(style=>style.outerHTML).join("");
+
+ const previewHTML = `
+ <!DOCTYPE html>
+ <html lang="${currentLang}">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  ${styles}
+  <style>
+   header{position:relative}
+   .demo-label, .preview-launch, #vbwReturnExamples, .vbw-return-examples{display:none!important}
+   body{overflow-x:hidden}
+   .location-map iframe{width:100%}
+  </style>
+ </head>
+ <body>
+  ${header.outerHTML}
+  ${page.outerHTML}
+  ${footer.outerHTML}
+  <a href="https://wa.me/${WHATSAPP_NUMBER}" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Hubungi melalui WhatsApp">
+   <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <script>
+   const fMenuBtn = document.getElementById("menuBtn");
+   const fNavLinks = document.getElementById("navLinks");
+   if(fMenuBtn && fNavLinks){
+    fMenuBtn.addEventListener("click",()=>{
+     fNavLinks.classList.toggle("open");
+     const icon = fMenuBtn.querySelector("i");
+     if(icon){
+      icon.className = fNavLinks.classList.contains("open") ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+     }
+    });
+    fNavLinks.querySelectorAll("a").forEach(link=>{
+     link.addEventListener("click",()=>{
+      fNavLinks.classList.remove("open");
+      const icon = fMenuBtn.querySelector("i");
+      if(icon) icon.className = "fa-solid fa-bars";
+     });
+    });
+   }
+  <\/script>
+ </body>
+ </html>`;
+
+ previewFrame.srcdoc = previewHTML;
+ previewModal.classList.add("active");
+ document.body.style.overflow = "hidden";
+
+ setPreviewSize("desktop");
+}
+
+function setPreviewSize(size){
+ previewFrame.className = "";
+ if(size !== "desktop") previewFrame.classList.add(size);
+
+ previewButtons.forEach(button=>{
+  button.classList.toggle("active",button.dataset.size === size);
+ });
+}
+
+document.getElementById("previewClose").addEventListener("click",closePreview);
+
+previewModal.addEventListener("click",event=>{
+ if(event.target === previewModal) closePreview();
+});
+
+function closePreview(){
+ previewModal.classList.remove("active");
+ document.body.style.overflow = "";
+}
+
+previewButtons.forEach(button=>{
+ button.addEventListener("click",()=>{
+  setPreviewSize(button.dataset.size);
+ });
+});
+
+document.addEventListener("keydown",event=>{
+ if(event.key === "Escape" && previewModal.classList.contains("active")){
+  closePreview();
+ }
+});
+
+/* INITIALIZE */
+setLanguage("id");
+filterProducts();
+</script>
+
+
+<a id="vbwReturnExamples" class="vbw-return-examples vbw-return-examples-raised" target="_top" href="../../../paket.html?show=examples&amp;family=landing&amp;level=basic" aria-label="Kembali ke contoh website" style="position:fixed!important;left:12px!important;bottom:72px!important;z-index:2147483647!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-width:88px!important;min-height:40px!important;padding:0 16px!important;border:1px solid rgba(228,199,127,.92)!important;border-radius:999px!important;background:#171717!important;color:#f0d99b!important;box-shadow:0 8px 24px rgba(0,0,0,.30)!important;font-family:inherit!important;font-size:12px!important;font-weight:700!important;line-height:1.2!important;text-decoration:none!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;white-space:nowrap!important;isolation:isolate!important;">Kembali</a>
+</body>
+</html>
