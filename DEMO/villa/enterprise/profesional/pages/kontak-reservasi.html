@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak &amp; Reservasi — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Ajukan permintaan reservasi villa Rumah Embun dengan kalender ketersediaan per unit, estimasi biaya otomatis, layanan tambahan, cek status kode pesanan, dan WhatsApp." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/kontak-reservasi.html" />
+  <meta property="og:title" content="Kontak &amp; Reservasi — Rumah Embun" />
+  <meta property="og:description" content="Cek tanggal kosong, hitung estimasi menginap, dan terima kode reservasi langsung." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Kontak &amp; Reservasi" data-i18n-en="Contact &amp; Booking">Kontak &amp; Reservasi</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Permintaan Langsung · Konfirmasi Manual" data-i18n-en="Direct Inquiry · Manual Confirmation">Permintaan Langsung · Konfirmasi Manual</p>
+        <h1 class="page-title" data-i18n-id="Reservasi &amp; Cek Status Pesanan" data-i18n-en="Reservation Request &amp; Lookup">Reservasi &amp; Cek Status Pesanan</h1>
+        <p class="lead mt-2" style="max-width:62ch;" data-i18n-id="Sistem mencegah jadwal ganda secara otomatis. Data demo tersimpan lokal di browser Anda dan siap diteruskan ke WhatsApp concierge." data-i18n-en="Dates are verified automatically against double bookings. Demo requests save locally and can be handed off directly to WhatsApp.">Sistem mencegah jadwal ganda secara otomatis. Data demo tersimpan lokal di browser Anda dan siap diteruskan ke WhatsApp concierge.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-12 items-start">
+          <!-- Left: Multi-step Form -->
+          <div class="col-span-7 lg-col-12">
+            <div class="stepper" id="res-stepper">
+              <div class="step-item active" data-st="1" data-i18n-id="1. Unit &amp; Tanggal" data-i18n-en="1. Unit &amp; Dates">1. Unit &amp; Tanggal</div>
+              <div class="step-item" data-st="2" data-i18n-id="2. Layanan &amp; Promo" data-i18n-en="2. Add-ons &amp; Promo">2. Layanan &amp; Promo</div>
+              <div class="step-item" data-st="3" data-i18n-id="3. Data Tamu" data-i18n-en="3. Guest Details">3. Data Tamu</div>
+            </div>
+
+            <form id="res-form" class="admin-card flex flex-col gap-3" novalidate>
+              <!-- Honeypot Anti-spam -->
+              <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off" />
+
+              <!-- Step 1 -->
+              <div id="step-1" class="flex flex-col gap-2">
+                <div class="field">
+                  <label for="res-unit" data-i18n-id="Pilih Unit Villa" data-i18n-en="Select Villa Unit">Pilih Unit Villa</label>
+                  <select id="res-unit" class="select"></select>
+                </div>
+                <div class="grid-12">
+                  <div class="col-span-6 sm-col-12 field">
+                    <label for="res-in" data-i18n-id="Check-in" data-i18n-en="Check-in">Check-in</label>
+                    <input type="date" id="res-in" class="input" required />
+                  </div>
+                  <div class="col-span-6 sm-col-12 field">
+                    <label for="res-out" data-i18n-id="Check-out" data-i18n-en="Check-out">Check-out</label>
+                    <input type="date" id="res-out" class="input" required />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="res-guests" data-i18n-id="Jumlah Tamu" data-i18n-en="Guests">Jumlah Tamu</label>
+                  <input type="number" id="res-guests" class="input" min="1" max="6" value="2" />
+                </div>
+                <p class="field-error" id="err-step-1" role="alert"></p>
+                <div id="res-calendar"></div>
+                <div class="flex justify-end mt-1">
+                  <button type="button" class="btn btn-primary" id="to-step-2" data-i18n-id="Lanjut: Layanan Tambahan →" data-i18n-en="Next: Add-on Services →">Lanjut: Layanan Tambahan →</button>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div id="step-2" class="hidden flex flex-col gap-2">
+                <p class="text-sm text-secondary" style="margin:0;" data-i18n-id="Centang layanan tambahan opsional:" data-i18n-en="Select optional add-on services:">Centang layanan tambahan opsional:</p>
+                <div id="res-addons" class="flex flex-col gap-1"></div>
+                <div class="field mt-2">
+                  <label for="res-promo" data-i18n-id="Kode Promo (Opsional)" data-i18n-en="Promo Code (Optional)">Kode Promo (Opsional)</label>
+                  <input type="text" id="res-promo" class="input font-mono" placeholder="EMBUN15" />
+                </div>
+                <div class="flex justify-between mt-2">
+                  <button type="button" class="btn btn-outline" id="back-step-1" data-i18n-id="← Kembali" data-i18n-en="← Back">← Kembali</button>
+                  <button type="button" class="btn btn-primary" id="to-step-3" data-i18n-id="Lanjut: Data Tamu →" data-i18n-en="Next: Guest Details →">Lanjut: Data Tamu →</button>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div id="step-3" class="hidden flex flex-col gap-2">
+                <div class="field">
+                  <label for="res-name" data-i18n-id="Nama Lengkap" data-i18n-en="Full Name">Nama Lengkap</label>
+                  <input type="text" id="res-name" class="input" required placeholder="Nama Anda" />
+                </div>
+                <div class="grid-12">
+                  <div class="col-span-6 sm-col-12 field">
+                    <label for="res-email">Email</label>
+                    <input type="email" id="res-email" class="input" required placeholder="email@contoh.id" />
+                  </div>
+                  <div class="col-span-6 sm-col-12 field">
+                    <label for="res-phone" data-i18n-id="Nomor WhatsApp" data-i18n-en="WhatsApp Number">Nomor WhatsApp</label>
+                    <input type="tel" id="res-phone" class="input" required placeholder="62812..." />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="res-notes" data-i18n-id="Catatan Khusus (Opsional)" data-i18n-en="Special Notes (Optional)">Catatan Khusus (Opsional)</label>
+                  <textarea id="res-notes" class="textarea" placeholder="Permintaan tempat tidur bayi, jam tiba bandara, dll."></textarea>
+                </div>
+                <div class="field" style="max-width:220px;">
+                  <label for="res-spam" id="spam-label">Verifikasi: 4 + 3 = ?</label>
+                  <input type="number" id="res-spam" class="input font-mono" required />
+                </div>
+                <p class="field-error" id="err-step-3" role="alert"></p>
+                <div class="flex justify-between mt-2">
+                  <button type="button" class="btn btn-outline" id="back-step-2" data-i18n-id="← Kembali" data-i18n-en="← Back">← Kembali</button>
+                  <button type="submit" class="btn btn-accent" data-i18n-id="Kirim Permintaan Reservasi" data-i18n-en="Submit Booking Request">Kirim Permintaan Reservasi</button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Confirmation Box -->
+            <div id="res-success" class="hidden admin-card mt-3" style="background:var(--ok-bg);border-color:var(--ok);"></div>
+          </div>
+
+          <!-- Right: Live Estimate + Booking Lookup + Map -->
+          <div class="col-span-5 lg-col-12 flex flex-col gap-3">
+            <div class="admin-card" id="res-estimate-box"></div>
+
+            <div class="admin-card">
+              <p class="eyebrow" data-i18n-id="Lacak Permintaan" data-i18n-en="Booking Lookup">Lacak Permintaan</p>
+              <h2 class="card-title mb-2" data-i18n-id="Cek Status Kode Reservasi" data-i18n-en="Check Reservation Status">Cek Status Kode Reservasi</h2>
+              <div class="flex gap-1">
+                <input type="text" id="lookup-code" class="input font-mono" placeholder="RE-2026-001" />
+                <button type="button" class="btn btn-primary btn-sm" id="lookup-btn" data-i18n-id="Cek" data-i18n-en="Check">Cek</button>
+              </div>
+              <div id="lookup-result" class="text-sm mt-2"></div>
+            </div>
+
+            <div class="admin-card">
+              <p class="eyebrow" data-i18n-id="Lokasi Properti" data-i18n-en="Property Location">Lokasi Properti</p>
+              <div class="media-frame ratio-16-9 mb-2">
+                <iframe title="Peta Rumah Embun" loading="lazy" style="width:100%;height:100%;border:0;" src="https://maps.google.com/maps?q=Ubud+Bali&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+              </div>
+              <p class="text-xs text-secondary" id="contact-addr" style="margin:0;"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      const qs = new URLSearchParams(window.location.search);
+      let step = 1;
+      let spamA = 4, spamB = 3;
+
+      function setStep(n) {
+        step = n;
+        [1, 2, 3].forEach(i => {
+          document.getElementById('step-' + i).classList.toggle('hidden', i !== n);
+          const item = document.querySelector(`[data-st="${i}"]`);
+          item.classList.toggle('active', i === n);
+          item.classList.toggle('done', i < n);
+        });
+      }
+
+      function getSelectedAddons() {
+        return Array.from(document.querySelectorAll('[data-addon-cb]:checked')).map(c => c.value);
+      }
+
+      function updateEstimate() {
+        const ui = window.RumahEmbunUI;
+        const calc = window.RumahEmbunCalc;
+        const data = window.loadVillaData();
+        const lang = ui.getLang();
+        const unit = data.units.find(u => u.id === document.getElementById('res-unit').value) || data.units[0];
+        const cin = document.getElementById('res-in').value;
+        const cout = document.getElementById('res-out').value;
+        const promo = document.getElementById('res-promo').value;
+        const box = document.getElementById('res-estimate-box');
+        const est = calc.estimateStay(unit, cin, cout, getSelectedAddons(), data.addons, data.seasonalRates, promo);
+
+        if (!est) {
+          box.innerHTML = `<p class="eyebrow">${lang === 'en' ? 'Stay Summary' : 'Ringkasan Estimasi'}</p>
+            <h2 class="card-title mb-1">${ui.esc(ui.t(unit.name))}</h2>
+            <p class="text-sm text-secondary" style="margin:0;">${lang === 'en' ? 'Select check-in and check-out dates to calculate seasonal rates.' : 'Pilih tanggal check-in dan check-out untuk melihat estimasi tarif musiman.'}</p>`;
+          return;
+        }
+        const avail = calc.checkAvailability(unit, cin, cout, data.reservations);
+        box.innerHTML = `<p class="eyebrow">${lang === 'en' ? 'Estimated Total (Demo)' : 'Ringkasan Estimasi (Contoh)'}</p>
+          <h2 class="card-title mb-2">${ui.esc(ui.t(unit.name))}</h2>
+          <div class="meta-line mb-2"><span class="font-mono">${cin} → ${cout}</span><span class="meta-sep">·</span><span>${est.nights} ${lang === 'en' ? 'night(s)' : 'malam'}</span></div>
+          ${!avail.ok ? `<p class="text-xs" style="color:var(--err);margin:0 0 0.75rem;">${lang === 'en' ? 'Dates overlap an existing reservation or cleaning schedule.' : 'Tanggal bertabrakan dengan jadwal terisi atau kebersihan.'}</p>` : ''}
+          ${!est.meetsMinNights ? `<p class="text-xs" style="color:var(--warn);margin:0 0 0.75rem;">${lang === 'en' ? `Minimum stay for this period is ${est.requiredMin} nights.` : `Minimal menginap periode ini adalah ${est.requiredMin} malam.`}</p>` : ''}
+          <div class="flex flex-col gap-1 text-sm" style="border-top:1px solid var(--rule);padding-top:0.75rem;">
+            <div class="flex justify-between"><span>${lang === 'en' ? 'Villa nights' : 'Subtotal villa'}</span><span class="font-mono">${ui.formatRp(est.roomSubtotal)}</span></div>
+            ${est.discount ? `<div class="flex justify-between" style="color:var(--ok);"><span>${ui.esc(est.promoApplied)}</span><span class="font-mono">−${ui.formatRp(est.discount)}</span></div>` : ''}
+            ${est.addonTotal ? `<div class="flex justify-between"><span>${lang === 'en' ? 'Add-on services' : 'Layanan tambahan'}</span><span class="font-mono">${ui.formatRp(est.addonTotal)}</span></div>` : ''}
+            <div class="flex justify-between mt-2" style="border-top:1px solid var(--rule);padding-top:0.75rem;font-weight:700;">
+              <span>${lang === 'en' ? 'Estimated Total' : 'Total Estimasi'}</span>
+              <span class="font-mono">${ui.formatRp(est.grandTotal)}</span>
+            </div>
+          </div>
+          <p class="text-xs text-muted mt-2" style="margin-bottom:0;">${lang === 'en' ? 'Manual confirmation required via WhatsApp (50% deposit).' : 'Konfirmasi manual via WhatsApp setelah kode reservasi terbit (DP 50%).'}</p>`;
+      }
+
+      function initForm() {
+        const ui = window.RumahEmbunUI;
+        const data = window.loadVillaData();
+        const lang = ui.getLang();
+        const uSel = document.getElementById('res-unit');
+        uSel.innerHTML = data.units.map(u => `<option value="${ui.esc(u.id)}">${ui.esc(ui.t(u.name))} — ${ui.formatRp(u.baseRate)}/${lang === 'en' ? 'night' : 'malam'}</option>`).join('');
+        if (qs.get('unit') && data.units.some(u => u.id === qs.get('unit'))) uSel.value = qs.get('unit');
+        if (qs.get('in')) document.getElementById('res-in').value = qs.get('in');
+        if (qs.get('out')) document.getElementById('res-out').value = qs.get('out');
+        if (qs.get('promo')) document.getElementById('res-promo').value = qs.get('promo');
+
+        document.getElementById('res-addons').innerHTML = data.addons.map(a => `
+          <label class="flex justify-between items-center" style="border:1px solid var(--rule);padding:0.7rem 0.9rem;cursor:pointer;">
+            <span class="flex items-center gap-2"><input type="checkbox" data-addon-cb value="${ui.esc(a.id)}" /> <span>${ui.esc(ui.t(a.name))}</span></span>
+            <span class="font-mono text-xs text-muted">${ui.formatRp(a.price)}</span>
+          </label>
+        `).join('');
+        document.querySelectorAll('[data-addon-cb]').forEach(cb => cb.addEventListener('change', updateEstimate));
+        document.getElementById('contact-addr').textContent = data.villa.address + ' · ' + data.villa.phone;
+        document.getElementById('spam-label').textContent = (lang === 'en' ? 'Anti-spam check: ' : 'Verifikasi anti-spam: ') + `${spamA} + ${spamB} = ?`;
+
+        const mountCal = () => window.mountVillaCalendar(document.getElementById('res-calendar'), uSel.value, {
+          checkIn: document.getElementById('res-in').value,
+          checkOut: document.getElementById('res-out').value,
+          onSelect: (cin, cout) => {
+            if (cin) document.getElementById('res-in').value = cin;
+            if (cout) document.getElementById('res-out').value = cout;
+            updateEstimate();
+          }
+        });
+        uSel.addEventListener('change', () => { mountCal(); updateEstimate(); });
+        document.getElementById('res-in').addEventListener('change', updateEstimate);
+        document.getElementById('res-out').addEventListener('change', updateEstimate);
+        document.getElementById('res-promo').addEventListener('input', updateEstimate);
+        mountCal();
+        updateEstimate();
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        initForm();
+        document.getElementById('to-step-2').addEventListener('click', () => {
+          const ui = window.RumahEmbunUI;
+          const data = window.loadVillaData();
+          const unit = data.units.find(u => u.id === document.getElementById('res-unit').value);
+          const cin = document.getElementById('res-in').value;
+          const cout = document.getElementById('res-out').value;
+          const guests = Number(document.getElementById('res-guests').value || 1);
+          const err = document.getElementById('err-step-1');
+          const avail = window.RumahEmbunCalc.checkAvailability(unit, cin, cout, data.reservations);
+          if (!avail.ok) {
+            err.textContent = ui.getLang() === 'en' ? 'Please choose a valid available date range without overlap.' : 'Pilih rentang tanggal valid yang tidak bertabrakan dengan jadwal terisi atau kebersihan.';
+            return;
+          }
+          if (guests > unit.maxGuests) {
+            err.textContent = ui.getLang() === 'en' ? `Maximum capacity for this unit is ${unit.maxGuests} guests.` : `Kapasitas maksimal unit ini adalah ${unit.maxGuests} tamu.`;
+            return;
+          }
+          err.textContent = ''; setStep(2); updateEstimate();
+        });
+        document.getElementById('back-step-1').addEventListener('click', () => setStep(1));
+        document.getElementById('to-step-3').addEventListener('click', () => setStep(3));
+        document.getElementById('back-step-2').addEventListener('click', () => setStep(2));
+
+        document.getElementById('res-form').addEventListener('submit', e => {
+          e.preventDefault();
+          const ui = window.RumahEmbunUI;
+          const lang = ui.getLang();
+          if (e.target.website_url.value) return; // Anti-spam honeypot
+          const err = document.getElementById('err-step-3');
+          const name = document.getElementById('res-name').value.trim();
+          const email = document.getElementById('res-email').value.trim();
+          const phone = document.getElementById('res-phone').value.trim();
+          const spam = Number(document.getElementById('res-spam').value);
+          if (!name || !email.includes('@') || phone.replace(/\D/g, '').length < 8) {
+            err.textContent = lang === 'en' ? 'Please fill in valid name, email, and WhatsApp number.' : 'Lengkapi nama, email, dan nomor WhatsApp yang valid.';
+            return;
+          }
+          if (spam !== spamA + spamB) {
+            err.textContent = lang === 'en' ? 'Verification answer is incorrect.' : 'Jawaban verifikasi anti-spam tidak sesuai.';
+            return;
+          }
+          const data = window.loadVillaData();
+          const unit = data.units.find(u => u.id === document.getElementById('res-unit').value);
+          const cin = document.getElementById('res-in').value;
+          const cout = document.getElementById('res-out').value;
+          const avail = window.RumahEmbunCalc.checkAvailability(unit, cin, cout, data.reservations);
+          if (!avail.ok) {
+            err.textContent = lang === 'en' ? 'Selected dates were just blocked. Please pick new dates.' : 'Tanggal yang dipilih sudah terisi. Silakan pilih tanggal lain.';
+            return;
+          }
+          const est = window.RumahEmbunCalc.estimateStay(unit, cin, cout, getSelectedAddons(), data.addons, data.seasonalRates, document.getElementById('res-promo').value);
+          const code = 'RE-2026-' + String(data.reservations.length + 1).padStart(3, '0');
+          const addonNames = est.addons.map(a => ui.t(a.name));
+          data.reservations.unshift({
+            id: code, guest: name, email, phone, unitId: unit.id, unitName: unit.name.id,
+            checkIn: cin, checkOut: cout, guests: Number(document.getElementById('res-guests').value || 2),
+            addons: addonNames, estimate: est.grandTotal, status: 'permintaan',
+            notes: document.getElementById('res-notes').value.trim(),
+            createdAt: new Date().toISOString().slice(0, 10)
+          });
+          data.activityLog.unshift({ time: new Date().toISOString().slice(0, 16).replace('T', ' '), actor: 'Website Demo', text: `Permintaan reservasi baru: ${code} (${unit.name.id})` });
+          window.saveVillaData(data);
+
+          const waText = `Halo Rumah Embun, saya mengajukan permintaan reservasi:\nKode: ${code}\nUnit: ${unit.name.id}\nTanggal: ${cin} s/d ${cout}\nTamu: ${document.getElementById('res-guests').value}\nLayanan: ${addonNames.join(', ') || '-'}\nEstimasi: ${ui.formatRp(est.grandTotal)}\nNama: ${name}`;
+          const waUrl = `https://wa.me/${data.villa.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(waText)}`;
+          const box = document.getElementById('res-success');
+          box.classList.remove('hidden');
+          box.innerHTML = `<p class="eyebrow" style="color:var(--ok);">${lang === 'en' ? 'Request Saved (Demo)' : 'Permintaan Tersimpan (Demo)'}</p>
+            <h2 class="card-title">${lang === 'en' ? 'Booking Code:' : 'Kode Reservasi:'} <span class="font-mono">${code}</span></h2>
+            <p class="text-sm mt-1">${lang === 'en' ? 'Your dates are held in this local demo calendar. Forward your summary to WhatsApp for manual confirmation.' : 'Tanggal Anda telah ditandai pada kalender demo lokal. Lanjutkan ke WhatsApp untuk konfirmasi manual.'}</p>
+            <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm mt-2">${lang === 'en' ? 'Send to WhatsApp' : 'Teruskan ke WhatsApp'}</a>`;
+          document.getElementById('res-form').classList.add('hidden');
+          updateEstimate();
+          ui.toast((lang === 'en' ? 'Reservation saved: ' : 'Kode reservasi diterbitkan: ') + code);
+        });
+
+        document.getElementById('lookup-btn').addEventListener('click', () => {
+          const ui = window.RumahEmbunUI;
+          const lang = ui.getLang();
+          const q = document.getElementById('lookup-code').value.trim().toUpperCase();
+          const data = window.loadVillaData();
+          const found = data.reservations.find(r => r.id.toUpperCase() === q);
+          const out = document.getElementById('lookup-result');
+          if (!found) {
+            out.innerHTML = `<p style="color:var(--err);margin:0;">${lang === 'en' ? 'Booking code not found.' : 'Kode reservasi tidak ditemukan.'}</p>`;
+            return;
+          }
+          const labels = { permintaan: 'Permintaan Baru', konfirmasi: 'Terkonfirmasi', menginap: 'Sedang Menginap', pembersihan: 'Pembersihan Unit', batal: 'Dibatalkan' };
+          out.innerHTML = `<div style="border-top:1px solid var(--rule);padding-top:0.65rem;">
+            <strong class="font-mono">${ui.esc(found.id)}</strong> · <span class="status-text status-${ui.esc(found.status)}">${labels[found.status] || found.status}</span>
+            <div class="text-xs text-secondary mt-1">${ui.esc(found.unitName)} · ${ui.esc(found.checkIn)} → ${ui.esc(found.checkOut)}</div>
+            <div class="text-xs font-mono text-muted mt-1">${ui.formatRp(found.estimate)}</div>
+          </div>`;
+        });
+      });
+      document.addEventListener('re:langchange', initForm);
+    })();
+  </script>
+</body>
+</html>

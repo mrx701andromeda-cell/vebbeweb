@@ -1,0 +1,29 @@
+KONFIGURASI DAN INTEGRASI SUPABASE — RUMAH EMBUN
+=================================================
+
+Mode bawaan saat ini adalah DEMO (localStorage). Jangan mengklaim sistem cloud sudah aktif sebelum menyelesaikan langkah berikut.
+
+1. BUAT PROYEK SUPABASE BARU
+   - Daftar/masuk ke https://supabase.com lalu buat proyek baru (pilih region Singapura).
+   - Catat Project URL dan anon public key (JANGAN pernah menaruh service_role key di frontend).
+
+2. JALANKAN SKEMA DATABASE & RLS
+   Buka menu SQL Editor di dashboard Supabase, lalu jalankan berurutan:
+   a) database/schema.sql   (membuat tabel + constraint no_double_booking dengan btree_gist)
+   b) database/policies.sql (mengaktifkan Row Level Security untuk 1 akun admin)
+   c) database/seed.sql     (memasukkan 4 unit contoh, tarif musiman, layanan & 6 foto)
+
+   *PENTING*: Pada policies.sql, ganti 'admin@domain-villa-anda.com' dengan email admin asli Anda.
+
+3. BUAT 1 AKUN ADMIN
+   - Buka Authentication -> Users -> Add user.
+   - Masukkan email admin yang sama persis dengan yang ditulis di policies.sql dan buat kata sandi kuat.
+   - Aktifkan SMTP / Email Templates agar fitur "Lupa password" dapat mengirim tautan reset.
+
+4. SAMBUNGKAN FRONTEND
+   - Salin assets/js/config.example.js dan isi url & anonKey Supabase Anda.
+   - Ubah mode dari 'demo' menjadi 'supabase' saat backend adapter telah diaktifkan.
+
+5. ANALITIK & VERIFIKASI SEO
+   - Isi ga4MeasurementId, googleSiteVerification, dan metaPixelId sesuai kebutuhan.
+   - Daftarkan domain-villa-anda.com/sitemap.xml ke Google Search Console setelah website online.

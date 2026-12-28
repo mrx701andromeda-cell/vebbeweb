@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tipe Villa &amp; Unit — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Daftar lengkap 4 paviliun privat Rumah Embun dengan filter kategori, pengurutan tarif, perbandingan hingga 3 unit, daftar favorit, dan cek ketersediaan." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/tipe-villa-unit.html" />
+  <meta property="og:title" content="Tipe Villa &amp; Unit — Rumah Embun" />
+  <meta property="og:description" content="Pilih paviliun 1 hingga 3 kamar tidur dengan kolam privat dan pemandangan lembah." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Tipe Villa &amp; Unit" data-i18n-en="Villa Units">Tipe Villa &amp; Unit</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Koleksi Paviliun" data-i18n-en="Unit Collection">Koleksi Paviliun</p>
+        <h1 class="page-title" data-i18n-id="Tipe Villa &amp; Unit Privat" data-i18n-en="Private Villa Types &amp; Units">Tipe Villa &amp; Unit Privat</h1>
+        <p class="lead mt-2" style="max-width:60ch;" data-i18n-id="Saring berdasarkan kebutuhan pasangan atau keluarga, simpan unit favorit, dan bandingkan hingga 3 paviliun sekaligus." data-i18n-en="Filter by couple or family stays, save favorites, and compare up to 3 pavilions side by side.">Saring berdasarkan kebutuhan pasangan atau keluarga, simpan unit favorit, dan bandingkan hingga 3 paviliun sekaligus.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="tab-group" id="unit-filters">
+            <button type="button" class="tab-btn active" data-filter="all" data-i18n-id="Semua Unit" data-i18n-en="All Units">Semua Unit</button>
+            <button type="button" class="tab-btn" data-filter="pasangan" data-i18n-id="Pasangan (1 Kamar)" data-i18n-en="Couples (1 BR)">Pasangan (1 Kamar)</button>
+            <button type="button" class="tab-btn" data-filter="keluarga" data-i18n-id="Keluarga (2–3 Kamar)" data-i18n-en="Families (2–3 BR)">Keluarga (2–3 Kamar)</button>
+            <button type="button" class="tab-btn" data-filter="fav" data-i18n-id="Favorit Saya" data-i18n-en="Saved">Favorit Saya</button>
+          </div>
+          <div class="flex items-center gap-1">
+            <label for="unit-sort" class="text-xs text-muted" data-i18n-id="Urutkan:" data-i18n-en="Sort:">Urutkan:</label>
+            <select id="unit-sort" class="select" style="width:auto;padding-block:0.42rem;font-size:0.82rem;">
+              <option value="rate-asc" data-i18n-id="Tarif Terendah" data-i18n-en="Lowest Rate">Tarif Terendah</option>
+              <option value="rate-desc" data-i18n-id="Tarif Tertinggi" data-i18n-en="Highest Rate">Tarif Tertinggi</option>
+              <option value="size-desc" data-i18n-id="Paling Luas" data-i18n-en="Largest Area">Paling Luas</option>
+              <option value="guests-desc" data-i18n-id="Kapasitas Terbesar" data-i18n-en="Most Guests">Kapasitas Terbesar</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-12" id="units-grid"></div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let curFilter = 'all';
+      let curSort = 'rate-asc';
+      function renderUnits() {
+        const ui = window.RumahEmbunUI;
+        const favs = window.RumahEmbunFav.getFavs();
+        const cmp = window.RumahEmbunFav.getCompare();
+        const lang = ui.getLang();
+        let list = window.loadVillaData().units.slice();
+        if (curFilter === 'fav') list = list.filter(u => favs.includes(u.id));
+        else if (curFilter !== 'all') list = list.filter(u => u.category === curFilter);
+        if (curSort === 'rate-asc') list.sort((a, b) => a.baseRate - b.baseRate);
+        if (curSort === 'rate-desc') list.sort((a, b) => b.baseRate - a.baseRate);
+        if (curSort === 'size-desc') list.sort((a, b) => b.areaSqm - a.areaSqm);
+        if (curSort === 'guests-desc') list.sort((a, b) => b.maxGuests - a.maxGuests);
+
+        const grid = document.getElementById('units-grid');
+        if (!list.length) {
+          grid.innerHTML = `<div class="col-span-12 admin-card"><p class="text-secondary" style="margin:0;">${lang === 'en' ? 'No saved units yet.' : 'Belum ada unit pada daftar favorit Anda.'}</p></div>`;
+          return;
+        }
+        grid.innerHTML = list.map(u => {
+          const isFav = favs.includes(u.id);
+          const isCmp = cmp.includes(u.id);
+          return `<article class="col-span-6 lg-col-12 villa-card">
+            <div class="media-frame ratio-16-9">
+              <img src="../assets/images/${ui.esc(u.image)}" alt="${ui.esc(ui.t(u.name))}" loading="lazy" />
+            </div>
+            <div class="villa-card-body">
+              <div class="meta-line">
+                <span>${u.bedrooms} ${lang === 'en' ? 'BR' : 'Kamar'}</span><span class="meta-sep">·</span>
+                <span>${u.bathrooms} ${lang === 'en' ? 'Bath' : 'KM'}</span><span class="meta-sep">·</span>
+                <span>${lang === 'en' ? 'Max' : 'Maks.'} ${u.maxGuests}</span><span class="meta-sep">·</span>
+                <span class="font-mono">${u.areaSqm} m²</span>
+              </div>
+              <h2 class="card-title">${ui.esc(ui.t(u.name))}</h2>
+              <p class="text-sm text-secondary" style="margin:0;">${ui.esc(ui.t(u.summary))}</p>
+              <p class="text-xs text-muted" style="margin:0;">${ui.esc(ui.t(u.pool))} · ${ui.esc(ui.t(u.view))}</p>
+              <div class="flex flex-wrap gap-1 mt-1">
+                <button type="button" class="tab-btn ${isFav ? 'active' : ''}" data-fav="${ui.esc(u.id)}">${isFav ? (lang === 'en' ? 'Saved' : 'Tersimpan') : (lang === 'en' ? 'Save' : 'Favorit')}</button>
+                <button type="button" class="tab-btn ${isCmp ? 'active' : ''}" data-cmp="${ui.esc(u.id)}">${isCmp ? (lang === 'en' ? 'Selected' : 'Dipilih') : (lang === 'en' ? 'Compare' : 'Bandingkan')}</button>
+              </div>
+              <div class="villa-card-foot">
+                <div>
+                  <span class="text-xs text-muted">${lang === 'en' ? 'Base rate / night (sample)' : 'Tarif dasar / malam (contoh)'}</span>
+                  <div class="font-mono font-semibold">${ui.formatRp(u.baseRate)}</div>
+                </div>
+                <div class="flex gap-1">
+                  <a href="detail-unit-villa.html?slug=${encodeURIComponent(u.slug)}" class="btn btn-outline btn-sm">${lang === 'en' ? 'Details & Calendar' : 'Detail & Kalender'}</a>
+                  <a href="kontak-reservasi.html?unit=${encodeURIComponent(u.id)}" class="btn btn-primary btn-sm">${lang === 'en' ? 'Book' : 'Pesan'}</a>
+                </div>
+              </div>
+            </div>
+          </article>`;
+        }).join('');
+
+        grid.querySelectorAll('[data-fav]').forEach(b => b.addEventListener('click', () => {
+          window.RumahEmbunFav.toggleFav(b.dataset.fav); renderUnits();
+        }));
+        grid.querySelectorAll('[data-cmp]').forEach(b => b.addEventListener('click', () => {
+          window.RumahEmbunFav.toggleCompare(b.dataset.cmp); renderUnits();
+        }));
+      }
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('#unit-filters .tab-btn').forEach(b => b.addEventListener('click', () => {
+          document.querySelectorAll('#unit-filters .tab-btn').forEach(x => x.classList.remove('active'));
+          b.classList.add('active'); curFilter = b.dataset.filter; renderUnits();
+        }));
+        document.getElementById('unit-sort').addEventListener('change', e => { curSort = e.target.value; renderUnits(); });
+        renderUnits();
+      });
+      document.addEventListener('re:langchange', renderUnits);
+      document.addEventListener('re:comparechange', renderUnits);
+    })();
+  </script>
+</body>
+</html>

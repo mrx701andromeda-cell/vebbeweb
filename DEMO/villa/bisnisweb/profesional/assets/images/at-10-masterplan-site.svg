@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Sanctuary Site Masterplan">
+  <defs>
+    <pattern id="grid_AT-10" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E9DFE1" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="640" fill="#FAF6F5"/>
+  <rect width="960" height="640" fill="url(#grid_AT-10)"/>
+  <rect x="36" y="36" width="888" height="568" fill="none" stroke="#D8CBCD" stroke-width="1"/>
+  <line x1="36" y1="108" x2="924" y2="108" stroke="#D8CBCD" stroke-width="1"/>
+  <line x1="36" y1="548" x2="924" y2="548" stroke="#D8CBCD" stroke-width="1"/>
+  <text x="60" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#3B1F36" letter-spacing="0.4">Sanctuary Site Masterplan</text>
+  <text x="60" y="94" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#675C61" letter-spacing="1.6">CONTOUR TERRACING & PAVILION ORIENTATION · DEMO SITE</text>
+  <text x="900" y="78" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#3B1F36" letter-spacing="1.8">AT-10</text>
+  <text x="60" y="582" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.2">AWAN TEDUH VILLA · ILLUSTRATIVE ARCHITECTURAL PLATE (DEMO)</text>
+  <text x="900" y="582" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.2">SCALE NTS · ID / EN</text>
+  <!-- Contour curves -->
+  <path d="M 80 460 Q 320 380 560 440 T 880 390" fill="none" stroke="#E6C6C9" stroke-width="1.5"/>
+  <path d="M 80 400 Q 340 310 580 370 T 880 310" fill="none" stroke="#E6C6C9" stroke-width="1.2"/>
+  <path d="M 80 340 Q 360 250 600 300 T 880 245" fill="none" stroke="#E6C6C9" stroke-width="1.2"/>
+  <path d="M 80 265 Q 340 190 590 225 T 880 185" fill="none" stroke="#D8CBCD" stroke-width="1"/>
+  <!-- Stepping path -->
+  <path d="M 140 490 L 290 420 L 440 375 L 595 315 L 760 235" fill="none" stroke="#3B1F36" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <!-- Pavilions -->
+  <rect x="108" y="465" width="90" height="44" fill="#3B1F36"/>
+  <text x="153" y="491" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#FAF6F5" letter-spacing="0.8">ARRIVAL</text>
+
+  <rect x="255" y="388" width="110" height="58" fill="#FAF6F5" stroke="#3B1F36" stroke-width="2"/>
+  <text x="310" y="415" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" fill="#3B1F36">Kabut 1BR</text>
+  <text x="310" y="432" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#675C61">EL. +612 M</text>
+
+  <rect x="398" y="330" width="126" height="62" fill="#FAF6F5" stroke="#3B1F36" stroke-width="2"/>
+  <text x="461" y="358" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" fill="#3B1F36">Lembah 2BR</text>
+  <text x="461" y="375" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#675C61">EL. +618 M</text>
+
+  <rect x="546" y="266" width="136" height="66" fill="#EFE1E3" stroke="#3B1F36" stroke-width="2"/>
+  <text x="614" y="295" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" fill="#3B1F36">Puncak 3BR</text>
+  <text x="614" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#675C61">EL. +625 M</text>
+
+  <rect x="702" y="186" width="150" height="74" fill="#3B1F36" fill-opacity="0.12" stroke="#3B1F36" stroke-width="2"/>
+  <text x="777" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#3B1F36">Estate Awan 4BR</text>
+  <text x="777" y="238" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#3B1F36">EL. +634 M · RIDGE</text>
+
+  <!-- Legend -->
+  <text x="76" y="168" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#3B1F36" letter-spacing="1.2">VALLEY VIEW ORIENTATION: EAST / SUNRISE</text>
+  <text x="76" y="190" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#675C61">Min. 18 m buffer between pavilions for acoustic privacy.</text>
+
+</svg>

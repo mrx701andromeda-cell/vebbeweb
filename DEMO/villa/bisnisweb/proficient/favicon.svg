@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Savana Sembada">
+  <rect width="64" height="64" rx="32" fill="#1D4ED8"/>
+  <path d="M10 34C18 18 46 18 54 34" fill="none" stroke="#F6F8FB" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M14 42C22 28 42 28 50 42" fill="none" stroke="#F6F8FB" stroke-width="2" stroke-opacity="0.3"/>
+  <circle cx="32" cy="32" r="14" fill="#F6F8FB"/>
+  <text x="32" y="38" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="18" fill="#1D4ED8">S</text>
+</svg>

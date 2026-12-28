@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri Villa — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Galeri foto per ruangan Rumah Embun (eksterior, kamar tidur, kolam, ruang tamu, kamar mandi spa, dan kuliner) lengkap dengan lightbox dan 3 video tur." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/galeri-villa.html" />
+  <meta property="og:title" content="Galeri Villa — Rumah Embun" />
+  <meta property="og:description" content="Lihat suasana interior dan eksterior Rumah Embun dari fajar hingga senja." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Galeri Villa" data-i18n-en="Gallery">Galeri Villa</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Dokumentasi Visual · 6/30 Foto Unik" data-i18n-en="Visual Journal · 6/30 Unique Photos">Dokumentasi Visual · 6/30 Foto Unik</p>
+        <h1 class="page-title" data-i18n-id="Galeri per Ruangan &amp; Film Suasana" data-i18n-en="Room-by-Room Gallery &amp; Films">Galeri per Ruangan &amp; Film Suasana</h1>
+        <p class="lead mt-2" style="max-width:58ch;" data-i18n-id="Klik foto untuk memperbesar tampilan dalam lightbox. Sisa kuota foto dapat ditambahkan melalui panel admin." data-i18n-en="Click any photograph to open the fullscreen lightbox. Remaining photo slots can be uploaded in the admin panel.">Klik foto untuk memperbesar tampilan dalam lightbox. Sisa kuota foto dapat ditambahkan melalui panel admin.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tab-group mb-3" id="gal-tabs">
+          <button type="button" class="tab-btn active" data-room="all" data-i18n-id="Semua Ruangan" data-i18n-en="All Spaces">Semua Ruangan</button>
+          <button type="button" class="tab-btn" data-room="eksterior" data-i18n-id="Eksterior" data-i18n-en="Exterior">Eksterior</button>
+          <button type="button" class="tab-btn" data-room="kamar" data-i18n-id="Kamar Tidur" data-i18n-en="Bedrooms">Kamar Tidur</button>
+          <button type="button" class="tab-btn" data-room="kolam" data-i18n-id="Kolam &amp; Taman" data-i18n-en="Pool &amp; Garden">Kolam &amp; Taman</button>
+          <button type="button" class="tab-btn" data-room="ruang-tamu" data-i18n-id="Ruang Keluarga" data-i18n-en="Living Pavilion">Ruang Keluarga</button>
+          <button type="button" class="tab-btn" data-room="kamar-mandi" data-i18n-id="Kamar Mandi" data-i18n-en="Bathroom">Kamar Mandi</button>
+          <button type="button" class="tab-btn" data-room="kuliner" data-i18n-id="Kuliner &amp; Teras" data-i18n-en="Dining Terrace">Kuliner &amp; Teras</button>
+        </div>
+        <div class="grid-12" id="gal-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Video Tur · Maks. 3 Embed" data-i18n-en="Tour Films · Max 3 Embeds">Video Tur · Maks. 3 Embed</p>
+        <h2 class="section-title mb-3" data-i18n-id="Menyusuri Suasana Rumah Embun" data-i18n-en="Walkthrough Films">Menyusuri Suasana Rumah Embun</h2>
+        <div class="grid-12" id="gal-videos"></div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    (function () {
+      let room = 'all';
+      function renderGal() {
+        const ui = window.RumahEmbunUI;
+        const data = window.loadVillaData();
+        const items = room === 'all' ? data.gallery : data.gallery.filter(g => g.room === room);
+        document.getElementById('gal-grid').innerHTML = items.map(g => `
+          <figure class="col-span-4 lg-col-6 sm-col-12" style="margin:0;">
+            <div class="media-frame ratio-4-3" style="cursor:zoom-in;" data-lb="../assets/images/${ui.esc(g.image)}" data-cap="${ui.esc(ui.t(g.caption))}">
+              <img src="../assets/images/${ui.esc(g.image)}" alt="${ui.esc(ui.t(g.caption))}" loading="lazy" />
+            </div>
+            <figcaption class="fig-caption"><span>${ui.esc(ui.t(g.caption))}</span></figcaption>
+          </figure>
+        `).join('');
+        document.querySelectorAll('[data-lb]').forEach(el => el.addEventListener('click', () => window.openVillaLightbox(el.dataset.lb, el.dataset.cap)));
+
+        document.getElementById('gal-videos').innerHTML = data.videos.map(v => `
+          <div class="col-span-4 lg-col-12">
+            <div class="video-facade" data-video-id="${ui.esc(v.youtubeId)}">
+              <img src="../assets/images/${ui.esc(v.thumb)}" alt="${ui.esc(ui.t(v.title))}" loading="lazy" />
+              <div class="video-play-btn" aria-label="Putar video">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+              </div>
+            </div>
+            <div class="fig-caption"><span>${ui.esc(ui.t(v.title))}</span><span class="font-mono">${ui.esc(v.duration)}</span></div>
+          </div>
+        `).join('');
+        ui.bindVideoFacades();
+      }
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('#gal-tabs .tab-btn').forEach(b => b.addEventListener('click', () => {
+          document.querySelectorAll('#gal-tabs .tab-btn').forEach(x => x.classList.remove('active'));
+          b.classList.add('active'); room = b.dataset.room; renderGal();
+        }));
+        renderGal();
+      });
+      document.addEventListener('re:langchange', renderGal);
+    })();
+  </script>
+</body>
+</html>

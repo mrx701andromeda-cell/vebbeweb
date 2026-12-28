@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Additional Services — Lead Times">
+  <defs>
+    <pattern id="grid_AT-13" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E9DFE1" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="640" fill="#FAF6F5"/>
+  <rect width="960" height="640" fill="url(#grid_AT-13)"/>
+  <rect x="36" y="36" width="888" height="568" fill="none" stroke="#D8CBCD" stroke-width="1"/>
+  <line x1="36" y1="108" x2="924" y2="108" stroke="#D8CBCD" stroke-width="1"/>
+  <line x1="36" y1="548" x2="924" y2="548" stroke="#D8CBCD" stroke-width="1"/>
+  <text x="60" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#3B1F36" letter-spacing="0.4">Additional Services — Lead Times</text>
+  <text x="60" y="94" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#675C61" letter-spacing="1.6">HOUSEKEEPING, TRANSFER, BREAKFAST & PRIVATE CHEF SCHEDULE</text>
+  <text x="900" y="78" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#3B1F36" letter-spacing="1.8">AT-13</text>
+  <text x="60" y="582" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.2">AWAN TEDUH VILLA · ILLUSTRATIVE ARCHITECTURAL PLATE (DEMO)</text>
+  <text x="900" y="582" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.2">SCALE NTS · ID / EN</text>
+  <rect x="64" y="148" width="832" height="52" fill="#3B1F36"/>
+  <text x="90" y="179" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#FAF6F5" letter-spacing="1.4">SERVICE</text>
+  <text x="410" y="179" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#FAF6F5" letter-spacing="1.4">HOURS</text>
+  <text x="615" y="179" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#FAF6F5" letter-spacing="1.4">ADVANCE NOTICE</text>
+  <text x="866" y="179" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#E6C6C9" letter-spacing="1.4">DEMO STATUS</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12.5">
+    <rect x="64" y="200" width="832" height="62" fill="#FAF6F5" stroke="#D8CBCD" stroke-width="0.8"/>
+    <text x="90" y="236" fill="#3B1F36" font-weight="600">01. In-Villa Artisan Breakfast</text>
+    <text x="410" y="236" fill="#231E21">07:00 – 10:30</text>
+    <text x="615" y="236" fill="#675C61">Evening prior (20:00)</text>
+    <text x="866" y="236" text-anchor="end" fill="#3B1F36">Included / Custom</text>
+
+    <rect x="64" y="262" width="832" height="62" fill="#F3ECEC" stroke="#D8CBCD" stroke-width="0.8"/>
+    <text x="90" y="298" fill="#3B1F36" font-weight="600">02. Daily Housekeeping &amp; Turndown</text>
+    <text x="410" y="298" fill="#231E21">09:00 – 18:00</text>
+    <text x="615" y="298" fill="#675C61">Scheduled at check-in</text>
+    <text x="866" y="298" text-anchor="end" fill="#3B1F36">Included</text>
+
+    <rect x="64" y="324" width="832" height="62" fill="#FAF6F5" stroke="#D8CBCD" stroke-width="0.8"/>
+    <text x="90" y="360" fill="#3B1F36" font-weight="600">03. Private Airport Transfer (DPS)</text>
+    <text x="410" y="360" fill="#231E21">By flight schedule</text>
+    <text x="615" y="360" fill="#675C61">Min. 24 hours prior</text>
+    <text x="866" y="360" text-anchor="end" fill="#675C61">Add-on Request</text>
+
+    <rect x="64" y="386" width="832" height="62" fill="#F3ECEC" stroke="#D8CBCD" stroke-width="0.8"/>
+    <text x="90" y="422" fill="#3B1F36" font-weight="600">04. Private Chef — Slow Dinner</text>
+    <text x="410" y="422" fill="#231E21">18:00 – 21:30</text>
+    <text x="615" y="422" fill="#675C61">Min. 48 hours prior</text>
+    <text x="866" y="422" text-anchor="end" fill="#675C61">Add-on Request</text>
+
+    <rect x="64" y="448" width="832" height="62" fill="#FAF6F5" stroke="#D8CBCD" stroke-width="0.8"/>
+    <text x="90" y="484" fill="#3B1F36" font-weight="600">05. Same-Day Pressing &amp; Laundry</text>
+    <text x="410" y="484" fill="#231E21">08:00 – 17:00</text>
+    <text x="615" y="484" fill="#675C61">Drop-off by 10:00</text>
+    <text x="866" y="484" text-anchor="end" fill="#675C61">Per item rate</text>
+  </g>
+
+</svg>

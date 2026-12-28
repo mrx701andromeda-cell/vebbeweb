@@ -1,0 +1,13 @@
+CHECKLIST SEBELUM PUBLIKASI — RUMAH EMBUN
+==========================================
+
+[ ] 1. Ganti seluruh identitas contoh "(Contoh)" dengan nama brand, legalitas, alamat, telepon, email, dan WhatsApp asli villa.
+[ ] 2. Ganti 6 foto contoh di assets/images/ dengan foto asli properti (format WebP, total <= 30 foto unik).
+[ ] 3. Perbarui tarif dasar, tarif musiman, batas minimal malam, serta harga layanan tambahan sesuai operasional nyata.
+[ ] 4. Pastikan ulasan tamu di ulasan-tamu.html adalah testimoni asli yang disetujui untuk ditampilkan.
+[ ] 5. Perbarui koordinat dan tautan Google Maps di lokasi-atraksi-sekitar.html dan kontak-reservasi.html.
+[ ] 6. Ganti domain placeholder "https://domain-villa-anda.com" di robots.txt, sitemap.xml, canonical, dan og:image.
+[ ] 7. Jalankan schema.sql, policies.sql (ganti email admin!), dan seed.sql di Supabase produksi.
+[ ] 8. Uji alur reservasi lengkap: pilih tanggal -> cek bentrok jadwal ganda -> kirim -> cek status kode -> terima pesan WhatsApp.
+[ ] 9. Uji tampilan responsif di desktop, tablet, dan HP (pastikan tidak ada scroll horizontal).
+[ ] 10. Hapus akun/kredensial demo dan tombol "Masuk Langsung (Demo)" dari admin/login.html sebelum dipublikasikan ke domain resmi.

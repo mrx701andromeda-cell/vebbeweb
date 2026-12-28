@@ -1,0 +1,5 @@
+# GANTI https://GANTI-DOMAIN-FINAL.com dengan domain produksi pelanggan
+User-agent: *
+Allow: /
+
+Sitemap: https://GANTI-DOMAIN-FINAL.com/sitemap.xml

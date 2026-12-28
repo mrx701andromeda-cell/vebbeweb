@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengalaman Menginap — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Rangkaian aktivitas dan suasana tenang selama menginap di Rumah Embun: jalan pagi terasering, sarapan kabut, dan pijat rempah sore." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/pengalaman-menginap.html" />
+  <meta property="og:title" content="Pengalaman Menginap — Rumah Embun" />
+  <meta property="og:description" content="Ritme harian lambat dari matahari terbit hingga lentera senja di Ubud Utara." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Pengalaman Menginap" data-i18n-en="Experiences">Pengalaman Menginap</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Ritme Harian" data-i18n-en="Daily Rhythm">Ritme Harian</p>
+        <h1 class="page-title" data-i18n-id="Pengalaman Menginap di Tepi Lembah" data-i18n-en="Curated Moments Along the Ridge">Pengalaman Menginap di Tepi Lembah</h1>
+        <p class="lead mt-2" style="max-width:58ch;" data-i18n-id="Nikmati hari tanpa jadwal padat—cukup pilih satu pengalaman atau biarkan waktu mengalir di tepi kolam." data-i18n-en="Spend your days without rushing—choose a single quiet ritual or linger beside your pool.">Nikmati hari tanpa jadwal padat—cukup pilih satu pengalaman atau biarkan waktu mengalir di tepi kolam.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container flex flex-col gap-4" id="exp-list"></div>
+    </section>
+    <section class="section section-alt">
+      <div class="container flex flex-wrap justify-between items-center gap-3">
+        <div>
+          <h2 class="section-title" data-i18n-id="Ingin Menambahkan Layanan Khusus?" data-i18n-en="Ready to Tailor Your Stay?">Ingin Menambahkan Layanan Khusus?</h2>
+          <p class="text-sm text-secondary mt-1" style="margin-bottom:0;" data-i18n-id="Sarapan terapung, antar-jemput bandara, dan makan malam chef privat tersedia sesuai jadwal." data-i18n-en="Floating breakfast, airport transfers, and private chef dining can be added to any stay.">Sarapan terapung, antar-jemput bandara, dan makan malam chef privat tersedia sesuai jadwal.</p>
+        </div>
+        <a href="layanan-tambahan.html" class="btn btn-primary" data-i18n-id="Lihat Layanan Tambahan" data-i18n-en="View Add-on Services">Lihat Layanan Tambahan</a>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    function renderExp() {
+      const ui = window.RumahEmbunUI;
+      const data = window.loadVillaData();
+      document.getElementById('exp-list').innerHTML = data.experiences.map((e, i) => `
+        <article class="grid-12 items-center" style="border-bottom:1px solid var(--rule);padding-bottom:2.5rem;">
+          <div class="col-span-6 lg-col-12" ${i % 2 === 1 ? 'style="order:2;"' : ''}>
+            <div class="media-frame ratio-16-9"><img src="../assets/images/${ui.esc(e.image)}" alt="${ui.esc(ui.t(e.title))}" loading="lazy" /></div>
+          </div>
+          <div class="col-span-6 lg-col-12">
+            <span class="font-mono text-xs text-accent">${ui.esc(e.time)} WITA</span>
+            <h2 class="section-title mt-1">${ui.esc(ui.t(e.title))}</h2>
+            <p class="lead mt-2">${ui.esc(ui.t(e.desc))}</p>
+            <a href="kontak-reservasi.html" class="btn-ghost text-sm mt-3" style="display:inline-block;">${ui.getLang() === 'en' ? 'Include with reservation →' : 'Sertakan saat reservasi →'}</a>
+          </div>
+        </article>
+      `).join('');
+    }
+    document.addEventListener('DOMContentLoaded', renderExp);
+    document.addEventListener('re:langchange', renderExp);
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Pertanyaan yang sering diajukan seputar fasilitas villa, kapasitas tamu, konfirmasi pembayaran manual, minimal malam, dan antar-jemput bandara." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/faq.html" />
+  <meta property="og:title" content="FAQ — Rumah Embun" />
+  <meta property="og:description" content="Jawaban lengkap seputar menginap dan reservasi langsung di Rumah Embun." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current">FAQ</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Tanya Jawab" data-i18n-en="Questions &amp; Answers">Tanya Jawab</p>
+        <h1 class="page-title" data-i18n-id="Pertanyaan yang Sering Diajukan" data-i18n-en="Frequently Asked Questions">Pertanyaan yang Sering Diajukan</h1>
+        <p class="lead mt-2" style="max-width:58ch;" data-i18n-id="Jika pertanyaan Anda belum terjawab di sini, silakan kirim pesan melalui halaman Kontak &amp; Reservasi." data-i18n-en="If your question is not covered here, reach our concierge directly via the Reservation page.">Jika pertanyaan Anda belum terjawab di sini, silakan kirim pesan melalui halaman Kontak &amp; Reservasi.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container-narrow">
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    function renderFaq() {
+      const ui = window.RumahEmbunUI;
+      const data = window.loadVillaData();
+      const wrap = document.getElementById('faq-list');
+      wrap.innerHTML = data.faqs.map((f, idx) => `
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" aria-expanded="${idx === 0 ? 'true' : 'false'}" aria-controls="faq-p-${idx}">
+            <span>${ui.esc(ui.t(f.q))}</span>
+            <span>${idx === 0 ? '−' : '+'}</span>
+          </button>
+          <div id="faq-p-${idx}" class="faq-panel ${idx === 0 ? '' : 'hidden'}">${ui.esc(ui.t(f.a))}</div>
+        </div>
+      `).join('');
+      wrap.querySelectorAll('.faq-trigger').forEach(btn => btn.addEventListener('click', () => {
+        const panel = document.getElementById(btn.getAttribute('aria-controls'));
+        const open = !panel.classList.contains('hidden');
+        panel.classList.toggle('hidden', open);
+        btn.setAttribute('aria-expanded', String(!open));
+        btn.querySelector('span:last-child').textContent = open ? '+' : '−';
+      }));
+    }
+    document.addEventListener('DOMContentLoaded', renderFaq);
+    document.addEventListener('re:langchange', renderFaq);
+  </script>
+</body>
+</html>

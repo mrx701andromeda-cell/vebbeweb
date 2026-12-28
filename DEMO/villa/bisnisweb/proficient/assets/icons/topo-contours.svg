@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path d="M-80 210C120 120 260 280 480 185C700 90 880 260 1280 130" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M-80 240C140 150 280 305 510 210C740 115 900 280 1280 165" stroke="currentColor" stroke-width="1"/>
+  <path d="M-80 175C100 85 245 245 455 155C665 65 860 225 1280 95" stroke="currentColor" stroke-width="1"/>
+  <path d="M-80 140C90 50 225 205 430 120C635 35 840 185 1280 60" stroke="currentColor" stroke-width="0.9"/>
+  <path d="M-80 275C160 185 310 325 545 240C780 155 930 305 1280 205" stroke="currentColor" stroke-width="0.9"/>
+  <ellipse cx="960" cy="118" rx="92" ry="42" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 6"/>
+  <ellipse cx="220" cy="212" rx="74" ry="30" stroke="currentColor" stroke-width="0.9"/>
+</svg>

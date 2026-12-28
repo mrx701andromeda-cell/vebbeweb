@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lokasi &amp; Atraksi Sekitar — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Peta lokasi Rumah Embun di Ubud Utara (contoh), akses menuju bandara, serta daftar atraksi sawah terasering, air terjun, dan pura sekitar." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/lokasi-atraksi-sekitar.html" />
+  <meta property="og:title" content="Lokasi &amp; Atraksi Sekitar — Rumah Embun" />
+  <meta property="og:description" content="Temukan jarak berkendara ke sawah terasering, air terjun, dan pusat seni sekitar." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Lokasi &amp; Atraksi Sekitar" data-i18n-en="Location &amp; Nearby">Lokasi &amp; Atraksi Sekitar</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Akses &amp; Peta · Contoh" data-i18n-en="Access &amp; Map · Sample">Akses &amp; Peta · Contoh</p>
+        <h1 class="page-title" data-i18n-id="Lokasi &amp; Atraksi di Sekitar Lembah" data-i18n-en="Location &amp; Nearby Destinations">Lokasi &amp; Atraksi di Sekitar Lembah</h1>
+        <p class="lead mt-2" style="max-width:60ch;" data-i18n-id="Klik lokasi mana saja di daftar sebelah kanan untuk memperbarui peta interaktif dan estimasi waktu tempuh." data-i18n-en="Select any destination below to switch the interactive map and review approximate drive times.">Klik lokasi mana saja di daftar sebelah kanan untuk memperbarui peta interaktif dan estimasi waktu tempuh.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-12 items-start">
+          <div class="col-span-7 lg-col-12">
+            <div class="media-frame ratio-16-9" style="background:var(--bg-alt);">
+              <iframe id="loc-map" title="Peta Lokasi Rumah Embun" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:100%;border:0;" src="https://maps.google.com/maps?q=Ubud+Bali&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+            </div>
+            <div class="fig-caption">
+              <span id="loc-map-label">Rumah Embun (Alamat Contoh) — Keliki, Ubud Utara, Bali</span>
+              <span class="font-mono">-8.4631, 115.2634</span>
+            </div>
+          </div>
+          <div class="col-span-5 lg-col-12 flex flex-col gap-2" id="loc-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    function renderLoc() {
+      const ui = window.RumahEmbunUI;
+      const data = window.loadVillaData();
+      const mapEl = document.getElementById('loc-map');
+      const lbl = document.getElementById('loc-map-label');
+      document.getElementById('loc-list').innerHTML = data.attractions.map(at => `
+        <button type="button" class="bento-card" style="text-align:left;width:100%;" data-q="${ui.esc(at.mapQuery)}" data-name="${ui.esc(ui.t(at.name))}">
+          <div>
+            <span class="font-mono text-xs text-accent">${ui.esc(at.distance)}</span>
+            <h2 class="card-title mt-1">${ui.esc(ui.t(at.name))}</h2>
+            <p class="text-sm text-secondary mt-1" style="margin-bottom:0;">${ui.esc(ui.t(at.desc))}</p>
+          </div>
+        </button>
+      `).join('');
+      document.querySelectorAll('#loc-list button').forEach(b => b.addEventListener('click', () => {
+        mapEl.src = 'https://maps.google.com/maps?q=' + b.dataset.q + '&t=&z=14&ie=UTF8&iwloc=&output=embed';
+        lbl.textContent = b.dataset.name;
+      }));
+    }
+    document.addEventListener('DOMContentLoaded', renderLoc);
+    document.addEventListener('re:langchange', renderLoc);
+  </script>
+</body>
+</html>

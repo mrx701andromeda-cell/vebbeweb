@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paket &amp; Penawaran — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Pilihan paket menginap pasangan, keluarga, dan rombongan privat di Rumah Embun lengkap dengan tabel perbandingan benefit dan tarif musiman (contoh)." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/paket-penawaran.html" />
+  <meta property="og:title" content="Paket &amp; Penawaran — Rumah Embun" />
+  <meta property="og:description" content="Bandingkan paket menginap, benefit, periode berlaku, dan ketentuan reservasi." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Paket &amp; Penawaran" data-i18n-en="Stay Packages">Paket &amp; Penawaran</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Paket Menginap · Contoh" data-i18n-en="Curated Packages · Sample">Paket Menginap · Contoh</p>
+        <h1 class="page-title" data-i18n-id="Paket &amp; Perbandingan Tarif" data-i18n-en="Stay Packages &amp; Rate Comparison">Paket &amp; Perbandingan Tarif</h1>
+        <p class="lead mt-2" style="max-width:60ch;" data-i18n-id="Seluruh tarif di bawah ini merupakan data contoh demonstrasi. Pembayaran dikonfirmasi secara manual setelah kode reservasi diterbitkan." data-i18n-en="All rates shown below are illustrative demo values. Payments are confirmed manually after your booking code is issued.">Seluruh tarif di bawah ini merupakan data contoh demonstrasi. Pembayaran dikonfirmasi secara manual setelah kode reservasi diterbitkan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-12" id="pkg-cards"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Perbandingan Cepat" data-i18n-en="Side-by-Side Comparison">Perbandingan Cepat</p>
+        <h2 class="section-title mb-3" data-i18n-id="Tabel Benefit Paket" data-i18n-en="Package Inclusions Table">Tabel Benefit Paket</h2>
+        <div class="table-wrap" id="pkg-table"></div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    function renderPkg() {
+      const ui = window.RumahEmbunUI;
+      const data = window.loadVillaData();
+      const lang = ui.getLang();
+      document.getElementById('pkg-cards').innerHTML = data.packages.map(p => `
+        <article class="col-span-4 lg-col-12 bento-card">
+          <div>
+            <p class="text-xs text-accent" style="margin:0 0 0.35rem;">${ui.esc(ui.t(p.badge))}</p>
+            <h2 class="card-title">${ui.esc(ui.t(p.title))}</h2>
+            <p class="text-xs text-muted mt-1" style="margin-bottom:1rem;">${ui.esc(ui.t(p.unit))} · ${p.nights} ${lang === 'en' ? 'nights' : 'malam'}</p>
+            <div class="figure-xl mb-2">${ui.formatRp(p.price)}</div>
+            <ul style="padding-left:1.1rem;margin:0;color:var(--ink-secondary);font-size:0.88rem;line-height:1.8;">
+              ${p.benefits.map(b => `<li>${ui.esc(ui.t(b))}</li>`).join('')}
+            </ul>
+            <p class="text-xs text-muted mt-2" style="margin-bottom:0;">${ui.esc(ui.t(p.terms))}</p>
+          </div>
+          <a href="kontak-reservasi.html" class="btn btn-primary w-full mt-2">${lang === 'en' ? 'Request This Package' : 'Pesan Paket Ini'}</a>
+        </article>
+      `).join('');
+      document.getElementById('pkg-table').innerHTML = `<table class="data-table">
+        <thead><tr>
+          <th>${lang === 'en' ? 'Item' : 'Aspek'}</th>
+          ${data.packages.map(p => `<th>${ui.esc(ui.t(p.title))}</th>`).join('')}
+        </tr></thead>
+        <tbody>
+          <tr><td>${lang === 'en' ? 'Pavilion' : 'Unit Villa'}</td>${data.packages.map(p => `<td>${ui.esc(ui.t(p.unit))}</td>`).join('')}</tr>
+          <tr><td>${lang === 'en' ? 'Duration' : 'Durasi'}</td>${data.packages.map(p => `<td class="font-mono">${p.nights} ${lang === 'en' ? 'nights' : 'malam'}</td>`).join('')}</tr>
+          <tr><td>${lang === 'en' ? 'Package Rate (Sample)' : 'Tarif Paket (Contoh)'}</td>${data.packages.map(p => `<td class="font-mono"><strong>${ui.formatRp(p.price)}</strong></td>`).join('')}</tr>
+          <tr><td>${lang === 'en' ? 'Key Inclusion' : 'Sorotan Benefit'}</td>${data.packages.map(p => `<td>${ui.esc(ui.t(p.benefits[1] || p.benefits[0]))}</td>`).join('')}</tr>
+        </tbody>
+      </table>`;
+    }
+    document.addEventListener('DOMContentLoaded', renderPkg);
+    document.addEventListener('re:langchange', renderPkg);
+  </script>
+</body>
+</html>

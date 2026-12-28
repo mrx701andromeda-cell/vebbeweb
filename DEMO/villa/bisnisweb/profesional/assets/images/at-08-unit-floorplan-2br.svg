@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Paviliun Lembah — 2 Bedroom">
+  <defs>
+    <pattern id="grid_AT-08" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E9DFE1" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="640" fill="#FAF6F5"/>
+  <rect width="960" height="640" fill="url(#grid_AT-08)"/>
+  <rect x="36" y="36" width="888" height="568" fill="none" stroke="#D8CBCD" stroke-width="1"/>
+  <line x1="36" y1="108" x2="924" y2="108" stroke="#D8CBCD" stroke-width="1"/>
+  <line x1="36" y1="548" x2="924" y2="548" stroke="#D8CBCD" stroke-width="1"/>
+  <text x="60" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#3B1F36" letter-spacing="0.4">Paviliun Lembah — 2 Bedroom</text>
+  <text x="60" y="94" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#675C61" letter-spacing="1.6">ARCHITECTURAL FLOORPLAN · 240 M² · MAX 4 GUESTS</text>
+  <text x="900" y="78" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#3B1F36" letter-spacing="1.8">AT-08</text>
+  <text x="60" y="582" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.2">AWAN TEDUH VILLA · ILLUSTRATIVE ARCHITECTURAL PLATE (DEMO)</text>
+  <text x="900" y="582" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.2">SCALE NTS · ID / EN</text>
+  <rect x="92" y="150" width="776" height="80" fill="#EFE1E3" stroke="#3B1F36" stroke-width="1.2"/>
+  <rect x="190" y="164" width="580" height="52" fill="#E9D6D9" stroke="#3B1F36" stroke-width="1"/>
+  <text x="480" y="194" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#3B1F36" letter-spacing="1.4">PRIVATE INFINITY POOL · 12.0 × 3.8 M</text>
+
+  <!-- Left Wing BR1 -->
+  <rect x="92" y="254" width="248" height="248" fill="#FAF6F5" stroke="#231E21" stroke-width="2"/>
+  <rect x="136" y="294" width="160" height="118" fill="#EFE1E3" stroke="#3B1F36" stroke-width="1.2"/>
+  <text x="216" y="356" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#3B1F36">Suite Timur</text>
+  <text x="216" y="376" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#675C61">King Bed · En-Suite</text>
+  <rect x="136" y="432" width="160" height="44" fill="#F3ECEC" stroke="#675C61" stroke-width="1"/>
+  <text x="216" y="458" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#675C61" letter-spacing="1">STONE BATH</text>
+
+  <!-- Center Living & Kitchen -->
+  <rect x="340" y="254" width="280" height="248" fill="#F3ECEC" stroke="#231E21" stroke-width="2"/>
+  <rect x="380" y="294" width="200" height="84" fill="#FAF6F5" stroke="#3B1F36" stroke-width="1"/>
+  <text x="480" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#3B1F36">Living Pavilion</text>
+  <rect x="380" y="402" width="110" height="72" fill="#FAF6F5" stroke="#675C61" stroke-width="1"/>
+  <text x="435" y="442" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#231E21">DINING</text>
+  <rect x="506" y="402" width="74" height="72" fill="#EFE1E3" stroke="#675C61" stroke-width="1"/>
+  <text x="543" y="442" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#3B1F36">KITCHEN</text>
+
+  <!-- Right Wing BR2 -->
+  <rect x="620" y="254" width="248" height="248" fill="#FAF6F5" stroke="#231E21" stroke-width="2"/>
+  <rect x="664" y="294" width="160" height="118" fill="#EFE1E3" stroke="#3B1F36" stroke-width="1.2"/>
+  <text x="744" y="356" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#3B1F36">Suite Barat</text>
+  <text x="744" y="376" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#675C61">Twin / King · En-Suite</text>
+  <rect x="664" y="432" width="160" height="44" fill="#F3ECEC" stroke="#675C61" stroke-width="1"/>
+  <text x="744" y="458" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#675C61" letter-spacing="1">STONE BATH</text>
+
+  <text x="480" y="528" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#675C61" letter-spacing="1.4">SYMMETRIC DUAL-WING LAYOUT — 22.0 M</text>
+
+</svg>

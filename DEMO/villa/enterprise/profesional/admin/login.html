@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Panel Admin — Rumah Embun (DEMO)</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <main class="grid-12" style="min-height:100vh;gap:0;">
+    <section class="col-span-6 lg-col-12" style="position:relative;overflow:hidden;background:#141E18;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;padding:2.5rem;">
+      <img src="../assets/images/02-paviliun-kamar-utama.webp" alt="Paviliun kamar tidur utama Rumah Embun" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.36;" />
+      <div style="position:relative;z-index:2;">
+        <a href="../index.html" class="brand-link" style="color:#F5F6F3;">
+          <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M5 31 L22.5 12 L40.5 27.5 C42.6 29.4 41.6 32.8 39 34.4 C37.2 35.5 36.2 37.2 36.2 38.8 A3.8 3.8 0 1 0 43.8 38.8 C43.8 36.2 40 31.8 40 31.8" stroke="#F5F6F3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="40" cy="39" r="2.2" fill="#C6A66D"/>
+          </svg>
+          <span>Rumah Embun</span>
+        </a>
+      </div>
+      <div style="position:relative;z-index:2;color:#F5F6F3;max-width:44ch;">
+        <p class="eyebrow" style="color:#E5C996;">MODE DEMO · 1 AKUN ADMIN</p>
+        <h1 class="section-title" style="color:#FFFFFF;">Pusat Kendali Villa, Kalender &amp; Kebersihan</h1>
+        <p class="text-sm mt-2" style="color:#C5D0C7;line-height:1.65;">
+          Kelola permintaan reservasi, kalender ketersediaan per unit, tarif musiman, layanan tambahan, jadwal kebersihan, galeri foto WebP (maks. 30), serta panduan penggunaan lengkap.
+        </p>
+      </div>
+      <p class="text-xs font-mono" style="position:relative;z-index:2;color:#93A397;margin:0;">
+        Keamanan Produksi: Supabase Auth + Row Level Security (database/policies.sql)
+      </p>
+    </section>
+
+    <section class="col-span-6 lg-col-12 flex items-center justify-center" style="padding:clamp(1.5rem,4vw,3.5rem);">
+      <div style="width:100%;max-width:420px;">
+        <p class="eyebrow">Akses Panel Admin (DEMO)</p>
+        <h2 class="section-title mb-2">Masuk ke Dashboard</h2>
+        <div class="admin-card mb-3" style="background:var(--bg-alt);padding:1rem;font-size:0.82rem;">
+          <strong style="display:block;margin-bottom:0.25rem;">Akun Demonstrasi Lokal:</strong>
+          <div class="font-mono text-secondary">Email: admin@contoh-rumahembun.id</div>
+          <div class="font-mono text-secondary">Sandi: EmbunDemo2026!</div>
+          <div class="flex flex-wrap items-center gap-2 mt-2">
+            <button type="button" id="quick-demo" class="btn btn-accent btn-sm">Masuk Langsung (Demo)</button>
+            <button type="button" id="fill-demo" class="btn-ghost text-xs text-secondary font-medium">Isi otomatis form</button>
+          </div>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-2" novalidate>
+          <div class="field">
+            <label for="adm-email">Email Admin</label>
+            <input type="email" id="adm-email" class="input" required placeholder="admin@contoh-rumahembun.id" />
+          </div>
+          <div class="field">
+            <label for="adm-pass">Kata Sandi</label>
+            <input type="password" id="adm-pass" class="input" required placeholder="••••••••" />
+          </div>
+          <p class="field-error" id="login-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary w-full">Masuk ke Panel Admin</button>
+        </form>
+
+        <div class="flex justify-between items-center mt-3 text-xs">
+          <button type="button" id="forgot-btn" class="btn-ghost text-muted">Lupa password?</button>
+          <a href="../index.html" class="btn-ghost text-secondary">← Kembali ke Website</a>
+        </div>
+        <div id="forgot-info" class="hidden admin-card mt-2 text-xs text-secondary" style="padding:0.85rem;">
+          Pada mode <strong>DEMO</strong>, klik tombol <em>Masuk Langsung (Demo)</em> di atas. Saat terhubung ke Supabase Auth, tombol ini mengirim tautan reset sandi aman ke email admin terdaftar.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/config.example.js"></script>
+  <script>
+    (function () {
+      const SESSION_KEY = 'rumah_embun_admin_session';
+      const enterDemo = (email) => {
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify({
+          email, mode: 'demo', loginAt: Date.now(), expiresAt: Date.now() + 30 * 60 * 1000
+        }));
+        window.location.href = 'dashboard.html';
+      };
+      document.getElementById('quick-demo').addEventListener('click', () => enterDemo('admin@contoh-rumahembun.id'));
+      document.getElementById('fill-demo').addEventListener('click', () => {
+        document.getElementById('adm-email').value = 'admin@contoh-rumahembun.id';
+        document.getElementById('adm-pass').value = 'EmbunDemo2026!';
+      });
+      document.getElementById('forgot-btn').addEventListener('click', () => document.getElementById('forgot-info').classList.toggle('hidden'));
+      document.getElementById('login-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const email = document.getElementById('adm-email').value.trim().toLowerCase();
+        const pass = document.getElementById('adm-pass').value;
+        if (email === 'admin@contoh-rumahembun.id' && pass === 'EmbunDemo2026!') enterDemo(email);
+        else document.getElementById('login-error').textContent = 'Email atau kata sandi demo tidak sesuai. Klik "Masuk Langsung (Demo)".';
+      });
+    })();
+  </script>
+</body>
+</html>

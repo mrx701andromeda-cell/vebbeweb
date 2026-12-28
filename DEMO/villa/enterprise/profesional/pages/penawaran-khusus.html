@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penawaran Khusus — Rumah Embun (Contoh)</title>
+  <meta name="description" content="Promo musiman dan paket spesial pasangan atau keluarga di Rumah Embun dengan kode diskon EMBUN15 (data contoh)." />
+  <link rel="canonical" href="https://domain-villa-anda.com/pages/penawaran-khusus.html" />
+  <meta property="og:title" content="Penawaran Khusus — Rumah Embun" />
+  <meta property="og:description" content="Nikmati potongan harga musim tenang dan bonus makan malam lentera untuk pemesanan langsung." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <div id="re-announcement"></div>
+  <div id="re-header"></div>
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html" data-i18n-id="Beranda" data-i18n-en="Home">Beranda</a><span>/</span>
+        <span class="breadcrumb-current" data-i18n-id="Penawaran Khusus" data-i18n-en="Special Offers">Penawaran Khusus</span>
+      </nav>
+    </div>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n-id="Promo Musiman · Contoh" data-i18n-en="Seasonal Promos · Sample">Promo Musiman · Contoh</p>
+        <h1 class="page-title" data-i18n-id="Penawaran Khusus Pemesanan Langsung" data-i18n-en="Direct Booking Privileges">Penawaran Khusus Pemesanan Langsung</h1>
+        <p class="lead mt-2" style="max-width:58ch;" data-i18n-id="Salin kode promo dan masukkan pada langkah kedua formulir reservasi untuk menerapkan potongan otomatis." data-i18n-en="Copy a voucher code and enter it inside our reservation calculator for instant savings.">Salin kode promo dan masukkan pada langkah kedua formulir reservasi untuk menerapkan potongan otomatis.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid-12" id="promo-list"></div>
+      </div>
+    </section>
+  </main>
+  <div id="re-footer"></div>
+  <script src="../assets/js/config.example.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script>
+    function renderPromos() {
+      const ui = window.RumahEmbunUI;
+      const data = window.loadVillaData();
+      const lang = ui.getLang();
+      document.getElementById('promo-list').innerHTML = data.promos.map(pr => `
+        <article class="col-span-6 lg-col-12 villa-card">
+          <div class="media-frame ratio-16-9"><img src="../assets/images/${ui.esc(pr.image)}" alt="${ui.esc(ui.t(pr.title))}" loading="lazy" /></div>
+          <div class="villa-card-body">
+            <div class="meta-line"><span>${lang === 'en' ? 'Valid until' : 'Berlaku hingga'}</span><span class="font-mono">${ui.esc(pr.validUntil)}</span><span class="meta-sep">·</span><span>${lang === 'en' ? 'Sample' : 'Contoh'}</span></div>
+            <h2 class="card-title">${ui.esc(ui.t(pr.title))}</h2>
+            <p class="text-sm text-secondary" style="margin:0;">${ui.esc(ui.t(pr.desc))}</p>
+            <div class="villa-card-foot">
+              <button type="button" class="btn btn-outline btn-sm font-mono" data-copy="${ui.esc(pr.code)}">${lang === 'en' ? 'Copy:' : 'Salin:'} ${ui.esc(pr.code)}</button>
+              <a href="kontak-reservasi.html?promo=${encodeURIComponent(pr.code)}" class="btn btn-primary btn-sm">${lang === 'en' ? 'Use Code' : 'Pakai Promo'}</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+      document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => {
+        navigator.clipboard?.writeText(b.dataset.copy).catch(() => {});
+        ui.toast((lang === 'en' ? 'Voucher code copied: ' : 'Kode promo disalin: ') + b.dataset.copy);
+      }));
+    }
+    document.addEventListener('DOMContentLoaded', renderPromos);
+    document.addEventListener('re:langchange', renderPromos);
+  </script>
+</body>
+</html>
