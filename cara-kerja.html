@@ -249,7 +249,7 @@
   const isPreviewFrame = new URLSearchParams(window.location.search).has("vbw-preview-frame");
   if (isPreviewFrame) {
     document.documentElement.classList.add("vbw-in-preview-frame");
-    document.querySelector(".vbw-tools")?.remove();
+    void 0;
     document.querySelector(".navcta")?.remove();
     previewOverlay?.remove();
   }
@@ -297,6 +297,9 @@
    sw.onclick=function(){var v=sel.value==="en"?"id":"en";try{localStorage.setItem(KEY,v)}catch(e){}apply(v)};
    var restore=function(){var v=get();if(v==="en"||v==="id")apply(v);else paint()};
    setTimeout(restore,0);
+   window.addEventListener("storage",function(e){if(e.key===KEY)restore()});
+   var pv=document.getElementById("vbwPreviewOpen");
+   if(pv&&new URLSearchParams(location.search).has("vbw-preview-frame")){pv.disabled=true;pv.style.opacity=".5"}
    window.addEventListener("pageshow",function(e){if(e.persisted)restore()});
   }
   if(!btn||!nav)return;
