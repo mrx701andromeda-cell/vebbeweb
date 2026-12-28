@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+
+<!-- =========================================================
+     VEBBEWEB - SEO BASIC (EDIT BAGIAN INI SAAT ADA PELANGGAN)
+     Ganti semua data contoh di bawah dengan data pelanggan.
+
+     1) TITLE:
+        Nama bisnis + jenis layanan + lokasi (jika relevan).
+     2) META DESCRIPTION:
+        Ringkasan asli tentang bisnis, layanan, dan lokasi.
+     3) ROBOTS:
+        index,follow untuk website pelanggan yang sudah siap online.
+        Jika ini hanya demo publik dan tidak ingin diindeks,
+        ubah sementara menjadi noindex,follow.
+     4) CANONICAL / SEO URL:
+        Ganti domainpelanggan.com dengan domain resmi pelanggan.
+        Untuk landing page satu halaman di halaman utama,
+        akhiri URL dengan garis miring (/).
+     5) H1, H2, H3 dan ALT TEXT:
+        Letaknya di bagian BODY, bukan di HEAD. Cari penanda
+        SEO BASIC di bawah dan sesuaikan dengan konten pelanggan.
+
+     Jangan menambahkan meta keywords. Google tidak menggunakan
+     meta keywords sebagai faktor pengindeksan/peringkat.
+========================================================= -->
+<title>Ruang Teduh | Rumah Kos Nyaman dan Strategis</title>
+<meta name="description" content="Ruang Teduh memperkenalkan pilihan kamar kos, fasilitas hunian, informasi harga, dan cara menghubungi pengelola.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://domainpelanggan.com/">
+<!-- ===== AKHIR BLOK SEO BASIC ===== -->
+
+<!-- SEO PROFICIENT (OPSIONAL - AKTIFKAN HANYA JIKA MASUK RUANG LINGKUP)
+     Open Graph mengatur tampilan pratinjau tautan saat dibagikan.
+     Ganti domain dan gambar dengan aset milik pelanggan sebelum mengaktifkan.
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ruang Teduh | Rumah Kos Nyaman dan Strategis">
+<meta property="og:description" content="Ruang Teduh memperkenalkan pilihan kamar kos, fasilitas hunian, informasi harga, dan cara menghubungi pengelola.">
+<meta property="og:url" content="https://domainpelanggan.com/">
+<meta property="og:image" content="https://domainpelanggan.com/gambar-pratinjau.jpg">
+-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --paper:#f4f0e8;
+      --ink:#242d26;
+      --muted:#69736b;
+      --green:#345b46;
+      --green2:#dce5d9;
+      --rust:#bd684a;
+      --line:#d9d8cd;
+      --white:#fffdf8;
+      --serif:Georgia,"Times New Roman",serif;
+      --sans:"DM Sans",sans-serif;
+    }
+
+    *{box-sizing:border-box}
+
+    html{
+      scroll-behavior:smooth;
+      scroll-padding-top:100px;
+    }
+
+    body{
+      margin:0;
+      background:var(--paper);
+      color:var(--ink);
+      font-family:var(--sans);
+      line-height:1.6;
+      overflow-x:hidden;
+    }
+
+    img{
+      max-width:100%;
+    }
+
+    /* FALLBACK JIKA GAMBAR GAGAL DIMUAT: sembunyikan teks alt */
+    img.img-fail{
+      background:linear-gradient(135deg,#dce5d9,#c4d2c0);
+      color:transparent;
+      font-size:0;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    button{
+      font:inherit;
+      cursor:pointer;
+    }
+
+    .wrap{
+      width:min(1160px,calc(100% - 48px));
+      margin-inline:auto;
+    }
+
+    .topline{
+      height:7px;
+      background:var(--green);
+    }
+
+    /* HEADER DAN NAVIGASI ADAPTIF */
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:100;
+      background:rgba(244,240,232,.96);
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+      border-bottom:1px solid rgba(36,45,38,.12);
+    }
+
+    .nav{
+      min-height:78px;
+      height:auto;
+      padding:12px 0;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:clamp(10px,1.8vw,24px);
+      position:relative;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:11px;
+      flex:0 0 auto;
+      min-width:0;
+      font-family:Manrope,sans-serif;
+      font-weight:800;
+      letter-spacing:-.7px;
+      font-size:19px;
+      white-space:nowrap;
+    }
+
+    .brand-mark{
+      width:34px;
+      height:34px;
+      flex:0 0 34px;
+      border-radius:50% 50% 50% 8px;
+      background:var(--green);
+      display:grid;
+      place-items:center;
+      color:#fff;
+      font-family:var(--serif);
+      font-size:20px;
+    }
+
+    .brand small{
+      display:block;
+      font:500 9px var(--sans);
+      letter-spacing:2px;
+      color:var(--muted);
+      margin-top:-3px;
+    }
+
+    .navlinks{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:clamp(12px,2vw,28px);
+      flex:1 1 auto;
+      min-width:0;
+      white-space:nowrap;
+      font-size:clamp(10px,.85vw,12px);
+      font-weight:700;
+      color:#59645b;
+    }
+
+    .navlinks a{
+      flex:0 0 auto;
+      transition:color .2s;
+    }
+
+    .navlinks a:hover{
+      color:var(--rust);
+    }
+
+    .navright{
+      display:flex;
+      align-items:center;
+      justify-content:flex-end;
+      gap:10px;
+      flex:0 0 auto;
+      white-space:nowrap;
+    }
+
+    .lang{
+      border:1px solid var(--line);
+      background:transparent;
+      padding:8px 10px;
+      border-radius:99px;
+      font-size:11px;
+      font-weight:700;
+      color:var(--ink);
+      flex:0 0 auto;
+    }
+
+    .preview-btn{
+      border:0;
+      background:var(--green);
+      color:white;
+      border-radius:99px;
+      padding:11px 17px;
+      font-size:11px;
+      font-weight:700;
+      white-space:nowrap;
+      flex:0 0 auto;
+    }
+
+    .menu-btn{
+      display:none;
+      flex:0 0 auto;
+      width:40px;
+      height:40px;
+      align-items:center;
+      justify-content:center;
+      background:transparent;
+      border:1px solid var(--line);
+      border-radius:50%;
+      font-size:21px;
+      color:var(--ink);
+    }
+
+    /* MENU HAMBURGER SAAT RUANG TIDAK MENCUKUPI */
+
+    .nav.menu-compact .menu-btn{
+      display:flex;
+      order:3;
+    }
+
+    .nav.menu-compact .brand{
+      order:1;
+    }
+
+    .nav.menu-compact .navright{
+      order:2;
+      margin-left:auto;
+    }
+
+    .nav.menu-compact .navlinks{
+      display:flex;
+      position:absolute;
+      top:calc(100% + 1px);
+      left:0;
+      right:0;
+      z-index:110;
+      flex-direction:column;
+      align-items:stretch;
+      justify-content:flex-start;
+      gap:0;
+      padding:8px 18px;
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-top:0;
+      border-radius:0 0 12px 12px;
+      box-shadow:0 14px 28px rgba(36,45,38,.12);
+      white-space:normal;
+
+      visibility:hidden;
+      opacity:0;
+      pointer-events:none;
+      transform:translateY(-6px);
+      transition:
+        opacity .2s ease,
+        transform .2s ease,
+        visibility .2s;
+    }
+
+    .nav.menu-compact .navlinks.show{
+      visibility:visible;
+      opacity:1;
+      pointer-events:auto;
+      transform:translateY(0);
+    }
+
+    .nav.menu-compact .navlinks a{
+      display:block;
+      width:100%;
+      padding:13px 2px;
+      border-bottom:1px solid var(--line);
+      font-size:13px;
+    }
+
+    .nav.menu-compact .navlinks a:last-child{
+      border-bottom:0;
+    }
+
+    /* HERO */
+
+    .hero{
+      padding:56px 0 70px;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:.87fr 1.13fr;
+      gap:58px;
+      align-items:center;
+    }
+
+    .eyebrow{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      text-transform:uppercase;
+      letter-spacing:2.3px;
+      font-size:10px;
+      font-weight:700;
+      color:var(--rust);
+    }
+
+    .eyebrow:before{
+      content:"";
+      width:30px;
+      height:1px;
+      background:var(--rust);
+      flex:0 0 auto;
+    }
+
+    h1,h2,h3,p{
+      margin-top:0;
+    }
+
+    h1{
+      font:500 clamp(43px,5.6vw,76px)/.99 var(--serif);
+      letter-spacing:-2.8px;
+      margin:22px 0;
+    }
+
+    .hero h1 em{
+      color:var(--green);
+      font-weight:400;
+    }
+
+    .hero-copy{
+      max-width:430px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .hero-actions{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      margin-top:30px;
+      flex-wrap:wrap;
+    }
+
+    .primary{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:14px;
+      background:var(--green);
+      color:white;
+      border-radius:4px;
+      padding:15px 19px;
+      font-size:12px;
+      font-weight:700;
+    }
+
+    .primary span{
+      font-size:17px;
+    }
+
+    .textlink{
+      display:inline-block;
+      font-size:12px;
+      font-weight:700;
+      border-bottom:1px solid var(--rust);
+      padding:7px 0;
+    }
+
+    .hero-note{
+      display:flex;
+      gap:24px;
+      margin-top:45px;
+      padding-top:20px;
+      border-top:1px solid var(--line);
+      flex-wrap:wrap;
+    }
+
+    .note-item strong{
+      display:block;
+      font:500 24px var(--serif);
+      color:var(--green);
+    }
+
+    .note-item small{
+      font-size:10px;
+      color:var(--muted);
+    }
+
+    .hero-visual{
+      position:relative;
+      padding:0 0 34px 32px;
+      min-width:0;
+    }
+
+    .hero-photo{
+      height:500px;
+      width:100%;
+      object-fit:cover;
+      display:block;
+      border-radius:180px 180px 4px 4px;
+    }
+
+    .photo-stamp{
+      position:absolute;
+      left:0;
+      bottom:0;
+      background:var(--rust);
+      color:white;
+      width:132px;
+      height:132px;
+      border-radius:50%;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      padding:20px;
+      transform:rotate(-9deg);
+      font:italic 17px/1.15 var(--serif);
+    }
+
+    .side-caption{
+      position:absolute;
+      right:-24px;
+      top:45px;
+      writing-mode:vertical-rl;
+      letter-spacing:2px;
+      font-size:9px;
+      color:var(--muted);
+      text-transform:uppercase;
+    }
+
+    /* TENTANG */
+
+    .intro{
+      background:var(--green);
+      color:#f8f4eb;
+      padding:72px 0;
+    }
+
+    .intro-grid{
+      display:grid;
+      grid-template-columns:.7fr 1.3fr;
+      gap:70px;
+      align-items:start;
+    }
+
+    .intro .eyebrow{
+      color:#d6a18a;
+    }
+
+    .intro .eyebrow:before{
+      background:#d6a18a;
+    }
+
+    .intro h2{
+      font:400 clamp(32px,4vw,49px)/1.12 var(--serif);
+      letter-spacing:-1.3px;
+      margin:0;
+      max-width:380px;
+    }
+
+    .intro-text{
+      color:#d8e0d6;
+      font-size:14px;
+      max-width:650px;
+    }
+
+    .intro-sign{
+      margin-top:25px;
+      color:#e4b59e;
+      font:italic 20px var(--serif);
+    }
+
+    /* PILIHAN KAMAR */
+
+    .section{
+      padding:82px 0;
+    }
+
+    .section-head{
+      display:flex;
+      justify-content:space-between;
+      align-items:end;
+      gap:30px;
+      margin-bottom:34px;
+    }
+
+    .section-head h2{
+      font:400 clamp(34px,4vw,48px)/1.05 var(--serif);
+      letter-spacing:-1.4px;
+      margin:12px 0 0;
+    }
+
+    .section-head p{
+      max-width:360px;
+      color:var(--muted);
+      font-size:12px;
+      margin:0;
+    }
+
+    .rooms{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:18px;
+    }
+
+    .room{
+      min-width:0;
+      background:var(--white);
+      border:1px solid var(--line);
+      padding:10px 10px 22px;
+    }
+
+    .room:nth-child(2){
+      transform:translateY(22px);
+    }
+
+    .room-img{
+      height:220px;
+      width:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .room-body{
+      padding:19px 12px 0;
+    }
+
+    .room-tag{
+      font-size:9px;
+      letter-spacing:1.7px;
+      text-transform:uppercase;
+      color:var(--rust);
+      font-weight:700;
+    }
+
+    .room h3{
+      font:400 25px var(--serif);
+      margin:8px 0 7px;
+    }
+
+    .room p{
+      font-size:11px;
+      color:var(--muted);
+      min-height:52px;
+    }
+
+    .room-bottom{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:8px;
+      border-top:1px solid var(--line);
+      padding-top:13px;
+      margin-top:15px;
+      flex-wrap:wrap;
+    }
+
+    .room-bottom strong{
+      font:500 19px var(--serif);
+      color:var(--green);
+    }
+
+    .room-bottom small{
+      font:10px var(--sans);
+      color:var(--muted);
+    }
+
+    /* FASILITAS */
+
+    .feature-band{
+      padding:0 0 80px;
+    }
+
+    .feature-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      background:#e6e7dc;
+      min-width:0;
+    }
+
+    .feature-image{
+      min-height:420px;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .feature-copy{
+      padding:54px 55px;
+      align-self:center;
+      min-width:0;
+    }
+
+    .feature-copy h2{
+      font:400 42px/1.08 var(--serif);
+      letter-spacing:-1px;
+      margin:16px 0;
+    }
+
+    .feature-copy>p{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .amenities{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:14px 20px;
+      margin-top:27px;
+    }
+
+    .amenity{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      font-size:11px;
+      font-weight:600;
+      min-width:0;
+    }
+
+    .amenity i{
+      width:28px;
+      height:28px;
+      flex:0 0 28px;
+      border-radius:50%;
+      background:var(--green2);
+      display:grid;
+      place-items:center;
+      font-style:normal;
+      color:var(--green);
+      font-size:13px;
+    }
+
+    /* GALERI */
+
+    .gallery{
+      display:grid;
+      grid-template-columns:1.25fr .75fr .75fr;
+      grid-template-rows:180px 180px;
+      gap:12px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:100%;
+      min-width:0;
+      object-fit:cover;
+      cursor:zoom-in;
+    }
+
+    .gallery img:first-child{
+      grid-row:span 2;
+    }
+
+    .gallery img:last-child{
+      grid-column:2 / 4;
+    }
+
+    /* LOKASI */
+
+    .location{
+      padding:0 0 85px;
+    }
+
+    .location-card{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:42px;
+      align-items:center;
+      background:var(--white);
+      padding:22px;
+      border:1px solid var(--line);
+      min-width:0;
+    }
+
+    .map-art{
+      min-height:280px;
+      background:#dce4d8;
+      position:relative;
+      overflow:hidden;
+      display:grid;
+      place-items:center;
+    }
+
+    .map-art:before,
+    .map-art:after{
+      content:"";
+      position:absolute;
+      width:150%;
+      height:80px;
+      border:2px solid rgba(52,91,70,.18);
+      transform:rotate(-28deg);
+    }
+
+    .map-art:after{
+      transform:rotate(34deg);
+      width:130%;
+      height:120px;
+    }
+
+    .map-pin{
+      position:relative;
+      z-index:1;
+      width:58px;
+      height:58px;
+      border-radius:50% 50% 50% 4px;
+      transform:rotate(-45deg);
+      background:var(--rust);
+      display:grid;
+      place-items:center;
+      color:white;
+      box-shadow:0 8px 24px #345b4630;
+    }
+
+    .map-pin span{
+      transform:rotate(45deg);
+      font-size:23px;
+    }
+
+    .location-copy{
+      padding:20px 26px 20px 0;
+      min-width:0;
+    }
+
+    .location-copy h2{
+      font:400 39px/1.08 var(--serif);
+      margin:12px 0;
+    }
+
+    .location-copy p{
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .address{
+      border-top:1px solid var(--line);
+      padding-top:15px;
+      margin-top:20px;
+      font-size:12px;
+    }
+
+    .address strong{
+      display:block;
+      margin-bottom:4px;
+    }
+
+    /* KONTAK */
+
+    .contact{
+      background:#dfe6da;
+      padding:68px 0;
+    }
+
+    .contact-inner{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:30px;
+    }
+
+    .contact h2{
+      font:400 clamp(34px,4vw,48px)/1.08 var(--serif);
+      margin:12px 0;
+    }
+
+    .contact p{
+      font-size:12px;
+      color:var(--muted);
+      max-width:430px;
+      margin:0;
+    }
+
+    .contact .primary{
+      white-space:nowrap;
+      background:var(--rust);
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:var(--ink);
+      color:#f5f1e8;
+      padding:30px 0;
+    }
+
+    .footer-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .footer-row p{
+      font-size:10px;
+      color:#b9c1b8;
+      margin:0;
+    }
+
+    .footer-brand{
+      font:700 15px Manrope,sans-serif;
+    }
+
+    .footer-brand span{
+      color:#d79a7e;
+    }
+
+    /* WHATSAPP MELAYANG */
+
+    .floating-wa{
+      position:fixed;
+      right:24px;
+      bottom:24px;
+      z-index:90;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:13px 18px;
+      border-radius:999px;
+      background:#218b55;
+      color:#fff;
+      box-shadow:0 9px 28px rgba(20,70,42,.28);
+      font-size:12px;
+      font-weight:700;
+      transition:transform .2s,box-shadow .2s;
+      max-width:calc(100vw - 28px);
+    }
+
+    .floating-wa:hover{
+      transform:translateY(-3px);
+      box-shadow:0 13px 32px rgba(20,70,42,.34);
+    }
+
+    .floating-wa svg{
+      width:20px;
+      height:20px;
+      flex:none;
+    }
+
+    .floating-wa span{
+      white-space:nowrap;
+    }
+
+    /* MODAL PRATINJAU */
+
+    .modal{
+      position:fixed;
+      inset:0;
+      background:rgba(20,27,22,.76);
+      z-index:200;
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .modal.open{
+      display:flex;
+    }
+
+    .modal-box{
+      background:#f8f6f0;
+      width:min(980px,100%);
+      max-height:100%;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 25px 90px #0005;
+      display:flex;
+      flex-direction:column;
+    }
+
+    .modal-head{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      padding:15px 20px;
+      border-bottom:1px solid var(--line);
+      flex-wrap:wrap;
+    }
+
+    .modal-head strong{
+      font:700 13px Manrope;
+    }
+
+    .modal-controls{
+      display:flex;
+      align-items:center;
+      gap:7px;
+      flex-wrap:wrap;
+    }
+
+    .device{
+      border:1px solid var(--line);
+      background:white;
+      border-radius:99px;
+      padding:7px 12px;
+      font-size:10px;
+      font-weight:700;
+    }
+
+    .device.active{
+      background:var(--green);
+      color:white;
+      border-color:var(--green);
+    }
+
+    .close{
+      border:0;
+      background:none;
+      font-size:24px;
+      margin-left:4px;
+      color:var(--ink);
+    }
+
+    .preview-stage{
+      height:min(72vh,680px);
+      min-height:200px;
+      overflow:auto;
+      background:#d6d9d2;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+
+    .preview-frame{
+      background:white;
+      width:100%;
+      height:100%;
+      min-height:500px;
+      overflow:auto;
+      box-shadow:0 8px 30px #0002;
+      flex:0 0 auto;
+    }
+
+    .preview-frame.tablet{
+      width:min(768px,100%);
+    }
+
+    .preview-frame.mobile{
+      width:min(390px,100%);
+      border:7px solid #202820;
+      border-radius:22px;
+    }
+
+    .preview-frame iframe{
+      border:0;
+      width:100%;
+      height:100%;
+      min-height:500px;
+      display:block;
+      background:white;
+    }
+
+    .preview-frame iframe.switching{
+      animation:previewFade .3s ease;
+    }
+
+    @keyframes previewFade{
+      from{opacity:0}
+      to{opacity:1}
+    }
+
+    /* RESPONSIF UNTUK RUANG MENENGAH */
+
+    @media(max-width:900px){
+      .hero-grid{
+        gap:30px;
+      }
+
+      .hero-photo{
+        height:430px;
+      }
+
+      .intro-grid{
+        gap:35px;
+      }
+
+      .feature-copy{
+        padding:38px;
+      }
+
+      .feature-copy h2{
+        font-size:35px;
+      }
+
+      .location-card{
+        gap:25px;
+      }
+    }
+
+    /* RESPONSIF UNTUK LAYAR KECIL */
+
+    @media(max-width:700px){
+      .wrap{
+        width:min(calc(100% - 32px),540px);
+      }
+
+      .hero{
+        padding:38px 0 54px;
+      }
+
+      .hero-grid{
+        grid-template-columns:1fr;
+        gap:30px;
+      }
+
+      .hero-copy{
+        font-size:13px;
+      }
+
+      h1{
+        font-size:57px;
+      }
+
+      .hero-visual{
+        padding-left:20px;
+        padding-right:8px;
+      }
+
+      .hero-photo{
+        height:390px;
+        border-radius:150px 150px 3px 3px;
+      }
+
+      .side-caption{
+        right:-2px;
+      }
+
+      .photo-stamp{
+        width:105px;
+        height:105px;
+        font-size:14px;
+      }
+
+      .hero-note{
+        margin-top:30px;
+        gap:20px;
+      }
+
+      .intro{
+        padding:54px 0;
+      }
+
+      .intro-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+      }
+
+      .section{
+        padding:60px 0;
+      }
+
+      .section-head{
+        display:block;
+      }
+
+      .section-head p{
+        margin-top:16px;
+      }
+
+      .rooms{
+        grid-template-columns:1fr;
+        gap:16px;
+      }
+
+      .room:nth-child(2){
+        transform:none;
+      }
+
+      .room-img{
+        height:245px;
+      }
+
+      .room p{
+        min-height:0;
+      }
+
+      .feature-band{
+        padding-bottom:60px;
+      }
+
+      .feature-grid{
+        grid-template-columns:1fr;
+      }
+
+      .feature-image{
+        min-height:270px;
+        height:270px;
+      }
+
+      .feature-copy{
+        padding:32px 25px;
+      }
+
+      .feature-copy h2{
+        font-size:36px;
+      }
+
+      .gallery{
+        grid-template-columns:1fr 1fr;
+        grid-template-rows:170px 140px;
+      }
+
+      .gallery img:first-child{
+        grid-row:span 2;
+      }
+
+      .gallery img:last-child{
+        grid-column:auto;
+      }
+
+      .location-card{
+        grid-template-columns:1fr;
+        gap:15px;
+        padding:12px;
+      }
+
+      .map-art{
+        min-height:210px;
+      }
+
+      .location-copy{
+        padding:16px;
+      }
+
+      .location-copy h2{
+        font-size:34px;
+      }
+
+      .contact-inner{
+        display:block;
+      }
+
+      .contact .primary{
+        margin-top:22px;
+      }
+
+      .footer-row{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+
+      .modal{
+        padding:8px;
+      }
+
+      .modal-head{
+        padding:12px;
+      }
+
+      .preview-stage{
+        padding:10px;
+        height:78vh;
+      }
+    }
+
+    @media(max-width:420px){
+      .nav{
+        gap:7px;
+      }
+
+      .brand{
+        font-size:16px;
+        gap:8px;
+      }
+
+      .brand-mark{
+        width:31px;
+        height:31px;
+        flex-basis:31px;
+      }
+
+      .navright{
+        gap:5px;
+      }
+
+      .lang{
+        padding:7px 8px;
+        font-size:10px;
+      }
+
+      .preview-btn{
+        padding:9px 10px;
+        font-size:10px;
+      }
+
+      .menu-btn{
+        width:36px;
+        height:36px;
+      }
+
+      .hero-photo{
+        height:330px;
+      }
+
+      h1{
+        font-size:49px;
+      }
+
+      .floating-wa{
+        right:14px;
+        bottom:14px;
+        padding:12px 15px;
+        font-size:11px;
+      }
+
+      .modal-controls{
+        gap:4px;
+      }
+
+      .device{
+        padding:7px 9px;
+        font-size:9px;
+      }
+    }
+
+    /* LAYAR SANGAT SEMPIT */
+
+    @media(max-width:340px){
+      .wrap{
+        width:calc(100% - 24px);
+      }
+
+      .brand{
+        font-size:14px;
+      }
+
+      .brand small{
+        font-size:8px;
+        letter-spacing:1.5px;
+      }
+
+      .navright{
+        gap:4px;
+      }
+
+      .lang{
+        font-size:9px;
+        padding:6px;
+      }
+
+      .preview-btn{
+        font-size:9px;
+        padding:8px;
+      }
+
+      .hero-actions{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+
+      .amenities{
+        grid-template-columns:1fr;
+      }
+
+      .gallery{
+        grid-template-rows:140px 120px;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      *,
+      *::before,
+      *::after{
+        scroll-behavior:auto!important;
+        transition-duration:.01ms!important;
+        animation-duration:.01ms!important;
+        animation-iteration-count:1!important;
+      }
+    }
+  </style>
+
+<style id="vbw-return-examples-style">
+.vbw-return-examples{
+  position:fixed;left:16px;bottom:18px;z-index:9998;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:96px;min-height:42px;padding:0 18px;
+  border:1px solid rgba(228,199,127,.82);border-radius:999px;
+  background:#171717;color:#f0d99b;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+  font-family:inherit;font-size:13px;font-weight:700;line-height:1.2;text-decoration:none;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.vbw-return-examples:hover{transform:translateY(-2px);background:#302819;box-shadow:0 11px 28px rgba(0,0,0,.3)}
+.vbw-return-examples:focus-visible{outline:3px solid #e4c77f;outline-offset:3px}
+.vbw-return-examples-raised{bottom:68px}
+@media(max-width:600px){
+  .vbw-return-examples{left:12px;bottom:12px;min-height:40px;min-width:88px;padding:0 16px;font-size:12px}
+  .vbw-return-examples.vbw-return-examples-raised{bottom:66px}
+}
+</style>
+</head>
+
+<body>
+  <div class="topline"></div>
+
+  <header>
+    <div class="wrap nav" id="mainNav">
+      <a class="brand" href="#home" aria-label="Ruang Teduh home">
+        <span class="brand-mark">r.</span>
+        <span>ruang teduh<small data-i18n="brandTag">RUMAH KOS</small></span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navLinks">☰</button>
+
+      <nav class="navlinks" id="navLinks">
+        <a href="#tentang" data-i18n="navAbout">Tentang</a>
+        <a href="#kamar" data-i18n="navRooms">Pilihan Kamar</a>
+        <a href="#fasilitas" data-i18n="navFacilities">Fasilitas</a>
+        <a href="#lokasi" data-i18n="navLocation">Lokasi</a>
+      </nav>
+
+      <div class="navright">
+        <button class="lang" id="langBtn" type="button" aria-label="Change language">ID / EN</button>
+        <button class="preview-btn" id="openPreview" type="button" data-i18n="preview">Pratinjau ↗</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="heroEyebrow">HUNIAN YANG TERASA SEPERTI RUMAH</div>
+
+          
+<!-- =========================================================
+     SEO BASIC - KONTEN HALAMAN (EDIT SESUAI BISNIS PELANGGAN)
+     - H1: judul utama; gunakan satu H1 yang menjelaskan bisnis.
+     - H2/H3: susun sebagai judul bagian dan subbagian.
+     - ALT TEXT: sesuaikan atribut alt pada SETIAP <img> dengan
+       isi foto yang sebenarnya; jangan menumpuk kata kunci.
+     - Pastikan lokasi, nama usaha, layanan, harga, dan kontak
+       sesuai informasi asli dari pelanggan.
+========================================================= -->
+<h1 data-i18n="heroTitle">Temukan ruang untuk <em>bertumbuh.</em></h1>
+
+          <p class="hero-copy" data-i18n="heroCopy">
+            Tempat pulang yang nyaman setelah hari panjang. Ruang Teduh menghadirkan hunian kos yang bersih, tenang, dan dekat dengan aktivitas harianmu.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary wa-link" href="#" data-i18n="heroCta">
+              Tanya Ketersediaan <span>↗</span>
+            </a>
+            <a class="textlink" href="#kamar" data-i18n="heroLink">Kenali pilihan kamar ↓</a>
+          </div>
+
+          <div class="hero-note">
+            <div class="note-item">
+              <strong>24/7</strong>
+              <small data-i18n="noteOne">Akses penghuni</small>
+            </div>
+            <div class="note-item">
+              <strong>5 min</strong>
+              <small data-i18n="noteTwo">Ke area kampus</small>
+            </div>
+            <div class="note-item">
+              <strong>Wi-Fi</strong>
+              <small data-i18n="noteThree">Internet tersedia</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img class="hero-photo"
+            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85"
+            alt="Kamar kos yang rapi dengan tempat tidur dan cahaya alami">
+
+          <div class="photo-stamp" data-i18n="stamp">
+            Tempat nyaman<br>untuk pulang
+          </div>
+
+          <div class="side-caption" data-i18n="sideCaption">HUNIAN TENANG · 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="tentang">
+      <div class="wrap intro-grid">
+        <div>
+          <div class="eyebrow" data-i18n="aboutEyebrow">TENTANG RUANG TEDUH</div>
+          <h2 data-i18n="aboutTitle">Lebih dari sekadar tempat singgah.</h2>
+        </div>
+
+        <div>
+          <p class="intro-text" data-i18n="aboutCopy">
+            Kami percaya tempat tinggal yang baik membuat hari-hari terasa lebih ringan. Karena itu, setiap sudut Ruang Teduh dirancang untuk memberi ruang beristirahat, bekerja, dan menjalani rutinitas dengan nyaman.
+          </p>
+
+          <p class="intro-text" data-i18n="aboutCopy2">
+            Lingkungan yang tertata, area bersama yang terawat, dan akses yang praktis menjadi bagian dari pengalaman tinggal sehari-hari.
+          </p>
+
+          <div class="intro-sign" data-i18n="aboutSign">Nyaman menetap. Jalani hari dengan baik.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kamar">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="roomEyebrow">RUANG UNTUK SETIAP KEBUTUHAN</div>
+            <h2 data-i18n="roomTitle">Pilihan kamar kami.</h2>
+          </div>
+
+          <p data-i18n="roomDesc">
+            Tiga gambaran pilihan ruang yang dirancang untuk kebutuhan tinggal yang berbeda. Hubungi kami untuk informasi harga dan ketersediaan terbaru.
+          </p>
+        </div>
+
+        <div class="rooms">
+          <article class="room">
+            <img class="room-img"
+              src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=85"
+              alt="Kamar kos standar dengan interior sederhana dan rapi">
+
+            <div class="room-body">
+              <span class="room-tag" data-i18n="roomTag1">PRAKTIS & NYAMAN</span>
+              <h3 data-i18n="roomName1">Kamar Standard</h3>
+              <p data-i18n="roomText1">
+                Ruang istirahat yang fungsional dengan tata letak sederhana untuk aktivitas sehari-hari.
+              </p>
+
+              <div class="room-bottom">
+                <strong data-i18n="price1">Mulai Rp1,2 jt</strong>
+                <small data-i18n="perMonth">/ bulan</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="room">
+            <img class="room-img"
+              src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+              alt="Kamar kos dengan meja kerja dan dekorasi hangat">
+
+            <div class="room-body">
+              <span class="room-tag" data-i18n="roomTag2">FAVORIT PENGHUNI</span>
+              <h3 data-i18n="roomName2">Kamar Plus</h3>
+              <p data-i18n="roomText2">
+                Pilihan dengan area aktivitas yang lebih leluasa untuk bekerja atau belajar dari kamar.
+              </p>
+
+              <div class="room-bottom">
+                <strong data-i18n="price2">Mulai Rp1,5 jt</strong>
+                <small data-i18n="perMonth">/ bulan</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="room">
+            <img class="room-img"
+              src="https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=900&q=85"
+              alt="Interior kamar kos eksklusif dengan desain minimalis">
+
+            <div class="room-body">
+              <span class="room-tag" data-i18n="roomTag3">RUANG LEBIH LUAS</span>
+              <h3 data-i18n="roomName3">Kamar Eksklusif</h3>
+              <p data-i18n="roomText3">
+                Kamar dengan ruang gerak lebih lega dan suasana privat untuk kenyamanan ekstra.
+              </p>
+
+              <div class="room-bottom">
+                <strong data-i18n="price3">Mulai Rp1,8 jt</strong>
+                <small data-i18n="perMonth">/ bulan</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band" id="fasilitas">
+      <div class="wrap feature-grid">
+        <img class="feature-image"
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85"
+          alt="Area bersama kos yang nyaman dan terang">
+
+        <div class="feature-copy">
+          <div class="eyebrow" data-i18n="facilityEyebrow">DIRANCANG UNTUK KESEHARIAN</div>
+
+          <h2 data-i18n="facilityTitle">Hal-hal kecil yang membuat tinggal lebih nyaman.</h2>
+
+          <p data-i18n="facilityCopy">
+            Fasilitas esensial untuk mendukung rutinitas, tanpa membuat tempat tinggal terasa rumit.
+          </p>
+
+          <div class="amenities">
+            <div class="amenity"><i>⌁</i><span data-i18n="amenity1">Wi-Fi area bersama</span></div>
+            <div class="amenity"><i>◷</i><span data-i18n="amenity2">Akses 24 jam</span></div>
+            <div class="amenity"><i>⌂</i><span data-i18n="amenity3">Dapur bersama</span></div>
+            <div class="amenity"><i>♧</i><span data-i18n="amenity4">Area parkir</span></div>
+            <div class="amenity"><i>✧</i><span data-i18n="amenity5">Kamar mandi bersih</span></div>
+            <div class="amenity"><i>◎</i><span data-i18n="amenity6">Keamanan lingkungan</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="galleryEyebrow">SECUIL SUASANA</div>
+            <h2 data-i18n="galleryTitle">Lihat lebih dekat.</h2>
+          </div>
+
+          <p data-i18n="galleryDesc">
+            Suasana ruang yang bersih dan hangat, untuk membuatmu lebih mudah membayangkan hari-hari di sini.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <img
+            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+            alt="Ruang interior hunian dengan cahaya alami"
+            loading="lazy">
+
+          <img
+            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=85"
+            alt="Sudut ruang bersama yang tertata"
+            loading="lazy">
+
+          <img
+            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=85"
+            alt="Interior hunian minimalis"
+            loading="lazy">
+
+          <img
+            src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1000&q=85"
+            alt="Area duduk bersama dengan dekorasi natural"
+            loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="location" id="lokasi">
+      <div class="wrap location-card">
+        <div class="map-art" aria-label="Ilustrasi lokasi">
+          <div class="map-pin"><span>⌖</span></div>
+        </div>
+
+        <div class="location-copy">
+          <div class="eyebrow" data-i18n="locationEyebrow">LOKASI YANG MEMUDAHKAN</div>
+
+          <h2 data-i18n="locationTitle">Dekat dengan yang kamu perlukan.</h2>
+
+          <p data-i18n="locationCopy">
+            Berlokasi di lingkungan yang mudah dijangkau, dekat dengan pusat aktivitas, tempat makan, dan transportasi umum.
+          </p>
+
+          <div class="address">
+            <strong data-i18n="addressLabel">Alamat hunian</strong>
+            <span>Jl. Kenanga No. 18, Denpasar, Bali</span>
+          </div>
+
+          <a class="textlink"
+            href="https://maps.google.com/?q=Denpasar+Bali"
+            target="_blank"
+            rel="noopener"
+            data-i18n="mapLink">Lihat petunjuk arah ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="eyebrow" data-i18n="contactEyebrow">MULAI DARI PERCAKAPAN</div>
+          <h2 data-i18n="contactTitle">Sedang mencari tempat tinggal?</h2>
+
+          <p data-i18n="contactCopy">
+            Ceritakan kebutuhanmu. Kami siap membantu memberikan informasi kamar, harga, dan jadwal kunjungan.
+          </p>
+        </div>
+
+        <a class="primary wa-link" href="#" data-i18n="contactCta">
+          Hubungi via WhatsApp <span>↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-wa wa-link"
+    href="#"
+    target="_blank"
+    rel="noopener"
+    aria-label="Hubungi melalui WhatsApp">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.62 0 .32 5.3.32 11.81c0 2.08.54 4.11 1.57 5.9L.22 24l6.45-1.69a11.8 11.8 0 0 0 5.46 1.31h.01c6.51 0 11.81-5.3 11.81-11.81 0-3.16-1.23-6.13-3.43-8.33ZM12.14 21.6h-.01a9.8 9.8 0 0 1-4.99-1.36l-.36-.21-3.83 1 1.02-3.73-.24-.38a9.78 9.78 0 1 1 8.41 4.68Zm5.37-7.33c-.29-.15-1.7-.84-1.96-.93-.26-.1-.45-.15-.64.15-.19.29-.74.93-.91 1.12-.17.2-.34.22-.63.08-.29-.15-1.22-.45-2.32-1.43-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.64-1.55-.88-2.12-.23-.56-.47-.49-.64-.5h-.54c-.19 0-.49.07-.74.37-.26.29-.98.96-.98 2.36s1 2.73 1.15 2.92c.15.2 1.97 3.01 4.77 4.22.67.29 1.19.47 1.6.6.67.21 1.28.18 1.76.11.54-.08 1.7-.69 1.94-1.36.24-.67.24-1.25.17-1.37-.07-.12-.26-.19-.54-.34Z"/>
+    </svg>
+
+    <span data-i18n="floatingWa">Hubungi via WhatsApp</span>
+  </a>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div class="footer-brand">ruang <span>teduh.</span></div>
+      <p data-i18n="footerText">Hunian nyaman untuk hari-hari yang lebih baik.</p>
+      <p data-i18n="copyright">© 2026 Ruang Teduh. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL PREVIEW -->
+  <div class="modal" id="previewModal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Website preview">
+
+    <div class="modal-box">
+      <div class="modal-head">
+        <strong data-i18n="previewTitle">Pratinjau tampilan website</strong>
+
+        <div class="modal-controls">
+          <button class="device active" type="button" data-device="desktop">Komputer</button>
+          <button class="device" type="button" data-device="tablet">Tablet</button>
+          <button class="device" type="button" data-device="mobile">HP</button>
+          <button class="close" id="closePreview" type="button" aria-label="Close preview">×</button>
+        </div>
+      </div>
+
+      <div class="preview-stage">
+        <div class="preview-frame" id="previewFrame">
+          <iframe id="previewIframe" title="Preview website Ruang Teduh"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        navAbout:"About",
+        navRooms:"Rooms",
+        navFacilities:"Facilities",
+        navLocation:"Location",
+        preview:"Preview ↗",
+
+        heroEyebrow:"A HOME THAT FEELS LIKE HOME",
+        heroTitle:"Find a space to <em>grow.</em>",
+        heroCopy:"A comfortable place to return to after a long day. Ruang Teduh offers clean, peaceful boarding accommodation close to your daily activities.",
+        heroCta:"Ask About Availability",
+        heroLink:"Explore room options ↓",
+        noteOne:"Resident access",
+        noteTwo:"To campus area",
+        noteThree:"Internet available",
+        stamp:"A place<br>to feel at home",
+
+        aboutEyebrow:"ABOUT RUANG TEDUH",
+        aboutTitle:"More than just a place to stay.",
+        aboutCopy:"We believe a good place to live makes everyday life feel lighter. Every corner of Ruang Teduh is designed to give you room to rest, work, and enjoy your daily routine.",
+        aboutCopy2:"A well-kept environment, shared spaces, and convenient access are part of the everyday living experience.",
+
+        roomEyebrow:"A ROOM FOR EVERY NEED",
+        roomTitle:"Explore our rooms.",
+        roomDesc:"Three room options designed for different living needs. Contact us for the latest rates and availability.",
+        roomTag1:"PRACTICAL & COMFORTABLE",
+        roomName1:"Standard Room",
+        roomText1:"A functional resting space with a simple layout for everyday living.",
+        roomTag2:"RESIDENT FAVORITE",
+        roomName2:"Plus Room",
+        roomText2:"An option with more room for daily activities, work, or study.",
+        roomTag3:"MORE ROOM TO UNWIND",
+        roomName3:"Exclusive Room",
+        roomText3:"A more spacious room with added privacy and extra comfort.",
+        perMonth:"/ month",
+        price1:"From Rp1.2 million",
+        price2:"From Rp1.5 million",
+        price3:"From Rp1.8 million",
+
+        brandTag:"BOARDING HOUSE",
+        sideCaption:"PEACEFUL LIVING · 2026",
+        aboutSign:"Settle in comfortably. Make the most of your day.",
+        copyright:"© 2026 Ruang Teduh. All rights reserved.",
+        backBtn:"Back",
+
+        facilityEyebrow:"MADE FOR EVERYDAY LIVING",
+        facilityTitle:"Small details that make living more comfortable.",
+        facilityCopy:"Essential amenities to support your routine and make everyday living easier.",
+        amenity1:"Shared-area Wi-Fi",
+        amenity2:"24-hour access",
+        amenity3:"Shared kitchen",
+        amenity4:"Parking area",
+        amenity5:"Clean bathrooms",
+        amenity6:"Secure surroundings",
+
+        galleryEyebrow:"A GLIMPSE OF THE PLACE",
+        galleryTitle:"Take a closer look.",
+        galleryDesc:"Clean and welcoming spaces to help you picture your everyday life here.",
+
+        locationEyebrow:"A CONVENIENT LOCATION",
+        locationTitle:"Close to what you need.",
+        locationCopy:"Located in an accessible neighborhood, close to daily activities, dining options, and public transport.",
+        addressLabel:"Address",
+        mapLink:"Get directions ↗",
+
+        contactEyebrow:"LET'S START A CONVERSATION",
+        contactTitle:"Looking for a place to stay?",
+        contactCopy:"Tell us what you need. We're happy to share room details, rates, and viewing schedules.",
+        contactCta:"Chat on WhatsApp",
+        floatingWa:"Contact via WhatsApp",
+        footerText:"A comfortable home for better everyday living.",
+        previewTitle:"Website preview"
+      },
+
+      id:{}
+    };
+
+    let currentLang = "id";
+
+    const langBtn = document.getElementById("langBtn");
+    const menuBtn = document.getElementById("menuBtn");
+    const nav = document.getElementById("mainNav");
+    const navLinks = document.getElementById("navLinks");
+
+    const originalContent = new Map(
+      [...document.querySelectorAll("[data-i18n]")].map(el => [
+        el,
+        el.innerHTML
+      ])
+    );
+
+    /* BAHASA */
+
+    function setLanguage(lang){
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll("[data-i18n]").forEach(el=>{
+        const key = el.dataset.i18n;
+        const value = translations[lang][key];
+
+        el.innerHTML = value || originalContent.get(el);
+      });
+
+      langBtn.textContent = lang === "id" ? "ID / EN" : "EN / ID";
+
+      menuBtn.setAttribute(
+        "aria-label",
+        lang === "id" ? "Buka menu navigasi" : "Open navigation menu"
+      );
+
+      const deviceLabels = lang === "id"
+        ? ["Komputer","Tablet","HP"]
+        : ["Desktop","Tablet","Mobile"];
+
+      document.querySelectorAll("[data-device]").forEach((button,index)=>{
+        button.textContent = deviceLabels[index];
+      });
+
+      document.title = lang === "id"
+        ? "Ruang Teduh — Hunian Kos Nyaman"
+        : "Ruang Teduh — Comfortable Boarding House";
+
+      updateNavigation();
+    }
+
+    setLanguage("id");
+
+    langBtn.addEventListener("click",()=>{
+      setLanguage(currentLang === "id" ? "en" : "id");
+    });
+
+    /* MENU ADAPTIF BERDASARKAN RUANG AKTUAL */
+
+    function updateNavigation(){
+      if(!nav || !menuBtn || !navLinks) return;
+
+      const wasCompact = nav.classList.contains("menu-compact");
+
+      /*
+        PENTING: lepas mode hamburger dulu sebelum mengukur.
+        Saat mode hamburger aktif, link menjadi blok selebar penuh
+        sehingga hasil ukuran salah dan menu tidak pernah kembali
+        ke tampilan desktop/tablet.
+      */
+      nav.classList.remove("menu-compact");
+
+      /*
+        Ukur lebar logo, navigasi, dan tombol kanan.
+        Tombol hamburger hanya ditampilkan jika navigasi
+        tidak lagi mempunyai ruang yang cukup.
+      */
+
+      const brand = nav.querySelector(".brand");
+      const right = nav.querySelector(".navright");
+
+      if(!brand || !right) return;
+
+      const brandWidth = brand.getBoundingClientRect().width;
+      const rightWidth = right.getBoundingClientRect().width;
+
+      const linksWidth = [...navLinks.children].reduce((total,item)=>{
+        const style = getComputedStyle(item);
+        const width = item.getBoundingClientRect().width;
+
+        return total + width +
+          parseFloat(style.marginLeft || 0) +
+          parseFloat(style.marginRight || 0);
+      },0);
+
+      const linksGap = parseFloat(getComputedStyle(navLinks).columnGap) || 0;
+      const navGap = parseFloat(getComputedStyle(nav).gap) || 0;
+
+      const requiredWidth =
+        brandWidth +
+        rightWidth +
+        linksWidth +
+        linksGap * Math.max(0,navLinks.children.length - 1) +
+        navGap * 2 +
+        12;
+
+      const availableWidth = nav.clientWidth;
+
+      const shouldCompact = requiredWidth > availableWidth;
+
+      nav.classList.toggle("menu-compact",shouldCompact);
+
+      if(shouldCompact !== wasCompact){
+        navLinks.classList.remove("show");
+        menuBtn.textContent = "☰";
+        menuBtn.setAttribute("aria-expanded","false");
+      }
+    }
+
+    menuBtn.addEventListener("click",()=>{
+      const isOpen = navLinks.classList.toggle("show");
+
+      menuBtn.setAttribute("aria-expanded",String(isOpen));
+      menuBtn.textContent = isOpen ? "×" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link=>{
+      link.addEventListener("click",()=>{
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded","false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    document.addEventListener("click",event=>{
+      if(!nav.contains(event.target)){
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded","false");
+        menuBtn.textContent = "☰";
+      }
+    });
+
+    if("ResizeObserver" in window){
+      const navObserver = new ResizeObserver(()=>{
+        updateNavigation();
+      });
+
+      navObserver.observe(nav);
+    }else{
+      window.addEventListener("resize",updateNavigation);
+    }
+
+    window.addEventListener("load",updateNavigation);
+    window.addEventListener("orientationchange",updateNavigation);
+
+    /* WHATSAPP */
+
+    const waNumber = "6281234567890";
+
+    document.querySelectorAll(".wa-link").forEach(a=>{
+      a.href =
+        "https://wa.me/" +
+        waNumber +
+        "?text=" +
+        encodeURIComponent(
+          "Halo, saya ingin bertanya tentang ketersediaan kamar Ruang Teduh."
+        );
+    });
+
+    /* GAMBAR GAGAL DIMUAT */
+
+    document.querySelectorAll("img").forEach(img=>{
+      const fail = ()=>img.classList.add("img-fail");
+      img.addEventListener("error",fail);
+      if(img.complete && img.naturalWidth === 0) fail();
+    });
+
+    /* PRATINJAU WEBSITE */
+
+    const modal = document.getElementById("previewModal");
+    const frame = document.getElementById("previewFrame");
+    const iframe = document.getElementById("previewIframe");
+
+    function buildPreview(){
+      const clone = document.documentElement.cloneNode(true);
+
+      // buang elemen yang tidak perlu di dalam preview
+      clone.querySelector("#previewModal")?.remove();
+      clone.querySelector("#vbwReturnExamples")?.remove();
+      clone.querySelectorAll("script").forEach(s => s.remove());
+
+      // reset status menu
+      clone.querySelector("#mainNav")?.classList.remove("menu-compact");
+      clone.querySelector("#navLinks")?.classList.remove("show");
+
+      const previewButton = clone.querySelector("#menuBtn");
+      if(previewButton){
+        previewButton.textContent = "☰";
+        previewButton.setAttribute("aria-expanded","false");
+      }
+
+      // link eksternal (WhatsApp, peta) buka di tab baru
+      clone.querySelectorAll("a[href]").forEach(a=>{
+        const href = a.getAttribute("href");
+        if(href && !href.startsWith("#")){
+          a.setAttribute("target","_blank");
+          a.setAttribute("rel","noopener");
+        }
+      });
+
+      // tombol bahasa & pratinjau tidak berfungsi di dalam preview, jadi disembunyikan
+      const extraStyle = document.createElement("style");
+      extraStyle.textContent = ".lang,.preview-btn{display:none!important}";
+      clone.querySelector("head").appendChild(extraStyle);
+
+      // script mini agar menu hamburger & anchor tetap berfungsi di dalam iframe
+      const miniScript = document.createElement("script");
+      miniScript.textContent = `
+        (function(){
+          const nav = document.getElementById("mainNav");
+          const menuBtn = document.getElementById("menuBtn");
+          const navLinks = document.getElementById("navLinks");
+
+          ${updateNavigation.toString()}
+
+          function closeMenu(){
+            navLinks.classList.remove("show");
+            menuBtn.setAttribute("aria-expanded","false");
+            menuBtn.textContent = "☰";
+          }
+
+          menuBtn.addEventListener("click", function(){
+            const open = navLinks.classList.toggle("show");
+            menuBtn.setAttribute("aria-expanded", String(open));
+            menuBtn.textContent = open ? "×" : "☰";
+          });
+
+          document.querySelectorAll('a[href^="#"]').forEach(function(a){
+            a.addEventListener("click", function(e){
+              const id = a.getAttribute("href").slice(1);
+              const target = id && document.getElementById(id);
+              if(target){
+                e.preventDefault();
+                target.scrollIntoView({behavior:"smooth"});
+              }
+              closeMenu();
+            });
+          });
+
+          if("ResizeObserver" in window){
+            new ResizeObserver(updateNavigation).observe(nav);
+          }
+          window.addEventListener("resize", updateNavigation);
+
+          document.querySelectorAll("img").forEach(function(img){
+            function fail(){ img.classList.add("img-fail"); }
+            img.addEventListener("error", fail);
+            if(img.complete && img.naturalWidth === 0) fail();
+          });
+          window.addEventListener("load", updateNavigation);
+          updateNavigation();
+        })();
+      `;
+      clone.querySelector("body").appendChild(miniScript);
+
+      iframe.srcdoc = "<!DOCTYPE html>" + clone.outerHTML;
+    }
+
+    document.getElementById("openPreview").addEventListener("click",()=>{
+      buildPreview();
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    });
+
+    function closePreview(){
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("closePreview").addEventListener("click",closePreview);
+
+    modal.addEventListener("click",event=>{
+      if(event.target === modal){
+        closePreview();
+      }
+    });
+
+    document.querySelectorAll("[data-device]").forEach(btn=>{
+      btn.addEventListener("click",()=>{
+        document.querySelectorAll("[data-device]").forEach(b=>{
+          b.classList.remove("active");
+        });
+
+        btn.classList.add("active");
+        frame.className = "preview-frame";
+
+        iframe.classList.remove("switching");
+        void iframe.offsetWidth;
+        iframe.classList.add("switching");
+
+        if(btn.dataset.device !== "desktop"){
+          frame.classList.add(btn.dataset.device);
+        }
+      });
+    });
+
+    document.addEventListener("keydown",event=>{
+      if(event.key === "Escape"){
+        closePreview();
+      }
+    });
+
+    /* GALERI */
+
+    document.querySelectorAll(".gallery img").forEach(img=>{
+      img.addEventListener("click",()=>{
+        window.open(img.src,"_blank","noopener");
+      });
+    });
+  </script>
+
+<a id="vbwReturnExamples" class="vbw-return-examples" target="_top" href="../../../paket.html?show=examples&amp;family=landing&amp;level=basic" aria-label="Kembali ke contoh website" style="position:fixed!important;left:12px!important;bottom:18px!important;z-index:2147483647!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-width:88px!important;min-height:40px!important;padding:0 16px!important;border:1px solid rgba(228,199,127,.92)!important;border-radius:999px!important;background:#171717!important;color:#f0d99b!important;box-shadow:0 8px 24px rgba(0,0,0,.30)!important;font-family:inherit!important;font-size:12px!important;font-weight:700!important;line-height:1.2!important;text-decoration:none!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;white-space:nowrap!important;isolation:isolate!important;"><span data-i18n="backBtn">Kembali</span></a>
+</body>
+</html>

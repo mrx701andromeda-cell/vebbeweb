@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 44" fill="none" role="img" aria-label="Pondok Aksara">
+  <g stroke="#1B4332" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 34L22 8L38 34"/>
+    <path d="M13 34V23C13 20.5 16.5 18 22 18C27.5 18 31 20.5 31 23V34"/>
+    <path d="M22 18V34" stroke="#A67C52"/>
+    <path d="M4 34H40"/>
+  </g>
+  <text x="50" y="21" font-family="Fraunces, Georgia, serif" font-size="18" font-weight="700" fill="#14211D" letter-spacing="-0.3">Pondok</text>
+  <text x="50" y="36" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" fill="#A67C52" letter-spacing="2.2">AKSARA</text>
+</svg>

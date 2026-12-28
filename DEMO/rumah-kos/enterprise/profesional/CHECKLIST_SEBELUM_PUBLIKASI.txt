@@ -1,0 +1,11 @@
+=====================================================================
+CHECKLIST SEBELUM PUBLIKASI — PONDOK AKSARA
+=====================================================================
+
+[ ] Ganti domain "contoh-domain-anda.com" di seluruh HTML, sitemap.xml, robots.txt, dan Pengaturan Admin.
+[ ] Ganti nomor WhatsApp, email, alamat, dan link Google Maps dengan data asli.
+[ ] Ganti seluruh foto demo (bila menggunakan foto asli lokasi) maksimal 30 foto WebP.
+[ ] Hapus label "DEMO / Contoh" dari footer, testimoni, dan tarif setelah diisi data asli.
+[ ] Ganti password admin & sambungkan database Supabase untuk produksi.
+[ ] Uji pengiriman formulir survei & pemesanan kamar di HP dan desktop.
+[ ] Daftarkan sitemap.xml ke Google Search Console.

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin &amp; Sistem — Pondok Aksara</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:var(--bg)">
+  <main style="width:100%;max-width:440px">
+    <div class="card" style="padding:30px">
+      <a href="../index.html" style="display:inline-block;margin-bottom:18px"><img src="../assets/icons/pondok-aksara-logo.svg" alt="Pondok Aksara" style="height:34px;width:auto"></a>
+      <div class="eyebrow">Sistem Rumah Kos &amp; CMS (Mode Demo)</div>
+      <h1 style="margin:4px 0 8px;font-size:1.6rem">Masuk ke Panel Pengelola</h1>
+      <p class="text-sm text-secondary" style="margin:0 0 18px">Atur denah kamar, penghuni, tagihan manual, pengingat WhatsApp, tiket keluhan, galeri WebP, serta SEO 15 halaman.</p>
+      <form id="admin-login-form" class="form-grid">
+        <div class="field"><label for="a-email">Email Admin</label><input id="a-email" name="email" type="email" required placeholder="admin@pondokaksara.id"></div>
+        <div class="field"><label for="a-pw">Password</label><input id="a-pw" name="password" type="password" required placeholder="••••••••"></div>
+        <button type="submit" class="btn btn-primary btn-lg">Masuk Dashboard</button>
+      </form>
+      <div class="guide-tip" style="margin-top:16px">
+        <strong>Akun Demo:</strong><br>
+        <span class="mono text-xs">admin@pondokaksara.id</span> / <span class="mono text-xs">AksaraDemo2026!</span>
+        <div class="btn-row" style="margin-top:10px">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-fill-demo">Isi Akun Demo</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-forgot-pw">Lupa Password?</button>
+        </div>
+      </div>
+      <div style="margin-top:16px;display:flex;justify-content:space-between;font-size:0.84rem">
+        <a href="../index.html" style="color:var(--text-muted)">← Kembali ke Website</a>
+        <a href="panduan-admin.html" style="color:var(--accent);font-weight:600">Baca Panduan →</a>
+      </div>
+    </div>
+  </main>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

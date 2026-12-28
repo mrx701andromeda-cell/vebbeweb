@@ -1,0 +1,16 @@
+=====================================================================
+KONFIGURASI & INTEGRASI SUPABASE (DATABASE & LOGIN ASLI)
+=====================================================================
+
+Saat ini website berjalan dalam MODE DEMO (localStorage) agar dapat
+langsung diuji tanpa server. Untuk menghubungkan database live:
+
+1. Buat project baru di https://supabase.com
+2. Jalankan SQL berurutan di SQL Editor:
+   a. database/schema.sql
+   b. database/policies.sql (sesuaikan email admin Anda)
+   c. database/seed.sql (opsional data awal)
+3. Buat 1 akun Admin di menu Authentication -> Users.
+4. Salin assets/js/config.example.js menjadi assets/js/config.js lalu
+   isi SUPABASE_URL dan SUPABASE_ANON_KEY (JANGAN taruh service_role key!).
+5. Aktifkan HTTPS di hosting Anda (Netlify, Vercel, Cloudflare Pages, atau cPanel).

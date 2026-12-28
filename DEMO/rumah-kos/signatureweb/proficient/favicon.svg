@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kos Tumbuh Monogram">
+  <rect width="64" height="64" rx="14" fill="#4E2440"/>
+  <rect x="14" y="16" width="8" height="32" rx="2" fill="#F6EFF1"/>
+  <path d="M22 32 L36 16 L45 16 L31 32 L46 48 L36 48 Z" fill="#EAD7DD"/>
+  <circle cx="48" cy="18" r="4" fill="#D9B6C1"/>
+</svg>

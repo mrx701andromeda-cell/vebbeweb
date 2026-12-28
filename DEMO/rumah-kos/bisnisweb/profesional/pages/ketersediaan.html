@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ketersediaan Kamar — Kamar Kawan</title>
+  <meta name="description" content="Daftar indikatif status unit kamar (konfirmasi manual, bukan inventori real-time) dan formulir pengajuan survei via WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kamarkawan.example/pages/ketersediaan.html" />
+  <link rel="alternate" hreflang="id" href="https://kamarkawan.example/pages/ketersediaan.html" />
+  <link rel="alternate" hreflang="x-default" href="https://kamarkawan.example/pages/ketersediaan.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Kamar Kawan" />
+  <meta property="og:title" content="Ketersediaan Kamar — Kamar Kawan" />
+  <meta property="og:description" content="Daftar indikatif status unit kamar (konfirmasi manual, bukan inventori real-time) dan formulir pengajuan survei via WhatsApp." />
+  <meta property="og:url" content="https://kamarkawan.example/pages/ketersediaan.html" />
+  <meta property="og:image" content="https://kamarkawan.example/assets/images/kamar-hero-facade.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ketersediaan Kamar — Kamar Kawan" />
+  <meta name="twitter:description" content="Daftar indikatif status unit kamar (konfirmasi manual, bukan inventori real-time) dan formulir pengajuan survei via WhatsApp." />
+  <meta name="twitter:image" content="https://kamarkawan.example/assets/images/kamar-hero-facade.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page-title-key="meta.avail.title" data-page-desc-key="meta.avail.desc">
+  <a class="skip-link" href="#main-content" data-i18n="skip.main">Langsung ke konten utama</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../index.html" aria-label="Kamar Kawan">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <path d="M6 6H48L58 16V58H6V6Z" fill="#0F4C4D"/>
+  <path d="M22 46V26C22 20.477 26.477 16 32 16C37.523 16 42 20.477 42 26V46" stroke="#F6F3EC" stroke-width="2.6"/>
+  <path d="M27.5 27V39M27.5 33L34 27M30.5 30.5L35 39" stroke="#C7A58C" stroke-width="2.5" stroke-linecap="square"/>
+  <circle cx="48" cy="16" r="2.2" fill="#C7A58C"/>
+  <path d="M16 46H48" stroke="#F6F3EC" stroke-width="2.2"/>
+</svg>
+        <span class="brand-wordmark">Kamar<span>Kawan</span></span>
+      </a>
+      <nav class="primary-nav" data-i18n-aria="nav.mainAria" aria-label="Navigasi utama">
+          <a class="nav-link" href="../index.html" data-i18n="nav.home">Beranda</a>
+          <a class="nav-link" href="./tipe-kamar.html" data-i18n="nav.rooms">Tipe Kamar</a>
+          <a class="nav-link" href="./harga-sewa.html" data-i18n="nav.pricing">Harga</a>
+          <a class="nav-link" href="./lokasi-lingkungan.html" data-i18n="nav.location">Lokasi</a>
+          <a class="nav-link is-active" href="./ketersediaan.html" aria-current="page" data-i18n="nav.availability">Ketersediaan</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+            <span data-i18n="nav.more">Hunian</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-panel" role="menu">
+              <a class="dropdown-link" href="./tentang.html"><span data-i18n="nav.about">Tentang Hunian</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./detail-kamar.html"><span data-i18n="nav.roomDetail">Detail Kamar</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./fasilitas-bersama.html"><span data-i18n="nav.facilities">Fasilitas Bersama</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./aturan-penghuni.html"><span data-i18n="nav.rules">Aturan Penghuni</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./galeri.html"><span data-i18n="nav.gallery">Galeri Hunian</span><span class="mono">→</span></a>
+          </div>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="nav.langAria" aria-label="Pilih bahasa website">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-teal btn-sm header-cta" href="./ketersediaan.html" data-i18n="nav.cta">Cek Unit</a>
+        <button type="button" class="mobile-menu-toggle" data-i18n-aria="nav.openMenu" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu navigasi">
+      <div class="mobile-drawer-head">
+        <span class="brand-wordmark">Kamar<span>Kawan</span></span>
+        <button type="button" class="mobile-drawer-close" data-i18n-aria="nav.closeMenu" aria-label="Tutup menu navigasi">×</button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a class="mobile-nav-link" href="../index.html"><span data-i18n="nav.home">Beranda</span><span class="mono">01</span></a>
+        <a class="mobile-nav-link" href="./tentang.html"><span data-i18n="nav.about">Tentang Hunian</span><span class="mono">02</span></a>
+        <a class="mobile-nav-link" href="./tipe-kamar.html"><span data-i18n="nav.rooms">Tipe Kamar</span><span class="mono">03</span></a>
+        <a class="mobile-nav-link" href="./detail-kamar.html"><span data-i18n="nav.roomDetail">Detail Kamar</span><span class="mono">04</span></a>
+        <a class="mobile-nav-link" href="./fasilitas-bersama.html"><span data-i18n="nav.facilities">Fasilitas Bersama</span><span class="mono">05</span></a>
+        <a class="mobile-nav-link" href="./harga-sewa.html"><span data-i18n="nav.pricing">Harga</span><span class="mono">06</span></a>
+        <a class="mobile-nav-link" href="./lokasi-lingkungan.html"><span data-i18n="nav.location">Lokasi</span><span class="mono">07</span></a>
+        <a class="mobile-nav-link" href="./aturan-penghuni.html"><span data-i18n="nav.rules">Aturan Penghuni</span><span class="mono">08</span></a>
+        <a class="mobile-nav-link" href="./galeri.html"><span data-i18n="nav.gallery">Galeri Hunian</span><span class="mono">09</span></a>
+        <a class="mobile-nav-link is-active" href="./ketersediaan.html" aria-current="page"><span data-i18n="nav.availability">Ketersediaan</span><span class="mono">10</span></a>
+      </nav>
+      <a class="btn btn-teal" href="./ketersediaan.html" data-i18n="nav.cta">Cek Unit</a>
+    </div>
+  </div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html" data-i18n="crumb.home">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.availability">Ketersediaan</span>
+        </nav>
+        <div class="page-hero-grid">
+          <div>
+            <div class="kicker" data-i18n="avail.kicker">Ketersediaan Kamar</div>
+            <h1 data-i18n-html="avail.h1">Status unit &amp; <span>konfirmasi survei.</span></h1>
+            <p class="lead" style="margin-top:16px" data-i18n="avail.lead">Daftar di bawah adalah status indikatif demo (bukan inventori real-time). Kirim permintaan konfirmasi melalui formulir untuk dilanjutkan manual ke WhatsApp.</p>
+          </div>
+          <aside class="page-hero-note">
+            <div class="kicker kicker-clay" data-i18n="avail.noteTitle">Bukan Sistem Real-Time</div>
+            <p data-i18n="avail.noteBody">Website statis ini tidak terhubung database. Ketersediaan unit wajib diverifikasi ulang ke pengelola.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section section-paper">
+      <div class="container" data-filter-group>
+        <div class="filter-bar">
+          <div class="filter-buttons" role="group" aria-label="Filter status unit">
+            <button type="button" class="filter-btn is-active" data-filter-btn="all" aria-pressed="true" data-i18n="avail.f.all">Semua</button>
+            <button type="button" class="filter-btn" data-filter-btn="open" aria-pressed="false" data-i18n="avail.f.open">Tersedia (Indikatif)</button>
+            <button type="button" class="filter-btn" data-filter-btn="soon" aria-pressed="false" data-i18n="avail.f.soon">Segera Kosong</button>
+          </div>
+          <div class="meta-line" data-filter-count data-unit-key="filter.units">Menampilkan 5 unit</div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="avail.tbl.unit">Unit</th>
+                <th data-i18n="avail.tbl.type">Tipe</th>
+                <th data-i18n="avail.tbl.floor">Lantai</th>
+                <th data-i18n="avail.tbl.rate">Tarif / Bulan</th>
+                <th data-i18n="avail.tbl.status">Status (Konfirmasi)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-filter-item data-category="open"><td class="mono">A-02</td><td data-i18n="room.std.name">Kamar Standar</td><td class="mono">1</td><td class="mono">Rp 1.450.000</td><td><span class="status-text status-available" data-i18n="avail.st.open">Perlu konfirmasi</span></td></tr>
+              <tr data-filter-item data-category="open"><td class="mono">B-05</td><td data-i18n="room.dlx.name">Kamar Deluxe</td><td class="mono">2</td><td class="mono">Rp 1.950.000</td><td><span class="status-text status-available" data-i18n="avail.st.open">Perlu konfirmasi</span></td></tr>
+              <tr data-filter-item data-category="soon"><td class="mono">B-07</td><td data-i18n="room.dlx.name">Kamar Deluxe</td><td class="mono">2</td><td class="mono">Rp 1.950.000</td><td><span class="status-text status-soon" data-i18n="avail.st.soon">Segera kosong</span></td></tr>
+              <tr data-filter-item data-category="open"><td class="mono">C-01</td><td data-i18n="room.stu.name">Kamar Studio Corner</td><td class="mono">2</td><td class="mono">Rp 2.450.000</td><td><span class="status-text status-available" data-i18n="avail.st.open">Perlu konfirmasi</span></td></tr>
+              <tr data-filter-item data-category="full"><td class="mono">A-04</td><td data-i18n="room.std.name">Kamar Standar</td><td class="mono">1</td><td class="mono">Rp 1.450.000</td><td><span class="status-text status-full" data-i18n="avail.st.full">Terisi (contoh)</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:860px;">
+        <div class="panel">
+          <div class="kicker" data-i18n="form.kicker">Formulir Permintaan Survei (Demo)</div>
+          <h2 data-i18n="form.h2">Minta konfirmasi unit</h2>
+          <p style="margin:10px 0 24px;" data-i18n="form.p">Isi formulir berikut untuk membuat ringkasan pesan rapi. Data tidak disimpan ke server dan dikirim manual oleh Anda melalui WhatsApp.</p>
+          <form id="inquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="inq-name" data-i18n="form.name">Nama Lengkap</label>
+                <input id="inq-name" name="name" type="text" data-i18n-placeholder="form.namePh" placeholder="Contoh: Dinda Maharani" required />
+                <span class="field-error" data-error-for="name"></span>
+              </div>
+              <div class="field">
+                <label for="inq-phone" data-i18n="form.phone">Nomor WhatsApp</label>
+                <input id="inq-phone" name="phone" type="tel" data-i18n-placeholder="form.phonePh" placeholder="081234567890" required />
+                <span class="field-error" data-error-for="phone"></span>
+              </div>
+              <div class="field">
+                <label for="inq-email" data-i18n="form.email">Email (Opsional)</label>
+                <input id="inq-email" name="email" type="email" data-i18n-placeholder="form.emailPh" placeholder="nama@email.com" />
+                <span class="field-error" data-error-for="email"></span>
+              </div>
+              <div class="field">
+                <label for="inq-room" data-i18n="form.room">Tipe Kamar Diminati</label>
+                <select id="inq-room" name="roomType">
+                  <option value="Kamar Standar">Kamar Standar</option>
+                  <option value="Kamar Deluxe" selected>Kamar Deluxe</option>
+                  <option value="Kamar Studio Corner">Kamar Studio Corner</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="inq-date" data-i18n="form.date">Rencana Tanggal Masuk</label>
+                <input id="inq-date" name="moveInDate" type="date" required />
+                <span class="field-error" data-error-for="moveInDate"></span>
+              </div>
+              <div class="field">
+                <label for="inq-duration" data-i18n="form.duration">Rencana Durasi (Bulan)</label>
+                <input id="inq-duration" name="duration" type="number" min="1" max="24" value="6" />
+                <span class="field-error" data-error-for="duration"></span>
+              </div>
+              <div class="field field-full">
+                <label for="inq-notes" data-i18n="form.notes">Catatan / Jadwal Survei</label>
+                <textarea id="inq-notes" name="notes" rows="3" data-i18n-placeholder="form.notesPh" placeholder="Contoh: ingin survei Sabtu pukul 10.00 WIB, membawa motor."></textarea>
+              </div>
+            </div>
+            <div style="margin-top:20px;">
+              <button type="submit" class="btn btn-teal" data-i18n="form.submit">Buat Ringkasan Konfirmasi</button>
+            </div>
+          </form>
+
+          <div id="inquiry-summary" class="inquiry-summary" hidden aria-live="polite">
+            <h3 data-i18n="sum.title">Ringkasan Permintaan Anda</h3>
+            <p style="margin:6px 0 14px;" data-i18n="sum.desc">Tinjau ringkasan berikut lalu klik tombol di bawah untuk membuka WhatsApp secara manual.</p>
+            <div class="summary-row"><span data-i18n="sum.name">Nama</span><strong data-sum-name></strong></div>
+            <div class="summary-row"><span data-i18n="sum.phone">WhatsApp</span><strong data-sum-phone></strong></div>
+            <div class="summary-row"><span data-i18n="sum.room">Tipe Kamar</span><strong data-sum-room></strong></div>
+            <div class="summary-row"><span data-i18n="sum.date">Rencana Masuk</span><strong data-sum-date></strong></div>
+            <div class="summary-row" style="border-bottom:0;"><span data-i18n="sum.dur">Durasi</span><strong data-sum-duration></strong></div>
+            <div style="margin-top:16px;">
+              <a class="btn btn-teal" data-sum-wa href="https://wa.me/6281390806868" target="_blank" rel="noopener noreferrer" data-i18n="sum.waBtn">Kirim Manual via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <path d="M6 6H48L58 16V58H6V6Z" fill="#0F4C4D"/>
+  <path d="M22 46V26C22 20.477 26.477 16 32 16C37.523 16 42 20.477 42 26V46" stroke="#F6F3EC" stroke-width="2.6"/>
+  <path d="M27.5 27V39M27.5 33L34 27M30.5 30.5L35 39" stroke="#C7A58C" stroke-width="2.5" stroke-linecap="square"/>
+  <circle cx="48" cy="16" r="2.2" fill="#C7A58C"/>
+  <path d="M16 46H48" stroke="#F6F3EC" stroke-width="2.2"/>
+</svg><span>Kamar Kawan</span></div>
+          <p data-i18n="footer.tagline">Rumah kos minimalis modern di kawasan Pogung Baru, Sleman, Yogyakarta. Seluruh harga, jadwal, testimoni, dan kontak adalah data demo portofolio.</p>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.colNav">Halaman Utama</div>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="./tipe-kamar.html" data-i18n="nav.rooms">Tipe Kamar</a></li>
+            <li><a href="./detail-kamar.html" data-i18n="nav.roomDetail">Detail Kamar</a></li>
+            <li><a href="./harga-sewa.html" data-i18n="nav.pricing">Harga</a></li>
+            <li><a href="./ketersediaan.html" data-i18n="nav.availability">Ketersediaan</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.colMore">Info Hunian</div>
+          <ul class="footer-links">
+            <li><a href="./tentang.html" data-i18n="nav.about">Tentang Hunian</a></li>
+            <li><a href="./fasilitas-bersama.html" data-i18n="nav.facilities">Fasilitas Bersama</a></li>
+            <li><a href="./lokasi-lingkungan.html" data-i18n="nav.location">Lokasi</a></li>
+            <li><a href="./aturan-penghuni.html" data-i18n="nav.rules">Aturan Penghuni</a></li>
+            <li><a href="./galeri.html" data-i18n="nav.gallery">Galeri Hunian</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.colContact">Kontak Demo</div>
+          <ul class="footer-links">
+            <li data-i18n="footer.addr">Jl. Pogung Baru Blok C-14, Sinduadi, Mlati, Sleman, Yogyakarta 55284 (Demo)</li>
+            <li data-i18n="footer.hours">Survei Senin–Minggu · 08.30 – 19.30 WIB</li>
+            <li><a href="tel:+6281390806868" data-i18n="footer.phone">+62 813-9080-6868 (Demo)</a></li>
+            <li><a href="mailto:halo@kamarkawan.example" data-i18n="footer.email">halo@kamarkawan.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div data-i18n="footer.copy">© 2026 Kamar Kawan. Website demo portofolio VEBBEWEB. Seluruh data kontak dan harga adalah contoh.</div>
+        <div class="footer-social">
+          <a href="https://instagram.com/kamarkawan.kos" target="_blank" rel="noopener noreferrer">Instagram @kamarkawan.kos</a>
+          <a href="https://tiktok.com/@kamarkawan.kos" target="_blank" rel="noopener noreferrer">TikTok @kamarkawan.kos</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook Kamar Kawan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button type="button" class="fab-top" data-i18n-aria="fab.topAria" aria-label="Kembali ke atas halaman">↑</button>
+    <a class="fab-wa" href="https://wa.me/6281390806868?text=Halo%20Kamar%20Kawan%2C%20saya%20ingin%20menanyakan%20ketersediaan%20kamar%20kos." target="_blank" rel="noopener noreferrer" data-i18n-aria="fab.waAria" aria-label="Hubungi Kamar Kawan melalui WhatsApp (demo)">
+      <span aria-hidden="true">↗</span>
+      <span data-i18n="fab.wa">WhatsApp</span>
+    </a>
+  </div>
+  <script src="../assets/js/utils.js"></script>
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

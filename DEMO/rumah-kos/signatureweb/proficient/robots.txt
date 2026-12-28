@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://GANTI-DENGAN-DOMAIN-FINAL.example/sitemap.xml

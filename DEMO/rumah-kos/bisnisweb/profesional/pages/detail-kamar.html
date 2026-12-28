@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Kamar — Kamar Kawan</title>
+  <meta name="description" content="Rincian lengkap fasilitas dalam kamar, ukuran, tarif sewa, deposit jaminan, dan status konfirmasi manual Kamar Kawan." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kamarkawan.example/pages/detail-kamar.html" />
+  <link rel="alternate" hreflang="id" href="https://kamarkawan.example/pages/detail-kamar.html" />
+  <link rel="alternate" hreflang="x-default" href="https://kamarkawan.example/pages/detail-kamar.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Kamar Kawan" />
+  <meta property="og:title" content="Detail Kamar — Kamar Kawan" />
+  <meta property="og:description" content="Rincian lengkap fasilitas dalam kamar, ukuran, tarif sewa, deposit jaminan, dan status konfirmasi manual Kamar Kawan." />
+  <meta property="og:url" content="https://kamarkawan.example/pages/detail-kamar.html" />
+  <meta property="og:image" content="https://kamarkawan.example/assets/images/kamar-hero-facade.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Detail Kamar — Kamar Kawan" />
+  <meta name="twitter:description" content="Rincian lengkap fasilitas dalam kamar, ukuran, tarif sewa, deposit jaminan, dan status konfirmasi manual Kamar Kawan." />
+  <meta name="twitter:image" content="https://kamarkawan.example/assets/images/kamar-hero-facade.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page-title-key="meta.detail.title" data-page-desc-key="meta.detail.desc">
+  <a class="skip-link" href="#main-content" data-i18n="skip.main">Langsung ke konten utama</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../index.html" aria-label="Kamar Kawan">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <path d="M6 6H48L58 16V58H6V6Z" fill="#0F4C4D"/>
+  <path d="M22 46V26C22 20.477 26.477 16 32 16C37.523 16 42 20.477 42 26V46" stroke="#F6F3EC" stroke-width="2.6"/>
+  <path d="M27.5 27V39M27.5 33L34 27M30.5 30.5L35 39" stroke="#C7A58C" stroke-width="2.5" stroke-linecap="square"/>
+  <circle cx="48" cy="16" r="2.2" fill="#C7A58C"/>
+  <path d="M16 46H48" stroke="#F6F3EC" stroke-width="2.2"/>
+</svg>
+        <span class="brand-wordmark">Kamar<span>Kawan</span></span>
+      </a>
+      <nav class="primary-nav" data-i18n-aria="nav.mainAria" aria-label="Navigasi utama">
+          <a class="nav-link" href="../index.html" data-i18n="nav.home">Beranda</a>
+          <a class="nav-link" href="./tipe-kamar.html" data-i18n="nav.rooms">Tipe Kamar</a>
+          <a class="nav-link" href="./harga-sewa.html" data-i18n="nav.pricing">Harga</a>
+          <a class="nav-link" href="./lokasi-lingkungan.html" data-i18n="nav.location">Lokasi</a>
+          <a class="nav-link" href="./ketersediaan.html" data-i18n="nav.availability">Ketersediaan</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle is-active" aria-expanded="false" aria-haspopup="true">
+            <span data-i18n="nav.more">Hunian</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+          <div class="dropdown-panel" role="menu">
+              <a class="dropdown-link" href="./tentang.html"><span data-i18n="nav.about">Tentang Hunian</span><span class="mono">→</span></a>
+              <a class="dropdown-link is-active" href="./detail-kamar.html" aria-current="page"><span data-i18n="nav.roomDetail">Detail Kamar</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./fasilitas-bersama.html"><span data-i18n="nav.facilities">Fasilitas Bersama</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./aturan-penghuni.html"><span data-i18n="nav.rules">Aturan Penghuni</span><span class="mono">→</span></a>
+              <a class="dropdown-link" href="./galeri.html"><span data-i18n="nav.gallery">Galeri Hunian</span><span class="mono">→</span></a>
+          </div>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="nav.langAria" aria-label="Pilih bahasa website">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-teal btn-sm header-cta" href="./ketersediaan.html" data-i18n="nav.cta">Cek Unit</a>
+        <button type="button" class="mobile-menu-toggle" data-i18n-aria="nav.openMenu" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Menu navigasi">
+      <div class="mobile-drawer-head">
+        <span class="brand-wordmark">Kamar<span>Kawan</span></span>
+        <button type="button" class="mobile-drawer-close" data-i18n-aria="nav.closeMenu" aria-label="Tutup menu navigasi">×</button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a class="mobile-nav-link" href="../index.html"><span data-i18n="nav.home">Beranda</span><span class="mono">01</span></a>
+        <a class="mobile-nav-link" href="./tentang.html"><span data-i18n="nav.about">Tentang Hunian</span><span class="mono">02</span></a>
+        <a class="mobile-nav-link" href="./tipe-kamar.html"><span data-i18n="nav.rooms">Tipe Kamar</span><span class="mono">03</span></a>
+        <a class="mobile-nav-link is-active" href="./detail-kamar.html" aria-current="page"><span data-i18n="nav.roomDetail">Detail Kamar</span><span class="mono">04</span></a>
+        <a class="mobile-nav-link" href="./fasilitas-bersama.html"><span data-i18n="nav.facilities">Fasilitas Bersama</span><span class="mono">05</span></a>
+        <a class="mobile-nav-link" href="./harga-sewa.html"><span data-i18n="nav.pricing">Harga</span><span class="mono">06</span></a>
+        <a class="mobile-nav-link" href="./lokasi-lingkungan.html"><span data-i18n="nav.location">Lokasi</span><span class="mono">07</span></a>
+        <a class="mobile-nav-link" href="./aturan-penghuni.html"><span data-i18n="nav.rules">Aturan Penghuni</span><span class="mono">08</span></a>
+        <a class="mobile-nav-link" href="./galeri.html"><span data-i18n="nav.gallery">Galeri Hunian</span><span class="mono">09</span></a>
+        <a class="mobile-nav-link" href="./ketersediaan.html"><span data-i18n="nav.availability">Ketersediaan</span><span class="mono">10</span></a>
+      </nav>
+      <a class="btn btn-teal" href="./ketersediaan.html" data-i18n="nav.cta">Cek Unit</a>
+    </div>
+  </div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html" data-i18n="crumb.home">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.roomDetail">Detail Kamar</span>
+        </nav>
+        <div class="page-hero-grid">
+          <div>
+            <div class="kicker" data-i18n="detail.kicker">Detail Kamar</div>
+            <h1 data-i18n-html="detail.h1">Spesifikasi lengkap <span>tiap unit hunian.</span></h1>
+            <p class="lead" style="margin-top:16px" data-i18n="detail.lead">Pilih tab tipe kamar di bawah untuk memeriksa perabot, ukuran, ketentuan deposit, dan status ketersediaan indikatif.</p>
+          </div>
+          <aside class="page-hero-note">
+            <div class="kicker kicker-clay" data-i18n="detail.noteTitle">Status Unit</div>
+            <p data-i18n="detail.noteBody">Status tersedia di halaman ini bersifat indikatif dan wajib dikonfirmasi ulang langsung kepada pengelola melalui WhatsApp.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container" data-tabs>
+        <div class="filter-bar">
+          <div class="tab-list" role="tablist" aria-label="Pilih tipe kamar">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-btn="deluxe" data-i18n="room.dlx.name">Kamar Deluxe</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-btn="standard" data-i18n="room.std.name">Kamar Standar</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-btn="studio" data-i18n="room.stu.name">Kamar Studio Corner</button>
+          </div>
+        </div>
+        <div class="tab-panel" role="tabpanel" data-tab-panel="deluxe">
+          <div class="grid-2" style="align-items:start;">
+            <div class="rect-frame">
+              <img src="../assets/images/kamar-suite-interior.jpg" alt="Kamar Deluxe Kamar Kawan" />
+            </div>
+            <div class="panel" style="display:flex;flex-direction:column;gap:18px;">
+              <div>
+                <div class="meta-line" data-i18n="room.dlx.meta">16 m² · 1 Orang · KM Dalam + Water Heater</div>
+                <h2 style="margin-top:8px" data-i18n="room.dlx.name">Kamar Deluxe</h2>
+                <p style="margin-top:10px" data-i18n="room.dlx.desc">Kamar favorit dengan ranjang oak rendah, dinding aksen clay hangat, meja kerja luas, serta kamar mandi dalam berpencahayaan alami.</p>
+              </div>
+              <div>
+                <div class="kicker" style="margin-bottom:10px;" data-i18n="detail.incTitle">Termasuk dalam kamar</div>
+                <ul class="list-clean">
+              <li data-i18n="detail.dlx.inc1">Ranjang queen rendah 160×200 cm & bantal set</li>
+              <li data-i18n="detail.dlx.inc2">Meja kerja kayu oak, lampu baca, dan lemari penuh</li>
+              <li data-i18n="detail.dlx.inc3">AC split, tirai blackout, dan panel dinding clay</li>
+              <li data-i18n="detail.dlx.inc4">Kamar mandi dalam dengan shower hujan & pemanas air</li>
+                </ul>
+              </div>
+              <div style="border-top:var(--line-ink);padding-top:16px;">
+                <div class="kicker kicker-clay" style="margin-bottom:10px;" data-i18n="detail.polTitle">Ringkasan biaya &amp; deposit</div>
+                <div class="distance-row"><span data-i18n="tbl.rate">Tarif / Bulan</span><strong class="mono" data-i18n="room.dlx.price">Rp 1.950.000</strong></div>
+                <div class="distance-row"><span data-i18n="detail.depositLbl">Deposit Jaminan (dapat kembali)</span><span class="mono" data-i18n="detail.depositVal">Rp 500.000 (contoh)</span></div>
+                <div class="distance-row"><span data-i18n="detail.minStayLbl">Durasi Sewa Minimum</span><span class="mono" data-i18n="detail.minStayVal">3 bulan</span></div>
+                <div class="distance-row" style="border-bottom:0;"><span data-i18n="detail.statusLbl">Status Indikatif</span><span class="status-text status-available" data-i18n="detail.statusCheck">Konfirmasi manual ke pengelola</span></div>
+              </div>
+              <div class="hero-actions">
+                <a class="btn btn-teal" href="./ketersediaan.html" data-i18n="btn.checkUnit">Konfirmasi Unit</a>
+                <a class="btn btn-outline" href="./harga-sewa.html" data-i18n="home.ctaBand.btn2">Hitung Estimasi Biaya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" role="tabpanel" data-tab-panel="standard" hidden>
+          <div class="grid-2" style="align-items:start;">
+            <div class="rect-frame">
+              <img src="../assets/images/kamar-compact-studio.jpg" alt="Kamar Standar Kamar Kawan" />
+            </div>
+            <div class="panel" style="display:flex;flex-direction:column;gap:18px;">
+              <div>
+                <div class="meta-line" data-i18n="room.std.meta">11 m² · 1 Orang · KM Luar Bersih</div>
+                <h2 style="margin-top:8px" data-i18n="room.std.name">Kamar Standar</h2>
+                <p style="margin-top:10px" data-i18n="room.std.desc">Ideal untuk mahasiswa atau pekerja baru yang menginginkan meja belajar ringkas, ventilasi jendela terang, dan biaya bulanan hemat.</p>
+              </div>
+              <div>
+                <div class="kicker" style="margin-bottom:10px;" data-i18n="detail.incTitle">Termasuk dalam kamar</div>
+                <ul class="list-clean">
+              <li data-i18n="detail.std.inc1">Ranjang single 100×200 cm & seprai awal</li>
+              <li data-i18n="detail.std.inc2">Meja belajar kayu birch, kursi, dan rak baju terbuka</li>
+              <li data-i18n="detail.std.inc3">AC split hemat daya & jendela ventilasi tirai linen</li>
+              <li data-i18n="detail.std.inc4">Kamar mandi luar bersih (digunakan maksimal 2 kamar)</li>
+                </ul>
+              </div>
+              <div style="border-top:var(--line-ink);padding-top:16px;">
+                <div class="kicker kicker-clay" style="margin-bottom:10px;" data-i18n="detail.polTitle">Ringkasan biaya &amp; deposit</div>
+                <div class="distance-row"><span data-i18n="tbl.rate">Tarif / Bulan</span><strong class="mono" data-i18n="room.std.price">Rp 1.450.000</strong></div>
+                <div class="distance-row"><span data-i18n="detail.depositLbl">Deposit Jaminan (dapat kembali)</span><span class="mono" data-i18n="detail.depositVal">Rp 500.000 (contoh)</span></div>
+                <div class="distance-row"><span data-i18n="detail.minStayLbl">Durasi Sewa Minimum</span><span class="mono" data-i18n="detail.minStayVal">3 bulan</span></div>
+                <div class="distance-row" style="border-bottom:0;"><span data-i18n="detail.statusLbl">Status Indikatif</span><span class="status-text status-available" data-i18n="detail.statusCheck">Konfirmasi manual ke pengelola</span></div>
+              </div>
+              <div class="hero-actions">
+                <a class="btn btn-teal" href="./ketersediaan.html" data-i18n="btn.checkUnit">Konfirmasi Unit</a>
+                <a class="btn btn-outline" href="./harga-sewa.html" data-i18n="home.ctaBand.btn2">Hitung Estimasi Biaya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" role="tabpanel" data-tab-panel="studio" hidden>
+          <div class="grid-2" style="align-items:start;">
+            <div class="rect-frame">
+              <img src="../assets/images/kamar-bathroom-clean.jpg" alt="Kamar Studio Corner Kamar Kawan" />
+            </div>
+            <div class="panel" style="display:flex;flex-direction:column;gap:18px;">
+              <div>
+                <div class="meta-line" data-i18n="room.stu.meta">20 m² · Maks. 2 Orang · KM Dalam</div>
+                <h2 style="margin-top:8px" data-i18n="room.stu.name">Kamar Studio Corner</h2>
+                <p style="margin-top:10px" data-i18n="room.stu.desc">Unit sudut dengan dua bukaan jendela, lemari tinggi, area kerja nyaman untuk bekerja dari kamar, dan akses cepat menuju teras.</p>
+              </div>
+              <div>
+                <div class="kicker" style="margin-bottom:10px;" data-i18n="detail.incTitle">Termasuk dalam kamar</div>
+                <ul class="list-clean">
+              <li data-i18n="detail.stu.inc1">Unit sudut luas 20 m² dengan dua bukaan jendela</li>
+              <li data-i18n="detail.stu.inc2">Ranjang 160×200 cm, meja kerja panjang & sofa kecil</li>
+              <li data-i18n="detail.stu.inc3">Kulkas mini pribadi & lemari penyimpanan ganda</li>
+              <li data-i18n="detail.stu.inc4">Kamar mandi dalam luas berventilasi jendela tinggi</li>
+                </ul>
+              </div>
+              <div style="border-top:var(--line-ink);padding-top:16px;">
+                <div class="kicker kicker-clay" style="margin-bottom:10px;" data-i18n="detail.polTitle">Ringkasan biaya &amp; deposit</div>
+                <div class="distance-row"><span data-i18n="tbl.rate">Tarif / Bulan</span><strong class="mono" data-i18n="room.stu.price">Rp 2.450.000</strong></div>
+                <div class="distance-row"><span data-i18n="detail.depositLbl">Deposit Jaminan (dapat kembali)</span><span class="mono" data-i18n="detail.depositVal">Rp 500.000 (contoh)</span></div>
+                <div class="distance-row"><span data-i18n="detail.minStayLbl">Durasi Sewa Minimum</span><span class="mono" data-i18n="detail.minStayVal">3 bulan</span></div>
+                <div class="distance-row" style="border-bottom:0;"><span data-i18n="detail.statusLbl">Status Indikatif</span><span class="status-text status-available" data-i18n="detail.statusCheck">Konfirmasi manual ke pengelola</span></div>
+              </div>
+              <div class="hero-actions">
+                <a class="btn btn-teal" href="./ketersediaan.html" data-i18n="btn.checkUnit">Konfirmasi Unit</a>
+                <a class="btn btn-outline" href="./harga-sewa.html" data-i18n="home.ctaBand.btn2">Hitung Estimasi Biaya</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <path d="M6 6H48L58 16V58H6V6Z" fill="#0F4C4D"/>
+  <path d="M22 46V26C22 20.477 26.477 16 32 16C37.523 16 42 20.477 42 26V46" stroke="#F6F3EC" stroke-width="2.6"/>
+  <path d="M27.5 27V39M27.5 33L34 27M30.5 30.5L35 39" stroke="#C7A58C" stroke-width="2.5" stroke-linecap="square"/>
+  <circle cx="48" cy="16" r="2.2" fill="#C7A58C"/>
+  <path d="M16 46H48" stroke="#F6F3EC" stroke-width="2.2"/>
+</svg><span>Kamar Kawan</span></div>
+          <p data-i18n="footer.tagline">Rumah kos minimalis modern di kawasan Pogung Baru, Sleman, Yogyakarta. Seluruh harga, jadwal, testimoni, dan kontak adalah data demo portofolio.</p>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.colNav">Halaman Utama</div>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="./tipe-kamar.html" data-i18n="nav.rooms">Tipe Kamar</a></li>
+            <li><a href="./detail-kamar.html" data-i18n="nav.roomDetail">Detail Kamar</a></li>
+            <li><a href="./harga-sewa.html" data-i18n="nav.pricing">Harga</a></li>
+            <li><a href="./ketersediaan.html" data-i18n="nav.availability">Ketersediaan</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.colMore">Info Hunian</div>
+          <ul class="footer-links">
+            <li><a href="./tentang.html" data-i18n="nav.about">Tentang Hunian</a></li>
+            <li><a href="./fasilitas-bersama.html" data-i18n="nav.facilities">Fasilitas Bersama</a></li>
+            <li><a href="./lokasi-lingkungan.html" data-i18n="nav.location">Lokasi</a></li>
+            <li><a href="./aturan-penghuni.html" data-i18n="nav.rules">Aturan Penghuni</a></li>
+            <li><a href="./galeri.html" data-i18n="nav.gallery">Galeri Hunian</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.colContact">Kontak Demo</div>
+          <ul class="footer-links">
+            <li data-i18n="footer.addr">Jl. Pogung Baru Blok C-14, Sinduadi, Mlati, Sleman, Yogyakarta 55284 (Demo)</li>
+            <li data-i18n="footer.hours">Survei Senin–Minggu · 08.30 – 19.30 WIB</li>
+            <li><a href="tel:+6281390806868" data-i18n="footer.phone">+62 813-9080-6868 (Demo)</a></li>
+            <li><a href="mailto:halo@kamarkawan.example" data-i18n="footer.email">halo@kamarkawan.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div data-i18n="footer.copy">© 2026 Kamar Kawan. Website demo portofolio VEBBEWEB. Seluruh data kontak dan harga adalah contoh.</div>
+        <div class="footer-social">
+          <a href="https://instagram.com/kamarkawan.kos" target="_blank" rel="noopener noreferrer">Instagram @kamarkawan.kos</a>
+          <a href="https://tiktok.com/@kamarkawan.kos" target="_blank" rel="noopener noreferrer">TikTok @kamarkawan.kos</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook Kamar Kawan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button type="button" class="fab-top" data-i18n-aria="fab.topAria" aria-label="Kembali ke atas halaman">↑</button>
+    <a class="fab-wa" href="https://wa.me/6281390806868?text=Halo%20Kamar%20Kawan%2C%20saya%20ingin%20menanyakan%20ketersediaan%20kamar%20kos." target="_blank" rel="noopener noreferrer" data-i18n-aria="fab.waAria" aria-label="Hubungi Kamar Kawan melalui WhatsApp (demo)">
+      <span aria-hidden="true">↗</span>
+      <span data-i18n="fab.wa">WhatsApp</span>
+    </a>
+  </div>
+  <script src="../assets/js/utils.js"></script>
+  <script src="../assets/js/translations.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

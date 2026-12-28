@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# GANTI dengan URL domain final sebelum website dipublikasikan
+Sitemap: https://paviliuntujuh.example/sitemap.xml

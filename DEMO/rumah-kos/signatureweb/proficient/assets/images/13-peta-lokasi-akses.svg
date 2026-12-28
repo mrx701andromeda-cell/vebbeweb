@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Peta Skematis Lokasi dan Akses Kos Tumbuh">
+  <rect width="1200" height="720" fill="#262223"/>
+  <!-- Fine grid -->
+  <defs>
+    <pattern id="darkGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="rgba(234,215,221,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#darkGrid)"/>
+
+  <!-- Header -->
+  <rect x="56" y="36" width="132" height="28" rx="14" fill="#EAD7DD"/>
+  <text x="122" y="55" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" text-anchor="middle" fill="#262223">LAMPIRAN 13</text>
+  <text x="206" y="56" font-family="sans-serif" font-size="22" font-weight="700" fill="#F7F3F4">Radius Akses &amp; Konektivitas Kawasan (Skematik Demo)</text>
+
+  <!-- Schematic streets -->
+  <g stroke="rgba(247,243,244,0.22)" stroke-width="14" stroke-linecap="square" fill="none">
+    <path d="M0 380 L1200 380"/>
+    <path d="M600 100 L600 660"/>
+    <path d="M260 120 L260 660" stroke-width="7"/>
+    <path d="M940 120 L940 660" stroke-width="7"/>
+    <path d="M0 220 L1200 220" stroke-width="7"/>
+    <path d="M0 540 L1200 540" stroke-width="7"/>
+  </g>
+
+  <!-- Radius rings centered on Kos Tumbuh (600, 380) -->
+  <circle cx="600" cy="380" r="240" fill="none" stroke="#EAD7DD" stroke-opacity="0.28" stroke-dasharray="6 6"/>
+  <circle cx="600" cy="380" r="145" fill="rgba(234,215,221,0.06)" stroke="#EAD7DD" stroke-opacity="0.48" stroke-dasharray="4 4"/>
+  <text x="600" y="132" font-family="monospace" font-size="11" text-anchor="middle" fill="#EAD7DD">RADIUS ±10 MENIT BERKENDARA</text>
+  <text x="600" y="226" font-family="monospace" font-size="11" text-anchor="middle" fill="#EAD7DD">RADIUS ±5 MENIT JALAN / MOTOR</text>
+
+  <!-- Connector lines -->
+  <g stroke="#D9B6C1" stroke-width="1.5" stroke-dasharray="3 3">
+    <line x1="600" y1="380" x2="260" y2="220"/>
+    <line x1="600" y1="380" x2="940" y2="220"/>
+    <line x1="600" y1="380" x2="260" y2="540"/>
+    <line x1="600" y1="380" x2="940" y2="540"/>
+    <line x1="600" y1="380" x2="600" y2="220"/>
+  </g>
+
+  <!-- POI markers -->
+  <g font-family="sans-serif">
+    <!-- Campus -->
+    <circle cx="260" cy="220" r="10" fill="#EAD7DD"/>
+    <rect x="130" y="156" width="230" height="48" rx="4" fill="#36172C" stroke="#EAD7DD"/>
+    <text x="144" y="176" font-size="12" font-weight="700" fill="#F7F3F4">Area Kampus Utama</text>
+    <text x="144" y="194" font-size="11" fill="#EAD7DD">±6 menit motor · 1,8 km (Demo)</text>
+
+    <!-- Transit -->
+    <circle cx="600" cy="220" r="10" fill="#EAD7DD"/>
+    <rect x="622" y="170" width="215" height="48" rx="4" fill="#36172C" stroke="#EAD7DD"/>
+    <text x="636" y="190" font-size="12" font-weight="700" fill="#F7F3F4">Halte Trans &amp; Angkutan</text>
+    <text x="636" y="208" font-size="11" fill="#EAD7DD">±4 menit jalan · 350 m (Demo)</text>
+
+    <!-- Office hub -->
+    <circle cx="940" cy="220" r="10" fill="#EAD7DD"/>
+    <rect x="836" y="156" width="246" height="48" rx="4" fill="#36172C" stroke="#EAD7DD"/>
+    <text x="850" y="176" font-size="12" font-weight="700" fill="#F7F3F4">Koridor Perkantoran Kota</text>
+    <text x="850" y="194" font-size="11" fill="#EAD7DD">±10 menit motor · 3,4 km (Demo)</text>
+
+    <!-- Market / cafe -->
+    <circle cx="260" cy="540" r="10" fill="#EAD7DD"/>
+    <rect x="130" y="556" width="240" height="48" rx="4" fill="#36172C" stroke="#EAD7DD"/>
+    <text x="144" y="576" font-size="12" font-weight="700" fill="#F7F3F4">Pasar, Minimarket &amp; Kafe</text>
+    <text x="144" y="594" font-size="11" fill="#EAD7DD">±3 menit jalan · 280 m (Demo)</text>
+
+    <!-- Clinic / Hospital -->
+    <circle cx="940" cy="540" r="10" fill="#EAD7DD"/>
+    <rect x="836" y="556" width="246" height="48" rx="4" fill="#36172C" stroke="#EAD7DD"/>
+    <text x="850" y="576" font-size="12" font-weight="700" fill="#F7F3F4">Klinik 24 Jam &amp; Apotek</text>
+    <text x="850" y="594" font-size="11" fill="#EAD7DD">±7 menit motor · 2,1 km (Demo)</text>
+  </g>
+
+  <!-- Central Pin: Kos Tumbuh -->
+  <circle cx="600" cy="380" r="34" fill="#4E2440" stroke="#F7F3F4" stroke-width="3"/>
+  <text x="600" y="386" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle" fill="#F7F3F4">KT</text>
+  <rect x="502" y="424" width="196" height="36" rx="18" fill="#F7F3F4"/>
+  <text x="600" y="447" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="0.8" text-anchor="middle" fill="#262223">KOS TUMBUH · PUSAT</text>
+
+  <!-- Footer Note -->
+  <text x="56" y="676" font-family="monospace" font-size="11" fill="#C9B8BE">CATATAN: JARAK DAN WAKTU TEMPUH BERSIFAT ILUSTRATIF. VERIFIKASI KOORDINAT AKTUAL DI HALAMAN LOKASI.</text>
+</svg>

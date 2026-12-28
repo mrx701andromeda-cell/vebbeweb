@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin &amp; CMS — Pondok Aksara</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="background:var(--bg)">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div style="margin-bottom:18px">
+        <a href="../index.html"><img src="../assets/icons/pondok-aksara-logo.svg" alt="Pondok Aksara" style="height:30px;width:auto"></a>
+        <div class="eyebrow" style="margin-top:8px">Panel Pengelola Kos</div>
+      </div>
+      <nav style="display:grid;gap:3px;flex:1" aria-label="Menu Admin">
+        <button type="button" class="admin-nav-btn" data-admin-tab="ringkasan">Ringkasan</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="kamar">Kamar &amp; Denah</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="pesanan">Survei &amp; Pesanan</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="penghuni">Penghuni &amp; Tagihan</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="keluhan">Keluhan &amp; Perbaikan</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="konten">Konten CMS &amp; Media</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="seo">Pusat SEO (15 Halaman)</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="pengaturan">Pengaturan Website</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="riwayat">Riwayat &amp; Backup</button>
+        <button type="button" class="admin-nav-btn" data-admin-tab="panduan">Panduan Penggunaan</button>
+      </nav>
+      <div style="padding-top:14px;border-top:1px solid var(--border);display:grid;gap:6px">
+        <a class="btn btn-secondary btn-sm" href="../index.html" target="_blank">Lihat Website ↗</a>
+        <button type="button" class="btn btn-ghost btn-sm" id="admin-logout" style="color:var(--danger)">Keluar</button>
+      </div>
+    </aside>
+    <div class="admin-content">
+      <header class="admin-topbar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <strong style="font-size:0.95rem">Sistem Pondok Aksara</strong>
+          <select id="admin-mobile-tab" aria-label="Pilih menu admin" style="padding:6px 10px;font-size:0.82rem;border-radius:8px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text)">
+            <option value="ringkasan">Ringkasan</option>
+            <option value="kamar">Kamar &amp; Denah</option>
+            <option value="pesanan">Survei &amp; Pesanan</option>
+            <option value="penghuni">Penghuni &amp; Tagihan</option>
+            <option value="keluhan">Keluhan &amp; Perbaikan</option>
+            <option value="konten">Konten CMS</option>
+            <option value="seo">Pusat SEO</option>
+            <option value="pengaturan">Pengaturan</option>
+            <option value="riwayat">Riwayat &amp; Backup</option>
+            <option value="panduan">Panduan Penggunaan</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-secondary btn-sm" href="panduan-admin.html" target="_blank">Panduan Cetak</a>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Ubah tema">☾</button>
+        </div>
+      </header>
+      <main class="admin-main" id="admin-main"></main>
+    </div>
+  </div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>
