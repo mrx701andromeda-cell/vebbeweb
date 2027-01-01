@@ -392,7 +392,7 @@ Kebutuhan: ${data.get('kebutuhan') || '-'}`;
 
             /* GANTI DENGAN NOMOR WHATSAPP ASLI */
 
-            const whatsappNumber = '628XXXXXXXXXX';
+            const whatsappNumber = '6282268222108';
 
             const whatsappURL =
                 'https://wa.me/' +
@@ -417,7 +417,7 @@ Kebutuhan: ${data.get('kebutuhan') || '-'}`;
    VEBBEWEB GLOBAL CONTACT CHOICES
    Ganti nomor satu kali di bawah sebelum website dipublikasikan.
 ===================================== */
-window.VBW_WA_NUMBER = window.VBW_WA_NUMBER || '628XXXXXXXXXX';
+window.VBW_WA_NUMBER = window.VBW_WA_NUMBER || '6282268222108';
 document.addEventListener('DOMContentLoaded', () => {
   const navDropdown = document.querySelector('.nav-dropdown');
   const dropToggle = document.querySelector('.nav-drop-toggle');
@@ -445,7 +445,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const holder = document.createElement('div');
   holder.id = 'vbwGlobalContact';
   holder.innerHTML = `
-    <button class="vbw-floating-contact" type="button" aria-label="Buka pilihan konsultasi" aria-haspopup="dialog" aria-expanded="false">☏</button>
+    <button class="vbw-floating-contact" type="button" aria-label="Buka pilihan konsultasi" aria-haspopup="dialog" aria-expanded="false"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
     <div class="vbw-contact-overlay" id="vbw-contact-options" aria-hidden="true">
       <section class="vbw-contact-card" role="dialog" aria-modal="true" aria-labelledby="vbwContactTitle">
         <div class="vbw-contact-card-head"><h2 id="vbwContactTitle">Hubungi VEBBEWEB</h2><button class="vbw-contact-close" type="button" aria-label="Tutup">×</button></div>
@@ -455,6 +455,10 @@ document.addEventListener('DOMContentLoaded', () => {
       </section>
     </div>`;
   document.body.appendChild(holder);
+  const icons = document.createElement('link');
+  icons.rel = 'stylesheet';
+  icons.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css';
+  document.head.appendChild(icons);
   const fab = holder.querySelector('.vbw-floating-contact');
   const overlay = holder.querySelector('.vbw-contact-overlay');
   const close = holder.querySelector('.vbw-contact-close');
