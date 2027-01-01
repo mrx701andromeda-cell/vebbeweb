@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="Paket jasa pembuatan website dan 30 contoh website VEBBEWEB." name="description"/>
-<title>Estimasi Harga | VEBBEWEB</title>
+<meta name="description" content="Hitung perkiraan biaya website Anda berdasarkan jenis bisnis, paket, dan fitur yang dibutuhkan.">
+<title>Estimasi Harga Pembuatan Website | VEBBEWEB</title>
 <link href="assets/style.css" rel="stylesheet"/>
 <style>
 /* THUMBNAIL DEMO */
@@ -866,6 +866,15 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 .vbw-form .vbw-prov-option small{font-size:12px;line-height:1.4;color:#81796c}
 @media(max-width:600px){.vbw-form .vbw-provision-grid{grid-template-columns:1fr}}
 </style>
+<link rel="canonical" href="https://vebbeweb.pages.dev/estimasi-harga">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEBBEWEB">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Estimasi Harga Pembuatan Website | VEBBEWEB">
+<meta property="og:description" content="Hitung perkiraan biaya website Anda berdasarkan jenis bisnis, paket, dan fitur yang dibutuhkan.">
+<meta property="og:url" content="https://vebbeweb.pages.dev/estimasi-harga">
+<meta property="og:image" content="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png">
+<meta name="twitter:card" content="summary">
 </head>
 <body class="estimator-page">
 <header class="topbar">
@@ -952,6 +961,7 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 <option value="landing">Landing Page</option>
 <option value="business">Business Web</option>
 <option value="signature">Signature Web</option>
+<option value="enterprise">Enterprise (Web + Sistem)</option>
 <option value="custom">Paket Custom</option>
 </select>
 </label>
@@ -1670,7 +1680,7 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 (() => {
     "use strict";
 
-    const WA_NUMBER = "628XXXXXXXXXX";
+    const WA_NUMBER = "6282268222108";
 
     // HARGA NORMAL PAKET: ubah nominal di sini. Harga kedua pada kartu dihitung otomatis (harga normal - Rp200.000).
     const prices = {
@@ -1682,7 +1692,8 @@ body.estimator-page .vbw-estimate b{color:#795c27}
         "business-professional": 2800000,
         "signature-basic": 2400000,
         "signature-proficient": 3100000,
-        "signature-professional": 3800000
+        "signature-professional": 3800000,
+        "enterprise-professional": 7000000
     };
 
     // DP mengikuti level paket (dihitung dari harga paket setelah potongan). Web Custom tidak dihitung otomatis.
@@ -1692,6 +1703,7 @@ body.estimator-page .vbw-estimate b{color:#795c27}
         landing: "Landing Page",
         business: "Business Web",
         signature: "Signature Web",
+        enterprise: "Enterprise",
         custom: "Paket Custom"
     };
 
@@ -3048,5 +3060,16 @@ document.addEventListener('DOMContentLoaded',function(){
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
 </script>
+<style>.vbw-want{display:block;margin:10px 0;padding:11px 14px;border-radius:10px;background:#c9a24a;color:#111!important;font-weight:700;font-size:13px;line-height:1.4;text-align:center;text-decoration:none}</style><script>(()=>{const C={'company-profile':'Company Profile','restaurant-cafe':'Restaurant & Cafe','hotel-accommodation':'Hotel & Accommodation','motorcycle-car-rental':'Motorcycle / Car Rental','travel-tour':'Travel & Tour','villa':'Villa','property-sale':'Property Sale','boarding-house-kos':'Boarding House / Kos','product-catalog':'Product Catalog','personal-portfolio':'Personal Portfolio','laundry':'Laundry & Perawatan Pakaian','spa-relaksasi':'Spa & Relaksasi'};
+document.querySelectorAll('a[href^="DEMO/"]').forEach(a=>{const m=a.getAttribute('href').match(/^DEMO\/(\w+)\/(\w+)\/([a-z-]+)/);if(!m||!C[m[3]])return;const l=document.createElement('a');l.className='vbw-want';l.textContent="Mau web seperti ini? Konsultasikan website Anda →";l.href='estimasi-harga.html?'+new URLSearchParams({family:m[1].toLowerCase(),tier:m[2].toLowerCase(),category:C[m[3]]});a.after(l);});})();</script>
+<script>window.addEventListener('load',()=>{const $=i=>document.getElementById(i),fam=$('vbwFamily'),tier=$('vbwTier');
+const fix=()=>{if(fam.value==='enterprise'&&tier.value!=='professional'){tier.value='professional';tier.dispatchEvent(new Event('change',{bubbles:true}));}};
+fam.addEventListener('change',fix);tier.addEventListener('change',fix);
+const q=new URLSearchParams(location.search);if(q.get('show')||!q.get('family'))return;
+const put=(el,v)=>{if(v&&[...el.options].some(o=>o.value===v)){el.value=v;el.dispatchEvent(new Event('change',{bubbles:true}));}};
+put($('vbwCategory'),q.get('category'));put(fam,q.get('family'));put(tier,q.get('tier'));fix();
+const t=el=>el.options[el.selectedIndex].text,n=document.createElement('p');n.style.cssText='grid-column:1/-1;padding:12px;border:2px solid #c9a24a;border-radius:10px;font-weight:700';
+n.textContent='Pilihan Anda: '+t($('vbwCategory'))+' · '+t(fam)+' · '+t(tier)+'. Harga sudah dihitung otomatis, silakan lengkapi formulir.';
+$('vbwOrderForm').prepend(n);setTimeout(()=>n.scrollIntoView({behavior:'smooth',block:'start'}),300);});</script>
 </body>
 </html>
