@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kopi Tumbuh Monogram">
+  <rect width="64" height="64" fill="#141C24" />
+  <rect x="6" y="6" width="52" height="52" fill="#141C24" stroke="#C8FF00" stroke-width="2.5" />
+  <path d="M18 46V18M18 32L31 18M23 27L32 46" fill="none" stroke="#F4F7F8" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" />
+  <path d="M36 20H50M43 20V46" fill="none" stroke="#C8FF00" stroke-width="4" stroke-linecap="square" />
+</svg>

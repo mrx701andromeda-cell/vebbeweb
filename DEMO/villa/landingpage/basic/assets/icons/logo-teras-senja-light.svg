@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Logo Teras Senja">
+  <!-- Outer notched architectural frame (warm ivory) -->
+  <path d="M6 16C6 9.373 11.373 4 18 4H30C36.627 4 42 9.373 42 16V40C42 42.209 40.209 44 38 44H10C7.791 44 6 42.209 6 40V16Z" stroke="#F6F2E9" stroke-width="2.2"/>
+  <!-- Inner pavilion arch (burnished brass) -->
+  <path d="M12.5 39V22.5C12.5 16.149 17.649 11 24 11C30.351 11 35.5 16.149 35.5 22.5V39" stroke="#C5A267" stroke-width="1.6"/>
+  <!-- Setting sun dipping behind terrace horizon -->
+  <path d="M17.5 27C17.5 23.41 20.41 20.5 24 20.5C27.59 20.5 30.5 23.41 30.5 27" fill="#C5A267"/>
+  <!-- Stylized terrace steps (Teras) -->
+  <path d="M11 29.5H37" stroke="#F6F2E9" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14.5 34.5H33.5" stroke="#C5A267" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M18.5 39H29.5" stroke="#F6F2E9" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Fine central finial stem subtle T-pillar -->
+  <path d="M24 11V17.2" stroke="#F6F2E9" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

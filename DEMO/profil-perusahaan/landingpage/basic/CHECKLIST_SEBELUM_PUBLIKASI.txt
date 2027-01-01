@@ -1,0 +1,24 @@
+CHECKLIST SEBELUM PUBLIKASI
+================================================================
+
+[ ] Identitas & Konten
+    [ ] Nama brand "Aksara Nusa" dan "PT Aksara Nusa Karya" sudah diganti data resmi.
+    [ ] Semua teks "(contoh)", "(ilustrasi)", dan "(placeholder)" telah diperbarui.
+    [ ] Legalitas (NIB, SBU, ISO bila ada) & izin publikasi portofolio telah diverifikasi.
+    [ ] Seluruh terjemahan ID dan EN di script.js sudah selaras dengan bisnis asli.
+    [ ] Jumlah menu navigasi tetap maksimal 5 tautan dalam 1 halaman.
+
+[ ] Foto, Logo & Bingkai
+    [ ] Jumlah foto unik di assets/images/ tetap maksimal 6 file WebP tajam & ringan.
+    [ ] Seluruh foto memakai fotografi nyata sesuai bidang usaha (bukan ilustrasi/sketsa).
+    [ ] Logo terang, logo gelap, emblem, dan favicon.svg sudah diganti identitas asli.
+
+[ ] Kontak & Integrasi
+    [ ] Nomor WhatsApp di script.js & index.html sudah aktif dan benar.
+    [ ] Formulir konsultasi sudah diuji pada mode bahasa ID maupun EN.
+    [ ] Alamat, surel, LinkedIn/Instagram, dan pin Google Maps sudah akurat.
+
+[ ] SEO & Responsivitas
+    [ ] Meta title, description, OG image, canonical, robots.txt, dan sitemap.xml diperbarui.
+    [ ] Diuji di HP (360px–414px), tablet (768px), dan desktop (1280px–1440px+) tanpa scroll horizontal.
+    [ ] SSL/HTTPS sudah aktif di hosting final.

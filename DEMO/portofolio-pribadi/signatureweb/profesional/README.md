@@ -1,17 +1,17 @@
-# Keira Putri — Website Portofolio Pribadi (D106 · Signature Web Professional)
+# Naya Larasati — Website Portofolio Pribadi (D106 · Signature Web Professional)
 
-Website statis multipage berbahasa **Indonesia (default)** dan **Inggris (EN)** untuk portofolio pribadi **Keira Putri** (Brand & Digital Product Designer, Jakarta). Seluruh halaman dibangun dengan HTML5, CSS3 murni (tema **Organic Biophilic — Cobalt `#1D4ED8`, Cloud White `#F7F9FC`, Graphite `#181C23`**, font `Manrope`), serta JavaScript vanilla tanpa framework build.
+Website statis multipage berbahasa **Indonesia (default)** dan **Inggris (EN)** untuk portofolio pribadi **Naya Larasati** (Brand & Digital Product Designer, Jakarta). Seluruh halaman dibangun dengan HTML5, CSS3 murni (tema **Organic Biophilic — Cobalt `#1D4ED8`, Cloud White `#F7F9FC`, Graphite `#181C23`**, font `Manrope`), serta JavaScript vanilla tanpa framework build.
 
 ## Ringkasan Paket
 - **Kode Demo / Paket:** D106 · Signature Web Professional
 - **Total Halaman HTML:** 12 halaman (`index.html` + 11 halaman di `pages/`)
 - **Total Foto Lokal:** 18 file `.webp` unik di `assets/images/` (seluruhnya tampil di website)
-- **Bahasa:** Dwi-bahasa penuh **ID / EN** offline-ready lewat `assets/js/translations.js` + `localStorage` (`keira_putri_lang`), tanpa Google Translate
-- **Data Demonstrasi:** Domain `keiraputri-demo.example`, nomor WhatsApp `+62 812-0106-2026`, email `halo@keiraputri-demo.example`, alamat `Jl. Kemang Raya No. 14, Jakarta Selatan 12730`, daftar klien, sertifikasi, dan testimoni merupakan **data demo** yang siap Anda ganti.
+- **Bahasa:** Dwi-bahasa penuh **ID / EN** offline-ready lewat `assets/js/translations.js` + `localStorage` (`naya_larasati_lang`), tanpa Google Translate
+- **Data Demonstrasi:** Domain `nayalarasati-demo.example`, nomor WhatsApp `+62 812-0106-2026`, email `halo@nayalarasati-demo.example`, alamat `Jl. Kemang Raya No. 14, Jakarta Selatan 12730`, daftar klien, sertifikasi, dan testimoni merupakan **data demo** yang siap Anda ganti.
 
 ## Struktur Folder Asli
 ```text
-Keira_Putri_WEBSITE/
+Naya_Larasati_WEBSITE/
 ├── index.html
 ├── favicon.svg
 ├── robots.txt
@@ -43,10 +43,10 @@ Keira_Putri_WEBSITE/
 ```
 
 ## Cara Menjalankan Secara Lokal
-1. Ekstrak file ZIP hingga muncul folder `Keira_Putri_WEBSITE/`.
+1. Ekstrak file ZIP hingga muncul folder `Naya_Larasati_WEBSITE/`.
 2. Buka `index.html` langsung di browser, **atau** jalankan server lokal agar navigasi dan `localStorage` bekerja konsisten:
    - VS Code Live Server → klik kanan `index.html` → *Open with Live Server*, atau
-   - Terminal: `python3 -m http.server 8000` di dalam folder `Keira_Putri_WEBSITE/`.
+   - Terminal: `python3 -m http.server 8000` di dalam folder `Naya_Larasati_WEBSITE/`.
 3. Akses `http://localhost:8000/`.
 
 ## Panduan Lanjutan

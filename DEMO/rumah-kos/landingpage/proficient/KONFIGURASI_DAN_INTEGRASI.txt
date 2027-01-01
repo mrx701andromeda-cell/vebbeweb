@@ -1,0 +1,17 @@
+KONFIGURASI & INTEGRASI — KOSTARA LIVING
+========================================================================
+
+1. WHATSAPP
+   - Ganti `whatsappNumber: '6281234567890'` di `assets/js/script.js`.
+   - Ganti seluruh tautan `https://wa.me/6281234567890` di `index.html`.
+
+2. VIDEO YOUTUBE (MAKS. 1 EMBED)
+   - Di `assets/js/script.js`, isi:
+       youtubeVideoId: 'ID_YOUTUBE_RESMI_ANDA'
+   - Selama dibiarkan kosong (`''`), website menampilkan pemberitahuan aman tanpa memuat video pihak ketiga.
+
+3. GOOGLE MAPS
+   - Ganti URL embed `iframe` dan tautan `maps.google.com/?q=...` di bagian `#kontak` file `index.html`.
+
+4. DOMAIN SEO
+   - Ganti `https://DOMAIN-ANDA.COM` dengan domain aktif HTTPS di `index.html`, `robots.txt`, dan `sitemap.xml`.

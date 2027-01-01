@@ -1,0 +1,6 @@
+KONFIGURASI DAN INTEGRASI
+=========================
+
+- WhatsApp Form : divalidasi di browser, lalu diteruskan ke https://wa.me/<WA>.
+- Peta Lokasi   : memakai embed OpenStreetMap Bandung; ganti src iframe jika memakai Google Maps.
+- SEO Domain    : ganti https://contoh-domain-klien.com/ di index.html, robots.txt, dan sitemap.xml.

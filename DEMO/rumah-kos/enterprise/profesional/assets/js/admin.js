@@ -90,7 +90,7 @@
     let guideOpen = true;
     let selectedSeoIdx = 0;
 
-    document.getElementById('admin-logout')?.addEventListener('click', () => { clearSession(); location.href = 'login.html'; });
+    document.querySelectorAll('#admin-logout, #admin-logout-mobile').forEach(b => b.addEventListener('click', () => { clearSession(); location.href = 'login.html'; }));
     document.querySelectorAll('[data-admin-tab]').forEach(btn => btn.addEventListener('click', () => { activeTab = btn.dataset.adminTab; render(); }));
 
     function guideBanner(modId) {
@@ -401,7 +401,7 @@
       const p = db.seoPages[selectedSeoIdx] || db.seoPages[0];
       const audit = scoreSeoPage(p, db.settings.domain);
       main.innerHTML = guideBanner('seo') + `
-        <div class="grid-2" style="grid-template-columns:minmax(220px,280px) 1fr;align-items:start">
+        <div class="grid-2 seo-grid" style="align-items:start">
           <div class="card" style="padding:10px">
             <div class="eyebrow" style="padding:6px 8px">15 Halaman Publik</div>
             <div style="display:grid;gap:3px;max-height:520px;overflow:auto">${db.seoPages.map((pg, i) => `<button type="button" class="admin-nav-btn seo-pick ${i === selectedSeoIdx ? 'is-active' : ''}" data-i="${i}" style="justify-content:space-between;font-size:0.84rem"><span>${esc(pg.label)}</span><span class="mono">${scoreSeoPage(pg, db.settings.domain).score}</span></button>`).join('')}</div>

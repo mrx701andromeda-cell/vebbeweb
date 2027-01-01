@@ -1,0 +1,20 @@
+================================================================
+CHECKLIST SEBELUM PUBLIKASI — BERSIHARA
+================================================================
+
+[ ] Ganti nomor demo WhatsApp (6281234567890) di index.html & script.js.
+[ ] Ganti alamat outlet contoh, koordinat peta OSM & tautan Google Maps.
+[ ] Ganti seluruh tarif contoh, ketentuan promo, dan jadwal kurir sesuai
+    layanan resmi Anda.
+[ ] Ganti profil usaha, angka pencapaian, serta testimoni contoh.
+[ ] Hapus label "(contoh)" / "(sample)" / "demo" setelah data asli terisi.
+[ ] Ganti 6 foto di assets/images/ dengan foto asli berformat WebP (3:4).
+[ ] Periksa kesesuaian teks ID & EN di TRANSLATIONS (assets/js/script.js).
+[ ] Ganti https://contoh-domain-laundry.com/ pada index.html, robots.txt,
+    dan sitemap.xml dengan domain resmi.
+[ ] Perbarui tautan Instagram, TikTok, dan Email resmi.
+[ ] Uji tampilan visual langsung di browser desktop, tablet, dan ponsel
+    (pengujian visual interaktif browser belum dilakukan pada paket ini).
+[ ] Uji tombol ganti bahasa ID | EN, drawer mobile, salin alamat, serta
+    validasi & pengiriman pesan formulir ke nomor WhatsApp asli.
+[ ] Pastikan website diakses melalui HTTPS setelah publikasi.

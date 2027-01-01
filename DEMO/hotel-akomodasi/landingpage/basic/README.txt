@@ -1,23 +1,34 @@
-SEGARA RESIDENCE – Landing Page Basic (Hotel & Akomodasi)
-Static one-page website: HTML5 + CSS3 + Vanilla JavaScript. No build step, no framework.
+====================================================================
+NISKALA HOUSE — LANDING PAGE BASIC | HOTEL & AKOMODASI
+Kode Referensi: VEBBEWEB D003 (03/12)
+====================================================================
 
-CARA PAKAI / HOW TO USE
-- Buka index.html di browser, atau unggah seluruh isi folder ke hosting (public_html).
-- Struktur: index.html, css/style.css, js/main.js, favicon.svg
+Website statis satu halaman (Single Page Website) siap pakai untuk
+bisnis Hotel & Akomodasi dalam 2 bahasa (Indonesia & Inggris).
+Dibangun menggunakan HTML5, CSS3, dan Vanilla JavaScript murni tanpa
+framework, tanpa database, dan tanpa proses build.
 
-YANG PERLU DIGANTI / EDIT THESE
-- Nama hotel, alamat, email  -> index.html (dan teks di js/main.js bagian kamus bahasa)
-- Nomor WhatsApp             -> ganti 6281200000000 di index.html dan di js/main.js (variabel WA)
-- Google Maps                -> ganti src iframe di bagian #kontak dengan embed lokasi asli
-- Sosial media               -> ganti tautan Instagram / Facebook / TikTok
-- Teks dua bahasa            -> js/main.js (objek T: id & en)
+Cara membuka secara lokal:
+- Ekstrak folder landing-page-basic-hotel-akomodasi/
+- Buka file index.html langsung menggunakan browser modern.
 
-FOTO / PHOTOS (6 foto, sesuai batas paket)
-Semua foto dari Unsplash (lisensi bebas pakai komersial, tanpa wajib atribusi) dan dimuat lewat URL.
-Untuk stabilitas jangka panjang, unduh foto lalu simpan ke folder img/ dan ganti URL di index.html.
-Ganti dengan foto asli hotel klien bila tersedia.
+Struktur berkas:
+landing-page-basic-hotel-akomodasi/
+  index.html                      Halaman utama satu halaman (ID & EN)
+  assets/css/style.css            Gaya monokrom diagonal & bingkai foto tunggal
+  assets/js/script.js             Switch ID/EN, menu mobile, validasi form WA
+  assets/images/                  6 foto unik HD format WebP (~587 KB total)
+  assets/icons/                   Monogram dan ikon SVG grafis kustom
+  favicon.svg                     Ikon tab browser
+  robots.txt                      Arahan mesin pencari (domain contoh)
+  sitemap.xml                     Peta situs dasar (domain contoh)
+  README.txt                      Ringkasan proyek
+  README_PANDUAN_PENGGANTIAN.txt  Panduan ganti teks ID/EN, foto & kontak
+  README_TEKNIS.txt               Struktur kode, bingkai & alokasi foto
+  KONFIGURASI_DAN_INTEGRASI.txt   Konfigurasi WhatsApp, Maps, SEO & hosting
+  CHECKLIST_SEBELUM_PUBLIKASI.txt Daftar periksa sebelum rilis
 
-SEO
-- index.html <head>: title, description, canonical, Open Graph, JSON-LD (data terstruktur Hotel).
-- robots.txt & sitemap.xml (root): ganti "https://www.contoh-domain.com" dengan domain asli
-  di robots.txt, sitemap.xml, dan index.html (canonical, og:url, JSON-LD url).
+Catatan penting:
+Seluruh nama brand demo ("Niskala House"), alamat, nomor WhatsApp,
+tarif kamar, paket menginap, jadwal, dan ulasan tamu adalah data
+contoh dan wajib diganti dengan data resmi sebelum dipublikasikan.

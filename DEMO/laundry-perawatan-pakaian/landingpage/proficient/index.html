@@ -1,40 +1,508 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="FreshFold Laundry — layanan laundry kiloan, satuan, sepatu, dan perawatan pakaian dengan proses praktis.">
-<meta name="theme-color" content="#f4f7f4">
-<title>FreshFold Laundry | Bersih, Rapi, Wangi</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--green:#174d45;--green2:#286c60;--mint:#dcece5;--cream:#f7f7f0;--ink:#1d302d;--muted:#6c7d78;--orange:#e8a45e;--white:#fff;--line:#e5ece7;--shadow:0 20px 55px #173f3514}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,90%);margin:auto}.topbar{background:var(--green);color:#eaf5ef;padding:9px 0;font-size:12px}.toprow{display:flex;justify-content:space-between;gap:15px}.nav{position:sticky;top:0;z-index:10;background:#f7f7f0ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navrow{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font:800 21px Manrope;color:var(--green);letter-spacing:-1px}.brandmark{width:38px;height:38px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-weight:800}.links{display:flex;align-items:center;gap:25px;font-size:13px;color:#52645f}.links a:hover{color:var(--green2)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:999px;background:var(--green);color:white;font-weight:700;font-size:13px;box-shadow:0 8px 0 #103b34,0 13px 24px #174d4524;transition:.2s;border:0;cursor:pointer}.btn:hover{transform:translateY(-3px);box-shadow:0 11px 0 #103b34,0 18px 28px #174d4526}.btn.light{background:white;color:var(--green);box-shadow:0 8px 0 #d9e6df}.hero{padding:82px 0 76px;background:radial-gradient(circle at 85% 20%,#d7e9df 0,transparent 29%),linear-gradient(120deg,#f7f7f0,#eaf3ec)}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:55px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2.5px;color:var(--green2);text-transform:uppercase}.hero h1{font:800 clamp(42px,6vw,72px)/1.04 Manrope;letter-spacing:-3px;margin:18px 0 20px;max-width:650px}.hero h1 span{color:var(--green2)}.hero p{font-size:16px;line-height:1.85;color:var(--muted);max-width:540px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.hero-note{display:flex;gap:25px;margin-top:35px;color:#60736c;font-size:12px}.hero-note b{color:var(--green);font-size:18px;display:block}.visual{min-height:430px;position:relative}.laundry-photo{position:absolute;inset:0 20px 20px 20px;border-radius:34px;background:linear-gradient(0deg,#102f29aa,#102f2900 60%),url('https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:var(--shadow)}.float-card{position:absolute;background:white;padding:18px 20px;border-radius:18px;box-shadow:var(--shadow)}.float-card.one{left:0;bottom:0}.float-card.two{right:0;top:30px}.float-card strong{font:800 22px Manrope;color:var(--green);display:block}.float-card small{color:var(--muted)}section{padding:82px 0}.section-head{text-align:center;max-width:660px;margin:0 auto 42px}.section-head h2{font:800 clamp(30px,4vw,44px)/1.15 Manrope;letter-spacing:-1.5px;margin:13px 0}.section-head p{color:var(--muted);line-height:1.8}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:0 8px 28px #173f3508}.icon{width:48px;height:48px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:23px;margin-bottom:20px}.card h3{font:800 19px Manrope;margin:0 0 10px}.card p{color:var(--muted);font-size:14px;line-height:1.75;margin:0}.price-section{background:#eaf2ec}.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.price{background:white;border-radius:20px;padding:24px;border:1px solid #dce8df}.price h3{font:700 16px Manrope}.price strong{font:800 25px Manrope;color:var(--green);display:block;margin:14px 0 4px}.price small{color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{padding:25px;border-top:3px solid var(--green2);background:white;border-radius:0 0 18px 18px}.step b{font:800 30px Manrope;color:#b4d0c2}.step h3{font:700 16px Manrope}.step p{font-size:13px;line-height:1.7;color:var(--muted)}.promo{background:var(--green);color:white;border-radius:28px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.promo h2{font:800 32px Manrope;margin:8px 0}.promo p{color:#d5e5de;line-height:1.7}.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:15px}.gallery img{width:100%;height:230px;object-fit:cover;border-radius:20px}.testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.quote{background:white;border-radius:20px;padding:24px;line-height:1.8;color:#53645f;font-size:14px}.quote b{display:block;color:var(--green);margin-top:16px}.contact{background:#eaf2ec}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}.contact-info h2{font:800 40px Manrope;letter-spacing:-1px}.contact-info p{color:var(--muted);line-height:1.8}.form{background:white;padding:28px;border-radius:22px;box-shadow:var(--shadow);display:grid;gap:13px}.form label{font-size:12px;font-weight:700}.form input,.form select,.form textarea{width:100%;margin-top:7px;border:1px solid var(--line);border-radius:11px;padding:13px;font:inherit;background:#fbfcfa}.form textarea{min-height:90px;resize:vertical}footer{background:#123b34;color:#d7e8e0;padding:34px 0;font-size:13px}.footrow{display:flex;justify-content:space-between;gap:20px}.footrow b{color:white;font:800 19px Manrope}.mobile-menu{display:none}@media(max-width:850px){.links{gap:13px}.hero-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:380px}.cards{grid-template-columns:repeat(2,1fr)}.price-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.toprow{justify-content:center;text-align:center}.toprow span:last-child{display:none}.navrow{height:68px}.links{display:none}.nav .btn{padding:11px 15px;font-size:11px}.hero{padding:55px 0}.hero h1{letter-spacing:-2px}.hero-note{gap:15px}.visual{min-height:310px}.laundry-photo{inset:0 10px 15px}.float-card{padding:12px}.float-card.two{top:12px}.cards,.price-grid,.steps,.testimonials{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:155px}.gallery img:first-child{grid-column:span 2;height:210px}.promo{padding:28px;display:block}.promo .btn{margin-top:12px}section{padding:60px 0}.contact-info h2{font-size:32px}.footrow{display:block}.footrow div+div{margin-top:18px}}
-</style>
-<style id="vbw-return-missing-style">.vbw-return-examples{position:fixed!important;left:14px!important;bottom:16px!important;z-index:2147483000!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:42px!important;padding:0 16px!important;border:1px solid #d8bd82!important;border-radius:999px!important;background:#171717!important;color:#f2dda8!important;font:700 12px Arial,sans-serif!important;box-shadow:0 7px 22px #0003!important;text-decoration:none!important}@media(max-width:600px){.vbw-return-examples{left:9px!important;bottom:10px!important;min-height:38px!important;font-size:11px!important}}</style><style id="vbw-preview-tools-style">
-.vbw-preview-launch{position:fixed;right:16px;bottom:18px;z-index:2147483000;border:1px solid #d8bd82;border-radius:999px;background:#171717;color:#f2dda8;padding:12px 17px;font:700 12px Arial,sans-serif;box-shadow:0 7px 22px #0003;cursor:pointer}
-.vbw-preview-modal{position:fixed;inset:0;z-index:2147483001;background:#08110fee;display:none;align-items:center;justify-content:center;padding:14px}.vbw-preview-modal.open{display:flex}
-.vbw-preview-window{width:min(1200px,100%);height:min(92vh,900px);display:flex;flex-direction:column;background:#e6e8e6;border-radius:12px;overflow:hidden}
-.vbw-preview-toolbar{min-height:54px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;color:#18221f}
-.vbw-preview-controls{display:flex;gap:6px;align-items:center}.vbw-preview-controls button{border:1px solid #d7ddd9;background:#fff;color:#26352e;padding:8px 11px;border-radius:6px;font-size:11px;cursor:pointer}.vbw-preview-controls button.active{background:#1c3029;color:#fff}
-.vbw-preview-stage{flex:1;min-height:0;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:14px}.vbw-preview-frame{height:100%;min-height:500px;width:100%;flex:0 0 100%;background:#fff;box-shadow:0 5px 24px #0002;transition:width .2s}.vbw-preview-frame.tablet{width:768px;flex-basis:768px}.vbw-preview-frame.mobile{width:390px;flex-basis:390px}.vbw-preview-frame iframe{width:100%;height:100%;min-height:100%;border:0;display:block;background:#fff}
-body.vbw-preview-embedded .vbw-preview-launch,body.vbw-preview-embedded .vbw-return-examples{display:none!important}
-@media(max-width:600px){.vbw-preview-toolbar{align-items:flex-start;flex-direction:column;padding:9px}.vbw-preview-controls{width:100%;justify-content:space-between}.vbw-preview-controls button{padding:7px 9px;font-size:10px}.vbw-preview-stage{padding:6px}.vbw-preview-frame{min-height:450px}.vbw-preview-frame.tablet{width:768px;flex-basis:768px}.vbw-preview-frame.mobile{width:360px;flex-basis:360px}.vbw-preview-launch{right:9px;bottom:10px;padding:11px 12px;font-size:11px}}
-</style></head>
-<body>
-<div class="topbar"><div class="wrap toprow"><span>Perawatan pakaian yang praktis dan terpercaya</span><span>Senin–Sabtu · 08.00–20.00</span></div></div>
-<header class="nav"><div class="wrap navrow"><a class="brand" href="#home"><span class="brandmark">F</span> freshfold<span style="font-weight:500">.</span></a><nav class="links"><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#cara">Cara Kerja</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></nav><a class="btn" href="#kontak">Pesan Sekarang ↗</a></div></header>
-<main id="home"><section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">FreshFold Laundry · Care with quality</div><h1>Pakaian bersih,<br><span>hari lebih nyaman.</span></h1><p>Urusan mencuci jadi lebih mudah. FreshFold membantu merawat pakaian harian, perlengkapan rumah, hingga sepatu dengan proses yang teliti dan hasil yang rapi.</p><div class="hero-actions"><a class="btn" href="#kontak">Jemput & Antar ↗</a><a class="btn light" href="#layanan">Lihat Layanan</a></div><div class="hero-note"><div><b>24–48 jam</b>Estimasi reguler</div><div><b>Rapi & wangi</b>Perawatan teliti</div><div><b>Praktis</b>Pemesanan mudah</div></div></div><div class="visual"><div class="laundry-photo"></div><div class="float-card one"><strong>Fresh care</strong><small>Untuk pakaian kesayanganmu</small></div><div class="float-card two"><strong>4.9/5</strong><small>Ilustrasi rating pelanggan</small></div></div></div></section>
-<section id="layanan"><div class="wrap"><div class="section-head"><div class="eyebrow">Our Services</div><h2>Satu tempat untuk berbagai kebutuhan laundry.</h2><p>Pilih layanan sesuai jenis pakaian dan kebutuhan perawatan. Detail pengerjaan dikonfirmasi sebelum proses dimulai.</p></div><div class="cards"><article class="card"><div class="icon">🧺</div><h3>Cuci Kiloan</h3><p>Pilihan praktis untuk pakaian sehari-hari, dengan proses cuci, kering, dan lipat yang rapi.</p></article><article class="card"><div class="icon">👔</div><h3>Cuci Satuan</h3><p>Perawatan untuk kemeja, jas, gaun, dan pakaian khusus yang membutuhkan penanganan tersendiri.</p></article><article class="card"><div class="icon">👟</div><h3>Perawatan Sepatu</h3><p>Pembersihan sepatu sesuai bahan dan jenisnya agar tetap nyaman digunakan.</p></article><article class="card"><div class="icon">🛏️</div><h3>Bed Cover & Sprei</h3><p>Perawatan perlengkapan tidur dan rumah tangga dengan pencucian menyeluruh.</p></article><article class="card"><div class="icon">♨️</div><h3>Setrika Saja</h3><p>Pakaian disetrika dan dirapikan untuk membantu menghemat waktu persiapan harian.</p></article><article class="card"><div class="icon">🚚</div><h3>Jemput & Antar</h3><p>Layanan antar-jemput berdasarkan area dan jadwal yang disepakati.</p></article></div></div></section>
-<section class="price-section" id="harga"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple Pricing</div><h2>Harga jelas, pilihan fleksibel.</h2><p>Harga berikut adalah contoh untuk demo. Sesuaikan dengan tarif dan area operasional bisnis sebenarnya.</p></div><div class="price-grid"><article class="price"><h3>Cuci + Setrika</h3><strong>Rp8.000</strong><small>/ kg · estimasi 2 hari</small></article><article class="price"><h3>Cuci Lipat</h3><strong>Rp6.000</strong><small>/ kg · estimasi 2 hari</small></article><article class="price"><h3>Setrika Saja</h3><strong>Rp5.000</strong><small>/ kg · estimasi 1 hari</small></article><article class="price"><h3>Express</h3><strong>Rp15.000</strong><small>/ kg · sesuai kapasitas</small></article></div></div></section>
-<section id="cara"><div class="wrap"><div class="section-head"><div class="eyebrow">How It Works</div><h2>Empat langkah, beres tanpa repot.</h2><p>Proses pemesanan dibuat sederhana supaya pelanggan tahu apa yang perlu dilakukan.</p></div><div class="steps"><article class="step"><b>01</b><h3>Pilih Layanan</h3><p>Tentukan jenis perawatan dan perkiraan jumlah pakaian.</p></article><article class="step"><b>02</b><h3>Jadwalkan</h3><p>Hubungi tim untuk mengatur antar langsung atau penjemputan.</p></article><article class="step"><b>03</b><h3>Proses Perawatan</h3><p>Pakaian diperiksa, diproses, lalu dirapikan sesuai layanan.</p></article><article class="step"><b>04</b><h3>Terima Kembali</h3><p>Pelanggan menerima pesanan dan melakukan pembayaran.</p></article></div></div></section>
-<section><div class="wrap"><div class="promo"><div><div class="eyebrow" style="color:#b9d8c9">FreshFold Special</div><h2>Lebih praktis untuk rutinitasmu.</h2><p>Tanyakan promo pelanggan baru dan layanan antar-jemput di area terdekat.</p></div><a class="btn light" href="#kontak">Tanyakan Promo ↗</a></div></div></section>
-<section id="galeri"><div class="wrap"><div class="section-head"><div class="eyebrow">Our Process</div><h2>Perhatian pada setiap detail.</h2><p>Contoh suasana dan proses perawatan FreshFold Laundry.</p></div><div class="gallery"><img src="https://images.unsplash.com/photo-1545173168-9f1947e1f2?auto=format&fit=crop&w=900&q=80" alt="Pakaian bersih terlipat" onerror="this.src='https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=900&q=80'"><img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=700&q=80" alt="Mesin laundry"><img src="https://images.unsplash.com/photo-1521656693074-0ef32e80a5d5?auto=format&fit=crop&w=700&q=80" alt="Pakaian yang dirapikan"></div></div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Customer Stories</div><h2>Pengalaman yang terasa lebih mudah.</h2><p>Contoh testimoni untuk kebutuhan tampilan demo.</p></div><div class="testimonials"><article class="quote">“Pesanannya rapi dan prosesnya mudah. Cocok saat jadwal sedang padat.”<b>— Nadia, pelanggan</b></article><article class="quote">“Bisa tanya layanan dan harga dulu sebelum mengantar pakaian. Membantu sekali.”<b>— Dimas, pelanggan</b></article><article class="quote">“Pakaian dikemas dengan baik dan selesai sesuai estimasi yang diberikan.”<b>— Rani, pelanggan</b></article></div></div></section>
-<section class="contact" id="kontak"><div class="wrap contact-grid"><div class="contact-info"><div class="eyebrow">Get In Touch</div><h2>Siap membuat laundry jadi lebih praktis?</h2><p>Hubungi FreshFold untuk cek layanan, harga, dan jadwal penjemputan. Isi formulir, lalu lanjutkan percakapan melalui WhatsApp.</p><p><b>Alamat:</b> Jl. Contoh No. 10, Kota Anda<br><b>Jam operasional:</b> Senin–Sabtu, 08.00–20.00</p></div><form class="form" id="orderForm"><label>Nama<input name="nama" required placeholder="Nama Anda"></label><label>Nomor WhatsApp<input name="telepon" required placeholder="08xxxxxxxxxx"></label><label>Layanan<select name="layanan"><option>Cuci Kiloan</option><option>Cuci Satuan</option><option>Perawatan Sepatu</option><option>Bed Cover & Sprei</option><option>Setrika Saja</option><option>Jemput & Antar</option></select></label><label>Catatan<textarea name="catatan" placeholder="Jumlah pakaian, area penjemputan, atau pertanyaan..."></textarea></label><button class="btn" type="submit">Kirim Permintaan via WhatsApp ↗</button><small style="color:#788780">Demo: ganti nomor WhatsApp pada variabel WA_NUMBER di bagian script.</small></form></div></section></main>
-<footer><div class="wrap footrow"><div><b>freshfold.</b><p>Care for clothes. Care for you.</p></div><div>© 2026 FreshFold Laundry · Website Concept by VEBBEWEB</div></div></footer>
-<script>
-const WA_NUMBER='6281234567890'; // Ganti dengan nomor WhatsApp bisnis tanpa tanda +
-document.getElementById('orderForm').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);const msg=['Halo FreshFold, saya ingin bertanya/pesan layanan laundry.','Nama: '+d.get('nama'),'Nomor WhatsApp: '+d.get('telepon'),'Layanan: '+d.get('layanan'),'Catatan: '+(d.get('catatan')||'-')].join('\n');window.open('https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(msg),'_blank','noopener');});
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linenova — Laundry & Perawatan Pakaian Profesional</title>
+<meta name="description" content="Linenova layanan laundry dan perawatan pakaian: cuci kiloan, dry clean, setrika, perawatan sepatu, plus antar-jemput gratis. Pesan via WhatsApp dalam satu menit.">
+<meta name="keywords" content="laundry, cuci kiloan, dry clean, setrika, laundry antar jemput, perawatan pakaian">
+<link rel="canonical" href="https://www.linenoventoh.demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Linenova — Laundry & Perawatan Pakaian Profesional">
+<meta property="og:description" content="Cuci kiloan, dry clean, setrika, dan perawatan sepatu dengan antar-jemput gratis. Contoh demo Linenova.">
+<meta property="og:url" content="https://www.linenoventoh.demo/">
+<meta property="og:image" content="https://images.pexels.com/photos/8346218/pexels-photo-8346218.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200">
+<meta property="og:site_name" content="Linenova">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Linenova — Laundry & Perawatan Pakaian Profesional">
+<meta name="twitter:description" content="Cuci kiloan, dry clean, setrika, dan perawatan sepatu dengan antar-jemput gratis. Contoh demo Linenova.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/8346218/pexels-photo-8346218.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://images.pexels.com" crossorigin>
+<link rel="dns-prefetch" href="https://images.pexels.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Linenova",
+  "description": "Layanan laundry dan perawatan pakaian: cuci kiloan, dry clean, setrika, perawatan sepatu, antar-jemput. Situs demo.",
+  "url": "https://www.linenoventoh.demo/",
+  "telephone": "+6281234567890",
+  "address": {"@type": "PostalAddress","streetAddress": "Jl. Melati No. 12, Yogyakarta","addressCountry": "ID"},
+  "openingHours": "Mo-Su 07:00-21:00",
+  "priceRange": "Rp"
+}
 </script>
-<a class="vbw-return-examples" target="_top" href="../../../paket.html?show=examples&amp;family=landing&amp;level=proficient" aria-label="Kembali ke contoh website"><span data-id>Kembali ke Contoh</span><span data-en hidden>Back to Examples</span></a><button class="vbw-preview-launch" id="vbwPreviewOpen" type="button">Pratinjau Website ↗</button>
-<div class="vbw-preview-modal" id="vbwPreviewModal" aria-hidden="true"><div class="vbw-preview-window"><div class="vbw-preview-toolbar"><strong>Pratinjau Website</strong><div class="vbw-preview-controls"><button type="button" data-vbw-device="desktop" class="active">Desktop</button><button type="button" data-vbw-device="tablet">Tablet</button><button type="button" data-vbw-device="mobile">HP</button><button type="button" id="vbwPreviewClose">×</button></div></div><div class="vbw-preview-stage"><div class="vbw-preview-frame" id="vbwPreviewFrame"><iframe id="vbwPreviewIframe" title="Preview website"></iframe></div></div></div></div><script id="vbw-preview-tools-script">(()=>{if(new URLSearchParams(location.search).has('vbw-preview-frame'))document.body.classList.add('vbw-preview-embedded');const m=document.getElementById('vbwPreviewModal'),f=document.getElementById('vbwPreviewFrame'),i=document.getElementById('vbwPreviewIframe');const open=()=>{m.classList.add('open');m.setAttribute('aria-hidden','false');if(!i.src)i.src=location.pathname+'?vbw-preview-frame=1'};const close=()=>{m.classList.remove('open');m.setAttribute('aria-hidden','true')};document.getElementById('vbwPreviewOpen').addEventListener('click',open);document.getElementById('vbwPreviewClose').addEventListener('click',close);m.addEventListener('click',e=>{if(e.target===m)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});m.querySelectorAll('[data-vbw-device]').forEach(b=>b.addEventListener('click',()=>{m.querySelectorAll('[data-vbw-device]').forEach(x=>x.classList.remove('active'));b.classList.add('active');f.classList.remove('tablet','mobile');if(b.dataset.vbwDevice!=='desktop')f.classList.add(b.dataset.vbwDevice)}));})();</script></body></html>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="side-rail" aria-hidden="true">
+  <a href="#beranda-laundry" class="rail-dot" data-target="beranda-laundry"><span></span></a>
+  <a href="#tentang-laundry" class="rail-dot" data-target="tentang-laundry"><span></span></a>
+  <a href="#daftar-layanan" class="rail-dot" data-target="daftar-layanan"><span></span></a>
+  <a href="#galeri-fasilitas" class="rail-dot" data-target="galeri-fasilitas"><span></span></a>
+  <a href="#testimoni" class="rail-dot" data-target="testimoni"><span></span></a>
+  <a href="#kontak" class="rail-dot" data-target="kontak"><span></span></a>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="#beranda-laundry" class="brand" aria-label="Linenova">
+      <span class="brand-mark" aria-hidden="true">LN</span>
+      <span class="brand-word">Linenova</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+      <a href="#beranda-laundry" data-i18n="nav.home">Beranda</a>
+      <a href="#tentang-laundry" data-i18n="nav.about">Tentang</a>
+      <a href="#daftar-layanan" data-i18n="nav.services">Layanan &amp; Harga</a>
+      <a href="#alur-pemesanan" data-i18n="nav.flow">Cara Order</a>
+      <a href="#galeri-fasilitas" data-i18n="nav.gallery">Galeri</a>
+      <a href="#testimoni" data-i18n="nav.testimonials">Testimoni</a>
+      <a href="#kontak" data-i18n="nav.contact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Ganti bahasa / Switch language">EN</button>
+      <a class="btn btn-primary btn-sm" href="https://wa.me/6281234567890?text=Halo%20Linenova%2C%20saya%20ingin%20tanya%20layanannya." target="_blank" rel="noopener">WhatsApp</a>
+      <button id="navToggle" class="nav-burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 01 BERANDA -->
+<section class="chapter hero" id="beranda-laundry">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="micro-label" data-i18n="hero.micro">Bab 01 — Layanan Jemput Pakaian</p>
+      <h1 data-i18n-html="hero.h1">Pakaian bersih wangi, <em>tanpa</em> Anda repot.</h1>
+      <p class="lead" data-i18n="hero.lead">Linenova menjemput, mencuci, merapikan, dan mengantar kembali pakaian Anda. Cukup pesan lewat WhatsApp — sisanya kami urus.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/6281234567890?text=Halo%20Linenova%2C%20saya%20mau%20order%20laundry." target="_blank" rel="noopener" data-i18n="hero.ctaOrder">Order via WhatsApp</a>
+        <a class="btn btn-ghost" href="#daftar-layanan" data-i18n="hero.ctaPrices">Lihat Layanan</a>
+      </div>
+      <ul class="hero-points">
+        <li data-i18n="hero.p1">Gratis antar-jemput area #AREA#</li>
+        <li data-i18n="hero.p2">Selesai 24–48 jam, tapi express 6 jam juga ada</li>
+        <li data-i18n="hero.p3">Deterjen hipoalerenik tanpa pewangi keras</li>
+      </ul>
+    </div>
+    <figure class="hero-media reveal">
+      <img src="https://images.pexels.com/photos/8346218/pexels-photo-8346218.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=1050"
+        srcset="https://images.pexels.com/photos/8346218/pexels-photo-8346218.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=800&w=700 700w, https://images.pexels.com/photos/8346218/pexels-photo-8346218.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=1050 1050w"
+        sizes="(max-width: 860px) 92vw, 42vw"
+        alt="Tumpukan pakaian rapi dilipat dengan warna netral" data-alt-id="Tumpukan pakaian rapi dilipat dengan warna netral" data-alt-en="Neatly folded neutral-toned clothes"
+        loading="eager" fetchpriority="high" decoding="async" width="1050" height="1200">
+      <figcaption class="stamp-seal" data-i18n="hero.seal">CLEAN · SINCE 2019 · DEMO</figcaption>
+    </figure>
+  </div>
+  <div class="wrap ticker" aria-hidden="true">
+    <div class="ticker-track"><span>CUCI KILOAN — DRY CLEAN — SETRIKA — SEPATU — ANTI BAU — BED COVER — CUCI KILOAN — DRY CLEAN — SETRIKA — SEPATU — ANTI BAU — BED COVER —&nbsp;</span></div>
+  </div>
+</section>
+
+<!-- 02 TENTANG -->
+<section class="chapter tentang" id="tentang-laundry">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="about.micro">Bab 02 — Tentang Linenova</p>
+      <h2 data-i18n="about.h2">Laundry keluarga yang tumbuh jadi andalan kampung.</h2>
+    </header>
+    <div class="about-grid">
+      <figure class="photo-tall reveal">
+        <img src="https://images.pexels.com/photos/3639870/pexels-photo-3639870.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1340&w=1000"
+          srcset="https://images.pexels.com/photos/3639870/pexels-photo-3639870.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=750&w=560 560w, https://images.pexels.com/photos/3639870/pexels-photo-3639870.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1340&w=1000 1000w"
+          sizes="(max-width: 860px) 92vw, 36vw"
+          alt="Interior laundromat Linenova dengan mesin-mesin cuci berjajar" data-alt-id="Interior laundromat Linenova dengan mesin-mesin cuci berjajar" data-alt-en="Linenova laundromat interior with rows of washing machines"
+          loading="lazy" decoding="async" width="1000" height="1340">
+      </figure>
+      <div class="about-body reveal">
+        <p data-i18n="about.p1">Linenova dimulai tahun 2019 (contoh) dari satu mesin di teras rumah. Sekarang kami melayani ratusan pelanggan tetap setiap minggu — dari anak kos sampai kafe dan vila.</p>
+        <p data-i18n="about.p2">Kami percaya laundry bukan soal mesin, tapi soal kepercayaan: pakaian dicatat, dipisah per bahan, dan kembali dengan kondisi sama seperti saat diserahkan.</p>
+        <ul class="pledge-list">
+          <li data-i18n="about.l1">Pencatatan item per pelanggan sebelum dicuci</li>
+          <li data-i18n="about.l2">Pemisahan pakaian putih / berwarna / sensitif</li>
+          <li data-i18n="about.l3">Kompensasi jelas bila ada kerusakan (contoh: hingga 5x biaya layanan)</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/6281234567890?text=Halo%20Linenova%2C%20saya%20mau%20tanya-tanya%20dulu." target="_blank" rel="noopener" data-i18n="about.cta">Tanya Dulu Lewat WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LAYANAN + DETAIL PERAWATAN + HARGA -->
+<section class="chapter layanan" id="daftar-layanan">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="services.micro">Bab 03 — Daftar Layanan &amp; Harga</p>
+      <h2 data-i18n="services.h2">Layanan yang bisa Anda pesan hari ini.</h2>
+      <p class="section-note" data-i18n="services.note">Harga di bawah adalah contoh ilustrasi untuk demo, bukan harga final.</p>
+    </header>
+    <div class="service-cards">
+      <article class="svc reveal">
+        <h3>Cuci Kiloan</h3>
+        <p class="svc-price">Rp 7.000/kg</p>
+        <p data-i18n="svc1.p">Cuci + kering + lipat rapi. Minimal order 3 kg. Selesai 48 jam.</p>
+        <ul><li data-i18n="svc1.l1">Cocok untuk sehari-hari</li><li data-i18n="svc1.l2">Deterjen biasa atau hipoalerenik</li></ul>
+        <a class="btn btn-sm btn-primary" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20order%20cuci%20kiloan." target="_blank" rel="noopener" data-i18n="svc.cta">Order Sekarang</a>
+      </article>
+      <article class="svc svc-featured reveal">
+        <span class="svc-badge" data-i18n="svc.badge">Terlaris</span>
+        <h3>Dry Clean</h3>
+        <p class="svc-price">Rp 25.000/pcs</p>
+        <p data-i18n="svc2.p">Untuk jas, kebaya, gaun, dan bahan sensitif. Dipegang petugas khusus.</p>
+        <ul><li data-i18n="svc2.l1">Pelarut lembut, aman untuk wol &amp; sutra</li><li data-i18n="svc2.l2">Termasuk setrika uap akhir</li></ul>
+        <a class="btn btn-sm btn-primary" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20order%20dry%20clean." target="_blank" rel="noopener" data-i18n="svc.cta">Order Sekarang</a>
+      </article>
+      <article class="svc reveal">
+        <h3>Setrika Saja</h3>
+        <p class="svc-price">Rp 5.000/pcs</p>
+        <p data-i18n="svc3.p">Pakaian sudah bersih tapi kusut? Kami setrika dan lipat atau gantung sesuai permintaan.</p>
+        <ul><li data-i18n="svc3.l1">Minimal order 5 pcs</li><li data-i18n="svc3.l2">Selesai 24 jam</li></ul>
+        <a class="btn btn-sm btn-primary" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20order%20setrika." target="_blank" rel="noopener" data-i18n="svc.cta">Order Sekarang</a>
+      </article>
+      <article class="svc reveal">
+        <h3>Perawatan Sepatu</h3>
+        <p class="svc-price">Rp 35.000/pasang</p>
+        <p data-i18n="svc4.p">Deep clean sepatu kanvas, kulit, dan sepatu olahraga. Termasuk deodorizer.</p>
+        <ul><li data-i18n="svc4.l1">Sikat manual per bagian</li><li data-i18n="svc4.l2">Kering alami, bukan tumpukan panas</li></ul>
+        <a class="btn btn-sm btn-primary" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20order%20perawatan%20sepatu." target="_blank" rel="noopener" data-i18n="svc.cta">Order Sekarang</a>
+      </article>
+    </div>
+
+    <!-- detail perawatan -->
+    <div class="care-block reveal" id="detail-perawatan">
+      <div class="care-copy">
+        <p class="micro-label" data-i18n="care.micro">Bab 03b — Detail Perawatan</p>
+        <h3 data-i18n="care.h3">Setiap bahan diperlakukan berbeda.</h3>
+        <p data-i18n="care.p">Sebelum pencucian, petugas kami memilah berdasarkan label perawatan dan jenis kain. Berikut garis besarnya.</p>
+      </div>
+      <ul class="care-grid">
+        <li><strong data-i18n="care.c1t">Katun &amp; linen</strong><span data-i18n="care.c1d">Mesin suhu normal, deterjen standar, dijemur teduh.</span></li>
+        <li><strong data-i18n="care.c2t">Wol &amp; sutra</strong><span data-i18n="care.c2d">Proses lembut, kantong pelindung, dihindarkan dari panas langsung.</span></li>
+        <li><strong data-i18n="care.c3t">Bahan sensitif / bordir</strong><span data-i18n="care.c3d">Cuci tangan atau dry clean, dilipat dengan kertas pelindung.</span></li>
+        <li><strong data-i18n="care.c4t">Barang besar</strong><span data-i18n="care.c4d">Bed cover, selimut, dan boneka diproses mesin kapasitas besar.</span></li>
+      </ul>
+    </div>
+
+    <!-- daftar harga tambahan -->
+    <div class="price-notes reveal" id="daftar-harga">
+      <p class="micro-label" data-i18n="prices.micro">Bab 03c — Catatan Harga</p>
+      <table class="price-table">
+        <caption data-i18n="prices.caption">Tarif contoh (demo) untuk item khusus.</caption>
+        <thead><tr><th data-i18n="prices.thItem">Item</th><th data-i18n="prices.thPrice">Tarif contoh</th><th data-i18n="prices.thNote">Catatan</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="prices.r1i">Bed cover king</td><td>Rp 45.000</td><td data-i18n="prices.r1n">Selesai 2×24 jam</td></tr>
+          <tr><td data-i18n="prices.r2i">Jas / blazer</td><td>Rp 35.000</td><td data-i18n="prices.r2n">Dry clean + hanger</td></tr>
+          <tr><td data-i18n="prices.r3i">Tas kanvas</td><td>Rp 30.000</td><td data-i18n="prices.r3n">Cek dulu bila ada kulit</td></tr>
+          <tr><td data-i18n="prices.r4i">Express 6 jam</td><td data-i18n="prices.r4p">+50% dari tarif</td><td data-i18n="prices.r4n">Tersedia jam 08.00–15.00</td></tr>
+        </tbody>
+      </table>
+      <p class="fine-print" data-i18n="prices.fine">Minimum order cuci kiloan 3 kg. Harga dapat berubah; angka di sini hanya ilustrasi demo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 KEUNGGULAN -->
+<section class="chapter unggul" id="keunggulan">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="adv.micro">Bab 04 — Kenapa Linenova</p>
+      <h2 data-i18n="adv.h2">Alasan pelanggan kembali minggu depan.</h2>
+    </header>
+    <ol class="adv-list">
+      <li class="reveal"><span class="adv-num">01</span><div><h3 data-i18n="adv.a1t">Antar-jemput gratis</h3><p data-i18n="adv.a1d">Untuk area sekitar outlet, tanpa minimum biaya tambahan. Cukup atur jam di WhatsApp.</p></div></li>
+      <li class="reveal"><span class="adv-num">02</span><div><h3 data-i18n="adv.a2t">Tertata, bukan asal masuk mesin</h3><p data-i18n="adv.a2d">Pemilahan warna, bahan, dan tingkat kotoran sebelum pencucian dimulai.</p></div></li>
+      <li class="reveal"><span class="adv-num">03</span><div><h3 data-i18n="adv.a3t">Wangi, tapi tidak menyengat</h3><p data-i18n="adv.a3d">Deterjen hipoalerenik dan pewangi ringan yang nyaman untuk kulit sensitif.</p></div></li>
+      <li class="reveal"><span class="adv-num">04</span><div><h3 data-i18n="adv.a4t">Catatan digital per order</h3><p data-i18n="adv.a4d">Anda menerima rincian item dan estimasi selesai langsung di WhatsApp.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 05 ALUR PEMESANAN -->
+<section class="chapter alur" id="alur-pemesanan">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="flow.micro">Bab 05 — Alur Pemesanan</p>
+      <h2 data-i18n="flow.h2">Empat langkah, pakaian kembali wangi.</h2>
+    </header>
+    <div class="flow-grid">
+      <div class="flow-step reveal"><span class="flow-n">1</span><h3 data-i18n="flow.s1t">Hubungi kami</h3><p data-i18n="flow.s1d">Klik tombol WhatsApp, sebutkan layanan dan alamat penjemputan.</p></div>
+      <div class="flow-step reveal"><span class="flow-n">2</span><h3 data-i18n="flow.s2t">Penjemputan &amp; pencatatan</h3><p data-i18n="flow.s2d">Kurir menjemput dan mencatat item bersama Anda sebelum membawa pergi.</p></div>
+      <div class="flow-step reveal"><span class="flow-n">3</span><h3 data-i18n="flow.s3t">Proses &amp; quality check</h3><p data-i18n="flow.s3d">Cuci, keringkan, setrika, lalu periksa ulang sebelum dikemas.</p></div>
+      <div class="flow-step reveal"><span class="flow-n">4</span><h3 data-i18n="flow.s4t">Pengantaran</h3><p data-i18n="flow.s4d">Pakaian dikirim kembali sesuai jadwal dan dibayar saat diterima (contoh).</p></div>
+    </div>
+    <div class="cta-banner reveal">
+      <p data-i18n="flow.ctaText">Siap mulai? Jadwalkan penjemputan pertama Anda.</p>
+      <a class="btn btn-invert" href="https://wa.me/6281234567890?text=Halo%20Linenova%2C%20saya%20mau%20jadwalkan%20penjemputan." target="_blank" rel="noopener" data-i18n="flow.cta">Jadwalkan Penjemputan</a>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PICKUP & DELIVERY -->
+<section class="chapter pickup" id="pickup-delivery">
+  <div class="wrap pickup-grid">
+    <div class="pickup-copy reveal">
+      <p class="micro-label" data-i18n="pickup.micro">Bab 06 — Pickup &amp; Delivery</p>
+      <h2 data-i18n="pickup.h2">Area jemput-antar.</h2>
+      <p data-i18n="pickup.p1">Kami melayani area #AREA# sekitar outlet (contoh radius 5 km). Di luar area, kirim via kurir online juga bisa.</p>
+      <p data-i18n="pickup.p2">Jadwal jemput: Senin–Sabtu, 08.00–17.00. Pengantaran menyusul 1–2 hari setelah proses selesai.</p>
+      <ul class="pickup-points">
+        <li data-i18n="pickup.l1">Gratis untuk order minimal 3 kg</li>
+        <li data-i18n="pickup.l2">Di bawah 3 kg, biaya tambahan Rp 5.000 (contoh)</li>
+        <li data-i18n="pickup.l3">Slot malam tersedia untuk pelanggan langganan</li>
+      </ul>
+      <a class="btn btn-outline" href="https://wa.me/6281234567890?text=Halo%2C%20apakah%20alamat%20saya%20masuk%20area%20jemput%3F" target="_blank" rel="noopener" data-i18n="pickup.cta">Cek Area Anda</a>
+    </div>
+    <div class="pickup-map reveal">
+      <iframe src="https://www.google.com/maps?q=-7.7829,110.3670&z=14&output=embed" title="Peta lokasi Linenova (contoh)" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- 07 STANDAR & PENANGANAN -->
+<section class="chapter standar" id="standar-penanganan">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="std.micro">Bab 07 — Standar &amp; Penanganan</p>
+      <h2 data-i18n="std.h2">Cara kami menangani pakaian Anda.</h2>
+    </header>
+    <div class="std-grid">
+      <article class="std-card reveal"><h3 data-i18n="std.s1t">Pemilahan ketat</h3><p data-i18n="std.s1d">Putih, warna terang, gelap, dan bahan sensitif tidak pernah berbagi satu mesin.</p></article>
+      <article class="std-card reveal"><h3 data-i18n="std.s2t">Perawatan noda</h3><p data-i18n="std.s2d">Noda membandel diberi treatment manual sebelum masuk pencucian utama.</p></article>
+      <article class="std-card reveal"><h3 data-i18n="std.s3t">Setrika bertahap</h3><p data-i18n="std.s3d">Suhu setrika disesuaikan label bahan; detail bordir disetrika dari sisi dalam.</p></article>
+      <article class="std-card reveal"><h3 data-i18n="std.s4t">Barang istimewa</h3><p data-i18n="std.s4d">Pakaian premium dikemas gantung dengan pelindung plastik, bukan dilipat paksa.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 08 PAKET LANGGANAN -->
+<section class="chapter langganan" id="paket-langganan">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="sub.micro">Bab 08 — Paket Langganan</p>
+      <h2 data-i18n="sub.h2">Lebih hemat dengan langganan bulanan.</h2>
+      <p class="section-note" data-i18n="sub.note">Harga dan benefit di bawah hanya contoh untuk demo.</p>
+    </header>
+    <div class="sub-cards">
+      <article class="sub-card reveal">
+        <h3 data-i18n="sub.p1t">Paket Hemat</h3>
+        <p class="sub-price">Rp 150.000/bln</p>
+        <ul>
+          <li data-i18n="sub.p1l1">Sampai 12 kg per bulan</li>
+          <li data-i18n="sub.p1l2">Antar-jemput gratis 2× / bulan</li>
+          <li data-i18n="sub.p1l3">Selesai standar 48 jam</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20Paket%20Hemat." target="_blank" rel="noopener" data-i18n="sub.cta">Pilih Paket</a>
+      </article>
+      <article class="sub-card sub-featured reveal">
+        <span class="svc-badge" data-i18n="sub.badge">Populer</span>
+        <h3 data-i18n="sub.p2t">Paket Keluarga</h3>
+        <p class="sub-price">Rp 275.000/bln</p>
+        <ul>
+          <li data-i18n="sub.p2l1">Sampai 25 kg per bulan</li>
+          <li data-i18n="sub.p2l2">Antar-jemput gratis tanpa batas</li>
+          <li data-i18n="sub.p2l3">1× dry clean gratis (maks. 3 pcs)</li>
+        </ul>
+        <a class="btn btn-primary" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20Paket%20Keluarga." target="_blank" rel="noopener" data-i18n="sub.cta">Pilih Paket</a>
+      </article>
+      <article class="sub-card reveal">
+        <h3 data-i18n="sub.p3t">Paket Bisnis</h3>
+        <p class="sub-price">Negosiasi</p>
+        <ul>
+          <li data-i18n="sub.p3l1">Untuk kafe, vila, kos, dan salon</li>
+          <li data-i18n="sub.p3l2">Serasah, seragam, dan linen</li>
+          <li data-i18n="sub.p3l3">Laporan penggunaan bulanan</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/6281234567890?text=Halo%2C%20saya%20mau%20tanya%20Paket%20Bisnis." target="_blank" rel="noopener" data-i18n="sub.cta">Diskusikan</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 09 GALERI -->
+<section class="chapter galeri" id="galeri-fasilitas">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="gal.micro">Bab 09 — Galeri &amp; Fasilitas</p>
+      <h2 data-i18n="gal.h2">Mesin, area kerja, dan hasil akhirnya.</h2>
+    </header>
+    <div class="gal-grid">
+      <button type="button" class="gal-item reveal" data-full="https://images.pexels.com/photos/11213210/pexels-photo-11213210.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1500&w=2100"
+        data-caption-id="Barisan mesin cuci outlet Linenova (foto stok)." data-caption-en="Linenova washing machine row (stock photo).">
+        <img src="https://images.pexels.com/photos/11213210/pexels-photo-11213210.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150" srcset="https://images.pexels.com/photos/11213210/pexels-photo-11213210.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=514&w=720 720w, https://images.pexels.com/photos/11213210/pexels-photo-11213210.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150 1150w"
+          sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 30vw"
+          alt="Barisan mesin cuci di dalam outlet laundry" data-alt-id="Barisan mesin cuci di dalam outlet laundry" data-alt-en="Rows of washing machines inside a laundry shop"
+          loading="lazy" decoding="async" width="1150" height="820">
+      </button>
+      <button type="button" class="gal-item reveal" data-full="https://images.pexels.com/photos/5202923/pexels-photo-5202923.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1500&w=2100"
+        data-caption-id="Proses penyetrikaan pakaian sebagai tahap akhir perawatan (foto stok)." data-caption-en="Clothes being ironed as the final garment-care step (stock photo).">
+        <img src="https://images.pexels.com/photos/5202923/pexels-photo-5202923.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150" srcset="https://images.pexels.com/photos/5202923/pexels-photo-5202923.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=514&w=720 720w, https://images.pexels.com/photos/5202923/pexels-photo-5202923.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150 1150w"
+          sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 30vw"
+          alt="Petugas menyetrika pakaian di papan setrika" data-alt-id="Petugas menyetrika pakaian di papan setrika" data-alt-en="Laundry staff ironing clothes on an ironing board"
+          loading="lazy" decoding="async" width="1150" height="820">
+      </button>
+      <button type="button" class="gal-item reveal" data-full="https://images.pexels.com/photos/5591581/pexels-photo-5591581.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1500&w=2100"
+        data-caption-id="Deterjen ditakar sebelum proses pencucian (foto stok)." data-caption-en="Detergent measured before the washing process (stock photo).">
+        <img src="https://images.pexels.com/photos/5591581/pexels-photo-5591581.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150" srcset="https://images.pexels.com/photos/5591581/pexels-photo-5591581.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=514&w=720 720w, https://images.pexels.com/photos/5591581/pexels-photo-5591581.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150 1150w"
+          sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 30vw"
+          alt="Deterjen dituang ke mesin cuci tabung depan" data-alt-id="Deterjen dituang ke mesin cuci tabung depan" data-alt-en="Detergent being poured into a front-loading washing machine"
+          loading="lazy" decoding="async" width="1150" height="820">
+      </button>
+      <button type="button" class="gal-item reveal" data-full="https://images.pexels.com/photos/6466227/pexels-photo-6466227.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1500&w=2100"
+        data-caption-id="Handuk bersih dilipat dan disiapkan setelah pencucian (foto stok)." data-caption-en="Clean towels folded and prepared after washing (stock photo).">
+        <img src="https://images.pexels.com/photos/6466227/pexels-photo-6466227.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150" srcset="https://images.pexels.com/photos/6466227/pexels-photo-6466227.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=514&w=720 720w, https://images.pexels.com/photos/6466227/pexels-photo-6466227.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150 1150w"
+          sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 30vw"
+          alt="Handuk bersih dilipat rapi bertumpuk" data-alt-id="Handuk bersih dilipat rapi bertumpuk" data-alt-en="Clean towels neatly folded into a stack"
+          loading="lazy" decoding="async" width="1150" height="820">
+      </button>
+      <button type="button" class="gal-item reveal" data-full="https://images.pexels.com/photos/8774373/pexels-photo-8774373.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1500&w=2100"
+        data-caption-id="Petugas menangani pakaian di fasilitas laundry profesional (foto stok)." data-caption-en="Attendant handling garments in a professional laundry facility (stock photo).">
+        <img src="https://images.pexels.com/photos/8774373/pexels-photo-8774373.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150" srcset="https://images.pexels.com/photos/8774373/pexels-photo-8774373.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=514&w=720 720w, https://images.pexels.com/photos/8774373/pexels-photo-8774373.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150 1150w"
+          sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 30vw"
+          alt="Petugas menangani pakaian di fasilitas laundry profesional" data-alt-id="Petugas menangani pakaian di fasilitas laundry profesional" data-alt-en="Laundry attendant handling garments in a professional laundry facility"
+          loading="lazy" decoding="async" width="1150" height="820">
+      </button>
+      <button type="button" class="gal-item reveal" data-full="https://images.pexels.com/photos/8774520/pexels-photo-8774520.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1500&w=2100"
+        data-caption-id="Pakaian yang telah dikumpulkan dibawa untuk proses pencucian (foto stok)." data-caption-en="Collected garments being carried for the washing process (stock photo).">
+        <img src="https://images.pexels.com/photos/8774520/pexels-photo-8774520.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150" srcset="https://images.pexels.com/photos/8774520/pexels-photo-8774520.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=514&w=720 720w, https://images.pexels.com/photos/8774520/pexels-photo-8774520.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=820&w=1150 1150w"
+          sizes="(max-width: 560px) 92vw, (max-width: 1024px) 46vw, 30vw"
+          alt="Tas berisi pakaian dibawa di area laundry profesional" data-alt-id="Tas berisi pakaian dibawa di area laundry profesional" data-alt-en="Bag of clothes being carried inside a professional laundry facility"
+          loading="lazy" decoding="async" width="1150" height="820">
+      </button>
+    </div>
+    <p class="section-note" data-i18n="gal.note">Foto bersumber dari stok bebas lisensi sebagai ilustrasi demo.</p>
+  </div>
+</section>
+
+<!-- 10 TESTIMONI + FAQ -->
+<section class="chapter testi" id="testimoni">
+  <div class="wrap">
+    <header class="chapter-head reveal">
+      <p class="micro-label" data-i18n="tst.micro">Bab 10 — Testimoni</p>
+      <h2 data-i18n="tst.h2">Kata pelanggan kami.</h2>
+      <p class="section-note" data-i18n="tst.note">Testimoni di bawah adalah contoh, bukan ulasan asli.</p>
+    </header>
+    <div class="testi-slider reveal" id="testiSlider">
+      <div class="testi-track" id="testiTrack">
+        <figure class="testi-slide">
+          <blockquote>“Sudah setahun langganan paket keluarga. Pakaian balita tidak pernah tercampur dengan punya orang lain.”</blockquote>
+          <figcaption><strong>Sari W.</strong><span data-i18n="tst.r1">Ibu rumah tangga (contoh)</span></figcaption>
+        </figure>
+        <figure class="testi-slide">
+          <blockquote>“Jas pernikahan saya kembali tanpa satu kusut. Dry clean-nya benar-benar rapi.”</blockquote>
+          <figcaption><strong>Andi P.</strong><span data-i18n="tst.r2">Karyawan swasta (contoh)</span></figcaption>
+        </figure>
+        <figure class="testi-slide">
+          <blockquote>“Sepatu putih kembali seperti baru. Kurirnya juga tepat waktu.”</blockquote>
+          <figcaption><strong>Raka D.</strong><span data-i18n="tst.r3">Mahasiswa (contoh)</span></figcaption>
+        </figure>
+      </div>
+      <div class="testi-ctrl">
+        <button type="button" id="testiPrev" aria-label="Testimoni sebelumnya">&#8592;</button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button type="button" id="testiNext" aria-label="Testimoni berikutnya">&#8594;</button>
+      </div>
+    </div>
+
+    <div class="faq-block" id="faq">
+      <p class="micro-label reveal" data-i18n="faq.micro">Bab 10b — FAQ</p>
+      <h3 class="faq-title reveal" data-i18n="faq.h3">Pertanyaan yang sering muncul.</h3>
+      <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q1">Berapa lama proses cuci kiloan?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-a"><p data-i18n="faq.a1">Standar 48 jam. Tersedia layanan express 24 jam dan 6 jam dengan biaya tambahan (contoh).</p></div></div>
+      <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q2">Apakah pakaian saya bisa tercampur dengan milik pelanggan lain?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-a"><p data-i18n="faq.a2">Tidak. Setiap order dicuci terpisah dan dicatat sebelum masuk proses.</p></div></div>
+      <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q3">Bagaimana jika ada pakaian rusak atau hilang?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-a"><p data-i18n="faq.a3">Laporkan maksimal 3×24 jam setelah pakaian diterima. Kompensasi mengikuti ketentuan yang disepakati saat pencatatan (contoh: hingga 5× biaya layanan).</p></div></div>
+      <div class="faq-item reveal"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q4">Bagaimana cara pembayarannya?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-a"><p data-i18n="faq.a4">Bayar saat pakaian diterima: tunai atau transfer. Langganan dibayar di awal bulan (contoh).</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 KONTAK -->
+<section class="chapter kontak" id="kontak">
+  <div class="wrap kontak-grid">
+    <div class="kontak-copy reveal">
+      <p class="micro-label" data-i18n="ct.micro">Bab 11 — Kontak</p>
+      <h2 data-i18n="ct.h2">Mulai dari satu pesan.</h2>
+      <p data-i18n="ct.p">Ceritakan kebutuhan Anda lewat formulir di samping — pesan diteruskan langsung ke WhatsApp kami.</p>
+      <ul class="kontak-list">
+        <li><strong>WhatsApp</strong><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a></li>
+        <li><strong data-i18n="ct.address">Alamat</strong><span>Jl. Melati No. 12, Yogyakarta (contoh)</span></li>
+        <li><strong data-i18n="ct.hours">Jam operasional</strong><span data-i18n="ct.hoursVal">Setiap hari, 07.00–21.00</span></li>
+        <li><strong data-i18n="ct.social">Media sosial</strong><span><a href="https://instagram.com/linenova.demo" target="_blank" rel="noopener">Instagram</a> · <a href="https://facebook.com/linenova.demo" target="_blank" rel="noopener">Facebook</a></span></li>
+      </ul>
+    </div>
+    <form class="kontak-form reveal" id="waForm" novalidate>
+      <div class="field">
+        <label for="fName" data-i18n="form.name">Nama</label>
+        <input type="text" id="fName" name="name" required maxlength="60">
+        <span class="field-error" data-error-for="fName"></span>
+      </div>
+      <div class="field">
+        <label for="fPhone" data-i18n="form.phone">No. WhatsApp</label>
+        <input type="tel" id="fPhone" name="phone" required maxlength="20" inputmode="tel" pattern="[0-9+ ]{8,20}">
+        <span class="field-error" data-error-for="fPhone"></span>
+      </div>
+      <div class="field">
+        <label for="fService" data-i18n="form.service">Layanan</label>
+        <select id="fService" name="service" required>
+          <option value="" data-i18n="form.pick">— Pilih layanan —</option>
+          <option data-i18n="form.o1">Cuci kiloan</option>
+          <option data-i18n="form.o2">Dry clean</option>
+          <option data-i18n="form.o3">Setrika saja</option>
+          <option data-i18n="form.o4">Perawatan sepatu</option>
+          <option data-i18n="form.o5">Paket langganan</option>
+        </select>
+        <span class="field-error" data-error-for="fService"></span>
+      </div>
+      <div class="field">
+        <label for="fMsg" data-i18n="form.msg">Pesan</label>
+        <textarea id="fMsg" name="message" rows="4" required maxlength="500"></textarea>
+        <span class="field-error" data-error-for="fMsg"></span>
+      </div>
+      <button type="submit" class="btn btn-primary" data-i18n="form.send">Kirim via WhatsApp</button>
+      <p class="form-note" data-i18n="form.note">Formulir ini membuka WhatsApp dengan pesan Anda terisi otomatis.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <span class="brand-mark brand-mark-lg" aria-hidden="true">LN</span>
+      <p class="footer-tag" data-i18n="foot.tag">Laundry &amp; perawatan pakaian. Situs demo untuk paket Landing Page Proficient VEBBEWEB.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Navigasi footer">
+      <a href="#beranda-laundry" data-i18n="nav.home">Beranda</a>
+      <a href="#daftar-layanan" data-i18n="nav.services">Layanan &amp; Harga</a>
+      <a href="#alur-pemesanan" data-i18n="nav.flow">Cara Order</a>
+      <a href="#galeri-fasilitas" data-i18n="nav.gallery">Galeri</a>
+      <a href="#kontak" data-i18n="nav.contact">Kontak</a>
+    </nav>
+    <div class="footer-meta">
+      <p data-i18n="foot.demo">Seluruh teks, harga, dan testimoni di halaman ini adalah contoh, bukan janji layanan.</p>
+      <p>&copy; <span id="year"></span> Linenova. <span data-i18n="foot.rights">Demo VEBBEWEB.</span></p>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto" hidden>
+  <button type="button" class="lb-close" id="lbClose" aria-label="Tutup">&times;</button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Foto sebelumnya">&#8592;</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Foto berikutnya">&#8594;</button>
+</div>
+
+<a class="wa-float" href="https://wa.me/6281234567890?text=Halo%20Linenova%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.7 6L4 29l8.2-1.6c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-1.2 0-2.4-.3-3.4-.8l-.6-.3-4.9 1 1-4.7-.3-.6C7.3 18.5 7 16.8 7 15c0-5 4-9 9-9s9 4 9 9-4 9-9 9zm5-6.2c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas" hidden>&#8593;</button>
+
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>

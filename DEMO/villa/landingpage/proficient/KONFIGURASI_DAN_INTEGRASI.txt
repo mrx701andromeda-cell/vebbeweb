@@ -1,0 +1,21 @@
+KONFIGURASI DAN INTEGRASI — UMA LAZUARDI VILLA
+=============================================
+
+1. WHATSAPP RESERVASI
+   Seluruh tombol CTA unit, paket menginap, tombol mengambang, dan pengiriman formulir
+   mengambil nomor dari `SITE_CONFIG.whatsappNumber` di assets/js/script.js.
+   Formulir divalidasi di browser (nama, nomor 8–15 digit, catatan) lalu dibuka via
+   tautan https://wa.me/<nomor>?text=<pesan>. Tidak ada booking engine atau database.
+
+2. VIDEO EMBED (MAKS. 1)
+   Ganti `SITE_CONFIG.videoEmbedUrl` dengan URL embed YouTube/Vimeo resmi villa.
+   Video hanya dimuat ketika pengunjung menekan tombol putar agar hemat kuota & cepat.
+
+3. GOOGLE MAPS
+   Iframe embed di #lokasi-atraksi-sekitar memakai Google Maps standar tanpa API key.
+   Pastikan `SITE_CONFIG.mapLinkUrl` mengarah ke titik lokasi yang sama.
+
+4. HOSTING & DEPLOYMENT
+   Unggah seluruh isi folder `landing-page-proficient-villa/` ke public_html (cPanel)
+   atau layanan hosting statis (Netlify, Cloudflare Pages, Vercel, GitHub Pages).
+   Aktifkan SSL/HTTPS agar peta, video, dan SEO berfungsi optimal.

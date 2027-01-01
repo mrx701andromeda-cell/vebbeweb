@@ -510,3 +510,16 @@ a { color: inherit; }
 
 @media (max-width: 1023px) { body.has-mobile-bar { padding-bottom: 66px; } }
 @media print { .site-header, .announcement-strip, .mobile-action-bar, .wa-float-wrap, .back-to-top, .no-print { display: none !important; } }
+
+/* Header & menu HP/tablet */
+@media (max-width: 1023px) {
+  #te-header [data-search-open],
+  #te-header [data-lang-toggle],
+  #te-header [data-theme-toggle],
+  #te-header .btn-admin-header,
+  #te-header a[href$="jadwalkan-survei-kontak.html"] { display: none !important; }
+  #te-header [data-mobile-open] { flex: 0 0 auto; margin-left: auto; }
+}
+html.te-drawer-open,
+html.te-drawer-open body { overflow: hidden; }
+#te-mobile-drawer > div:last-child { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }

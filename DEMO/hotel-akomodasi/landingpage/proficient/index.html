@@ -1,1945 +1,1098 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#1b1613">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia Stay — Boutique Hotel &amp; Akomodasi Organik di Perbukitan</title>
+  <meta name="description" content="Aurelia Stay adalah contoh demo website hotel butik &amp; akomodasi bernuansa biophilic organik dengan suite lembah, vila kolam pribadi, dining konservatori, dan reservasi via WhatsApp." />
+  <link rel="canonical" href="https://DOMAIN-ANDA.COM/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 
-<!-- =========================================================
-     KULIT KAYU RESIDENCE — SEO & LOCAL OPTIMIZATION
-     Denpasar Barat, Bali · Boutique Timber Architecture Stay
-========================================================= -->
-<title>KULIT KAYU | Kulit Kayu Residence — Denpasar Barat, Bali</title>
-<meta name="description" content="Kulit Kayu Residence di Denpasar Barat, Bali. Hotel butik berarsitektur kayu alami dengan 4 tipe kamar mulai Rp 450.000/malam, 3 paket menginap, 3 layanan tambahan, galeri 9 foto, dan booking WhatsApp.">
-<meta name="keywords" content="Kulit Kayu Residence, hotel Denpasar Barat, hotel butik Bali, penginapan kayu Denpasar, staycation Denpasar Barat, hotel dekat Seminyak">
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://kulitkayuresidence.example/">
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aurelia Stay — Boutique Hotel &amp; Akomodasi Organik" />
+  <meta property="og:description" content="Penginapan kontemporer bernuansa alam dengan 18 suite &amp; vila contoh, spa botani, dan restoran konservatori." />
+  <meta property="og:image" content="https://DOMAIN-ANDA.COM/assets/images/01-hero-sanctuary.webp" />
+  <meta property="og:url" content="https://DOMAIN-ANDA.COM/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#3B1217" />
 
-<meta property="og:type" content="website">
-<meta property="og:title" content="KULIT KAYU | Kulit Kayu Residence — Denpasar Barat, Bali">
-<meta property="og:description" content="Ketenangan arsitektur kayu alami di Denpasar Barat, Bali. 4 tipe kamar butik, paket menginap, layanan tambahan, dan reservasi cepat via WhatsApp.">
-<meta property="og:url" content="https://kulitkayuresidence.example/">
-<meta property="og:image" content="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80">
+  <!-- Google Fonts: Rounded Contemporary Sans-Serif (Outfit + Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LodgingBusiness",
-  "name": "Kulit Kayu Residence",
-  "url": "https://kulitkayuresidence.example/",
-  "telephone": "+62-812-3456-7890",
-  "priceRange": "Rp 450.000 - Rp 2.450.000",
-  "checkinTime": "14:00",
-  "checkoutTime": "12:00",
-  "description": "Hunian butik berarsitektur kayu alami dan taman tropis di Denpasar Barat, Bali.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Mahendradatta Selatan No. 88, Padangsambian",
-    "addressLocality": "Denpasar Barat",
-    "addressRegion": "Bali",
-    "postalCode": "80117",
-    "addressCountry": "ID"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": -8.6712,
-    "longitude": 115.1894
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+  <!-- Schema Markup (JSON-LD) — Ganti data contoh sebelum publikasi -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Aurelia Stay",
+    "description": "Contoh demo hotel butik dan akomodasi organik bernuansa biophilic di kawasan perbukitan.",
+    "url": "https://DOMAIN-ANDA.COM/",
+    "image": "https://DOMAIN-ANDA.COM/assets/images/01-hero-sanctuary.webp",
+    "telephone": "+62-812-3456-7890",
+    "priceRange": "Rp1.850.000 - Rp3.950.000 (contoh)",
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Kontur Merapi No. 18 (Contoh Alamat)",
+      "addressLocality": "Sleman",
+      "addressRegion": "DI Yogyakarta",
+      "postalCode": "55582",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -7.6381,
+      "longitude": 110.4225
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Kolam Renang Infinity", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Restoran Konservatori", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Spa Botani", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Parkir Valet Gratis", "value": true }
+    ]
   }
-}
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<style>
-:root{
-  --teak:#1b1613;
-  --teak-deep:#14100d;
-  --teak-mid:#261f1b;
-  --accent:#b86b35;
-  --accent-dark:#985323;
-  --accent-light:#e2a878;
-  --ivory:#f8f5f0;
-  --sand:#ede6dc;
-  --ink:#1c1815;
-  --muted:#5f564f;
-  --white:#ffffff;
-  --line:rgba(28,24,21,.12);
-  --serif:'Cormorant Garamond',Georgia,serif;
-  --sans:'Plus Jakarta Sans',Arial,sans-serif;
-  --container:1180px;
-}
-
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:86px;overflow-x:clip}
-body{margin:0;font-family:var(--sans);background:var(--ivory);color:var(--ink);overflow-x:clip;line-height:1.5}
-html.is-locked{overflow:hidden}
-img,svg,iframe{display:block;max-width:100%}
-img{object-fit:cover}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;max-width:100%}
-button{cursor:pointer}
-button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
-  outline:3px solid var(--accent);outline-offset:3px
-}
-.container{width:min(var(--container),calc(100% - 48px));margin-inline:auto;min-width:0}
-
-/* DEMO BADGE */
-.demo-badge{
-  position:fixed;z-index:1000;left:16px;bottom:74px;max-width:calc(100vw - 140px);
-  padding:8px 12px;border-radius:4px;background:var(--teak-deep);color:#fff;
-  font-size:10px;font-weight:800;letter-spacing:.9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  border:1px solid rgba(226,168,120,.34);box-shadow:0 6px 22px rgba(0,0,0,.24)
-}
-
-/* NAVBAR — ROCK-SOLID SINGLE ROW */
-.navbar{
-  position:sticky;top:0;z-index:150;width:100%;
-  background:rgba(27,22,19,.97);backdrop-filter:blur(10px);
-  color:#fff;border-bottom:1px solid rgba(255,255,255,.12)
-}
-.nav-inner{
-  min-height:80px;display:flex;flex-wrap:nowrap;align-items:center;
-  justify-content:space-between;gap:16px;min-width:0
-}
-.brand{display:flex;flex-direction:column;line-height:1;min-width:0;flex-shrink:1}
-.brand strong{
-  font-family:var(--serif);font-size:clamp(21px,2.4vw,26px);font-weight:700;
-  letter-spacing:1.8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
-}
-.brand small{
-  margin-top:6px;font-size:8px;letter-spacing:2px;color:var(--accent-light);
-  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis
-}
-.nav-links{
-  display:flex;flex-wrap:nowrap;align-items:center;gap:22px;min-width:0;flex-shrink:0
-}
-.nav-links a{
-  font-size:12.5px;font-weight:600;color:rgba(255,255,255,.88);transition:.2s;
-  padding:5px 0;border-bottom:2px solid transparent;white-space:nowrap;flex-shrink:0
-}
-.nav-links a:hover,.nav-links a.active{color:var(--accent-light);border-bottom-color:var(--accent)}
-.nav-actions{display:flex;flex-wrap:nowrap;align-items:center;gap:10px;flex-shrink:0}
-.lang-btn{
-  min-width:42px;height:38px;padding:0 12px;border:1px solid rgba(255,255,255,.35);
-  background:transparent;color:#fff;border-radius:4px;font-size:11px;font-weight:800;
-  transition:.2s;white-space:nowrap;flex-shrink:0
-}
-.lang-btn:hover{border-color:var(--accent-light);color:var(--accent-light)}
-.menu-toggle{
-  display:none;width:40px;height:40px;min-width:40px;min-height:40px;
-  border:1px solid rgba(226,168,120,.55);background:rgba(255,255,255,.06);
-  color:var(--accent-light);border-radius:6px;font-size:17px;flex-shrink:0;
-  align-items:center;justify-content:center;padding:0;transition:.2s
-}
-.menu-toggle i{display:inline-block;line-height:1;color:var(--accent-light)}
-.menu-toggle:hover{background:rgba(226,168,120,.14);border-color:var(--accent-light)}
-
-.bars,.bars::before,.bars::after{display:block;width:18px;height:2px;border-radius:2px;background:var(--accent-light)}
-.bars{position:relative}
-.bars::before,.bars::after{content:"";position:absolute;left:0;transition:transform .2s}
-.bars::before{transform:translateY(-6px)}
-.bars::after{transform:translateY(6px)}
-.menu-toggle[aria-expanded="true"] .bars{background:transparent}
-.menu-toggle[aria-expanded="true"] .bars::before{transform:rotate(45deg)}
-.menu-toggle[aria-expanded="true"] .bars::after{transform:rotate(-45deg)}
-
-/* HERO */
-.hero{
-  position:relative;min-height:min(800px,90svh);display:flex;align-items:center;
-  color:#fff;width:100%;overflow:hidden;
-  background:
-    linear-gradient(100deg,rgba(20,16,13,.93),rgba(20,16,13,.68) 58%,rgba(20,16,13,.34)),
-    url("https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1900&q=80") center/cover no-repeat
-}
-.hero-inner{padding:84px 0 64px;max-width:760px;width:100%;min-width:0}
-.kicker{
-  display:inline-flex;align-items:center;gap:10px;max-width:100%;
-  color:var(--accent-light);font-size:10px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase
-}
-.kicker:before{content:"";width:24px;height:1px;background:var(--accent);flex-shrink:0}
-.hero h1{
-  margin:18px 0 20px;font-family:var(--serif);
-  font-size:clamp(34px,5.8vw,72px);font-weight:600;line-height:1.05;letter-spacing:-.5px;
-  overflow-wrap:anywhere
-}
-.hero h1 em{color:var(--accent-light);font-style:italic}
-.hero-desc{
-  margin:0 0 28px;max-width:580px;color:rgba(255,255,255,.88);
-  font-size:15px;line-height:1.8;overflow-wrap:anywhere
-}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:42px}
-.btn{
-  min-height:48px;padding:0 20px;border-radius:4px;border:1px solid transparent;
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  font-size:12px;font-weight:700;transition:.2s;max-width:100%
-}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:var(--accent-dark);transform:translateY(-1px)}
-.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.06)}
-.btn-ghost:hover{background:rgba(255,255,255,.16)}
-.metrics{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
-  padding-top:24px;border-top:1px solid rgba(255,255,255,.18)
-}
-.metric{min-width:0}
-.metric strong{display:block;font-family:var(--serif);font-size:32px;color:var(--accent-light)}
-.metric span{font-size:12px;color:rgba(255,255,255,.82);display:block;overflow-wrap:anywhere}
-
-/* SECTIONS */
-.section{padding:84px 0;width:100%;min-width:0}
-.section-alt{background:var(--sand)}
-.section-dark{background:var(--teak-mid);color:#fff}
-.section-head{
-  display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:38px
-}
-.section-head>div,.section-lead{min-width:0}
-.section-title{
-  margin:14px 0 0;font-family:var(--serif);
-  font-size:clamp(28px,4.2vw,48px);font-weight:600;line-height:1.12;letter-spacing:-.4px;
-  overflow-wrap:anywhere
-}
-.section-lead{max-width:430px;margin:0;color:var(--muted);font-size:14px;line-height:1.8;overflow-wrap:anywhere}
-.section-dark .section-lead{color:rgba(255,255,255,.78)}
-
-/* ABOUT */
-.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
-.about-media,.about-media+div{min-width:0}
-.about-media img{width:100%;height:clamp(260px,42vw,440px);border-radius:6px}
-.about-card{
-  margin-top:16px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:6px;
-  display:flex;align-items:center;gap:14px;min-width:0
-}
-.about-card>div{min-width:0;overflow-wrap:anywhere}
-.about-card i{font-size:22px;color:var(--accent);flex-shrink:0}
-.about-card strong{display:block;font-size:14px}
-.about-card span{display:block;font-size:12px;color:var(--muted)}
-.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
-.pillar{padding:18px;background:#fff;border:1px solid var(--line);border-radius:6px;min-width:0}
-.pillar i{color:var(--accent);font-size:17px;margin-bottom:10px;display:inline-block}
-.pillar h3{margin:0 0 6px;font-size:15px}
-.pillar p{margin:0;font-size:12px;color:var(--muted);line-height:1.65}
-
-/* FILTER & ROOMS / PACKAGES / ADDONS */
-.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-.filter-btn{
-  padding:9px 16px;border-radius:999px;border:1px solid var(--line);
-  background:#fff;color:var(--ink);font-size:12px;font-weight:700;transition:.2s
-}
-.filter-btn.active,.filter-btn:hover{background:var(--teak);color:#fff;border-color:var(--teak)}
-
-.catalog-group-title{
-  margin:34px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line);
-  display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap
-}
-.catalog-group-title:first-of-type{margin-top:0}
-.catalog-group-title h3{margin:0;font-family:var(--serif);font-size:28px;font-weight:600;color:var(--teak)}
-.catalog-group-title span{font-size:12px;font-weight:700;color:var(--accent-dark)}
-
-.rooms-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-
-.service-card{
-  background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0;
-  display:flex;flex-direction:column;justify-content:space-between;transition:.25s
-}
-.service-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(27,22,19,.09)}
-.card-media{position:relative;width:100%;height:215px;overflow:hidden;background:var(--sand)}
-.card-media img{width:100%;height:100%;transition:transform .35s ease}
-.service-card:hover .card-media img{transform:scale(1.03)}
-.card-body{padding:20px 22px 14px;min-width:0}
-.card-meta-top{
-  display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap
-}
-.service-tag{
-  display:inline-block;padding:5px 10px;border-radius:4px;
-  background:rgba(184,107,53,.15);color:var(--accent-dark);
-  font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase
-}
-.price-pill{
-  display:inline-block;padding:5px 10px;border-radius:4px;
-  background:var(--ivory);border:1px solid var(--line);
-  font-size:12px;font-weight:800;color:var(--teak)
-}
-.service-card h4{margin:12px 0 8px;font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.15}
-.service-card p{margin:0 0 14px;font-size:13px;color:var(--muted);line-height:1.72}
-.service-list{margin:0 0 8px;padding-left:18px;font-size:12px;color:var(--ink);line-height:1.75}
-.service-foot{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
-  padding:14px 22px 18px;border-top:1px solid var(--line)
-}
-.btn-card-zoom{
-  min-height:38px;padding:0 12px;border:1px solid var(--line);border-radius:4px;
-  background:var(--ivory);color:var(--teak);font-size:11.5px;font-weight:700;
-  display:inline-flex;align-items:center;gap:6px;transition:.2s
-}
-.btn-card-zoom:hover{border-color:var(--teak);background:var(--sand)}
-.btn-card-wa{
-  min-height:38px;padding:0 14px;border:0;border-radius:4px;
-  background:var(--accent);color:#fff;font-size:11.5px;font-weight:800;
-  display:inline-flex;align-items:center;gap:6px;transition:.2s
-}
-.btn-card-wa:hover{background:var(--accent-dark)}
-
-/* GALLERY (9 PHOTOS WITH PRICES) */
-.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.gallery-card{
-  background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0;
-  text-align:left;padding:0;color:var(--ink);transition:.25s;display:flex;flex-direction:column
-}
-.gallery-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(27,22,19,.09)}
-.gallery-card img{width:100%;height:200px}
-.gallery-caption{padding:14px 16px;min-width:0;display:flex;flex-direction:column;gap:4px}
-.gallery-caption small{
-  display:block;font-size:10px;font-weight:800;color:var(--accent-dark);
-  text-transform:uppercase;letter-spacing:.7px
-}
-.gallery-caption strong{display:block;font-size:14px;color:var(--teak)}
-.gallery-price{font-size:12px;font-weight:800;color:var(--accent-dark);margin-top:2px}
-
-/* TESTIMONIALS */
-.testimonials-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.quote-card{
-  background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px;min-width:0;
-  display:flex;flex-direction:column;justify-content:space-between;gap:18px
-}
-.quote-card blockquote{margin:0;font-size:13px;line-height:1.8;color:var(--ink)}
-.quote-author{border-top:1px solid var(--line);padding-top:14px}
-.quote-author strong{display:block;font-size:13px}
-.quote-author span{font-size:11px;color:var(--muted)}
-
-/* FAQ */
-.faq-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
-.faq-layout>div{min-width:0}
-.faq-list{display:grid;gap:10px}
-.faq-item{background:#fff;border:1px solid var(--line);border-radius:6px;padding:0 18px}
-.faq-btn{
-  width:100%;padding:16px 0;border:0;background:transparent;
-  display:flex;justify-content:space-between;align-items:center;gap:14px;
-  text-align:left;font-size:14px;font-weight:700;color:var(--teak)
-}
-.faq-btn span{min-width:0}
-.faq-btn i{color:var(--accent-dark);transition:.2s;flex-shrink:0}
-.faq-body{display:none;padding:0 0 16px;font-size:13px;color:var(--muted);line-height:1.75}
-.faq-item.open .faq-body{display:block}
-.faq-item.open .faq-btn i{transform:rotate(45deg)}
-
-/* LOCATION & WHATSAPP BOOKING FORM */
-.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
-.contact-grid>div,.contact-grid>form{min-width:0}
-.contact-list{display:grid;gap:14px;margin-top:22px}
-.contact-item{
-  display:flex;gap:14px;align-items:flex-start;min-width:0;
-  padding:15px;background:#fff;border:1px solid var(--line);border-radius:6px
-}
-.contact-item>div{min-width:0;overflow-wrap:anywhere}
-.contact-item i{
-  width:38px;height:38px;border-radius:6px;display:grid;place-items:center;
-  background:rgba(184,107,53,.14);color:var(--accent-dark);flex-shrink:0
-}
-.contact-item strong{display:block;font-size:13px;margin-bottom:2px}
-.contact-item span{display:block;font-size:12px;color:var(--muted)}
-.map-box{margin-top:16px;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:#fff;width:100%}
-.map-box iframe{display:block;width:100%;height:220px;border:0}
-.inquiry-box{
-  background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;width:100%;
-  box-shadow:0 12px 30px rgba(27,22,19,.05)
-}
-.inquiry-box h3{margin:0 0 6px;font-family:var(--serif);font-size:28px}
-.inquiry-box>p{margin:0 0 20px;font-size:13px;color:var(--muted)}
-.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:14px}
-.field{margin-bottom:14px;min-width:0}
-.field label{display:block;font-size:12px;font-weight:700;margin-bottom:6px}
-.field input,.field select,.field textarea{
-  width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:4px;
-  background:var(--ivory);color:var(--ink);font-size:13px
-}
-.field textarea{min-height:92px;resize:vertical}
-
-/* LIGHTBOX MODAL */
-.modal-backdrop{
-  position:fixed;inset:0;z-index:2100;display:none;align-items:center;justify-content:center;
-  padding:16px;background:rgba(20,16,13,.82);backdrop-filter:blur(5px);overflow-y:auto
-}
-.modal-backdrop.active{display:flex}
-.modal-card{
-  width:min(620px,100%);background:#fff;color:var(--ink);border-radius:8px;
-  padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.32);position:relative;max-height:90svh;overflow:auto;min-width:0
-}
-.modal-close{
-  position:absolute;top:14px;right:14px;width:36px;height:36px;
-  border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);
-  display:grid;place-items:center;z-index:2
-}
-.lightbox-img{width:100%;max-height:360px;border-radius:6px;margin-bottom:14px}
-.lightbox-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
-.modal-card h3{margin:6px 0 8px;font-family:var(--serif);font-size:28px;padding-right:34px}
-.modal-card p{margin:0 0 18px;font-size:13px;color:var(--muted);line-height:1.75}
-
-/* FOOTER */
-.footer{background:var(--teak-deep);color:#fff;padding:52px 0 128px;width:100%}
-.footer-top{
-  display:flex;justify-content:space-between;align-items:flex-start;gap:28px;flex-wrap:wrap;
-  padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12)
-}
-.footer-top>div,.footer-nav{min-width:0}
-.footer-nav{display:flex;flex-wrap:wrap;gap:18px}
-.footer-nav a{font-size:12px;color:rgba(255,255,255,.78)}
-.footer-nav a:hover{color:var(--accent-light)}
-.footer-bottom{
-  padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  font-size:11px;color:rgba(255,255,255,.6)
-}
-
-/* FLOATING & 3-DEVICE PREVIEW */
-.whatsapp-float{
-  position:fixed;z-index:500;right:18px;bottom:18px;width:52px;height:52px;
-  border-radius:50%;display:grid;place-items:center;background:#20bd65;color:#fff;
-  font-size:24px;box-shadow:0 8px 24px rgba(0,0,0,.24)
-}
-.preview-launch{
-  position:fixed;z-index:501;right:18px;bottom:80px;min-height:40px;max-width:calc(100vw - 140px);
-  padding:0 13px;border:0;border-radius:4px;background:var(--accent);color:#fff;
-  font-size:10px;font-weight:800;display:inline-flex;align-items:center;gap:7px;
-  box-shadow:0 6px 20px rgba(0,0,0,.2);white-space:nowrap
-}
-.preview-overlay{
-  position:fixed;z-index:2200;inset:0;display:none;align-items:center;justify-content:center;
-  padding:14px;background:rgba(12,9,7,.9);backdrop-filter:blur(6px)
-}
-.preview-overlay.active{display:flex}
-.preview-modal{
-  width:min(1200px,100%);height:min(840px,calc(100svh - 28px));max-width:100%;
-  display:flex;flex-direction:column;overflow:hidden;border-radius:8px;background:#e6e9ec;min-width:0
-}
-.preview-toolbar{
-  min-height:60px;padding:10px 14px;background:var(--teak-deep);color:#fff;
-  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap
-}
-.preview-toolbar>strong{font-size:12px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.preview-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.device-btn{
-  min-height:32px;padding:0 10px;border:1px solid rgba(255,255,255,.3);
-  border-radius:4px;background:transparent;color:rgba(255,255,255,.84);font-size:11px
-}
-.device-btn.active{background:var(--ivory);color:var(--teak);border-color:var(--ivory);font-weight:700}
-.preview-close{
-  width:34px;height:34px;margin-left:4px;border:0;border-radius:4px;
-  background:rgba(255,255,255,.14);color:#fff;font-size:15px
-}
-.preview-stage{
-  flex:1;min-height:0;min-width:0;width:100%;display:flex;align-items:center;justify-content:center;
-  overflow:auto;padding:14px;background:#dfe3e7
-}
-.preview-device{
-  flex-shrink:0;max-width:100%;overflow:hidden;background:#fff;transition:width .25s,height .25s;
-  box-shadow:0 10px 35px rgba(0,0,0,.16)
-}
-.preview-device.desktop{width:100%;height:100%;border-radius:4px}
-.preview-device.tablet{width:min(820px,100%);height:100%;border:8px solid #1e293b;border-radius:16px}
-.preview-device.mobile{width:min(390px,100%);height:100%;max-height:780px;border:6px solid #1e293b;border-radius:22px}
-.preview-device iframe{display:block;width:100%;height:100%;border:0;background:#fff}
-
-@media(max-width:1024px){
-  .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:920px){
-  .about-grid,.contact-grid,.faq-layout{grid-template-columns:minmax(0,1fr);gap:32px}
-  .rooms-grid-2,.services-grid,.testimonials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:768px){
-  html{scroll-padding-top:70px}
-  .container{width:calc(100% - 32px)}
-  .nav-inner{min-height:70px;gap:10px;flex-wrap:nowrap}
-  .brand strong{font-size:20px;letter-spacing:1.3px}
-  .brand small{font-size:7.5px;letter-spacing:1.2px}
-  .menu-toggle{display:inline-flex}
-  .nav-links{
-    display:none;position:fixed;top:70px;left:0;right:0;bottom:0;height:calc(100svh - 70px);
-    flex-direction:column;flex-wrap:nowrap;align-items:stretch;
-    gap:4px;background:var(--teak-deep);padding:20px 24px 32px;overflow-y:auto;
-    border-top:1px solid rgba(255,255,255,.12);z-index:950;box-shadow:0 14px 28px rgba(0,0,0,.38)
-  }
-  .nav-links:not(.open){display:none}
-  .nav-links.open{display:flex}
-  .nav-links a{
-    padding:15px 4px;font-size:16px;font-weight:700;color:#fff;
-    border-bottom:1px solid rgba(255,255,255,.1);white-space:normal
-  }
-  .nav-links a:last-child{border-bottom:0}
-  /* menu HP minimalis: kotak kecil di kanan atas */
-  .nav-links{
-    position:absolute;top:calc(100% + 6px);right:16px;left:auto;bottom:auto;
-    width:190px;height:auto;max-height:calc(100svh - 88px);
-    gap:0;padding:6px 16px;border:1px solid rgba(226,168,120,.3);border-radius:8px
-  }
-  .nav-links a{padding:10px 0;font-size:13.5px;font-weight:600}
-  .hero-inner{padding:64px 0 48px}
-  .section{padding:60px 0}
-  .section-head{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:26px}
-  .metrics,.rooms-grid-2,.services-grid,.testimonials-grid,.gallery-grid,.pillars,.form-row{grid-template-columns:minmax(0,1fr)}
-  .footer{padding:44px 0 132px}
-  .footer-top,.footer-bottom{flex-direction:column;align-items:flex-start}
-  .demo-badge{bottom:68px;left:12px;font-size:9px;padding:7px 10px;max-width:calc(100vw - 120px)}
-  .vbw-return-examples{bottom:14px;left:12px;min-width:84px;min-height:38px;padding:0 14px;font-size:12px}
-  .preview-launch{bottom:74px;right:12px;max-width:calc(100vw - 120px)}
-  .whatsapp-float{bottom:14px;right:12px;width:48px;height:48px;font-size:22px}
-}
-</style>
-
-<style id="vbw-return-examples-style">
-.vbw-return-examples{
-  position:fixed;left:16px;bottom:18px;z-index:9998;
-  display:inline-flex;align-items:center;justify-content:center;
-  min-width:96px;min-height:42px;padding:0 18px;
-  border:1px solid rgba(226,168,120,.82);border-radius:999px;
-  background:#14100d;color:#e2a878;
-  box-shadow:0 8px 24px rgba(0,0,0,.28);
-  font-family:inherit;font-size:13px;font-weight:700;line-height:1.2;text-decoration:none
-}
-</style>
+  </script>
 </head>
-
 <body>
-<div class="demo-badge">DEMO PAKET PROFICIENT - VEBBEWEB</div>
+  <a href="#beranda-hotel" class="skip-link" data-i18n="skip_link">Lewati ke konten utama</a>
 
-<!-- NAVBAR: 1 BARIS KOKOH (6 MENU + BAHASA + 3-LINE HAMBURGER HP) -->
-<header class="navbar">
-  <div class="container nav-inner">
-    <a href="#home" class="brand">
-      <strong>KULIT KAYU</strong>
-      <small data-id="Kulit Kayu Residence · Denpasar Barat, Bali" data-en="Kulit Kayu Residence · West Denpasar, Bali">Kulit Kayu Residence · Denpasar Barat, Bali</small>
-    </a>
-    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
-      <a href="#home" class="active" data-id="Beranda" data-en="Home">Beranda</a>
-      <a href="#about" data-id="Tentang" data-en="About">Tentang</a>
-      <a href="#rooms" data-id="Kamar" data-en="Rooms">Kamar</a>
-      <a href="#gallery" data-id="Galeri" data-en="Gallery">Galeri</a>
-      <a href="#location" data-id="Lokasi" data-en="Location">Lokasi</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="nav-actions">
-      <button type="button" class="lang-btn" id="langBtn" aria-label="Ganti bahasa">EN</button>
-      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">
-        <span class="bars" aria-hidden="true"></span>
-      </button>
-    </div>
-  </div>
-</header>
+  <!-- ==================== STICKY HEADER (6 MENU <= 7) ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#beranda-hotel" class="brand-mark" aria-label="Aurelia Stay">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M8 38C8 24.8 15.2 11.5 24 6.5C32.8 11.5 40 24.8 40 38" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          <path d="M14.5 38C14.5 28.4 18.8 19 24 15C29.2 19 33.5 28.4 33.5 38" stroke="#3B1217" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>
+          <path d="M24 15V41" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M6 38H42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          <circle cx="24" cy="6.5" r="2.2" fill="currentColor"/>
+        </svg>
+        <span>Aurelia Stay</span>
+      </a>
 
-<main>
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="container hero-inner">
-      <div class="kicker" data-id="KULIT KAYU RESIDENCE · DENPASAR BARAT, BALI" data-en="KULIT KAYU RESIDENCE · WEST DENPASAR, BALI">KULIT KAYU RESIDENCE · DENPASAR BARAT, BALI</div>
-      <h1>
-        <span data-id="Ketenangan Arsitektur" data-en="Architectural Serenity of">Ketenangan Arsitektur</span>
-        <em data-id="Kayu Alami di Denpasar Barat." data-en="Natural Timber in West Denpasar.">Kayu Alami di Denpasar Barat.</em>
-      </h1>
-      <p class="hero-desc" data-id="Hunian butik bertekstur kulit kayu dan kayu jati hangat di Denpasar Barat, Bali. Nikmati kamar terang bersirkulasi sejuk mulai Rp 450.000/malam, paket menginap lengkap, serta akses cepat ke Seminyak dan pusat kota." data-en="A boutique residence crafted with natural wood bark and warm teak in West Denpasar, Bali. Enjoy airy rooms from IDR 450,000/night, curated stay packages, and quick access to Seminyak and central Denpasar.">
-        Hunian butik bertekstur kulit kayu dan kayu jati hangat di Denpasar Barat, Bali. Nikmati kamar terang bersirkulasi sejuk mulai Rp 450.000/malam, paket menginap lengkap, serta akses cepat ke Seminyak dan pusat kota.
-      </p>
-      <div class="hero-actions">
-        <a href="#rooms" class="btn btn-primary">
-          <span data-id="Lihat Kamar &amp; Harga" data-en="View Rooms &amp; Rates">Lihat Kamar &amp; Harga</span>
-          <i class="fa-solid fa-arrow-right"></i>
-        </a>
-        <a href="#location" class="btn btn-ghost" data-id="Cek Lokasi" data-en="Check Location">Cek Lokasi</a>
-      </div>
-      <div class="metrics">
-        <div class="metric">
-          <strong>4</strong>
-          <span data-id="Tipe Kamar Butik" data-en="Boutique Room Categories">Tipe Kamar Butik</span>
-        </div>
-        <div class="metric">
-          <strong>98%</strong>
-          <span data-id="Kepuasan Tamu" data-en="Guest Satisfaction">Kepuasan Tamu</span>
-        </div>
-        <div class="metric">
-          <strong>15 Mnt</strong>
-          <span data-id="ke Seminyak &amp; Pusat Denpasar" data-en="to Seminyak &amp; Central Denpasar">ke Seminyak &amp; Pusat Denpasar</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TENTANG KULIT KAYU RESIDENCE -->
-  <section class="section" id="about">
-    <div class="container about-grid">
-      <div class="about-media">
-        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1100&q=80" alt="Interior tekstur kulit kayu alami di Kulit Kayu Residence Denpasar Barat" loading="lazy">
-        <div class="about-card">
-          <i class="fa-solid fa-tree"></i>
-          <div>
-            <strong data-id="Kenyamanan Terdokumentasi &amp; Transparan" data-en="Documented Comfort &amp; Transparency">Kenyamanan Terdokumentasi &amp; Transparan</strong>
-            <span data-id="Setiap kamar, paket, dan layanan tambahan tampil dengan foto asli serta tarif Rupiah yang jelas." data-en="Every room, stay package, and add-on service displays real photos and transparent IDR rates.">Setiap kamar, paket, dan layanan tambahan tampil dengan foto asli serta tarif Rupiah yang jelas.</span>
-          </div>
-        </div>
-      </div>
-      <div>
-        <div class="kicker" data-id="TENTANG KULIT KAYU RESIDENCE" data-en="ABOUT KULIT KAYU RESIDENCE">TENTANG KULIT KAYU RESIDENCE</div>
-        <h2 class="section-title" data-id="Tempat singgah hangat bernuansa kayu alami di Denpasar Barat." data-en="A warm natural timber sanctuary in West Denpasar.">Tempat singgah hangat bernuansa kayu alami di Denpasar Barat.</h2>
-        <p class="section-lead" style="max-width:none;margin-top:16px" data-id="Kulit Kayu Residence memadukan karakter kulit kayu alami, kayu jati reklamasi, dan taman tropis teduh di kawasan Padangsambian, Denpasar Barat. Dirancang untuk istirahat tenang, perjalanan bisnis, maupun liburan keluarga di Bali." data-en="Kulit Kayu Residence blends natural bark textures, reclaimed teak, and shaded tropical gardens in Padangsambian, West Denpasar—designed for restful stays, business trips, and family holidays in Bali.">
-          Kulit Kayu Residence memadukan karakter kulit kayu alami, kayu jati reklamasi, dan taman tropis teduh di kawasan Padangsambian, Denpasar Barat. Dirancang untuk istirahat tenang, perjalanan bisnis, maupun liburan keluarga di Bali.
-        </p>
-        <div class="pillars">
-          <div class="pillar">
-            <i class="fa-solid fa-leaf"></i>
-            <h3 data-id="Arsitektur Kayu Alami" data-en="Natural Timber Architecture">Arsitektur Kayu Alami</h3>
-            <p data-id="Panel kulit kayu dan jati lokal menghadirkan suasana hangat, tenang, dan sejuk." data-en="Local bark panels and teak wood create a warm, calm, and naturally cool interior.">Panel kulit kayu dan jati lokal menghadirkan suasana hangat, tenang, dan sejuk.</p>
-          </div>
-          <div class="pillar">
-            <i class="fa-solid fa-map-location-dot"></i>
-            <h3 data-id="Lokasi Strategis Denpasar Barat" data-en="Strategic West Denpasar Location">Lokasi Strategis Denpasar Barat</h3>
-            <p data-id="Akses cepat ke Seminyak, Sunset Road, Teuku Umar, dan Bandara Ngurah Rai." data-en="Fast access to Seminyak, Sunset Road, Teuku Umar, and Ngurah Rai Airport.">Akses cepat ke Seminyak, Sunset Road, Teuku Umar, dan Bandara Ngurah Rai.</p>
-          </div>
-          <div class="pillar">
-            <i class="fa-solid fa-wifi"></i>
-            <h3 data-id="Wi-Fi Cepat &amp; Ruang Kerja" data-en="Fast Wi-Fi &amp; Workspaces">Wi-Fi Cepat &amp; Ruang Kerja</h3>
-            <p data-id="Koneksi fiber stabil 150 Mbps dan meja kerja ergonomis untuk kebutuhan workation." data-en="Stable 150 Mbps fiber internet and ergonomic work desks for remote workation.">Koneksi fiber stabil 150 Mbps dan meja kerja ergonomis untuk kebutuhan workation.</p>
-          </div>
-          <div class="pillar">
-            <i class="fa-solid fa-bell-concierge"></i>
-            <h3 data-id="Layanan Personal 24 Jam" data-en="24-Hour Personal Hospitality">Layanan Personal 24 Jam</h3>
-            <p data-id="Tim ramah siap membantu kebutuhan kamar, antar-jemput, dan reservasi WhatsApp." data-en="Attentive staff ready to assist with room requests, transfers, and WhatsApp booking.">Tim ramah siap membantu kebutuhan kamar, antar-jemput, dan reservasi WhatsApp.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- KAMAR, PAKET & LAYANAN TAMBAHAN -->
-  <section class="section section-alt" id="rooms">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="kicker" data-id="KAMAR, PAKET &amp; LAYANAN" data-en="ROOMS, PACKAGES &amp; ADD-ONS">KAMAR, PAKET &amp; LAYANAN</div>
-          <h2 class="section-title" data-id="Pilihan menginap lengkap dengan foto &amp; harga transparan." data-en="Complete stay options with photos &amp; transparent rates.">Pilihan menginap lengkap dengan foto &amp; harga transparan.</h2>
-        </div>
-        <p class="section-lead" data-id="Saring kategori di bawah ini, perbesar foto setiap kamar atau paket, lalu klik Booking / Tanya WA untuk langsung terisi di formulir." data-en="Filter categories below, zoom any room or package photo, and click Book / Ask WA to pre-fill the reservation form.">
-          Saring kategori di bawah ini, perbesar foto setiap kamar atau paket, lalu klik Booking / Tanya WA untuk langsung terisi di formulir.
-        </p>
-      </div>
-
-      <div class="filter-bar" role="tablist" aria-label="Filter kamar dan paket">
-        <button type="button" class="filter-btn catalog-filter active" data-filter="all" data-id="Semua" data-en="All">Semua</button>
-        <button type="button" class="filter-btn catalog-filter" data-filter="room" data-id="Tipe Kamar" data-en="Room Types">Tipe Kamar</button>
-        <button type="button" class="filter-btn catalog-filter" data-filter="package" data-id="Paket Menginap" data-en="Stay Packages">Paket Menginap</button>
-        <button type="button" class="filter-btn catalog-filter" data-filter="addon" data-id="Layanan Tambahan" data-en="Add-on Services">Layanan Tambahan</button>
-      </div>
-
-      <div class="catalog-group-title" id="heading-room">
-        <h3 data-id="4 Tipe Kamar Butik" data-en="4 Boutique Room Categories">4 Tipe Kamar Butik</h3>
-        <span data-id="Tarif per malam · Termasuk Wi-Fi &amp; Air Mineral" data-en="Per night rate · Includes Wi-Fi &amp; Mineral Water">Tarif per malam · Termasuk Wi-Fi &amp; Air Mineral</span>
-      </div>
-
-      <div class="rooms-grid-2">
-        <article class="service-card" data-category="room">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80" alt="Kamar Standard Kulit Kayu" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Tipe Kamar · 24 m²" data-en="Room · 24 m²">Tipe Kamar · 24 m²</span>
-                <span class="price-pill" data-id="Rp 450.000 / malam" data-en="IDR 450,000 / night">Rp 450.000 / malam</span>
-              </div>
-              <h4 data-id="Kamar Standard Kulit Kayu" data-en="Standard Wood Bark Room">Kamar Standard Kulit Kayu</h4>
-              <p data-id="Kamar hangat beraksen panel kulit kayu alami, cocok untuk solo traveler maupun pasangan yang mencari ketenangan di Denpasar Barat." data-en="Warm room accented with natural wood bark panels, ideal for solo travelers or couples seeking calm in West Denpasar.">
-                Kamar hangat beraksen panel kulit kayu alami, cocok untuk solo traveler maupun pasangan yang mencari ketenangan di Denpasar Barat.
-              </p>
-              <ul class="service-list">
-                <li data-id="Queen bed katun lembut &amp; AC tenang" data-en="Soft cotton queen bed &amp; quiet AC">Queen bed katun lembut &amp; AC tenang</li>
-                <li data-id="Wi-Fi Fiber 150 Mbps &amp; sudut meja kerja" data-en="150 Mbps Fiber Wi-Fi &amp; compact work desk">Wi-Fi Fiber 150 Mbps &amp; sudut meja kerja</li>
-                <li data-id="Kamar mandi rain shower air hangat" data-en="Hot-water rain shower bathroom">Kamar mandi rain shower air hangat</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Tipe Kamar · 24 m²" data-cat-en="Room · 24 m²"
-              data-title-id="Kamar Standard Kulit Kayu" data-title-en="Standard Wood Bark Room"
-              data-price-id="Rp 450.000 / malam" data-price-en="IDR 450,000 / night"
-              data-desc-id="Kamar hangat beraksen panel kulit kayu alami, cocok untuk solo traveler maupun pasangan di Denpasar Barat."
-              data-desc-en="Warm room accented with natural wood bark panels, ideal for solo travelers or couples in West Denpasar."
-              data-wa="Kamar Standard Kulit Kayu — Rp 450.000 / malam">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Kamar Standard Kulit Kayu — Rp 450.000 / malam">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="room">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" alt="Kamar Deluxe Teras Kayu" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Tipe Kamar · 32 m²" data-en="Room · 32 m²">Tipe Kamar · 32 m²</span>
-                <span class="price-pill" data-id="Rp 650.000 / malam" data-en="IDR 650,000 / night">Rp 650.000 / malam</span>
-              </div>
-              <h4 data-id="Kamar Deluxe Teras Kayu" data-en="Deluxe Timber Terrace Room">Kamar Deluxe Teras Kayu</h4>
-              <p data-id="Dilengkapi teras duduk kayu jati yang menghadap tanaman hijau tropis, ideal untuk menikmati kopi pagi atau bersantai sore hari." data-en="Features a private teak terrace facing lush tropical greenery, ideal for morning coffee or afternoon relaxation.">
-                Dilengkapi teras duduk kayu jati yang menghadap tanaman hijau tropis, ideal untuk menikmati kopi pagi atau bersantai sore hari.
-              </p>
-              <ul class="service-list">
-                <li data-id="King bed luas + teras pribadi kayu jati" data-en="Spacious king bed + private teak terrace">King bed luas + teras pribadi kayu jati</li>
-                <li data-id="Fasilitas seduh kopi Bali &amp; kulkas mini" data-en="Balinese coffee setup &amp; mini fridge">Fasilitas seduh kopi Bali &amp; kulkas mini</li>
-                <li data-id="Pencahayaan alami &amp; sirkulasi silang" data-en="Natural daylight &amp; cross-ventilation">Pencahayaan alami &amp; sirkulasi silang</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Tipe Kamar · 32 m²" data-cat-en="Room · 32 m²"
-              data-title-id="Kamar Deluxe Teras Kayu" data-title-en="Deluxe Timber Terrace Room"
-              data-price-id="Rp 650.000 / malam" data-price-en="IDR 650,000 / night"
-              data-desc-id="Dilengkapi teras duduk kayu jati yang menghadap tanaman hijau tropis, ideal untuk menikmati kopi pagi."
-              data-desc-en="Features a private teak terrace facing lush tropical greenery, ideal for morning coffee."
-              data-wa="Kamar Deluxe Teras Kayu — Rp 650.000 / malam">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Kamar Deluxe Teras Kayu — Rp 650.000 / malam">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="room">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80" alt="Suite Taman Tropis" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Suite · 44 m²" data-en="Suite · 44 m²">Suite · 44 m²</span>
-                <span class="price-pill" data-id="Rp 950.000 / malam" data-en="IDR 950,000 / night">Rp 950.000 / malam</span>
-              </div>
-              <h4 data-id="Suite Taman Tropis" data-en="Tropical Garden Suite">Suite Taman Tropis</h4>
-              <p data-id="Suite lapang dengan ruang duduk terpisah, dinding tekstur kulit kayu artistik, dan akses langsung menuju taman tropis." data-en="Expansive suite with separate lounge seating, artistic bark wall finishes, and direct tropical garden access.">
-                Suite lapang dengan ruang duduk terpisah, dinding tekstur kulit kayu artistik, dan akses langsung menuju taman tropis.
-              </p>
-              <ul class="service-list">
-                <li data-id="Ruang duduk sofa terpisah &amp; taman pribadi" data-en="Separate sofa lounge &amp; garden access">Ruang duduk sofa terpisah &amp; taman pribadi</li>
-                <li data-id="Kamar mandi batu alam &amp; kayu jati luas" data-en="Spacious natural stone &amp; teak bathroom">Kamar mandi batu alam &amp; kayu jati luas</li>
-                <li data-id="Prioritas late check-out sesuai ketersediaan" data-en="Priority late check-out subject to availability">Prioritas late check-out sesuai ketersediaan</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Suite · 44 m²" data-cat-en="Suite · 44 m²"
-              data-title-id="Suite Taman Tropis" data-title-en="Tropical Garden Suite"
-              data-price-id="Rp 950.000 / malam" data-price-en="IDR 950,000 / night"
-              data-desc-id="Suite lapang dengan ruang duduk terpisah, dinding tekstur kulit kayu artistik, dan akses taman tropis."
-              data-desc-en="Expansive suite with separate lounge seating, artistic bark wall finishes, and garden access."
-              data-wa="Suite Taman Tropis — Rp 950.000 / malam">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Suite Taman Tropis — Rp 950.000 / malam">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="room">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=80" alt="Family Loft Kayu Jati" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Loft Keluarga · 56 m²" data-en="Family Loft · 56 m²">Loft Keluarga · 56 m²</span>
-                <span class="price-pill" data-id="Rp 1.350.000 / malam" data-en="IDR 1,350,000 / night">Rp 1.350.000 / malam</span>
-              </div>
-              <h4 data-id="Family Loft Kayu Jati" data-en="Teak Family Loft">Family Loft Kayu Jati</h4>
-              <p data-id="Hunian dua tingkat berstruktur kayu jati kokoh untuk hingga 4 tamu, memberi ruang berkumpul keluarga yang lega sekaligus privat." data-en="Two-level solid teak residence for up to 4 guests, combining generous family living with private sleeping quarters.">
-                Hunian dua tingkat berstruktur kayu jati kokoh untuk hingga 4 tamu, memberi ruang berkumpul keluarga yang lega sekaligus privat.
-              </p>
-              <ul class="service-list">
-                <li data-id="Kapasitas 4 tamu (1 King + 2 Twin di mezzanine)" data-en="Sleeps 4 guests (1 King + 2 Twins on loft)">Kapasitas 4 tamu (1 King + 2 Twin di mezzanine)</li>
-                <li data-id="Meja makan keluarga &amp; area santai lega" data-en="Family dining table &amp; spacious lounge">Meja makan keluarga &amp; area santai lega</li>
-                <li data-id="Pilihan terbaik untuk liburan keluarga di Bali" data-en="Top choice for family stays in Bali">Pilihan terbaik untuk liburan keluarga di Bali</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Loft Keluarga · 56 m²" data-cat-en="Family Loft · 56 m²"
-              data-title-id="Family Loft Kayu Jati" data-title-en="Teak Family Loft"
-              data-price-id="Rp 1.350.000 / malam" data-price-en="IDR 1,350,000 / night"
-              data-desc-id="Hunian dua tingkat berstruktur kayu jati kokoh untuk hingga 4 tamu dengan area keluarga yang lega."
-              data-desc-en="Two-level solid teak residence for up to 4 guests with generous family living space."
-              data-wa="Family Loft Kayu Jati — Rp 1.350.000 / malam">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Family Loft Kayu Jati — Rp 1.350.000 / malam">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <div class="catalog-group-title" id="heading-package">
-        <h3 data-id="3 Paket Menginap Pilihan" data-en="3 Curated Stay Packages">3 Paket Menginap Pilihan</h3>
-        <span data-id="Paket hemat sudah termasuk menginap &amp; fasilitas" data-en="Value bundles including accommodation &amp; perks">Paket hemat sudah termasuk menginap &amp; fasilitas</span>
-      </div>
-
-      <div class="services-grid">
-        <article class="service-card" data-category="package">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="Paket Workation Bali 3H2M" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Paket · 3 Hari 2 Malam" data-en="Package · 3D2N">Paket · 3 Hari 2 Malam</span>
-                <span class="price-pill" data-id="Rp 1.250.000 / paket" data-en="IDR 1,250,000 / pkg">Rp 1.250.000 / paket</span>
-              </div>
-              <h4 data-id="Paket Workation Bali 3H2M" data-en="Bali Workation Package 3D2N">Paket Workation Bali 3H2M</h4>
-              <p data-id="Dirancang untuk pekerja jarak jauh dan pelaku bisnis: 2 malam menginap dengan kopi pagi harian dan koneksi fiber berkecepatan tinggi." data-en="Designed for remote professionals: 2 nights stay with daily morning coffee and high-speed fiber internet.">
-                Dirancang untuk pekerja jarak jauh dan pelaku bisnis: 2 malam menginap dengan kopi pagi harian dan koneksi fiber berkecepatan tinggi.
-              </p>
-              <ul class="service-list">
-                <li data-id="2 malam di Kamar Deluxe Teras Kayu" data-en="2 nights in Deluxe Timber Terrace Room">2 malam di Kamar Deluxe Teras Kayu</li>
-                <li data-id="Sarapan pagi &amp; kopi seduh Bali setiap hari" data-en="Daily breakfast &amp; freshly brewed Bali coffee">Sarapan pagi &amp; kopi seduh Bali setiap hari</li>
-                <li data-id="Wi-Fi Fiber 150 Mbps &amp; laundry 2 pcs/hari" data-en="150 Mbps Fiber Wi-Fi &amp; 2 pcs/day laundry">Wi-Fi Fiber 150 Mbps &amp; laundry 2 pcs/hari</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Paket · 3 Hari 2 Malam" data-cat-en="Package · 3D2N"
-              data-title-id="Paket Workation Bali 3H2M" data-title-en="Bali Workation Package 3D2N"
-              data-price-id="Rp 1.250.000 / paket" data-price-en="IDR 1,250,000 / pkg"
-              data-desc-id="2 malam menginap dengan sarapan harian, kopi Bali, Wi-Fi Fiber 150 Mbps, dan layanan laundry."
-              data-desc-en="2 nights stay with daily breakfast, Bali coffee, 150 Mbps Fiber Wi-Fi, and daily laundry."
-              data-wa="Paket Workation Bali 3H2M — Rp 1.250.000 / paket">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Paket Workation Bali 3H2M — Rp 1.250.000 / paket">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="package">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1540541338287-4170020750d3?auto=format&fit=crop&w=900&q=80" alt="Paket Romantis & Spa Tradisional" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Paket Pasangan · 2 Malam" data-en="Couples Package · 2 Nights">Paket Pasangan · 2 Malam</span>
-                <span class="price-pill" data-id="Rp 1.650.000 / paket" data-en="IDR 1,650,000 / pkg">Rp 1.650.000 / paket</span>
-              </div>
-              <h4 data-id="Paket Romantis &amp; Spa Tradisional" data-en="Romantic &amp; Traditional Spa Package">Paket Romantis &amp; Spa Tradisional</h4>
-              <p data-id="Momen istirahat berdua selama 2 malam di Suite Taman Tropis lengkap dengan pijat relaksasi kayu &amp; rempah untuk pasangan." data-en="A 2-night couples retreat in Tropical Garden Suite complete with wood &amp; spice relaxation massage for two.">
-                Momen istirahat berdua selama 2 malam di Suite Taman Tropis lengkap dengan pijat relaksasi kayu &amp; rempah untuk pasangan.
-              </p>
-              <ul class="service-list">
-                <li data-id="2 malam di Suite Taman Tropis (2 tamu)" data-en="2 nights in Tropical Garden Suite (2 guests)">2 malam di Suite Taman Tropis (2 tamu)</li>
-                <li data-id="Pijat kayu &amp; rempah 60 menit untuk 2 orang" data-en="60-min wood &amp; spice massage for 2 guests">Pijat kayu &amp; rempah 60 menit untuk 2 orang</li>
-                <li data-id="Sarapan pagi &amp; minuman rempah penyambut" data-en="Daily breakfast &amp; herbal welcome drink">Sarapan pagi &amp; minuman rempah penyambut</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1540541338287-4170020750d3?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Paket Pasangan · 2 Malam" data-cat-en="Couples Package · 2 Nights"
-              data-title-id="Paket Romantis & Spa Tradisional" data-title-en="Romantic & Traditional Spa Package"
-              data-price-id="Rp 1.650.000 / paket" data-price-en="IDR 1,650,000 / pkg"
-              data-desc-id="2 malam di Suite Taman Tropis lengkap dengan pijat relaksasi kayu & rempah untuk 2 orang serta sarapan."
-              data-desc-en="2 nights in Tropical Garden Suite with wood & spice massage for 2 guests plus daily breakfast."
-              data-wa="Paket Romantis & Spa Tradisional — Rp 1.650.000 / paket">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Paket Romantis & Spa Tradisional — Rp 1.650.000 / paket">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="package">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80" alt="Paket Liburan Keluarga Denpasar" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Paket Keluarga · 2 Malam" data-en="Family Package · 2 Nights">Paket Keluarga · 2 Malam</span>
-                <span class="price-pill" data-id="Rp 2.450.000 / paket" data-en="IDR 2,450,000 / pkg">Rp 2.450.000 / paket</span>
-              </div>
-              <h4 data-id="Paket Liburan Keluarga Denpasar" data-en="Denpasar Family Getaway Package">Paket Liburan Keluarga Denpasar</h4>
-              <p data-id="Liburan praktis sekeluarga di Family Loft Kayu Jati selama 2 malam, termasuk sarapan untuk 4 orang dan penjemputan bandara." data-en="Effortless family stay in Teak Family Loft for 2 nights, including breakfast for 4 and airport pickup.">
-                Liburan praktis sekeluarga di Family Loft Kayu Jati selama 2 malam, termasuk sarapan untuk 4 orang dan penjemputan bandara.
-              </p>
-              <ul class="service-list">
-                <li data-id="2 malam di Family Loft Kayu Jati (4 tamu)" data-en="2 nights in Teak Family Loft (4 guests)">2 malam di Family Loft Kayu Jati (4 tamu)</li>
-                <li data-id="Sarapan Nusantara untuk 4 tamu setiap pagi" data-en="Daily Nusantara breakfast for 4 guests">Sarapan Nusantara untuk 4 tamu setiap pagi</li>
-                <li data-id="Antar-jemput satu arah Bandara Ngurah Rai" data-en="One-way Ngurah Rai Airport transfer">Antar-jemput satu arah Bandara Ngurah Rai</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Paket Keluarga · 2 Malam" data-cat-en="Family Package · 2 Nights"
-              data-title-id="Paket Liburan Keluarga Denpasar" data-title-en="Denpasar Family Getaway Package"
-              data-price-id="Rp 2.450.000 / paket" data-price-en="IDR 2,450,000 / pkg"
-              data-desc-id="2 malam di Family Loft Kayu Jati untuk 4 tamu, sarapan harian, dan layanan antar-jemput bandara."
-              data-desc-en="2 nights in Teak Family Loft for 4 guests, daily breakfast, and airport transfer."
-              data-wa="Paket Liburan Keluarga Denpasar — Rp 2.450.000 / paket">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Paket Liburan Keluarga Denpasar — Rp 2.450.000 / paket">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <div class="catalog-group-title" id="heading-addon">
-        <h3 data-id="3 Layanan Tambahan (Add-on)" data-en="3 Add-on Services">3 Layanan Tambahan (Add-on)</h3>
-        <span data-id="Lengkapi pengalaman menginap Anda kapan saja" data-en="Enhance your stay anytime">Lengkapi pengalaman menginap Anda kapan saja</span>
-      </div>
-
-      <div class="services-grid">
-        <article class="service-card" data-category="addon">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Antar-Jemput Bandara Ngurah Rai" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Add-on · Transportasi" data-en="Add-on · Transfer">Add-on · Transportasi</span>
-                <span class="price-pill" data-id="Rp 200.000 / sekali jalan" data-en="IDR 200,000 / one-way">Rp 200.000 / sekali jalan</span>
-              </div>
-              <h4 data-id="Antar-Jemput Bandara Ngurah Rai" data-en="Ngurah Rai Airport Transfer">Antar-Jemput Bandara Ngurah Rai</h4>
-              <p data-id="Layanan kendaraan privat ber-AC langsung dari Bandara Internasional I Gusti Ngurah Rai menuju Kulit Kayu Residence." data-en="Private air-conditioned car transfer directly between Ngurah Rai International Airport and Kulit Kayu Residence.">
-                Layanan kendaraan privat ber-AC langsung dari Bandara Internasional I Gusti Ngurah Rai menuju Kulit Kayu Residence.
-              </p>
-              <ul class="service-list">
-                <li data-id="Pemantauan jadwal kedatangan pesawat" data-en="Live flight arrival tracking">Pemantauan jadwal kedatangan pesawat</li>
-                <li data-id="Pengemudi lokal Bali ramah &amp; tepat waktu" data-en="Friendly &amp; punctual Balinese driver">Pengemudi lokal Bali ramah &amp; tepat waktu</li>
-                <li data-id="Kapasitas hingga 4 penumpang + bagasi" data-en="Fits up to 4 passengers + luggage">Kapasitas hingga 4 penumpang + bagasi</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Add-on · Transportasi" data-cat-en="Add-on · Transfer"
-              data-title-id="Antar-Jemput Bandara Ngurah Rai" data-title-en="Ngurah Rai Airport Transfer"
-              data-price-id="Rp 200.000 / sekali jalan" data-price-en="IDR 200,000 / one-way"
-              data-desc-id="Transportasi privat ber-AC langsung antara Bandara Ngurah Rai dan Denpasar Barat."
-              data-desc-en="Private air-conditioned transfer between Ngurah Rai Airport and West Denpasar."
-              data-wa="Antar-Jemput Bandara Ngurah Rai — Rp 200.000 / sekali jalan">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Antar-Jemput Bandara Ngurah Rai — Rp 200.000 / sekali jalan">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="addon">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Sarapan Nusantara & Kopi Bali" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Add-on · Kuliner Pagi" data-en="Add-on · Breakfast">Add-on · Kuliner Pagi</span>
-                <span class="price-pill" data-id="Rp 75.000 / orang" data-en="IDR 75,000 / person">Rp 75.000 / orang</span>
-              </div>
-              <h4 data-id="Sarapan Nusantara &amp; Kopi Bali" data-en="Nusantara Breakfast &amp; Bali Coffee">Sarapan Nusantara &amp; Kopi Bali</h4>
-              <p data-id="Sajian sarapan hangat khas Nusantara dan Bali dilengkapi kopi Kintamani seduh segar serta buah tropis." data-en="Warm Nusantara and Balinese breakfast served with freshly brewed Kintamani coffee and tropical fruits.">
-                Sajian sarapan hangat khas Nusantara dan Bali dilengkapi kopi Kintamani seduh segar serta buah tropis.
-              </p>
-              <ul class="service-list">
-                <li data-id="Pilihan menu nasi campur Bali, nasi goreng, atau toast" data-en="Balinese rice plate, fried rice, or artisan toast">Pilihan menu nasi campur Bali, nasi goreng, atau toast</li>
-                <li data-id="Kopi Bali Kintamani atau teh herbal hangat" data-en="Kintamani Bali coffee or warm herbal tea">Kopi Bali Kintamani atau teh herbal hangat</li>
-                <li data-id="Disajikan di taman atau teras kamar Anda" data-en="Served in the garden lounge or room terrace">Disajikan di taman atau teras kamar Anda</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Add-on · Kuliner Pagi" data-cat-en="Add-on · Breakfast"
-              data-title-id="Sarapan Nusantara & Kopi Bali" data-title-en="Nusantara Breakfast & Bali Coffee"
-              data-price-id="Rp 75.000 / orang" data-price-en="IDR 75,000 / person"
-              data-desc-id="Sajian sarapan hangat Nusantara & kopi Kintamani Bali disertai buah tropis segar."
-              data-desc-en="Warm Nusantara breakfast & Kintamani Bali coffee with fresh tropical fruit."
-              data-wa="Sarapan Nusantara & Kopi Bali — Rp 75.000 / orang">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Sarapan Nusantara & Kopi Bali — Rp 75.000 / orang">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="service-card" data-category="addon">
-          <div>
-            <div class="card-media">
-              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=80" alt="Sesi Pijat Relaksasi Kayu & Rempah" loading="lazy">
-            </div>
-            <div class="card-body">
-              <div class="card-meta-top">
-                <span class="service-tag" data-id="Add-on · Relaksasi 60 Mnt" data-en="Add-on · 60-Min Spa">Add-on · Relaksasi 60 Mnt</span>
-                <span class="price-pill" data-id="Rp 250.000 / 60 menit" data-en="IDR 250,000 / 60 min">Rp 250.000 / 60 menit</span>
-              </div>
-              <h4 data-id="Sesi Pijat Relaksasi Kayu &amp; Rempah" data-en="Wood &amp; Spice Relaxation Massage">Sesi Pijat Relaksasi Kayu &amp; Rempah</h4>
-              <p data-id="Terapi pijat tradisional Bali selama 60 menit memakai minyak rempah hangat beraroma cendana dan jahe merah." data-en="60-minute traditional Balinese massage using warm sandalwood and red ginger spice oil.">
-                Terapi pijat tradisional Bali selama 60 menit memakai minyak rempah hangat beraroma cendana dan jahe merah.
-              </p>
-              <ul class="service-list">
-                <li data-id="Terapis bersertifikat dengan durasi 60 menit" data-en="Certified therapist for a full 60 minutes">Terapis bersertifikat dengan durasi 60 menit</li>
-                <li data-id="Minyak aromaterapi kayu cendana &amp; rempah" data-en="Sandalwood &amp; spice aromatherapy oil">Minyak aromaterapi kayu cendana &amp; rempah</li>
-                <li data-id="Dapat dilakukan di ruang spa atau kamar" data-en="Available in the spa room or in-room">Dapat dilakukan di ruang spa atau kamar</li>
-              </ul>
-            </div>
-          </div>
-          <div class="service-foot">
-            <button type="button" class="btn-card-zoom open-lightbox"
-              data-src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80"
-              data-cat-id="Add-on · Relaksasi 60 Mnt" data-cat-en="Add-on · 60-Min Spa"
-              data-title-id="Sesi Pijat Relaksasi Kayu & Rempah" data-title-en="Wood & Spice Relaxation Massage"
-              data-price-id="Rp 250.000 / 60 menit" data-price-en="IDR 250,000 / 60 min"
-              data-desc-id="Pijat relaksasi tradisional 60 menit dengan minyak rempah hangat cendana dan jahe."
-              data-desc-en="60-minute traditional relaxation massage with warm sandalwood and ginger spice oil."
-              data-wa="Sesi Pijat Relaksasi Kayu & Rempah — Rp 250.000 / 60 menit">
-              <i class="fa-solid fa-magnifying-glass-plus"></i>
-              <span data-id="Perbesar Foto" data-en="Zoom Photo">Perbesar Foto</span>
-            </button>
-            <button type="button" class="btn-card-wa select-wa-item" data-wa="Sesi Pijat Relaksasi Kayu & Rempah — Rp 250.000 / 60 menit">
-              <i class="fa-brands fa-whatsapp"></i>
-              <span data-id="Booking / Tanya WA" data-en="Book / Ask WA">Booking / Tanya WA</span>
-            </button>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALERI 9 FOTO -->
-  <section class="section" id="gallery">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="kicker" data-id="GALERI 9 FOTO &amp; TARIF" data-en="9-PHOTO GALLERY &amp; RATES">GALERI 9 FOTO &amp; TARIF</div>
-          <h2 class="section-title" data-id="Dokumentasi ruang, arsitektur kayu &amp; rincian harga." data-en="Visual showcase of spaces, timber craft &amp; rates.">Dokumentasi ruang, arsitektur kayu &amp; rincian harga.</h2>
-        </div>
-        <p class="section-lead" data-id="Saring galeri berdasarkan kategori atau klik foto mana pun untuk memperbesar dan memesan via WhatsApp." data-en="Filter gallery by category or click any photo to zoom in and book via WhatsApp.">
-          Saring galeri berdasarkan kategori atau klik foto mana pun untuk memperbesar dan memesan via WhatsApp.
-        </p>
-      </div>
-
-      <div class="filter-bar" role="tablist" aria-label="Filter galeri">
-        <button type="button" class="filter-btn gallery-filter active" data-gfilter="all" data-id="Semua (9)" data-en="All (9)">Semua (9)</button>
-        <button type="button" class="filter-btn gallery-filter" data-gfilter="rooms" data-id="Kamar &amp; Suite" data-en="Rooms &amp; Suites">Kamar &amp; Suite</button>
-        <button type="button" class="filter-btn gallery-filter" data-gfilter="architecture" data-id="Arsitektur &amp; Taman" data-en="Architecture &amp; Garden">Arsitektur &amp; Taman</button>
-        <button type="button" class="filter-btn gallery-filter" data-gfilter="dining" data-id="Fasilitas &amp; Kuliner" data-en="Facilities &amp; Dining">Fasilitas &amp; Kuliner</button>
-      </div>
-
-      <div class="gallery-grid" id="galleryGrid">
-        <button type="button" class="gallery-card open-lightbox" data-gcat="rooms"
-          data-src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Kamar & Suite" data-cat-en="Rooms & Suites"
-          data-title-id="Kamar Standard Kulit Kayu" data-title-en="Standard Wood Bark Room"
-          data-price-id="Rp 450.000 / malam" data-price-en="IDR 450,000 / night"
-          data-desc-id="Kamar 24 m² dengan headboard kulit kayu alami, Wi-Fi Fiber 150 Mbps, dan shower air hangat."
-          data-desc-en="24 m² room with natural wood bark headboard, 150 Mbps Fiber Wi-Fi, and hot-water rain shower."
-          data-wa="Kamar Standard Kulit Kayu — Rp 450.000 / malam">
-          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=750&q=80" alt="Kamar Standard Kulit Kayu" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Kamar &amp; Suite" data-en="Rooms &amp; Suites">Kamar &amp; Suite</small>
-            <strong data-id="Kamar Standard Kulit Kayu" data-en="Standard Wood Bark Room">Kamar Standard Kulit Kayu</strong>
-            <span class="gallery-price" data-id="Rp 450.000 / malam" data-en="IDR 450,000 / night">Rp 450.000 / malam</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="rooms"
-          data-src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Kamar & Suite" data-cat-en="Rooms & Suites"
-          data-title-id="Kamar Deluxe Teras Kayu" data-title-en="Deluxe Timber Terrace Room"
-          data-price-id="Rp 650.000 / malam" data-price-en="IDR 650,000 / night"
-          data-desc-id="Kamar 32 m² dilengkapi teras pribadi kayu jati yang menghadap taman tropis."
-          data-desc-en="32 m² room with private teak terrace overlooking tropical greenery."
-          data-wa="Kamar Deluxe Teras Kayu — Rp 650.000 / malam">
-          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=750&q=80" alt="Kamar Deluxe Teras Kayu" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Kamar &amp; Suite" data-en="Rooms &amp; Suites">Kamar &amp; Suite</small>
-            <strong data-id="Kamar Deluxe Teras Kayu" data-en="Deluxe Timber Terrace Room">Kamar Deluxe Teras Kayu</strong>
-            <span class="gallery-price" data-id="Rp 650.000 / malam" data-en="IDR 650,000 / night">Rp 650.000 / malam</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="rooms"
-          data-src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Kamar & Suite" data-cat-en="Rooms & Suites"
-          data-title-id="Suite Taman Tropis" data-title-en="Tropical Garden Suite"
-          data-price-id="Rp 950.000 / malam" data-price-en="IDR 950,000 / night"
-          data-desc-id="Suite 44 m² dengan ruang tamu terpisah dan akses langsung ke taman tropis Kulit Kayu."
-          data-desc-en="44 m² suite with separate lounge and direct access to the Kulit Kayu tropical garden."
-          data-wa="Suite Taman Tropis — Rp 950.000 / malam">
-          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=750&q=80" alt="Suite Taman Tropis" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Kamar &amp; Suite" data-en="Rooms &amp; Suites">Kamar &amp; Suite</small>
-            <strong data-id="Suite Taman Tropis" data-en="Tropical Garden Suite">Suite Taman Tropis</strong>
-            <span class="gallery-price" data-id="Rp 950.000 / malam" data-en="IDR 950,000 / night">Rp 950.000 / malam</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="rooms"
-          data-src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Kamar & Suite" data-cat-en="Rooms & Suites"
-          data-title-id="Family Loft Kayu Jati" data-title-en="Teak Family Loft"
-          data-price-id="Rp 1.350.000 / malam" data-price-en="IDR 1,350,000 / night"
-          data-desc-id="Loft keluarga 2 lantai berkapasitas 4 tamu dengan struktur kayu jati alami."
-          data-desc-en="Two-level family loft for 4 guests built with natural reclaimed teak."
-          data-wa="Family Loft Kayu Jati — Rp 1.350.000 / malam">
-          <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=750&q=80" alt="Family Loft Kayu Jati" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Kamar &amp; Suite" data-en="Rooms &amp; Suites">Kamar &amp; Suite</small>
-            <strong data-id="Family Loft Kayu Jati" data-en="Teak Family Loft">Family Loft Kayu Jati</strong>
-            <span class="gallery-price" data-id="Rp 1.350.000 / malam" data-en="IDR 1,350,000 / night">Rp 1.350.000 / malam</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="architecture"
-          data-src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Arsitektur & Taman" data-cat-en="Architecture & Garden"
-          data-title-id="Panel Dinding Tekstur Kulit Kayu" data-title-en="Wood Bark Wall Craftsmanship"
-          data-price-id="Kamar mulai Rp 450.000 / malam" data-price-en="Rooms from IDR 450,000 / night"
-          data-desc-id="Detail pengerjaan panel kulit kayu alami yang memberi kehangatan dan ketenangan ruang."
-          data-desc-en="Natural wood bark wall detailing bringing organic warmth and quietness."
-          data-wa="Kamar Standard Kulit Kayu — Rp 450.000 / malam">
-          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=750&q=80" alt="Panel Dinding Tekstur Kulit Kayu" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Arsitektur &amp; Taman" data-en="Architecture &amp; Garden">Arsitektur &amp; Taman</small>
-            <strong data-id="Panel Dinding Tekstur Kulit Kayu" data-en="Wood Bark Wall Craftsmanship">Panel Dinding Tekstur Kulit Kayu</strong>
-            <span class="gallery-price" data-id="Kamar mulai Rp 450.000 / malam" data-en="Rooms from IDR 450,000 / night">Kamar mulai Rp 450.000 / malam</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="architecture"
-          data-src="https://images.unsplash.com/photo-1540541338287-4170020750d3?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Arsitektur & Taman" data-cat-en="Architecture & Garden"
-          data-title-id="Pelataran Air &amp; Taman Tropis" data-title-en="Water Courtyard &amp; Tropical Garden"
-          data-price-id="Paket Romantis Rp 1.650.000 / paket" data-price-en="Romantic Pkg IDR 1,650,000 / pkg"
-          data-desc-id="Pelataran air teduh di tengah taman tropis yang menyejukkan seluruh area hunian."
-          data-desc-en="Shaded water courtyard nestled inside our lush tropical garden."
-          data-wa="Paket Romantis & Spa Tradisional — Rp 1.650.000 / paket">
-          <img src="https://images.unsplash.com/photo-1540541338287-4170020750d3?auto=format&fit=crop&w=750&q=80" alt="Pelataran Air & Taman Tropis" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Arsitektur &amp; Taman" data-en="Architecture &amp; Garden">Arsitektur &amp; Taman</small>
-            <strong data-id="Pelataran Air &amp; Taman Tropis" data-en="Water Courtyard &amp; Tropical Garden">Pelataran Air &amp; Taman Tropis</strong>
-            <span class="gallery-price" data-id="Paket Romantis Rp 1.650.000 / paket" data-price-en="Romantic Pkg IDR 1,650,000 / pkg">Paket Romantis Rp 1.650.000 / paket</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="dining"
-          data-src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Fasilitas & Kuliner" data-cat-en="Facilities & Dining"
-          data-title-id="Lounge Kerja &amp; Paket Workation" data-title-en="Work Lounge &amp; Workation Package"
-          data-price-id="Paket 3H2M Rp 1.250.000 / paket" data-price-en="3D2N Pkg IDR 1,250,000 / pkg"
-          data-desc-id="Area diskusi dan kerja bersama dengan Wi-Fi Fiber 150 Mbps dan kopi pagi harian."
-          data-desc-en="Collaborative work lounge with 150 Mbps Fiber Wi-Fi and daily morning coffee."
-          data-wa="Paket Workation Bali 3H2M — Rp 1.250.000 / paket">
-          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=750&q=80" alt="Lounge Kerja & Paket Workation" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Fasilitas &amp; Kuliner" data-en="Facilities &amp; Dining">Fasilitas &amp; Kuliner</small>
-            <strong data-id="Lounge Kerja &amp; Paket Workation" data-en="Work Lounge &amp; Workation Package">Lounge Kerja &amp; Paket Workation</strong>
-            <span class="gallery-price" data-id="Paket 3H2M Rp 1.250.000 / paket" data-price-en="3D2N Pkg IDR 1,250,000 / pkg">Paket 3H2M Rp 1.250.000 / paket</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="dining"
-          data-src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Fasilitas & Kuliner" data-cat-en="Facilities & Dining"
-          data-title-id="Sarapan Nusantara &amp; Kopi Bali" data-title-en="Nusantara Breakfast &amp; Bali Coffee"
-          data-price-id="Rp 75.000 / orang" data-price-en="IDR 75,000 / person"
-          data-desc-id="Hidangan sarapan segar pagi hari disertai kopi Kintamani Bali hangat."
-          data-desc-en="Fresh morning breakfast accompanied by warm Kintamani Bali coffee."
-          data-wa="Sarapan Nusantara & Kopi Bali — Rp 75.000 / orang">
-          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=750&q=80" alt="Sarapan Nusantara & Kopi Bali" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Fasilitas &amp; Kuliner" data-en="Facilities &amp; Dining">Fasilitas &amp; Kuliner</small>
-            <strong data-id="Sarapan Nusantara &amp; Kopi Bali" data-en="Nusantara Breakfast &amp; Bali Coffee">Sarapan Nusantara &amp; Kopi Bali</strong>
-            <span class="gallery-price" data-id="Rp 75.000 / orang" data-price-en="IDR 75,000 / person">Rp 75.000 / orang</span>
-          </div>
-        </button>
-
-        <button type="button" class="gallery-card open-lightbox" data-gcat="dining"
-          data-src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80"
-          data-cat-id="Fasilitas & Kuliner" data-cat-en="Facilities & Dining"
-          data-title-id="Pijat Relaksasi Kayu &amp; Rempah" data-title-en="Wood &amp; Spice Relaxation Massage"
-          data-price-id="Rp 250.000 / 60 menit" data-price-en="IDR 250,000 / 60 min"
-          data-desc-id="Sesi perawatan relaksasi 60 menit memakai ramuan kayu cendana dan rempah hangat."
-          data-desc-en="60-minute relaxation therapy with warm sandalwood and spice oils."
-          data-wa="Sesi Pijat Relaksasi Kayu & Rempah — Rp 250.000 / 60 menit">
-          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=750&q=80" alt="Pijat Relaksasi Kayu & Rempah" loading="lazy">
-          <div class="gallery-caption">
-            <small data-id="Fasilitas &amp; Kuliner" data-en="Facilities &amp; Dining">Fasilitas &amp; Kuliner</small>
-            <strong data-id="Pijat Relaksasi Kayu &amp; Rempah" data-en="Wood &amp; Spice Relaxation Massage">Pijat Relaksasi Kayu &amp; Rempah</strong>
-            <span class="gallery-price" data-id="Rp 250.000 / 60 menit" data-price-en="IDR 250,000 / 60 min">Rp 250.000 / 60 menit</span>
-          </div>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONI TAMU -->
-  <section class="section section-alt" id="testimonials">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="kicker" data-id="TESTIMONI TAMU" data-en="GUEST TESTIMONIALS">TESTIMONI TAMU</div>
-          <h2 class="section-title" data-id="Pengalaman hangat tamu yang menginap." data-en="Warm experiences shared by our guests.">Pengalaman hangat tamu yang menginap.</h2>
-        </div>
-        <p class="section-lead" data-id="Ulasan tamu dari berbagai kota dan negara yang memilih Kulit Kayu Residence di Denpasar Barat." data-en="Reviews from domestic and international travelers staying at Kulit Kayu Residence in West Denpasar.">
-          Ulasan tamu dari berbagai kota dan negara yang memilih Kulit Kayu Residence di Denpasar Barat.
-        </p>
-      </div>
-
-      <div class="testimonials-grid">
-        <article class="quote-card">
-          <blockquote data-id="“Interior kulit kayu dan pencahayaannya bikin istirahat sangat nyenyak. Lokasinya di Denpasar Barat dekat ke Seminyak maupun ke arah bandara.”" data-en="“The natural wood bark interior and soft lighting made sleeping effortless. Its West Denpasar location is super convenient for Seminyak and the airport.”">
-            “Interior kulit kayu dan pencahayaannya bikin istirahat sangat nyenyak. Lokasinya di Denpasar Barat dekat ke Seminyak maupun ke arah bandara.”
-          </blockquote>
-          <div class="quote-author">
-            <strong>Putu Adi Wijaya</strong>
-            <span data-id="Tamu · Kamar Deluxe Teras Kayu" data-en="Guest · Deluxe Timber Terrace Room">Tamu · Kamar Deluxe Teras Kayu</span>
-          </div>
-        </article>
-
-        <article class="quote-card">
-          <blockquote data-id="“Ambil Paket Workation Bali 3H2M selama dinas di Denpasar. Wi-Fi fiber kencang untuk video call dan kopi paginya disajikan hangat di teras.”" data-en="“Booked the 3D2N Bali Workation Package during my Denpasar trip. Fiber Wi-Fi handled video calls smoothly and morning coffee on the terrace was a treat.”">
-            “Ambil Paket Workation Bali 3H2M selama dinas di Denpasar. Wi-Fi fiber kencang untuk video call dan kopi paginya disajikan hangat di teras.”
-          </blockquote>
-          <div class="quote-author">
-            <strong>Nadia Kusuma</strong>
-            <span data-id="Tamu · Paket Workation Bali 3H2M" data-en="Guest · Bali Workation Package 3D2N">Tamu · Paket Workation Bali 3H2M</span>
-          </div>
-        </article>
-
-        <article class="quote-card">
-          <blockquote data-id="“Family Loft Kayu Jati pas sekali untuk kami berempat. Anak-anak betah dan reservasi lewat WhatsApp langsung dibalas dengan ramah.”" data-en="“The Teak Family Loft fit the four of us comfortably. The kids loved it and our WhatsApp booking was confirmed promptly.”">
-            “Family Loft Kayu Jati pas sekali untuk kami berempat. Anak-anak betah dan reservasi lewat WhatsApp langsung dibalas dengan ramah.”
-          </blockquote>
-          <div class="quote-author">
-            <strong>Budi Santoso</strong>
-            <span data-id="Tamu · Family Loft Kayu Jati" data-en="Guest · Teak Family Loft">Tamu · Family Loft Kayu Jati</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section" id="faq">
-    <div class="container faq-layout">
-      <div>
-        <div class="kicker" data-id="PERTANYAAN UMUM" data-en="FREQUENTLY ASKED QUESTIONS">PERTANYAAN UMUM</div>
-        <h2 class="section-title" data-id="Informasi penting sebelum melakukan reservasi." data-en="Helpful details before your reservation.">Informasi penting sebelum melakukan reservasi.</h2>
-        <p class="section-lead" style="margin-top:14px" data-id="Masih ada pertanyaan seputar jadwal menginap atau permintaan khusus? Hubungi tim kami lewat formulir WhatsApp di bawah." data-en="Have additional questions about dates or special requests? Reach our team via the WhatsApp form below.">
-          Masih ada pertanyaan seputar jadwal menginap atau permintaan khusus? Hubungi tim kami lewat formulir WhatsApp di bawah.
-        </p>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item open">
-          <button type="button" class="faq-btn" aria-expanded="true">
-            <span data-id="Pukul berapa jadwal check-in dan check-out?" data-en="What are the check-in and check-out times?">Pukul berapa jadwal check-in dan check-out?</span>
-            <i class="fa-solid fa-plus"></i>
-          </button>
-          <div class="faq-body" data-id="Waktu check-in mulai pukul 14.00 WITA dan check-out hingga pukul 12.00 WITA. Permintaan early check-in atau late check-out dapat dikonfirmasi via WhatsApp sesuai ketersediaan kamar." data-en="Check-in starts at 14:00 WITA and check-out is until 12:00 WITA. Early check-in or late check-out can be requested via WhatsApp subject to availability.">
-            Waktu check-in mulai pukul 14.00 WITA dan check-out hingga pukul 12.00 WITA. Permintaan early check-in atau late check-out dapat dikonfirmasi via WhatsApp sesuai ketersediaan kamar.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-btn" aria-expanded="false">
-            <span data-id="Bagaimana akses lokasi dan area parkir di Denpasar Barat?" data-en="How is the location access and parking in West Denpasar?">Bagaimana akses lokasi dan area parkir di Denpasar Barat?</span>
-            <i class="fa-solid fa-plus"></i>
-          </button>
-          <div class="faq-body" data-id="Kulit Kayu Residence berada di Jl. Mahendradatta Selatan No. 88, Denpasar Barat—sekitar 15 menit menuju Seminyak/Sunset Road dan 25–30 menit dari Bandara Ngurah Rai, dilengkapi parkir mobil &amp; motor aman 24 jam." data-en="Kulit Kayu Residence is located on Jl. Mahendradatta Selatan No. 88, West Denpasar—about 15 minutes to Seminyak/Sunset Road and 25–30 minutes from Ngurah Rai Airport, with 24-hour secure car &amp; motorbike parking.">
-            Kulit Kayu Residence berada di Jl. Mahendradatta Selatan No. 88, Denpasar Barat—sekitar 15 menit menuju Seminyak/Sunset Road dan 25–30 menit dari Bandara Ngurah Rai, dilengkapi parkir mobil &amp; motor aman 24 jam.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-btn" aria-expanded="false">
-            <span data-id="Apakah tarif kamar sudah termasuk sarapan dan kebijakan anak?" data-en="Are breakfast and child policies included in room rates?">Apakah tarif kamar sudah termasuk sarapan dan kebijakan anak?</span>
-            <i class="fa-solid fa-plus"></i>
-          </button>
-          <div class="faq-body" data-id="Tarif kamar satuan adalah harga dasar per malam (termasuk Wi-Fi &amp; air mineral), sedangkan seluruh Paket Menginap sudah termasuk sarapan. Anak di bawah 6 tahun menginap gratis berbagi tempat tidur dengan orang tua." data-en="Base nightly room rates include Wi-Fi and mineral water, while all Stay Packages include daily breakfast. Children under 6 stay free using existing bedding.">
-            Tarif kamar satuan adalah harga dasar per malam (termasuk Wi-Fi &amp; air mineral), sedangkan seluruh Paket Menginap sudah termasuk sarapan. Anak di bawah 6 tahun menginap gratis berbagi tempat tidur dengan orang tua.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button type="button" class="faq-btn" aria-expanded="false">
-            <span data-id="Bagaimana cara pemesanan &amp; perubahan jadwal (reschedule)?" data-en="How do WhatsApp reservations and rescheduling work?">Bagaimana cara pemesanan &amp; perubahan jadwal (reschedule)?</span>
-            <i class="fa-solid fa-plus"></i>
-          </button>
-          <div class="faq-body" data-id="Klik tombol Booking / Tanya WA pada kamar atau paket pilihan Anda, lengkapi tanggal menginap di formulir, lalu kirim ke WhatsApp. Perubahan jadwal gratis hingga H-2 sebelum tanggal check-in." data-en="Click Book / Ask WA on any room or package, fill in your stay dates in the form, and send via WhatsApp. Free rescheduling is available up to 48 hours before check-in.">
-            Klik tombol Booking / Tanya WA pada kamar atau paket pilihan Anda, lengkapi tanggal menginap di formulir, lalu kirim ke WhatsApp. Perubahan jadwal gratis hingga H-2 sebelum tanggal check-in.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LOKASI & FORMULIR WHATSAPP -->
-  <section class="section section-alt" id="location">
-    <div class="container contact-grid" id="contact">
-      <div>
-        <div class="kicker" data-id="LOKASI &amp; KONTAK" data-en="LOCATION &amp; CONTACT">LOKASI &amp; KONTAK</div>
-        <h2 class="section-title" data-id="Kunjungi Kulit Kayu Residence di Denpasar Barat." data-en="Visit Kulit Kayu Residence in West Denpasar.">Kunjungi Kulit Kayu Residence di Denpasar Barat.</h2>
-        <p class="section-lead" style="max-width:none;margin-top:14px" data-id="Isi formulir di samping untuk menyusun pesan otomatis ke WhatsApp atau hubungi meja resepsionis kami." data-en="Complete the form to compose an automatic WhatsApp reservation message or contact our front desk.">
-          Isi formulir di samping untuk menyusun pesan otomatis ke WhatsApp atau hubungi meja resepsionis kami.
-        </p>
-        <div class="contact-list">
-          <div class="contact-item">
-            <i class="fa-solid fa-location-dot"></i>
-            <div>
-              <strong data-id="Alamat Residence" data-en="Residence Address">Alamat Residence</strong>
-              <span>Jl. Mahendradatta Selatan No. 88, Denpasar Barat, Bali 80117</span>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fa-brands fa-whatsapp"></i>
-            <div>
-              <strong>WhatsApp Reservasi</strong>
-              <span>+62 812-3456-7890</span>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fa-regular fa-envelope"></i>
-            <div>
-              <strong>Email</strong>
-              <span>reservasi@kulitkayuresidence.example</span>
-            </div>
-          </div>
-        </div>
-        <div class="map-box">
-          <iframe title="Peta lokasi Kulit Kayu Residence Denpasar Barat Bali" src="https://maps.google.com/maps?q=Denpasar%20Barat%20Bali&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        </div>
-      </div>
-
-      <form class="inquiry-box" id="inquiryForm">
-        <h3 data-id="Formulir Booking &amp; Pertanyaan WA" data-en="WhatsApp Booking &amp; Inquiry Form">Formulir Booking &amp; Pertanyaan WA</h3>
-        <p data-id="Pesan otomatis disusun lengkap dengan pilihan kamar/paket dan dibuka di WhatsApp." data-en="Your message is automatically formatted with your room/package choice and opened in WhatsApp.">
-          Pesan otomatis disusun lengkap dengan pilihan kamar/paket dan dibuka di WhatsApp.
-        </p>
-        <div class="form-row">
-          <div class="field">
-            <label for="senderName" data-id="Nama Tamu" data-en="Guest Name">Nama Tamu</label>
-            <input type="text" id="senderName" required placeholder="Putu Adi Wijaya">
-          </div>
-          <div class="field">
-            <label for="guestCount" data-id="Jumlah Tamu" data-en="Guests">Jumlah Tamu</label>
-            <select id="guestCount">
-              <option value="1 Tamu">1 Tamu</option>
-              <option value="2 Tamu" selected>2 Tamu</option>
-              <option value="3 Tamu">3 Tamu</option>
-              <option value="4 Tamu (Keluarga)">4 Tamu (Keluarga)</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="checkInInput" data-id="Tanggal Check-In" data-en="Check-In Date">Tanggal Check-In</label>
-            <input type="date" id="checkInInput">
-          </div>
-          <div class="field">
-            <label for="checkOutInput" data-id="Tanggal Check-Out" data-en="Check-Out Date">Tanggal Check-Out</label>
-            <input type="date" id="checkOutInput">
-          </div>
-        </div>
-        <div class="field">
-          <label for="topicSelect" data-id="Pilihan Kamar / Paket / Layanan Tambahan" data-en="Room / Package / Add-on Selection">Pilihan Kamar / Paket / Layanan Tambahan</label>
-          <select id="topicSelect">
-            <option value="Kamar Standard Kulit Kayu — Rp 450.000 / malam">Kamar Standard Kulit Kayu — Rp 450.000 / malam</option>
-            <option value="Kamar Deluxe Teras Kayu — Rp 650.000 / malam">Kamar Deluxe Teras Kayu — Rp 650.000 / malam</option>
-            <option value="Suite Taman Tropis — Rp 950.000 / malam">Suite Taman Tropis — Rp 950.000 / malam</option>
-            <option value="Family Loft Kayu Jati — Rp 1.350.000 / malam">Family Loft Kayu Jati — Rp 1.350.000 / malam</option>
-            <option value="Paket Workation Bali 3H2M — Rp 1.250.000 / paket">Paket Workation Bali 3H2M — Rp 1.250.000 / paket</option>
-            <option value="Paket Romantis & Spa Tradisional — Rp 1.650.000 / paket">Paket Romantis &amp; Spa Tradisional — Rp 1.650.000 / paket</option>
-            <option value="Paket Liburan Keluarga Denpasar — Rp 2.450.000 / paket">Paket Liburan Keluarga Denpasar — Rp 2.450.000 / paket</option>
-            <option value="Antar-Jemput Bandara Ngurah Rai — Rp 200.000 / sekali jalan">Antar-Jemput Bandara Ngurah Rai — Rp 200.000 / sekali jalan</option>
-            <option value="Sarapan Nusantara & Kopi Bali — Rp 75.000 / orang">Sarapan Nusantara &amp; Kopi Bali — Rp 75.000 / orang</option>
-            <option value="Sesi Pijat Relaksasi Kayu & Rempah — Rp 250.000 / 60 menit">Sesi Pijat Relaksasi Kayu &amp; Rempah — Rp 250.000 / 60 menit</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="notesInput" data-id="Catatan Khusus" data-en="Special Notes">Catatan Khusus</label>
-          <textarea id="notesInput" placeholder="Contoh: minta kamar lantai bawah dekat taman atau tambah antar-jemput bandara..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary" style="width:100%">
-          <i class="fa-brands fa-whatsapp"></i>
-          <span data-id="Kirim ke WhatsApp" data-en="Send via WhatsApp">Kirim ke WhatsApp</span>
-        </button>
-      </form>
-    </div>
-  </section>
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-top">
-      <div>
-        <a href="#home" class="brand">
-          <strong>KULIT KAYU</strong>
-          <small data-id="Kulit Kayu Residence · Denpasar Barat, Bali" data-en="Kulit Kayu Residence · West Denpasar, Bali">Kulit Kayu Residence · Denpasar Barat, Bali</small>
-        </a>
-        <p class="section-lead" style="margin-top:14px;font-size:12px" data-id="Jl. Mahendradatta Selatan No. 88, Denpasar Barat, Bali · Hunian butik kayu alami untuk istirahat tenang." data-en="Jl. Mahendradatta Selatan No. 88, West Denpasar, Bali · Natural timber boutique stay.">
-          Jl. Mahendradatta Selatan No. 88, Denpasar Barat, Bali · Hunian butik kayu alami untuk istirahat tenang.
-        </p>
-      </div>
-      <nav class="footer-nav" aria-label="Navigasi footer">
-        <a href="#home" data-id="Beranda" data-en="Home">Beranda</a>
-        <a href="#about" data-id="Tentang" data-en="About">Tentang</a>
-        <a href="#rooms" data-id="Kamar" data-en="Rooms">Kamar</a>
-        <a href="#gallery" data-id="Galeri" data-en="Gallery">Galeri</a>
-        <a href="#location" data-id="Lokasi" data-en="Location">Lokasi</a>
-        <a href="#faq">FAQ</a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a href="#tentang-hotel" class="nav-link" data-i18n="nav_about">Tentang</a>
+        <a href="#tipe-kamar" class="nav-link" data-i18n="nav_rooms">Kamar</a>
+        <a href="#fasilitas-hotel" class="nav-link" data-i18n="nav_facilities">Fasilitas</a>
+        <a href="#paket-menginap" class="nav-link" data-i18n="nav_packages">Paket</a>
+        <a href="#galeri-properti" class="nav-link" data-i18n="nav_gallery">Galeri</a>
+        <a href="#kontak" class="nav-link" data-i18n="nav_contact">Kontak</a>
       </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilihan bahasa">
+          <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#kontak" class="btn btn-primary btn-sm header-cta-desktop" data-i18n="nav_cta">Pesan Kamar</a>
+        <button type="button" class="menu-toggle" id="menuOpenBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> KULIT KAYU RESIDENCE · Denpasar Barat, Bali. All rights reserved.</span>
-      <span data-id="Template Demo Proficient - Vebbeweb" data-en="Proficient Demo Template - Vebbeweb">Template Demo Proficient - Vebbeweb</span>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu mobile">
+      <div>
+        <div class="mobile-drawer__head">
+          <span class="brand-mark">Aurelia Stay</span>
+          <button type="button" class="mobile-drawer__close" id="menuCloseBtn" aria-label="Tutup menu">&times;</button>
+        </div>
+        <nav class="mobile-nav" aria-label="Navigasi mobile">
+          <a href="#tentang-hotel" data-i18n="nav_about">Tentang</a>
+          <a href="#tipe-kamar" data-i18n="nav_rooms">Kamar</a>
+          <a href="#fasilitas-hotel" data-i18n="nav_facilities">Fasilitas</a>
+          <a href="#paket-menginap" data-i18n="nav_packages">Paket</a>
+          <a href="#galeri-properti" data-i18n="nav_gallery">Galeri</a>
+          <a href="#kontak" data-i18n="nav_contact">Kontak</a>
+        </nav>
+      </div>
+      <div class="mobile-drawer__foot">
+        <a href="#kontak" class="btn btn-primary" data-i18n="nav_cta">Pesan Kamar</a>
+        <p class="meta-line">7°38′S · 110°25′E · 620 mdpl</p>
+      </div>
     </div>
   </div>
-</footer>
 
-<!-- MODAL LIGHTBOX FOTO & TARIF -->
-<div class="modal-backdrop" id="lightboxModal" aria-hidden="true">
-  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
-    <button type="button" class="modal-close" id="lightboxClose" aria-label="Tutup foto"><i class="fa-solid fa-xmark"></i></button>
-    <img id="lightboxImg" class="lightbox-img" src="" alt="">
-    <div class="lightbox-meta">
-      <span class="service-tag" id="lightboxCat"></span>
-      <span class="price-pill" id="lightboxPrice"></span>
+  <main>
+    <!-- ==================== 1. BERANDA HOTEL (CENTERED MONUMENTAL HERO) ==================== -->
+    <section id="beranda-hotel" class="hero">
+      <!-- Topographic Contour Lines Motif -->
+      <div class="topo-layer" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+          <path d="M-80 210C180 120 420 290 710 190C1000 90 1220 230 1520 150" stroke="#A9864D" stroke-opacity="0.16" stroke-width="1"/>
+          <path d="M-80 265C200 175 430 340 725 235C1020 130 1245 275 1520 205" stroke="#A9864D" stroke-opacity="0.13" stroke-width="1"/>
+          <path d="M-80 320C220 225 450 390 740 280C1030 170 1270 320 1520 255" stroke="#3B1217" stroke-opacity="0.08" stroke-width="1"/>
+          <path d="M-120 620C220 510 510 730 840 600C1170 470 1330 620 1560 540" stroke="#A9864D" stroke-opacity="0.14" stroke-width="1"/>
+          <path d="M-120 675C230 570 520 785 855 655C1190 525 1350 675 1560 595" stroke="#3B1217" stroke-opacity="0.07" stroke-width="1"/>
+          <ellipse cx="1230" cy="195" rx="165" ry="92" stroke="#A9864D" stroke-opacity="0.13" stroke-width="1"/>
+          <ellipse cx="1230" cy="195" rx="108" ry="56" stroke="#A9864D" stroke-opacity="0.11" stroke-width="1"/>
+          <ellipse cx="195" cy="255" rx="140" ry="74" stroke="#A9864D" stroke-opacity="0.12" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-content reveal">
+          <div class="hero-coords">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 2.5C7.6 2.5 4 6.1 4 10.5C4 16.1 12 22 12 22C12 22 20 16.1 20 10.5C20 6.1 16.4 2.5 12 2.5Z"/>
+              <circle cx="12" cy="10.5" r="2.8"/>
+            </svg>
+            <span data-i18n="hero_location">Lereng Selatan Merapi · 620 mdpl (Lokasi Contoh)</span>
+          </div>
+          <h1 class="display-title" data-i18n="hero_title">Ruang istirahat tenang di pelukan kontur alam.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Aurelia Stay memadukan arsitektur organik, halaman botani terbuka, dan layanan hangat personal bagi tamu yang merindukan jeda dari ritme kota.
+          </p>
+          <div class="hero-actions">
+            <a href="#tipe-kamar" class="btn btn-primary" data-i18n="hero_cta_primary">Jelajahi Tipe Kamar</a>
+            <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20ingin%20bertanya%20mengenai%20ketersediaan%20kamar." class="btn-text wa-dynamic" data-wa-key="hero" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_secondary">Tanya via WhatsApp &rarr;</a>
+          </div>
+        </div>
+
+        <figure class="hero-stage reveal">
+          <div class="hero-media">
+            <img src="./assets/images/01-hero-sanctuary.webp" alt="Pemandangan arsitektur paviliun Aurelia Stay di lereng bukit dengan kolam renang infinity menghadap lembah berkabut" width="1200" height="669" fetchpriority="high" />
+            <div class="hero-media__scrim" aria-hidden="true"></div>
+            <figcaption class="hero-caption">
+              <div>
+                <p class="hero-caption__title" data-i18n="hero_fig_title">Paviliun Lembah &amp; Kolam Infinity</p>
+                <p class="hero-caption__meta" data-i18n="hero_fig_meta">Check-in 14.00 · Check-out 12.00 · Akses privat 24 jam</p>
+              </div>
+              <a href="#galeri-properti" class="btn btn-gold btn-sm" data-i18n="hero_fig_btn">Lihat Galeri</a>
+            </figcaption>
+          </div>
+        </figure>
+
+        <!-- Balanced 4-Column Sanctuary Key Facts (Example figures labeled clearly) -->
+        <div class="hero-metrics reveal">
+          <div class="metric-item">
+            <span class="numeral-big tabular">18</span>
+            <span class="metric-item__label" data-i18n="metric_1_label">Suite &amp; Vila Privat</span>
+            <span class="metric-item__sub" data-i18n="metric_1_sub">Contoh kapasitas properti</span>
+          </div>
+          <div class="metric-item">
+            <span class="numeral-big tabular">620m</span>
+            <span class="metric-item__label" data-i18n="metric_2_label">Elevasi Sejuk</span>
+            <span class="metric-item__sub" data-i18n="metric_2_sub">Contoh ketinggian lokasi</span>
+          </div>
+          <div class="metric-item">
+            <span class="numeral-big tabular">24</span>
+            <span class="metric-item__label" data-i18n="metric_3_label">Jam Layanan Tamu</span>
+            <span class="metric-item__sub" data-i18n="metric_3_sub">Resepsionis &amp; layanan kamar</span>
+          </div>
+          <div class="metric-item">
+            <span class="numeral-big tabular">4.9</span>
+            <span class="metric-item__label" data-i18n="metric_4_label">Rating Ulasan Contoh</span>
+            <span class="metric-item__sub" data-i18n="metric_4_sub">Skala 5 dari ulasan demo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organic Contour Transition -->
+    <div class="contour-divider" style="background-color: var(--parchment);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 32C280 62 560 4 860 28C1140 50 1320 12 1440 24V60H0V32Z" fill="#EBE1CF"/>
+        <path d="M0 24C290 54 570 -4 870 20C1150 42 1325 4 1440 16" fill="none" stroke="#A9864D" stroke-opacity="0.35" stroke-width="1"/>
+      </svg>
     </div>
-    <h3 id="lightboxTitle"></h3>
-    <p id="lightboxDesc"></p>
-    <button type="button" class="btn btn-primary" id="lightboxBookBtn" style="width:100%">
-      <i class="fa-brands fa-whatsapp"></i>
-      <span data-id="Booking / Tanya Item Ini via WA" data-en="Book / Inquire This via WA">Booking / Tanya Item Ini via WA</span>
+
+    <!-- ==================== 2. TENTANG HOTEL & KEUNGGULAN BISNIS ==================== -->
+    <section id="tentang-hotel" class="section section--soft">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <div class="arch-frame">
+              <div class="arch-frame__inner">
+                <img src="./assets/images/02-courtyard-about.webp" alt="Halaman dalam dan area lobi terbuka Aurelia Stay dengan lengkungan dinding plester krem, sofa marun tua, dan tanaman tropis" width="900" height="672" loading="lazy" />
+              </div>
+            </div>
+            <div class="location-note">
+              <span><strong>7°38′17″S · 110°25′21″E</strong> — <span data-i18n="about_pin_note">45 menit contoh dari pusat kota</span></span>
+              <a href="#kontak" data-i18n="about_pin_link">Peta &rarr;</a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <p class="kicker" data-i18n="about_kicker">Tentang Hotel &amp; Filosofi</p>
+            <h2 class="section-title" data-i18n="about_title">Dibangun mengikuti garis tanah, bukan melawannya.</h2>
+            <p class="about-story" data-i18n="about_p1">
+              Aurelia Stay dirancang sebagai tempat singgah berskala intim yang menghormati ketenangan lingkungan sekitar. Dinding kapur hangat, kayu jati daur ulang, dan halaman tanaman lokal menciptakan suhu sejuk alami serta pencahayaan lembut dari pagi hingga senja.
+            </p>
+            <p class="about-story" data-i18n="about_p2">
+              Seluruh operasional berfokus pada keramahan tanpa tergesa — mulai dari penyambutan teh herbal hangat saat kedatangan hingga rekomendasi rute jalan pagi di sekitar lembah.
+            </p>
+
+            <!-- Keunggulan Bisnis (Mandatory Package Section) -->
+            <div class="values-grid">
+              <div class="value-item">
+                <span class="value-item__num">01</span>
+                <h3 class="value-item__title" data-i18n="val_1_title">Privasi &amp; Skala Intim</h3>
+                <p class="value-item__desc" data-i18n="val_1_desc">Jarak antar paviliun lapang sehingga suara alam tetap mendominasi sepanjang hari.</p>
+              </div>
+              <div class="value-item">
+                <span class="value-item__num">02</span>
+                <h3 class="value-item__title" data-i18n="val_2_title">Material Alami Lokal</h3>
+                <p class="value-item__desc" data-i18n="val_2_desc">Batu andesit, plester kapur, dan tekstil katun lembut hasil perajin daerah.</p>
+              </div>
+              <div class="value-item">
+                <span class="value-item__num">03</span>
+                <h3 class="value-item__title" data-i18n="val_3_title">Dapur Kebun Sendiri</h3>
+                <p class="value-item__desc" data-i18n="val_3_desc">Bahan sarapan dan minuman rempah dipanen bertahap dari kebun sekitar properti.</p>
+              </div>
+              <div class="value-item">
+                <span class="value-item__num">04</span>
+                <h3 class="value-item__title" data-i18n="val_4_title">Konfirmasi Langsung WA</h3>
+                <p class="value-item__desc" data-i18n="val_4_desc">Tanya ketersediaan tanggal, permintaan khusus, dan jadwal antar jemput tanpa antre.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="contour-divider" style="background-color: var(--parchment-deep);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 20C320 55 680 2 1040 34C1230 50 1350 28 1440 20V60H0V20Z" fill="#F6F0E4"/>
+      </svg>
+    </div>
+
+    <!-- ==================== 3. TIPE KAMAR & DETAIL KAMAR ==================== -->
+    <section id="tipe-kamar" class="section section--parchment">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="kicker" data-i18n="rooms_kicker">Akomodasi Pilihan</p>
+            <h2 class="section-title" data-i18n="rooms_title">Tipe kamar &amp; vila bernuansa tenang</h2>
+            <p class="section-lead" data-i18n="rooms_lead">Pilih ruang sesuai jumlah tamu dan kebutuhan privasi Anda. Klik setiap kamar untuk melihat konfigurasi lengkap dan kebijakan menginap.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter tipe kamar">
+            <button type="button" class="filter-btn is-active" data-room-filter="all" data-i18n="filter_all">Semua</button>
+            <button type="button" class="filter-btn" data-room-filter="suite" data-i18n="filter_suite">Suite</button>
+            <button type="button" class="filter-btn" data-room-filter="villa" data-i18n="filter_villa">Vila</button>
+          </div>
+        </div>
+
+        <div class="rooms-grid" id="roomsGrid">
+          <!-- Room 1 -->
+          <article class="room-card reveal" data-room-category="suite">
+            <div class="room-card__media">
+              <img src="./assets/images/03-suite-canopy.webp" alt="Kamar Canopy Garden Suite dengan tempat tidur king linen krem, selimut marun tua, dan jendela besar menghadap pepohonan" width="960" height="717" loading="lazy" />
+            </div>
+            <div class="room-card__body">
+              <p class="room-card__kicker" data-i18n="r1_kicker">Suite · 48 m² · 2 Tamu</p>
+              <h3 class="room-card__title" data-i18n="r1_title">Canopy Garden Suite</h3>
+              <p class="room-card__desc" data-i18n="r1_desc">Jendela setinggi langit-langit menghadap tajuk hutan lembah dengan tempat tidur King dan teras baca privat.</p>
+              <div class="room-card__specs">
+                <div class="room-card__price-row">
+                  <span class="room-price">Rp1.850.000</span>
+                  <span class="room-price-unit" data-i18n="per_night_example">/ malam (contoh)</span>
+                </div>
+                <div class="room-card__actions">
+                  <button type="button" class="btn-text open-room-modal" data-room-id="canopy" data-i18n="btn_room_detail">Detail Kamar &rarr;</button>
+                  <a href="#kontak" class="btn btn-outline btn-sm book-room-link" data-room-name="Canopy Garden Suite" data-i18n="btn_inquire">Tanya</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 2 -->
+          <article class="room-card reveal" data-room-category="villa">
+            <div class="room-card__media">
+              <img src="./assets/images/04-suite-ridge-villa.webp" alt="Ridge Pool Villa dengan bathtub batu monolitik, dinding tadelakt krem, dan teras kolam renang pribadi menghadap bukit hijau" width="960" height="717" loading="lazy" />
+            </div>
+            <div class="room-card__body">
+              <p class="room-card__kicker" data-i18n="r2_kicker">Vila · 84 m² · 2–3 Tamu</p>
+              <h3 class="room-card__title" data-i18n="r2_title">Ridge Pool Villa</h3>
+              <p class="room-card__desc" data-i18n="r2_desc">Vila mandiri dengan kolam celup pribadi, bathtub batu pahat, dan dek kayu terbuka ke arah punggung bukit.</p>
+              <div class="room-card__specs">
+                <div class="room-card__price-row">
+                  <span class="room-price">Rp3.200.000</span>
+                  <span class="room-price-unit" data-i18n="per_night_example">/ malam (contoh)</span>
+                </div>
+                <div class="room-card__actions">
+                  <button type="button" class="btn-text open-room-modal" data-room-id="ridge" data-i18n="btn_room_detail">Detail Kamar &rarr;</button>
+                  <a href="#kontak" class="btn btn-outline btn-sm book-room-link" data-room-name="Ridge Pool Villa" data-i18n="btn_inquire">Tanya</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Room 3 -->
+          <article class="room-card reveal" data-room-category="villa">
+            <div class="room-card__media">
+              <img src="./assets/images/01-hero-sanctuary.webp" alt="Sanctuary Family Loft pada paviliun bertingkat dengan balkon panorama lembah dan akses dekat kolam utama" width="1200" height="669" loading="lazy" />
+            </div>
+            <div class="room-card__body">
+              <p class="room-card__kicker" data-i18n="r3_kicker">Vila Keluarga · 108 m² · 4 Tamu</p>
+              <h3 class="room-card__title" data-i18n="r3_title">Sanctuary Family Loft</h3>
+              <p class="room-card__desc" data-i18n="r3_desc">Dua kamar tidur terhubung dengan ruang duduk lapang, dapur kecil, dan balkon ganda menghadap lembah barat.</p>
+              <div class="room-card__specs">
+                <div class="room-card__price-row">
+                  <span class="room-price">Rp3.950.000</span>
+                  <span class="room-price-unit" data-i18n="per_night_example">/ malam (contoh)</span>
+                </div>
+                <div class="room-card__actions">
+                  <button type="button" class="btn-text open-room-modal" data-room-id="family" data-i18n="btn_room_detail">Detail Kamar &rarr;</button>
+                  <a href="#kontak" class="btn btn-outline btn-sm book-room-link" data-room-name="Sanctuary Family Loft" data-i18n="btn_inquire">Tanya</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inline Featured Detail Kamar Stage (#detail-kamar) -->
+        <div id="detail-kamar" class="featured-detail reveal">
+          <div class="featured-detail__media">
+            <img src="./assets/images/04-suite-ridge-villa.webp" alt="Sorotan interior Ridge Pool Villa lengkap dengan bathtub batu dan pemandangan lembah" width="960" height="717" loading="lazy" />
+          </div>
+          <div class="featured-detail__content">
+            <p class="kicker" data-i18n="detail_kicker">Sorotan Detail Kamar</p>
+            <h3 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2.1rem);" data-i18n="detail_title">Ridge Pool Villa</h3>
+            <p class="meta-line" style="margin-top: 8px;" data-i18n="detail_meta">Tarif contoh Rp3.200.000 / malam · Termasuk sarapan untuk 2 tamu</p>
+
+            <div class="spec-list">
+              <div class="spec-item">
+                <span class="spec-item__label" data-i18n="spec_area_l">Luas Ruang</span>
+                <span class="spec-item__val tabular">84 m²</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-item__label" data-i18n="spec_cap_l">Kapasitas</span>
+                <span class="spec-item__val" data-i18n="spec_cap_v">Maks. 3 Tamu</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-item__label" data-i18n="spec_bed_l">Konfigurasi Kasur</span>
+                <span class="spec-item__val">1 King Bed (200×200)</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-item__label" data-i18n="spec_policy_l">Kebijakan</span>
+                <span class="spec-item__val" data-i18n="spec_policy_v">Check-in 14.00 · Bebas asap</span>
+              </div>
+            </div>
+
+            <ul class="amenity-inline">
+              <li data-i18n="am_1">Kolam celup pribadi</li>
+              <li data-i18n="am_2">Bathtub batu &amp; rain shower</li>
+              <li data-i18n="am_3">Wi-Fi serat optik cepat</li>
+              <li data-i18n="am_4">Set seduh teh &amp; kopi lokal</li>
+              <li data-i18n="am_5">Pendingin ruang hening</li>
+              <li data-i18n="am_6">Brankas &amp; jubah katun</li>
+            </ul>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center;">
+              <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20ingin%20mengecek%20ketersediaan%20Ridge%20Pool%20Villa." class="btn btn-primary wa-dynamic" data-wa-key="ridge" target="_blank" rel="noopener noreferrer" data-i18n="detail_cta">Cek Tanggal via WhatsApp</a>
+              <button type="button" class="btn-text open-room-modal" data-room-id="ridge" data-i18n="detail_more">Lihat Kebijakan Lengkap &rarr;</button>
+            </div>
+            <p class="example-note" data-i18n="price_disclaimer">*Seluruh tarif dan ketersediaan pada demo ini adalah contoh; konfirmasi harga final melalui WhatsApp properti.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organic Transition into Oxblood Stage -->
+    <div class="contour-divider" style="background-color: var(--parchment);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 30C240 6 540 54 880 26C1160 4 1340 36 1440 28V60H0V30Z" fill="#3B1217"/>
+        <path d="M0 24C240 0 540 48 880 20C1160 -2 1340 30 1440 22" fill="none" stroke="#D7BE8D" stroke-opacity="0.35" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- ==================== 4. FASILITAS HOTEL, RESTORAN & PENGALAMAN ==================== -->
+    <section id="fasilitas-hotel" class="section section--oxblood">
+      <div class="topo-layer" aria-hidden="true">
+        <svg viewBox="0 0 1440 1200" preserveAspectRatio="xMidYMid slice" fill="none">
+          <path d="M-80 180C240 90 480 280 820 170C1160 60 1340 220 1540 150" stroke="#D7BE8D" stroke-opacity="0.11" stroke-width="1"/>
+          <path d="M-80 245C255 155 495 340 835 230C1175 120 1355 275 1540 210" stroke="#D7BE8D" stroke-opacity="0.08" stroke-width="1"/>
+          <path d="M-80 910C290 790 610 980 960 850C1220 750 1380 880 1560 820" stroke="#D7BE8D" stroke-opacity="0.1" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="kicker" data-i18n="fac_kicker">Fasilitas Hotel</p>
+            <h2 class="section-title" data-i18n="fac_title">Dirancang untuk memulihkan tempo hari Anda</h2>
+            <p class="section-lead" data-i18n="fac_lead">Dari kolam infinity berair sejuk hingga ruang kumpul intim berkapasitas kecil, setiap fasilitas terhubung langsung dengan taman botani.</p>
+          </div>
+        </div>
+
+        <div class="facilities-hero reveal">
+          <div class="framed-dark-media">
+            <div class="framed-dark-media__inner">
+              <img src="./assets/images/06-pool-spa-facilities.webp" alt="Kolam renang infinity melengkung dengan payung marun tua dan dek travertine menghadap pegunungan" width="1200" height="669" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="facility-list">
+            <div class="facility-row">
+              <span class="facility-row__num">01</span>
+              <div>
+                <h3 class="facility-row__title" data-i18n="f1_t">Kolam Infinity &amp; Dek Santai</h3>
+                <p class="facility-row__desc" data-i18n="f1_d">Buka pukul 06.30–20.00 dengan handuk linen dan air mineral dingin.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="facility-row__num">02</span>
+              <div>
+                <h3 class="facility-row__title" data-i18n="f2_t">Spa Botani &amp; Aromaterapi</h3>
+                <p class="facility-row__desc" data-i18n="f2_d">Perawatan pijat tradisional dan rendam rempah hangat berbasis reservasi.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="facility-row__num">03</span>
+              <div>
+                <h3 class="facility-row__title" data-i18n="f3_t">Pavilion Yoga &amp; Gym Ringan</h3>
+                <p class="facility-row__desc" data-i18n="f3_d">Matras, beban fungsional, dan area peregangan berpanorama lembah.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="facility-row__num">04</span>
+              <div>
+                <h3 class="facility-row__title" data-i18n="f4_t">Ruang Acara Intim (40 Pax)</h3>
+                <p class="facility-row__desc" data-i18n="f4_d">Cocok untuk retret tim kecil, makan malam keluarga, atau lamaran privat.</p>
+              </div>
+            </div>
+            <div class="facility-row">
+              <span class="facility-row__num">05</span>
+              <div>
+                <h3 class="facility-row__title" data-i18n="f5_t">Parkir Valet &amp; Antar Jemput</h3>
+                <p class="facility-row__desc" data-i18n="f5_d">Area parkir gratis serta opsi penjemputan stasiun/bandara (biaya tambahan).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESTORAN & DINING (#restoran-dining) -->
+        <div id="restoran-dining" class="dining-stage reveal">
+          <div>
+            <p class="kicker" data-i18n="din_kicker">Restoran &amp; Dining</p>
+            <h3 class="section-title" data-i18n="din_title">Kaca Konservatori &amp; Layanan Kamar</h3>
+            <p class="section-lead" data-i18n="din_lead">Menyajikan hidangan Nusantara modern dan comfort food musiman di bawah atap kayu lengkung penuh tanaman gantung. Jam buka 07.00–22.00; layanan kamar 24 jam.</p>
+
+            <div class="dining-menu">
+              <div class="menu-item">
+                <div>
+                  <p class="menu-item__name" data-i18n="m1_name">Sup Iga Rempah Lereng</p>
+                  <p class="menu-item__note" data-i18n="m1_note">Kaldu bening rempah utuh, kentang panggang, acar segar</p>
+                </div>
+                <span class="menu-item__price">Rp135.000</span>
+              </div>
+              <div class="menu-item">
+                <div>
+                  <p class="menu-item__name" data-i18n="m2_name">Gurame Bakar Kecombrang</p>
+                  <p class="menu-item__note" data-i18n="m2_note">Sambal matah kecombrang, lalap kebun, nasi liwet wangi</p>
+                </div>
+                <span class="menu-item__price">Rp165.000</span>
+              </div>
+              <div class="menu-item">
+                <div>
+                  <p class="menu-item__name" data-i18n="m3_name">Seduhan Teh Aurelia</p>
+                  <p class="menu-item__note" data-i18n="m3_note">Campuran serai, kelopak rosella, dan madu hutan hangat</p>
+                </div>
+                <span class="menu-item__price">Rp58.000</span>
+              </div>
+            </div>
+            <p class="example-note" data-i18n="menu_disclaimer">*Daftar menu dan harga adalah contoh tampilan demo.</p>
+          </div>
+
+          <div class="dining-arch">
+            <div class="dining-arch__inner">
+              <img src="./assets/images/05-dining-conservatory.webp" alt="Interior restoran rumah kaca konservatori Aurelia Stay saat senja dengan lengkungan kayu gelap, pakis gantung, dan serbet marun tua" width="900" height="672" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <!-- PENGALAMAN & AKTIVITAS (#pengalaman-aktivitas) -->
+        <div id="pengalaman-aktivitas" class="experiences-block reveal">
+          <div style="max-width: 640px;">
+            <p class="kicker" data-i18n="exp_kicker">Pengalaman &amp; Aktivitas</p>
+            <h3 class="section-title" style="font-size: clamp(1.5rem, 2.6vw, 2.15rem);" data-i18n="exp_title">Jeda bermakna selama menginap</h3>
+          </div>
+          <div class="experiences-grid">
+            <article class="experience-card">
+              <span class="experience-card__num">01</span>
+              <h4 class="experience-card__title" data-i18n="e1_t">Jalan Pagi Kontur Lembah</h4>
+              <p class="experience-card__desc" data-i18n="e1_d">Rute ringan berpemandu melewati jalur pinus dan kebun warga saat kabut pagi masih turun.</p>
+              <p class="experience-card__meta" data-i18n="e1_m">Setiap Sabtu &amp; Minggu · 06.30 WIB (contoh)</p>
+            </article>
+            <article class="experience-card">
+              <span class="experience-card__num">02</span>
+              <h4 class="experience-card__title" data-i18n="e2_t">Lokakarya Teh &amp; Rempah</h4>
+              <p class="experience-card__desc" data-i18n="e2_d">Mengenal racikan teh herbal khas dataran tinggi dan membawa pulang satu kantong racikan sendiri.</p>
+              <p class="experience-card__meta" data-i18n="e2_m">Sore hari · Durasi 60 menit (contoh)</p>
+            </article>
+            <article class="experience-card">
+              <span class="experience-card__num">03</span>
+              <h4 class="experience-card__title" data-i18n="e3_t">Malam Api Unggun Kebun</h4>
+              <p class="experience-card__desc" data-i18n="e3_d">Obrolan hangat di pelataran batu ditemani wedang jahe dan kudapan ubi bakar tradisional.</p>
+              <p class="experience-card__meta" data-i18n="e3_m">Saat cuaca cerah · 19.30–21.30 WIB (contoh)</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="contour-divider" style="background-color: var(--oxblood);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 16C340 52 720 4 1060 36C1240 52 1360 28 1440 18V60H0V16Z" fill="#F6F0E4"/>
+      </svg>
+    </div>
+
+    <!-- ==================== 5. PAKET MENGINAP & PENAWARAN KHUSUS ==================== -->
+    <section id="paket-menginap" class="section section--parchment">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <p class="kicker" data-i18n="pkg_kicker">Paket Menginap</p>
+          <h2 class="section-title" data-i18n="pkg_title">Pilihan paket menginap terkurasi</h2>
+          <p class="section-lead" data-i18n="pkg_lead">Setiap paket menggabungkan akomodasi, sajian konservatori, dan pengalaman pilihan dengan harga yang lebih hemat. Seluruh nominal di bawah adalah contoh demo.</p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card reveal">
+            <p class="package-card__meta" data-i18n="p1_meta">2 Hari 1 Malam · 2 Tamu</p>
+            <h3 class="package-card__title" data-i18n="p1_title">Tenang Akhir Pekan</h3>
+            <p class="package-card__price">Rp1.950.000</p>
+            <p class="package-card__unit" data-i18n="pkg_unit_example">Harga contoh per paket</p>
+            <ul class="package-benefits">
+              <li data-i18n="p1_b1">1 malam di Canopy Garden Suite</li>
+              <li data-i18n="p1_b2">Sarapan Conservatory untuk 2 orang</li>
+              <li data-i18n="p1_b3">Sesi teh sore &amp; kudapan lokal</li>
+              <li data-i18n="p1_b4">Akses kolam infinity &amp; pavilion yoga</li>
+            </ul>
+            <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20tertarik%20dengan%20paket%20Tenang%20Akhir%20Pekan." class="btn btn-outline wa-dynamic" data-wa-key="pkg1" target="_blank" rel="noopener noreferrer" data-i18n="pkg_cta">Pesan Paket Ini</a>
+          </article>
+
+          <article class="package-card package-card--featured reveal">
+            <p class="package-card__meta" data-i18n="p2_meta">Paling Diminati · 3 Hari 2 Malam</p>
+            <h3 class="package-card__title" data-i18n="p2_title">Retret Lembah</h3>
+            <p class="package-card__price">Rp6.400.000</p>
+            <p class="package-card__unit" data-i18n="pkg_unit_example">Harga contoh per paket</p>
+            <ul class="package-benefits">
+              <li data-i18n="p2_b1">2 malam di Ridge Pool Villa</li>
+              <li data-i18n="p2_b2">Sarapan harian &amp; 1x makan malam romantis</li>
+              <li data-i18n="p2_b3">Pijat Spa Botani 60 menit untuk 2 tamu</li>
+              <li data-i18n="p2_b4">Late check-out hingga 14.00 (sesuai ketersediaan)</li>
+            </ul>
+            <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20tertarik%20dengan%20paket%20Retret%20Lembah." class="btn btn-gold wa-dynamic" data-wa-key="pkg2" target="_blank" rel="noopener noreferrer" data-i18n="pkg_cta">Pesan Paket Ini</a>
+          </article>
+
+          <article class="package-card reveal">
+            <p class="package-card__meta" data-i18n="p3_meta">3 Hari 2 Malam · 4 Tamu</p>
+            <h3 class="package-card__title" data-i18n="p3_title">Kumpul Keluarga</h3>
+            <p class="package-card__price">Rp7.800.000</p>
+            <p class="package-card__unit" data-i18n="pkg_unit_example">Harga contoh per paket</p>
+            <ul class="package-benefits">
+              <li data-i18n="p3_b1">2 malam di Sanctuary Family Loft</li>
+              <li data-i18n="p3_b2">Sarapan harian untuk 4 anggota keluarga</li>
+              <li data-i18n="p3_b3">Jalan pagi berpemandu &amp; tur kebun</li>
+              <li data-i18n="p3_b4">1x sesi api unggun &amp; wedang hangat</li>
+            </ul>
+            <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20tertarik%20dengan%20paket%20Kumpul%20Keluarga." class="btn btn-outline wa-dynamic" data-wa-key="pkg3" target="_blank" rel="noopener noreferrer" data-i18n="pkg_cta">Pesan Paket Ini</a>
+          </article>
+        </div>
+
+        <!-- Penawaran Khusus (#penawaran-khusus) -->
+        <div id="penawaran-khusus" class="promo-stage reveal">
+          <div class="promo-stage__copy">
+            <p class="kicker" style="margin-bottom: 6px;" data-i18n="promo_kicker">Penawaran Khusus (Contoh Demo)</p>
+            <h3 class="promo-stage__title" data-i18n="promo_title">Hemat 15% untuk menginap tengah pekan</h3>
+            <p class="promo-stage__desc">
+              <span data-i18n="promo_desc_a">Sebutkan kode contoh</span>
+              <span class="promo-code">LEMBAH15</span>
+              <span data-i18n="promo_desc_b">saat menghubungi tim reservasi WhatsApp untuk menginap Minggu–Rabu. Periode contoh berlaku 1 Januari – 31 Maret 2027 (bukan libur nasional).</span>
+            </p>
+          </div>
+          <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20ingin%20klaim%20promo%20contoh%20LEMBAH15%20untuk%20menginap%20tengah%20pekan." class="btn btn-primary wa-dynamic" data-wa-key="promo" target="_blank" rel="noopener noreferrer" data-i18n="promo_cta">Klaim via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. GALERI PROPERTI (LIGHTBOX) & 1 VIDEO EMBED ==================== -->
+    <section id="galeri-properti" class="section section--soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="kicker" data-i18n="gal_kicker">Galeri Properti</p>
+            <h2 class="section-title" data-i18n="gal_title">Sudut ruang, cahaya, dan lanskap</h2>
+            <p class="section-lead" data-i18n="gal_lead">Seluruh galeri menampilkan 6 foto teroptimasi format WebP. Klik foto mana saja untuk memperbesar dalam tampilan Lightbox.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter galeri">
+            <button type="button" class="filter-btn is-active" data-gal-filter="all" data-i18n="gal_all">Semua</button>
+            <button type="button" class="filter-btn" data-gal-filter="kamar" data-i18n="gal_rooms">Kamar</button>
+            <button type="button" class="filter-btn" data-gal-filter="fasilitas" data-i18n="gal_facilities">Fasilitas</button>
+            <button type="button" class="filter-btn" data-gal-filter="restoran" data-i18n="gal_dining">Restoran</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item is-wide reveal" data-gal-cat="fasilitas" data-gal-index="0" aria-label="Perbesar foto Paviliun Lembah">
+            <img src="./assets/images/01-hero-sanctuary.webp" alt="Paviliun lembah Aurelia Stay dan kolam infinity saat matahari terbit" width="1200" height="669" loading="lazy" />
+            <span class="gallery-item__overlay">
+              <span class="gallery-item__cat" data-i18n="g0_cat">Arsitektur &amp; Lanskap</span>
+              <span class="gallery-item__title" data-i18n="g0_title">Paviliun Lembah &amp; Kolam Infinity</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gal-cat="fasilitas" data-gal-index="1" aria-label="Perbesar foto Halaman Lobi">
+            <img src="./assets/images/02-courtyard-about.webp" alt="Halaman dalam berlengkung plester krem dengan sofa marun dan cahaya pagi" width="900" height="672" loading="lazy" />
+            <span class="gallery-item__overlay">
+              <span class="gallery-item__cat" data-i18n="g1_cat">Area Publik</span>
+              <span class="gallery-item__title" data-i18n="g1_title">Halaman Tengah &amp; Lobi Terbuka</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gal-cat="kamar" data-gal-index="2" aria-label="Perbesar foto Canopy Garden Suite">
+            <img src="./assets/images/03-suite-canopy.webp" alt="Kamar Canopy Garden Suite menghadap hutan hijau berkabut" width="960" height="717" loading="lazy" />
+            <span class="gallery-item__overlay">
+              <span class="gallery-item__cat" data-i18n="g2_cat">Kamar</span>
+              <span class="gallery-item__title" data-i18n="g2_title">Canopy Garden Suite</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gal-cat="kamar" data-gal-index="3" aria-label="Perbesar foto Ridge Pool Villa">
+            <img src="./assets/images/04-suite-ridge-villa.webp" alt="Bathtub batu dan kolam privat di Ridge Pool Villa" width="960" height="717" loading="lazy" />
+            <span class="gallery-item__overlay">
+              <span class="gallery-item__cat" data-i18n="g3_cat">Vila</span>
+              <span class="gallery-item__title" data-i18n="g3_title">Ridge Pool Villa &amp; Teras</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gal-cat="restoran" data-gal-index="4" aria-label="Perbesar foto Restoran Konservatori">
+            <img src="./assets/images/05-dining-conservatory.webp" alt="Suasana makan malam hangat di restoran konservatori Aurelia Stay" width="900" height="672" loading="lazy" />
+            <span class="gallery-item__overlay">
+              <span class="gallery-item__cat" data-i18n="g4_cat">Restoran</span>
+              <span class="gallery-item__title" data-i18n="g4_title">Konservatori Kaca Senja</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item is-wide reveal" data-gal-cat="fasilitas" data-gal-index="5" aria-label="Perbesar foto Kolam Infinity & Spa">
+            <img src="./assets/images/06-pool-spa-facilities.webp" alt="Dek kolam infinity dan payung marun dengan latar pegunungan berkabut" width="1200" height="669" loading="lazy" />
+            <span class="gallery-item__overlay">
+              <span class="gallery-item__cat" data-i18n="g5_cat">Fasilitas</span>
+              <span class="gallery-item__title" data-i18n="g5_title">Dek Kolam Infinity &amp; Spa Botani</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- 1 Video Embed (Click-to-load Facade for fast hosting performance) -->
+        <div class="video-stage reveal">
+          <div class="video-facade" id="videoFacade">
+            <img src="./assets/images/06-pool-spa-facilities.webp" alt="Thumbnail video suasana properti Aurelia Stay" width="1200" height="669" loading="lazy" />
+            <button type="button" class="video-facade__btn" id="playVideoBtn" aria-label="Putar video suasana properti">
+              <span class="play-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg>
+              </span>
+              <span class="video-facade__title" data-i18n="video_title">Jelajah Suasana Properti (Contoh Video)</span>
+              <span class="video-facade__sub" data-i18n="video_sub">Klik untuk memuat 1 video embed YouTube — ganti ID video di script.js</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ULASAN TAMU (SLIDER) & FAQ (ACCORDION) ==================== -->
+    <section id="ulasan-tamu" class="section section--parchment">
+      <div class="container">
+        <div class="proof-grid">
+          <!-- Testimonial Slider -->
+          <div class="reveal">
+            <p class="kicker" data-i18n="rev_kicker">Ulasan Tamu</p>
+            <h2 class="section-title" style="margin-bottom: 24px;" data-i18n="rev_title">Cerita singkat setelah pulang</h2>
+
+            <div class="testimonial-stage">
+              <div class="testimonial-viewport" id="testimonialViewport">
+                <div class="testimonial-track" id="testimonialTrack">
+                  <article class="testimonial-slide">
+                    <p class="testimonial-quote" data-i18n="t1_quote">“Pagi hari di Ridge Pool Villa benar-benar hening. Kabut tipis lewat persis di depan teras sambil menyeruput teh serai hangat.”</p>
+                    <div class="testimonial-author">
+                      <span class="author-initials" aria-hidden="true">ND</span>
+                      <div>
+                        <p class="author-name">Nadia Darmawan</p>
+                        <p class="author-meta" data-i18n="t1_meta">Bandung · Ridge Pool Villa (Contoh Ulasan)</p>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="testimonial-slide">
+                    <p class="testimonial-quote" data-i18n="t2_quote">“Makan malam di rumah kaca konservatori menjadi sorotan perjalanan kami. Pelayanannya ramah, tidak kaku, dan menu rempahnya sangat berkesan.”</p>
+                    <div class="testimonial-author">
+                      <span class="author-initials" aria-hidden="true">RP</span>
+                      <div>
+                        <p class="author-name">Rama Prasetyo</p>
+                        <p class="author-meta" data-i18n="t2_meta">Jakarta · Canopy Garden Suite (Contoh Ulasan)</p>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="testimonial-slide">
+                    <p class="testimonial-quote" data-i18n="t3_quote">“Kami menginap bersama orang tua dan anak-anak di Sanctuary Loft. Ruang duduknya lapang dan rute jalan pagi sangat aman untuk segala usia.”</p>
+                    <div class="testimonial-author">
+                      <span class="author-initials" aria-hidden="true">SW</span>
+                      <div>
+                        <p class="author-name">Sinta Wulandari</p>
+                        <p class="author-meta" data-i18n="t3_meta">Surabaya · Sanctuary Family Loft (Contoh Ulasan)</p>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="testimonial-slide">
+                    <p class="testimonial-quote" data-i18n="t4_quote">“Proses tanya jadwal lewat WhatsApp cepat sekali. Sebelum berangkat, tim sudah mengirim panduan rute yang jelas menuju area perbukitan.”</p>
+                    <div class="testimonial-author">
+                      <span class="author-initials" aria-hidden="true">DH</span>
+                      <div>
+                        <p class="author-name">Dimas Hartanto</p>
+                        <p class="author-meta" data-i18n="t4_meta">Semarang · Tenang Akhir Pekan (Contoh Ulasan)</p>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="slider-controls">
+                <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Navigasi ulasan"></div>
+                <div class="slider-arrows">
+                  <button type="button" class="icon-circle-btn" id="prevSlideBtn" aria-label="Ulasan sebelumnya">&larr;</button>
+                  <button type="button" class="icon-circle-btn" id="nextSlideBtn" aria-label="Ulasan berikutnya">&rarr;</button>
+                </div>
+              </div>
+            </div>
+            <p class="example-note" data-i18n="rev_disclaimer">*Seluruh nama dan ulasan di atas adalah contoh demo sebelum ulasan resmi tamu dimasukkan.</p>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div class="reveal">
+            <p class="kicker" data-i18n="faq_kicker">Pertanyaan Umum</p>
+            <h2 class="section-title" style="margin-bottom: 24px;" data-i18n="faq_title">Sebelum Anda tiba</h2>
+
+            <div class="faq-list" id="faqList">
+              <div class="faq-item is-open">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span data-i18n="fq1_q">Jam berapa waktu check-in dan check-out?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel__inner">
+                    <p data-i18n="fq1_a">Waktu check-in standar dimulai pukul 14.00 WIB dan check-out maksimal pukul 12.00 WIB. Early check-in atau late check-out dapat diajukan lebih awal melalui WhatsApp sesuai ketersediaan kamar.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="fq2_q">Bagaimana cara melakukan reservasi di website ini?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel__inner">
+                    <p data-i18n="fq2_a">Website ini tidak memproses pembayaran online otomatis. Anda cukup mengisi formulir pertanyaan di bagian Kontak, lalu pesan detail tanggal dan kamar akan diteruskan langsung ke WhatsApp resmi tim reservasi kami.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="fq3_q">Apakah sarapan sudah termasuk dalam tarif kamar?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel__inner">
+                    <p data-i18n="fq3_a">Ya, seluruh contoh paket dan tipe kamar mencakup sarapan di Restoran Konservatori (pukul 07.00–10.30 WIB) sesuai kapasitas standar kamar, serta pilihan menu vegetarian berdasarkan permintaan.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="fq4_q">Apakah tersedia tempat tidur tambahan dan ramah anak?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel__inner">
+                    <p data-i18n="fq4_a">Tersedia opsi extra bed pada Ridge Pool Villa dan Sanctuary Family Loft dengan biaya tambahan (contoh). Area keluarga dirancang lapang; pendampingan orang tua tetap disarankan di dekat kolam infinity.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="fq5_q">Bagaimana kebijakan perubahan jadwal atau pembatalan?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel__inner">
+                    <p data-i18n="fq5_a">Sebagai kebijakan contoh, perubahan tanggal bebas biaya dapat diajukan hingga 7 hari sebelum kedatangan. Ketentuan final akan diinformasikan tertulis oleh resepsionis saat konfirmasi WhatsApp.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="fq6_q">Apakah tersedia parkir mobil dan layanan antar jemput?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-panel">
+                  <div class="faq-panel__inner">
+                    <p data-i18n="fq6_a">Tersedia area parkir gratis dengan pengawasan 24 jam. Kami juga dapat membantu mengatur kendaraan antar jemput dari stasiun atau bandara terdekat dengan konfirmasi H-2.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="contour-divider" style="background-color: var(--parchment);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 28C320 4 640 52 960 24C1200 4 1340 24 1440 30V60H0V28Z" fill="#EBE1CF"/>
+      </svg>
+    </div>
+
+    <!-- ==================== 8. KONTAK, FORMULIR WHATSAPP & GOOGLE MAPS ==================== -->
+    <section id="kontak" class="section section--soft">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="kicker" data-i18n="cnt_kicker">Kontak &amp; Lokasi</p>
+            <h2 class="section-title" data-i18n="cnt_title">Mari rencanakan waktu istirahat Anda</h2>
+            <p class="section-lead" data-i18n="cnt_lead">Kirim pertanyaan tanggal menginap atau permintaan khusus melalui formulir di samping. Seluruh detail kontak berikut adalah contoh demo.</p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="cnt_wa_label">WhatsApp Reservasi (Contoh)</span>
+                <a href="https://wa.me/6281234567890" class="contact-row__val tabular" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="cnt_email_label">Email (Contoh)</span>
+                <a href="mailto:halo@aureliastay.example" class="contact-row__val">halo@aureliastay.example</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="cnt_addr_label">Alamat Properti (Contoh)</span>
+                <span class="contact-row__val" data-i18n="cnt_addr_val">Jl. Kontur Merapi No. 18, Sleman, DI Yogyakarta 55582</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row__label" data-i18n="cnt_hours_label">Jam Resepsionis</span>
+                <span class="contact-row__val" data-i18n="cnt_hours_val">Setiap hari · 24 jam (Konfirmasi WA 07.00–22.00 WIB)</span>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://youtube.com" class="social-link" target="_blank" rel="noopener noreferrer">YouTube</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://tiktok.com" class="social-link" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://maps.google.com/?q=-7.6381,110.4225" class="social-link" target="_blank" rel="noopener noreferrer" data-i18n="cnt_open_map">Buka Google Maps &rarr;</a>
+            </div>
+
+            <div class="map-frame">
+              <iframe
+                title="Peta lokasi contoh Aurelia Stay"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=-7.6381,110.4225&amp;z=13&amp;output=embed">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="contact-form-stage reveal">
+            <h3 class="section-title" style="font-size: 1.5rem; margin-bottom: 6px;" data-i18n="form_title">Formulir Pertanyaan Reservasi</h3>
+            <p class="meta-line" style="margin-bottom: 24px;" data-i18n="form_sub">Pesan divalidasi di browser lalu diteruskan ke WhatsApp resmi.</p>
+
+            <form id="inquiryForm" novalidate>
+              <div class="form-grid">
+                <div class="field" data-field="name">
+                  <label for="fName" data-i18n="lbl_name">Nama Lengkap *</label>
+                  <input type="text" id="fName" name="name" autocomplete="name" placeholder="Contoh: Nadia Darmawan" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="phone">
+                  <label for="fPhone" data-i18n="lbl_phone">Nomor WhatsApp *</label>
+                  <input type="tel" id="fPhone" name="phone" autocomplete="tel" placeholder="0812xxxxxxxx" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="checkin">
+                  <label for="fCheckin" data-i18n="lbl_checkin">Tanggal Check-in *</label>
+                  <input type="date" id="fCheckin" name="checkin" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="checkout">
+                  <label for="fCheckout" data-i18n="lbl_checkout">Tanggal Check-out *</label>
+                  <input type="date" id="fCheckout" name="checkout" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="room">
+                  <label for="fRoom" data-i18n="lbl_room">Pilihan Kamar / Paket *</label>
+                  <select id="fRoom" name="room">
+                    <option value="Canopy Garden Suite">Canopy Garden Suite</option>
+                    <option value="Ridge Pool Villa">Ridge Pool Villa</option>
+                    <option value="Sanctuary Family Loft">Sanctuary Family Loft</option>
+                    <option value="Paket Tenang Akhir Pekan">Paket Tenang Akhir Pekan</option>
+                    <option value="Paket Retret Lembah">Paket Retret Lembah</option>
+                    <option value="Paket Kumpul Keluarga">Paket Kumpul Keluarga</option>
+                  </select>
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field" data-field="guests">
+                  <label for="fGuests" data-i18n="lbl_guests">Jumlah Tamu *</label>
+                  <input type="number" id="fGuests" name="guests" min="1" max="12" value="2" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field field--full" data-field="notes">
+                  <label for="fNotes" data-i18n="lbl_notes">Catatan / Kode Promo (Opsional)</label>
+                  <textarea id="fNotes" name="notes" placeholder="Contoh: Rencana tiba sore, minta info kode LEMBAH15..."></textarea>
+                  <span class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-submit-row">
+                <span class="meta-line" data-i18n="form_privacy">Data tidak disimpan di server demo.</span>
+                <button type="submit" class="btn btn-primary" data-i18n="form_submit">Kirim via WhatsApp</button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite">
+                <p style="margin: 0;" id="formFeedbackText"></p>
+                <a href="#" id="formWaLink" target="_blank" rel="noopener noreferrer" data-i18n="form_wa_open">Buka Pesan WhatsApp Sekarang &rarr;</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#beranda-hotel" class="footer-brand">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M8 38C8 24.8 15.2 11.5 24 6.5C32.8 11.5 40 24.8 40 38" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+              <path d="M14.5 38C14.5 28.4 18.8 19 24 15C29.2 19 33.5 28.4 33.5 38" stroke="#F6F0E4" stroke-width="1.4" stroke-linecap="round" opacity="0.72"/>
+              <path d="M24 15V41" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M6 38H42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+            <span>Aurelia Stay</span>
+          </a>
+          <p class="footer-about" data-i18n="footer_about">
+            Contoh demo website hotel butik &amp; akomodasi organik bernuansa biophilic. Dirancang cepat, ringan, dan responsif untuk seluruh perangkat.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_nav_h">Navigasi</h3>
+          <ul class="footer-links">
+            <li><a href="#tentang-hotel" data-i18n="nav_about">Tentang</a></li>
+            <li><a href="#tipe-kamar" data-i18n="nav_rooms">Kamar</a></li>
+            <li><a href="#fasilitas-hotel" data-i18n="nav_facilities">Fasilitas</a></li>
+            <li><a href="#paket-menginap" data-i18n="nav_packages">Paket</a></li>
+            <li><a href="#galeri-properti" data-i18n="nav_gallery">Galeri</a></li>
+            <li><a href="#kontak" data-i18n="nav_contact">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_info_h">Informasi Demo</h3>
+          <ul class="footer-links">
+            <li><a href="#detail-kamar" data-i18n="footer_l1">Detail &amp; Kebijakan Kamar</a></li>
+            <li><a href="#restoran-dining" data-i18n="footer_l2">Restoran Konservatori</a></li>
+            <li><a href="#penawaran-khusus" data-i18n="footer_l3">Penawaran Khusus</a></li>
+            <li><a href="#ulasan-tamu" data-i18n="footer_l4">Ulasan &amp; FAQ</a></li>
+            <li>7°38′17″S · 110°25′21″E</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurelia Stay. <span data-i18n="footer_rights">Seluruh data contoh bersifat ilustrasi demo.</span></span>
+        <a href="#beranda-hotel" data-i18n="footer_top">Kembali ke atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP & BACK TO TOP ==================== -->
+  <div class="floating-stack">
+    <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7"/>
+      </svg>
     </button>
+    <a href="https://wa.me/6281234567890?text=Halo%20Aurelia%20Stay%2C%20saya%20ingin%20bertanya%20mengenai%20penginapan." class="wa-float wa-dynamic" data-wa-key="float" target="_blank" rel="noopener noreferrer" aria-label="Hubungi WhatsApp Aurelia Stay">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3C7.03 3 3 6.92 3 11.75C3 13.48 3.52 15.1 4.43 16.46L3.25 20.75L7.76 19.57C9.04 20.28 10.48 20.68 12 20.68C16.97 20.68 21 16.76 21 11.93C21 7.1 16.97 3 12 3Z"/>
+        <path d="M9.1 8.85C8.88 8.85 8.58 8.95 8.32 9.25C8.06 9.55 7.45 10.1 7.45 11.22C7.45 12.34 8.27 13.42 8.4 13.59C8.53 13.76 10.02 16.12 12.38 17.04C14.34 17.8 14.74 17.65 15.16 17.6C15.58 17.55 16.52 17.04 16.72 16.48C16.92 15.92 16.92 15.44 16.86 15.34C16.8 15.24 16.63 15.18 16.37 15.05C16.11 14.92 14.84 14.3 14.6 14.21C14.36 14.12 14.19 14.08 14.02 14.34C13.85 14.6 13.36 15.18 13.21 15.35C13.06 15.52 12.91 15.54 12.65 15.41C12.39 15.28 11.56 15.01 10.58 14.13C9.81 13.44 9.29 12.59 9.14 12.33C8.99 12.07 9.12 11.93 9.25 11.8C9.37 11.68 9.51 11.49 9.64 11.34C9.77 11.19 9.81 11.08 9.9 10.91C9.99 10.74 9.95 10.59 9.88 10.46C9.81 10.33 9.31 9.09 9.1 8.85Z" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="wa-float__label" data-i18n="wa_float">WhatsApp</span>
+    </a>
   </div>
-</div>
 
-<!-- FLOATING CONTROLS -->
-<button type="button" class="preview-launch" id="previewLaunch">
-  <i class="fa-solid fa-display"></i>
-  <span data-id="PREVIEW WEBSITE" data-en="PREVIEW WEBSITE">PREVIEW WEBSITE</span>
-</button>
-<a href="https://wa.me/6281234567890?text=Halo%20Kulit%20Kayu%20Residence%20Denpasar%20Barat%2C%20saya%20ingin%20bertanya%20mengenai%20ketersediaan%20kamar." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Hubungi via WhatsApp">
-  <i class="fa-brands fa-whatsapp"></i>
-</a>
+  <!-- ==================== DETAIL KAMAR MODAL ==================== -->
+  <div class="modal" id="roomModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal="roomModal"></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="roomModalTitle">
+      <button type="button" class="modal__close" data-close-modal="roomModal" aria-label="Tutup detail kamar">&times;</button>
+      <div class="modal__media">
+        <img id="roomModalImg" src="./assets/images/03-suite-canopy.webp" alt="" width="960" height="717" />
+      </div>
+      <div class="modal__body">
+        <p class="kicker" id="roomModalKicker"></p>
+        <h3 class="section-title" id="roomModalTitle" style="font-size: 1.75rem;"></h3>
+        <p class="section-lead" id="roomModalDesc"></p>
 
-<!-- 3-DEVICE PREVIEW MODAL (DESKTOP · TABLET · HP) -->
-<div class="preview-overlay" id="previewOverlay" aria-hidden="true">
-  <div class="preview-modal" role="dialog" aria-modal="true" aria-label="Pratinjau website 3 perangkat">
-    <div class="preview-toolbar">
-      <strong>KULIT KAYU RESIDENCE · PREVIEW</strong>
-      <div class="preview-controls">
-        <button type="button" class="device-btn active" data-device="desktop"><i class="fa-solid fa-desktop"></i> Desktop</button>
-        <button type="button" class="device-btn" data-device="tablet"><i class="fa-solid fa-tablet-screen-button"></i> Tablet</button>
-        <button type="button" class="device-btn" data-device="mobile"><i class="fa-solid fa-mobile-screen-button"></i> HP</button>
-        <button type="button" class="preview-close" id="previewClose" aria-label="Tutup pratinjau"><i class="fa-solid fa-xmark"></i></button>
+        <div class="spec-list" id="roomModalSpecs"></div>
+        <ul class="amenity-inline" id="roomModalAmenities"></ul>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center;">
+          <a href="#" class="btn btn-primary" id="roomModalWa" target="_blank" rel="noopener noreferrer" data-i18n="detail_cta">Cek Tanggal via WhatsApp</a>
+          <button type="button" class="btn btn-outline" data-close-modal="roomModal" data-i18n="btn_close">Tutup</button>
+        </div>
+        <p class="modal__policy" id="roomModalPolicy"></p>
       </div>
     </div>
-    <div class="preview-stage">
-      <div class="preview-device desktop" id="previewDevice">
-        <iframe id="previewFrame" title="Pratinjau website Kulit Kayu Residence"></iframe>
+  </div>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+  <div class="modal" id="lightboxModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal="lightboxModal"></div>
+    <div class="modal__dialog lightbox__dialog" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <button type="button" class="modal__close" data-close-modal="lightboxModal" aria-label="Tutup galeri">&times;</button>
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Foto sebelumnya">&lsaquo;</button>
+        <img id="lightboxImg" src="./assets/images/01-hero-sanctuary.webp" alt="" />
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Foto berikutnya">&rsaquo;</button>
+      </div>
+      <div class="lightbox__caption">
+        <div>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+        <span class="lightbox__counter" id="lightboxCounter">1 / 6</span>
       </div>
     </div>
   </div>
-</div>
 
-<script>
-(function(){
-  "use strict";
-
-  const htmlEl = document.documentElement;
-  const body = document.body;
-  const langBtn = document.getElementById("langBtn");
-  const menuToggle = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
-  const navAnchors = Array.from(document.querySelectorAll("header a[href^='#'], footer a[href^='#']"));
-  const headerNavAnchors = Array.from(navLinks.querySelectorAll("a[href^='#']"));
-
-  const lightboxModal = document.getElementById("lightboxModal");
-  const lightboxClose = document.getElementById("lightboxClose");
-  const lightboxImg = document.getElementById("lightboxImg");
-  const lightboxCat = document.getElementById("lightboxCat");
-  const lightboxPrice = document.getElementById("lightboxPrice");
-  const lightboxTitle = document.getElementById("lightboxTitle");
-  const lightboxDesc = document.getElementById("lightboxDesc");
-  const lightboxBookBtn = document.getElementById("lightboxBookBtn");
-
-  const inquiryForm = document.getElementById("inquiryForm");
-  const topicSelect = document.getElementById("topicSelect");
-  const guestCount = document.getElementById("guestCount");
-  const checkInInput = document.getElementById("checkInInput");
-  const checkOutInput = document.getElementById("checkOutInput");
-
-  const previewLaunch = document.getElementById("previewLaunch");
-  const previewOverlay = document.getElementById("previewOverlay");
-  const previewClose = document.getElementById("previewClose");
-  const previewDevice = document.getElementById("previewDevice");
-  const previewFrame = document.getElementById("previewFrame");
-
-  let currentLang = "id";
-  let lastTriggerEl = null;
-  let activeLightboxWa = "";
-
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  const now = new Date();
-  const tomorrow = new Date(now.getTime() + 86400000);
-  const nextDay = new Date(now.getTime() + 172800000);
-  const fmtDate = (d) => d.toISOString().split("T")[0];
-  if (checkInInput && !checkInInput.value) checkInInput.value = fmtDate(tomorrow);
-  if (checkOutInput && !checkOutInput.value) checkOutInput.value = fmtDate(nextDay);
-
-  const fallbackSvg = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">' +
-    '<rect width="800" height="500" fill="#ede6dc"/>' +
-    '<text x="50%" y="47%" dominant-baseline="middle" text-anchor="middle" fill="#1b1613" font-family="Georgia,serif" font-size="26">KULIT KAYU RESIDENCE</text>' +
-    '<text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#5f564f" font-family="Arial,sans-serif" font-size="15">Denpasar Barat · Bali</text>' +
-    '</svg>'
-  );
-  document.querySelectorAll("img").forEach(img => {
-    img.addEventListener("error", () => {
-      if (img.dataset.fallbackApplied) return;
-      img.dataset.fallbackApplied = "1";
-      img.src = fallbackSvg;
-    });
-  });
-
-  function syncScrollLock(){
-    const locked = body.classList.contains("modal-open") ||
-                   body.classList.contains("preview-open") ||
-                   body.classList.contains("menu-open");
-    htmlEl.classList.toggle("is-locked", locked);
-    body.classList.toggle("is-locked", locked);
-  }
-
-  function restoreFocus(el){
-    if (!el || !el.isConnected) return;
-    if (el.offsetParent === null && el.tagName !== "BODY") return;
-    el.focus({preventScroll:true});
-  }
-
-  function setLanguage(lang){
-    currentLang = lang;
-    document.querySelectorAll("[data-id][data-en]").forEach(el => {
-      const val = el.getAttribute("data-" + lang);
-      if (val !== null) el.innerHTML = val;
-    });
-    htmlEl.lang = lang;
-    langBtn.textContent = lang === "id" ? "EN" : "ID";
-  }
-  langBtn.addEventListener("click", () => setLanguage(currentLang === "id" ? "en" : "id"));
-
-  function setMobileMenu(open){
-    navLinks.classList.toggle("open", open);
-    body.classList.toggle("menu-open", open);
-    menuToggle.setAttribute("aria-expanded", String(open));
-    const icon = menuToggle.querySelector("i");
-    if (icon){
-      icon.className = open ? "fa-solid fa-xmark" : "fa-solid fa-bars";
-    }
-    syncScrollLock();
-  }
-
-  menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.contains("open");
-    setMobileMenu(!isOpen);
-  });
-
-  navAnchors.forEach(link => {
-    link.addEventListener("click", e => {
-      const href = link.getAttribute("href");
-      const target = href ? document.querySelector(href) : null;
-      setMobileMenu(false);
-      if (target){
-        e.preventDefault();
-        const header = document.querySelector("header.navbar");
-        const offset = (header ? header.offsetHeight : 70) + 8;
-        const top = target.getBoundingClientRect().top + window.scrollY - offset;
-        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
-      }
-    });
-  });
-
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 768 && navLinks.classList.contains("open")){
-      setMobileMenu(false);
-    }
-  });
-
-  const sections = headerNavAnchors
-    .map(a => document.querySelector(a.getAttribute("href")))
-    .filter(Boolean);
-
-  function updateActiveNav(){
-    const scrollPos = window.scrollY + 130;
-    let activeId = sections[0] ? sections[0].id : "";
-    for (const sec of [...sections].sort((a,b) => a.offsetTop - b.offsetTop)){
-      if (sec.offsetTop <= scrollPos){
-        activeId = sec.id;
-      }
-    }
-    headerNavAnchors.forEach(a => {
-      a.classList.toggle("active", a.getAttribute("href") === "#" + activeId);
-    });
-  }
-  window.addEventListener("scroll", updateActiveNav, {passive:true});
-  updateActiveNav();
-
-  const headingRoom = document.getElementById("heading-room");
-  const headingPackage = document.getElementById("heading-package");
-  const headingAddon = document.getElementById("heading-addon");
-
-  document.querySelectorAll(".catalog-filter").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const filter = btn.dataset.filter;
-      document.querySelectorAll(".catalog-filter").forEach(b => b.classList.toggle("active", b === btn));
-      document.querySelectorAll(".service-card").forEach(card => {
-        const match = filter === "all" || card.dataset.category === filter;
-        card.style.display = match ? "" : "none";
-      });
-      if (headingRoom) headingRoom.style.display = (filter === "all" || filter === "room") ? "" : "none";
-      if (headingPackage) headingPackage.style.display = (filter === "all" || filter === "package") ? "" : "none";
-      if (headingAddon) headingAddon.style.display = (filter === "all" || filter === "addon") ? "" : "none";
-    });
-  });
-
-  document.querySelectorAll(".gallery-filter").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const gfilter = btn.dataset.gfilter;
-      document.querySelectorAll(".gallery-filter").forEach(b => b.classList.toggle("active", b === btn));
-      document.querySelectorAll(".gallery-card").forEach(card => {
-        const match = gfilter === "all" || card.dataset.gcat === gfilter;
-        card.style.display = match ? "" : "none";
-      });
-    });
-  });
-
-  function selectItemAndScrollToForm(waValue){
-    if (topicSelect && waValue){
-      let found = false;
-      for (const opt of topicSelect.options){
-        if (opt.value === waValue){
-          topicSelect.value = waValue;
-          found = true;
-          break;
-        }
-      }
-      if (!found){
-        const opt = document.createElement("option");
-        opt.value = waValue;
-        opt.textContent = waValue;
-        topicSelect.appendChild(opt);
-        topicSelect.value = waValue;
-      }
-    }
-    const contactSec = document.getElementById("contact");
-    if (contactSec){
-      contactSec.scrollIntoView({behavior:"smooth", block:"start"});
-    }
-    const senderInput = document.getElementById("senderName");
-    if (senderInput){
-      setTimeout(() => senderInput.focus({preventScroll:true}), 350);
-    }
-  }
-
-  document.querySelectorAll(".select-wa-item").forEach(btn => {
-    btn.addEventListener("click", () => selectItemAndScrollToForm(btn.dataset.wa || ""));
-  });
-
-  document.querySelectorAll(".open-lightbox").forEach(trigger => {
-    trigger.addEventListener("click", () => {
-      lastTriggerEl = trigger;
-      const src = trigger.dataset.src || "";
-      const cat = trigger.dataset["cat-" + currentLang] || trigger.dataset.catId || "";
-      const price = trigger.dataset["price-" + currentLang] || trigger.dataset.priceId || "";
-      const title = trigger.dataset["title-" + currentLang] || trigger.dataset.titleId || "";
-      const desc = trigger.dataset["desc-" + currentLang] || trigger.dataset.descId || "";
-      activeLightboxWa = trigger.dataset.wa || "";
-
-      lightboxImg.dataset.fallbackApplied = "";
-      lightboxImg.src = src;
-      lightboxImg.alt = title;
-      lightboxCat.textContent = cat;
-      lightboxPrice.textContent = price;
-      lightboxTitle.textContent = title;
-      lightboxDesc.textContent = desc;
-
-      lightboxModal.classList.add("active");
-      lightboxModal.setAttribute("aria-hidden", "false");
-      body.classList.add("modal-open");
-      syncScrollLock();
-      lightboxClose.focus({preventScroll:true});
-    });
-  });
-
-  function closeLightbox(){
-    if (!lightboxModal.classList.contains("active")) return;
-    lightboxModal.classList.remove("active");
-    lightboxModal.setAttribute("aria-hidden", "true");
-    body.classList.remove("modal-open");
-    syncScrollLock();
-    restoreFocus(lastTriggerEl);
-  }
-  lightboxClose.addEventListener("click", closeLightbox);
-  lightboxModal.addEventListener("click", e => { if (e.target === lightboxModal) closeLightbox(); });
-  lightboxBookBtn.addEventListener("click", () => {
-    const waVal = activeLightboxWa;
-    closeLightbox();
-    if (waVal) selectItemAndScrollToForm(waVal);
-  });
-
-  document.querySelectorAll(".faq-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const item = btn.closest(".faq-item");
-      const willOpen = !item.classList.contains("open");
-      document.querySelectorAll(".faq-item").forEach(other => {
-        other.classList.remove("open");
-        const otherBtn = other.querySelector(".faq-btn");
-        if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
-      });
-      if (willOpen){
-        item.classList.add("open");
-        btn.setAttribute("aria-expanded", "true");
-      }
-    });
-  });
-
-  inquiryForm.addEventListener("submit", e => {
-    e.preventDefault();
-    const name = document.getElementById("senderName").value.trim();
-    const guests = guestCount.value;
-    const cin = checkInInput.value || "-";
-    const cout = checkOutInput.value || "-";
-    const topic = topicSelect.value;
-    const notes = document.getElementById("notesInput").value.trim();
-    const text = currentLang === "id"
-      ? `Halo Kulit Kayu Residence (Denpasar Barat, Bali), saya ${name} (${guests}). Ingin reservasi/bertanya:\n• Pilihan: ${topic}\n• Check-In: ${cin}\n• Check-Out: ${cout}${notes ? "\n• Catatan: " + notes : ""}`
-      : `Hello Kulit Kayu Residence (West Denpasar, Bali), I'm ${name} (${guests}). Booking/inquiry details:\n• Selection: ${topic}\n• Check-In: ${cin}\n• Check-Out: ${cout}${notes ? "\n• Notes: " + notes : ""}`;
-    window.open("https://wa.me/6281234567890?text=" + encodeURIComponent(text), "_blank", "noopener");
-  });
-
-  function setDevice(device){
-    previewDevice.classList.remove("desktop","tablet","mobile");
-    previewDevice.classList.add(device);
-    document.querySelectorAll(".device-btn").forEach(btn => {
-      btn.classList.toggle("active", btn.dataset.device === device);
-    });
-  }
-
-  function createPreviewDocument(){
-    const clone = document.documentElement.cloneNode(true);
-    const cloneBody = clone.querySelector("body");
-    if (cloneBody){
-      cloneBody.classList.remove("preview-open","modal-open","is-locked","menu-open");
-      cloneBody.removeAttribute("style");
-    }
-    [
-      "#previewOverlay",
-      "#previewLaunch",
-      ".demo-badge",
-      ".whatsapp-float",
-      "#vbwReturnExamples",
-      ".vbw-return-examples",
-      "#vbw-return-examples-style"
-    ].forEach(sel => {
-      clone.querySelectorAll(sel).forEach(el => el.remove());
-    });
-
-    clone.querySelectorAll("script:not([type='application/ld+json'])").forEach(s => s.remove());
-    clone.querySelectorAll(".nav-links").forEach(n => n.classList.remove("open"));
-    const clonedMenuBtn = clone.querySelector("#menuToggle");
-    if (clonedMenuBtn){
-      clonedMenuBtn.setAttribute("aria-expanded", "false");
-      const ic = clonedMenuBtn.querySelector("i");
-      if (ic) ic.className = "fa-solid fa-bars";
-    }
-    clone.setAttribute("lang", currentLang);
-
-    const previewRuntimeScript = clone.ownerDocument.createElement("script");
-    previewRuntimeScript.textContent = `
-      (function(){
-        var lang = ${JSON.stringify(currentLang)};
-        var menuBtn = document.getElementById("menuToggle");
-        var navLinks = document.getElementById("navLinks");
-        var langBtn = document.getElementById("langBtn");
-
-        function toggleDrawer(force){
-          if(!menuBtn || !navLinks) return;
-          var next = typeof force === "boolean" ? force : !navLinks.classList.contains("open");
-          navLinks.classList.toggle("open", next);
-          document.body.classList.toggle("menu-open", next);
-          document.documentElement.classList.toggle("is-locked", next);
-          document.body.classList.toggle("is-locked", next);
-          menuBtn.setAttribute("aria-expanded", String(next));
-          var icon = menuBtn.querySelector("i");
-          if(icon) icon.className = next ? "fa-solid fa-xmark" : "fa-solid fa-bars";
-        }
-
-        if(menuBtn){
-          menuBtn.addEventListener("click", function(){ toggleDrawer(); });
-        }
-        document.querySelectorAll("header a[href^='#'], footer a[href^='#']").forEach(function(a){
-          a.addEventListener("click", function(ev){
-            var href = a.getAttribute("href");
-            var target = href ? document.querySelector(href) : null;
-            toggleDrawer(false);
-            if(target){
-              ev.preventDefault();
-              var header = document.querySelector("header.navbar");
-              var offset = (header ? header.offsetHeight : 70) + 8;
-              var top = target.getBoundingClientRect().top + window.scrollY - offset;
-              window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
-            }
-          });
-        });
-        var links = Array.prototype.slice.call(document.querySelectorAll("#navLinks a"));
-        function spy(){
-          var pos = window.scrollY + 130, id = "home", best = -1;
-          links.forEach(function(a){
-            var sec = document.querySelector(a.getAttribute("href"));
-            if(sec && sec.offsetTop <= pos && sec.offsetTop > best){ best = sec.offsetTop; id = sec.id; }
-          });
-          links.forEach(function(a){ a.classList.toggle("active", a.getAttribute("href") === "#" + id); });
-        }
-        window.addEventListener("scroll", spy, {passive:true});
-        spy();
-        if(langBtn){
-          langBtn.addEventListener("click", function(){
-            lang = lang === "id" ? "en" : "id";
-            document.documentElement.lang = lang;
-            langBtn.textContent = lang === "id" ? "EN" : "ID";
-            document.querySelectorAll("[data-id][data-en]").forEach(function(el){
-              var v = el.getAttribute("data-" + lang);
-              if(v !== null) el.innerHTML = v;
-            });
-          });
-        }
-        document.querySelectorAll(".catalog-filter").forEach(function(btn){
-          btn.addEventListener("click", function(){
-            var f = btn.getAttribute("data-filter");
-            document.querySelectorAll(".catalog-filter").forEach(function(b){ b.classList.toggle("active", b === btn); });
-            document.querySelectorAll(".service-card").forEach(function(c){
-              c.style.display = (f === "all" || c.getAttribute("data-category") === f) ? "" : "none";
-            });
-          });
-        });
-        document.querySelectorAll(".gallery-filter").forEach(function(btn){
-          btn.addEventListener("click", function(){
-            var f = btn.getAttribute("data-gfilter");
-            document.querySelectorAll(".gallery-filter").forEach(function(b){ b.classList.toggle("active", b === btn); });
-            document.querySelectorAll(".gallery-card").forEach(function(c){
-              c.style.display = (f === "all" || c.getAttribute("data-gcat") === f) ? "" : "none";
-            });
-          });
-        });
-        document.querySelectorAll(".faq-btn").forEach(function(btn){
-          btn.addEventListener("click", function(){
-            var item = btn.closest(".faq-item");
-            var open = !item.classList.contains("open");
-            document.querySelectorAll(".faq-item").forEach(function(o){ o.classList.remove("open"); });
-            if(open) item.classList.add("open");
-          });
-        });
-      })();
-    `;
-    if (cloneBody) cloneBody.appendChild(previewRuntimeScript);
-
-    return "<!DOCTYPE html>\n" + clone.outerHTML;
-  }
-
-  function openPreview(){
-    if (previewOverlay.classList.contains("active")) return;
-    if (navLinks.classList.contains("open")) setMobileMenu(false);
-    lastTriggerEl = previewLaunch;
-    previewFrame.srcdoc = createPreviewDocument();
-    setDevice("desktop");
-    previewOverlay.classList.add("active");
-    previewOverlay.setAttribute("aria-hidden", "false");
-    body.classList.add("preview-open");
-    syncScrollLock();
-    previewClose.focus({preventScroll:true});
-  }
-
-  function closePreview(){
-    if (!previewOverlay.classList.contains("active")) return;
-    previewOverlay.classList.remove("active");
-    previewOverlay.setAttribute("aria-hidden", "true");
-    previewFrame.srcdoc = "";
-    body.classList.remove("preview-open");
-    syncScrollLock();
-    restoreFocus(lastTriggerEl);
-  }
-
-  previewLaunch.addEventListener("click", openPreview);
-  previewClose.addEventListener("click", closePreview);
-  document.querySelectorAll(".device-btn").forEach(btn => {
-    btn.addEventListener("click", () => setDevice(btn.dataset.device));
-  });
-  previewOverlay.addEventListener("click", e => { if (e.target === previewOverlay) closePreview(); });
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape"){
-      if (navLinks.classList.contains("open")) setMobileMenu(false);
-      if (previewOverlay.classList.contains("active")) closePreview();
-      if (lightboxModal.classList.contains("active")) closeLightbox();
-    }
-  });
-
-  setLanguage("id");
-  setDevice("desktop");
-})();
-</script>
-
-<a id="vbwReturnExamples" class="vbw-return-examples" target="_top" href="../../../paket.html?show=examples&amp;family=landing&amp;level=proficient" aria-label="Kembali ke contoh website">Kembali</a>
+  <script src="./assets/js/script.js" defer></script>
 </body>
 </html>

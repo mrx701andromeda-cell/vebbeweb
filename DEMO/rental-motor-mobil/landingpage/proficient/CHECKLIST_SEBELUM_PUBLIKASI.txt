@@ -1,0 +1,31 @@
+=====================================================================
+CHECKLIST SEBELUM PUBLIKASI — VELORA DRIVE
+=====================================================================
+
+IDENTITAS & KONTEN
+[ ] Ganti nama brand demo "Velora Drive" jika memakai nama pelanggan.
+[ ] Ganti seluruh nomor WhatsApp contoh (6281234567890) di script.js
+    dan index.html.
+[ ] Ganti alamat email dan alamat pool/garasi contoh.
+[ ] Ganti daftar mobil, tahun, kapasitas, dan tarif contoh dengan data
+    operasional sebenarnya.
+[ ] Ganti testimoni contoh dengan ulasan asli pelanggan dan hapus label
+    "(Contoh)" / "(Sample)".
+[ ] Pastikan teks bahasa Indonesia DAN Inggris sudah selaras.
+
+MEDIA & PERFORMA
+[ ] Pastikan jumlah file foto di assets/images/ tidak melebihi 8 file.
+[ ] Pastikan seluruh foto sudah terkompresi (WebP, ideal <= 80 KB/file).
+[ ] Perbarui ID video YouTube di assets/js/script.js.
+[ ] Pastikan semua atribut alt foto sudah deskriptif.
+
+SEO & TEKNIS
+[ ] Ganti placeholder domain https://veloradrive-contoh.com di
+    index.html, robots.txt, dan sitemap.xml.
+[ ] Perbarui alamat sematan Google Maps & tautan media sosial.
+[ ] Pastikan SSL/HTTPS aktif pada domain hosting.
+[ ] Uji tombol WhatsApp, formulir validasi (coba kirim kosong & isi
+    valid), filter armada, panel detail, Lightbox galeri, slider
+    testimoni, FAQ accordion, dan pengalih bahasa ID / EN.
+[ ] Cek tampilan di HP (390px), tablet (768px), dan desktop (1440px)
+    tanpa scroll horizontal.

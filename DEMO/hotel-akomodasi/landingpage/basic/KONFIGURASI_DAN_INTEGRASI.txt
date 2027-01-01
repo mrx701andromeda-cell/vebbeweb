@@ -1,0 +1,26 @@
+====================================================================
+KONFIGURASI DAN INTEGRASI — NISKALA HOUSE
+====================================================================
+
+1. WHATSAPP RESERVASI
+   - Ubah WHATSAPP_NUMBER di assets/js/script.js (format 628...).
+   - Ubah seluruh tautan wa.me/6281234567890 dan teks nomor tampil
+     di index.html.
+
+2. PETA LOKASI
+   - Embed default memakai OpenStreetMap (tanpa API key) agar langsung
+     aktif di lokal maupun hosting.
+   - Untuk memakai sematan Google Maps:
+     1) Buka Google Maps -> cari alamat hotel Anda.
+     2) Pilih Bagikan -> Sematkan peta -> Salin HTML.
+     3) Ganti nilai src pada <iframe> di bagian #kontak index.html.
+   - Ganti koordinat -8.5069,115.2425 pada tombol "Buka Google Maps".
+
+3. DOMAIN, CANONICAL, ROBOTS & SITEMAP
+   - Ganti placeholder "https://contoh-domain-hotel.com/" dengan domain
+     resmi di index.html, robots.txt, dan sitemap.xml.
+
+4. PUBLIKASI KE HOSTING
+   - Unggah seluruh isi folder landing-page-basic-hotel-akomodasi/ ke
+     public_html/ (pastikan index.html berada langsung di root).
+   - Aktifkan SSL/HTTPS agar Google Fonts dan Clipboard API bekerja optimal.

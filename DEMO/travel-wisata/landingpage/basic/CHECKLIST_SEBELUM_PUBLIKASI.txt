@@ -1,0 +1,21 @@
+================================================================
+CHECKLIST SEBELUM PUBLIKASI — JELAJAH KALA
+================================================================
+
+[ ] Ganti nomor demo WhatsApp (6281234567890) di index.html & script.js.
+[ ] Ganti alamat contoh, titik koordinat peta, & tautan Google Maps.
+[ ] Ganti seluruh harga indikatif, jadwal, durasi, & syarat paket sesuai
+    layanan resmi Anda.
+[ ] Ganti profil operator, angka statistik, dan testimoni contoh.
+[ ] Hapus kata "(contoh)" / "(sample)" / "demo" setelah data asli terisi.
+[ ] Ganti 6 foto di assets/images/ dengan dokumentasi asli (WebP HD).
+[ ] Pastikan seluruh terjemahan di TRANSLATIONS.id & TRANSLATIONS.en
+    sudah sesuai setelah mengubah teks di index.html.
+[ ] Ganti domain https://contoh-domain-travel.com/ di index.html,
+    robots.txt, dan sitemap.xml.
+[ ] Ganti tautan Instagram, TikTok, dan Email resmi.
+[ ] Uji tampilan langsung di browser desktop, tablet, dan ponsel
+    (pengujian visual interaktif browser belum dilakukan pada paket ini).
+[ ] Uji tombol ganti bahasa ID | EN, drawer menu HP, salin alamat,
+    serta validasi & pengalihan formulir ke WhatsApp asli.
+[ ] Pastikan situs disajikan melalui HTTPS setelah diunggah ke hosting.

@@ -1,0 +1,41 @@
+=====================================================================
+KONFIGURASI DAN INTEGRASI — VELORA DRIVE
+=====================================================================
+
+1. INTEGRASI WHATSAPP
+   - Format nomor wajib menggunakan kode negara tanpa tanda plus:
+     Contoh Indonesia: 6281234567890
+   - Ubah nilai CONFIG.whatsappNumber di assets/js/script.js.
+   - Ubah tautan statis wa.me/6281234567890 di index.html.
+   - Formulir di bagian Kontak tidak mengirim data ke server/database;
+     pesan disusun di browser lalu diarahkan ke https://wa.me/...
+
+2. INTEGRASI GOOGLE MAPS
+   - Cari elemen <iframe> di section #kontak pada index.html.
+   - Ganti src dengan URL sematan Google Maps bisnis Anda.
+   - Perbarui juga tautan "Google Maps" pada daftar social-links di
+     atas peta agar mengarah ke lokasi yang sama.
+
+3. INTEGRASI VIDEO YOUTUBE (MAKS. 1 VIDEO)
+   - Buka assets/js/script.js -> CONFIG.youtubeVideoId.
+   - Masukkan hanya 11 karakter ID video (contoh dari
+     https://www.youtube.com/watch?v=ABCDE123456 -> "ABCDE123456").
+   - Sistem memakai domain youtube-nocookie.com dan baru memuat iframe
+     ketika tombol Putar ditekan.
+
+4. KONFIGURASI DOMAIN, SEO, CANONICAL & SITEMAP
+   Ganti seluruh kemunculan domain contoh "https://veloradrive-contoh.com"
+   dengan domain aktif pelanggan pada:
+   - index.html (canonical, og:url, JSON-LD AutoRental url & image)
+   - robots.txt (baris Sitemap)
+   - sitemap.xml (tag <loc> dan <lastmod>)
+
+5. MEDIA SOSIAL
+   Di section #kontak pada index.html, perbarui tautan Instagram,
+   Facebook, dan TikTok sesuai akun resmi bisnis.
+
+6. DEPLOYMENT HOSTING
+   - Unggah seluruh isi folder (index.html, favicon.svg, robots.txt,
+     sitemap.xml, dan folder assets/) ke public_html di cPanel atau
+     root hosting statis Anda.
+   - Aktifkan SSL/HTTPS agar Canonical, Google Maps, dan font termuat aman.

@@ -1,0 +1,24 @@
+=====================================================================
+KONFIGURASI DAN INTEGRASI — FORMA GOODS
+=====================================================================
+
+1. WHATSAPP
+   Format nomor: kode negara tanpa +/spasi (contoh 6281234567890).
+   Ubah CONFIG.whatsappNumber di assets/js/script.js dan tautan wa.me
+   di index.html. Formulir mengirim ringkasan produk via wa.me.
+
+2. GOOGLE MAPS
+   Ganti parameter q= pada <iframe src="https://www.google.com/maps?...">
+   di section #kontak pada index.html.
+
+3. YOUTUBE VIDEO (MAKS. 1 EMBED)
+   Ganti CONFIG.youtubeVideoId di assets/js/script.js dengan 11 karakter
+   ID video YouTube Anda.
+
+4. DOMAIN SEO & SITEMAP
+   Ganti placeholder "https://formagoods-contoh.com" pada index.html,
+   robots.txt, dan sitemap.xml sebelum publikasi.
+
+5. UNGGAH KE HOSTING
+   Unggah index.html, favicon.svg, robots.txt, sitemap.xml, dan folder
+   assets/ ke public_html (cPanel) atau layanan hosting statis HTTPS.

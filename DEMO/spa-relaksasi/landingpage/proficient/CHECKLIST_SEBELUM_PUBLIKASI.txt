@@ -1,0 +1,40 @@
+CHECKLIST SEBELUM PUBLIKASI — Atma Wellness
+============================================================
+
+Isi & identitas
+  [ ] Nama bisnis, logo, dan monogram sudah diganti
+  [ ] Nomor WhatsApp sudah diganti di SEMUA tombol (cari "wa.me/6281234567890")
+  [ ] Alamat, email, dan jam operasional sudah benar
+  [ ] Tautan media sosial sudah menuju akun sebenarnya
+  [ ] Harga, testimoni, dan angka pencapaian sudah data asli
+  [ ] Catatan bertanda *contoh sudah dihapus
+  [ ] Semua teks Indonesia dan Inggris sudah diperiksa
+
+Foto
+  [ ] Maksimal 8 file di assets/images/, semuanya WebP
+  [ ] Setiap foto punya alt dan data-en-alt
+  [ ] Foto sudah diganti dengan foto asli bisnis bila tersedia
+
+Fungsi
+  [ ] Semua 7 menu menuju bagian yang benar
+  [ ] Tombol bahasa ID/EN menukar seluruh teks
+  [ ] Menu mobile terbuka dan menutup dengan benar
+  [ ] Lightbox galeri: klik, panah, Esc
+  [ ] Slider testimoni: tombol dan titik
+  [ ] FAQ accordion membuka dan menutup
+  [ ] Formulir menolak isian kosong dan membuka WhatsApp bila valid
+  [ ] Tombol WhatsApp mengambang dan tombol kembali ke atas berfungsi
+  [ ] Google Maps menampilkan lokasi yang benar
+
+Responsif
+  [ ] Diuji di lebar 360 px, 768 px, dan 1440 px
+  [ ] Tidak ada gulir horizontal
+  [ ] Teks dan tombol tetap terbaca di layar kecil
+
+SEO & teknis
+  [ ] <title> dan meta description sudah disesuaikan
+  [ ] canonical, og:url, sitemap.xml, robots.txt memakai domain sebenarnya
+  [ ] favicon.svg tampil di tab peramban
+  [ ] Uji kecepatan (PageSpeed) dan pastikan foto termuat cepat
+  [ ] SSL/HTTPS aktif di hosting
+  [ ] Halaman diuji di Chrome dan Safari, desktop dan ponsel

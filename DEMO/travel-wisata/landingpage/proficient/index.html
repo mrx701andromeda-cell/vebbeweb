@@ -1,301 +1,699 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17382d">
-  <meta name="description" content="Jelajahi Indonesia bersama LokaRaya Tour. Temukan paket wisata, itinerary fleksibel, dan pengalaman perjalanan yang dirancang sesuai kebutuhan Anda.">
-  <meta name="author" content="LokaRaya Tour">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rantau Raya — Jelajah Nusantara Tanpa Repot | Travel &amp; Wisata</title>
+  <meta name="description" content="Rantau Raya adalah operator perjalanan lokal yang merancang trip private dan grup ke destinasi terbaik Nusantara: pulau, candi, dan budaya. Itinerary jelas, harga transparan, pemandu bersertifikat.">
+  <link rel="canonical" href="https://www.rantauraya.example.com/">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://example.com/">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preload" as="image" href="assets/images/01-hero-temple-lake.webp" fetchpriority="high">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="LokaRaya Tour — Explore More, Live Better">
-  <meta property="og:description" content="Temukan perjalanan yang lebih bermakna bersama LokaRaya Tour.">
-  <meta property="og:image" content="assets/images/01-hero-temple-lake.webp">
-  <meta property="og:url" content="https://example.com/">
-  <title>LokaRaya Tour — Jelajahi Indonesia, Temukan Cerita</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta property="og:site_name" content="Rantau Raya">
+  <meta property="og:title" content="Rantau Raya — Jelajah Nusantara Tanpa Repot">
+  <meta property="og:description" content="Operator perjalanan lokal untuk trip private &amp; grup ke destinasi terbaik Nusantara. Konsultasi gratis via WhatsApp.">
+  <meta property="og:url" content="https://www.rantauraya.example.com/">
+  <meta property="og:image" content="https://www.rantauraya.example.com/assets/images/hero-pad.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"TravelAgency",
-    "name":"LokaRaya Tour",
-    "description":"Contoh website agen perjalanan wisata. Ganti informasi kontak dan alamat sebelum publikasi.",
-    "url":"https://example.com/",
-    "telephone":"+6281234567890",
-    "email":"hello@example.com",
-    "address":{"@type":"PostalAddress","addressLocality":"Ubud","addressRegion":"Bali","addressCountry":"ID"},
-    "areaServed":{"@type":"Country","name":"Indonesia"}
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Rantau Raya",
+    "description": "Operator perjalanan lokal untuk trip private dan grup ke destinasi terbaik Nusantara.",
+    "url": "https://www.rantauraya.example.com/",
+    "telephone": "+6281234567890",
+    "image": "https://www.rantauraya.example.com/assets/images/hero-pad.webp",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Cendana Raya No. 12, Kecamatan Mapanegara",
+      "addressLocality": "Palangka Raya",
+      "addressRegion": "Kalimantan Tengah",
+      "postalCode": "73111",
+      "addressCountry": "ID"
+    },
+    "openingHours": "Mo-Sa 08:00-18:00"
   }
   </script>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="skip">Lewati ke konten</a>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <header class="site-header" id="top">
-    <div class="nav-wrap container">
-      <a class="brand" href="#beranda" aria-label="LokaRaya Tour — Beranda">
-        <span class="brand-symbol" aria-hidden="true">
-          <svg viewBox="0 0 52 52" fill="none"><path d="M4 39 20.4 15.5 27.1 25l6.2-8.1L48 39H4Z" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/><path d="m12 39 8.2-11.7 6.8 8 6.7-8.9L42 39" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 44h36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <a class="skip-link" href="#beranda-travel" data-i18n="skipLink">Langsung ke konten</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#beranda-travel" aria-label="Rantau Raya — beranda">
+        <span class="brand-mark" aria-hidden="true">RR</span>
+        <span class="brand-word">
+          <span class="brand-name">Rantau Raya</span>
+          <span class="brand-tag" data-i18n="brandTag">Travel &amp; Wisata</span>
         </span>
-        <span class="brand-name"><strong>LokaRaya</strong><small>TOUR</small></span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primaryNav">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi utama">
-        <a href="#beranda" class="nav-link is-active" data-i18n="nav_home">Beranda</a>
-        <a href="#tentang" class="nav-link" data-i18n="nav_about">Tentang Kami</a>
-        <a href="#itinerary" class="nav-link" data-i18n="nav_itinerary">Itinerary</a>
-        <a href="#paket" class="nav-link" data-i18n="nav_packages">Paket Wisata</a>
-        <a href="#galeri" class="nav-link" data-i18n="nav_gallery">Galeri</a>
-        <a href="#faq" class="nav-link" data-i18n="nav_faq">FAQ</a>
-        <a href="#kontak" class="nav-link" data-i18n="nav_contact">Kontak</a>
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#beranda-travel" data-i18n="navHome">Beranda</a>
+        <a href="#tentang-operator" data-i18n="navAbout">Tentang</a>
+        <a href="#destinasi-wisata" data-i18n="navDestinasi">Destinasi</a>
+        <a href="#paket-perjalanan" data-i18n="navPaket">Paket</a>
+        <a href="#aktivitas-pengalaman" data-i18n="navAktivitas">Aktivitas</a>
+        <a href="#galeri-perjalanan" data-i18n="navGaleri">Galeri</a>
+        <a href="#kontak" data-i18n="navKontak">Kontak</a>
+        <div class="lang-switch-mobile">
+          <button type="button" class="lang-toggle" data-lang="id" aria-label="Ganti bahasa">ID</button>
+          <span class="lang-sep" aria-hidden="true">·</span>
+          <button type="button" class="lang-toggle" data-lang="en" aria-label="Switch language">EN</button>
+        </div>
       </nav>
 
-      <div class="nav-actions">
-        <div class="language-switch" role="group" aria-label="Pilih bahasa">
-          <button class="language-btn is-active" type="button" data-lang="id" aria-pressed="true">ID</button>
-          <button class="language-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
-        </div>
-        <a class="nav-contact" href="#kontak"><span data-i18n="nav_cta">Hubungi Kami</span><span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <button type="button" id="langToggle" class="btn-lang" aria-label="Ganti bahasa ID / EN">
+          <span class="lang-current" id="langCurrent">ID</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h10M9 3v2m3 4c-2 4-5 6-8 8m1-8c2 3 5 5 8 6" stroke-linecap="round"/><path d="M14 20l4-9 4 9m-6.7-3h5.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="btn btn-solid btn-header" data-wa href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-2.92-.61-2.27-1.02-3.7-3.4-3.81-3.56-.11-.16-.91-1.26-.86-2.39.05-1.13.65-1.67.88-1.9.23-.23.48-.28.64-.28h.46c.15 0 .35-.06.54.43.2.51.68 1.78.74 1.9.06.13.1.28.01.44-.09.16-.16.26-.31.42-.16.16-.33.35-.24.65.09.3.5.98 1.08 1.58.74.78 1.37 1.03 1.66 1.15.29.12.46.1.63-.06.17-.16.65-.7.82-.94.17-.24.35-.2.58-.11.24.09 1.5.73 1.76.86.26.13.43.2.5.31.06.11.06.65-.18 1.33z"/></svg>
+          <span data-i18n="headerCta">Konsultasi Gratis</span>
+        </a>
+        <button type="button" class="nav-burger" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="beranda">
-      <div class="hero-copy">
-        <div class="hero-copy-inner">
-          <p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="hero_eyebrow">JELAJAHI KEINDAHAN NUSANTARA</span></p>
-          <h1 data-i18n="hero_title">Perjalanan hebat.<br><em>Cerita yang melekat.</em></h1>
-          <p class="hero-lead" data-i18n="hero_desc">Temukan sudut-sudut istimewa Indonesia melalui perjalanan yang dirancang dengan cermat, terasa personal, dan penuh makna.</p>
-          <div class="hero-actions">
-            <a href="#paket" class="btn btn-primary"><span data-i18n="hero_primary">Jelajahi Paket</span><span class="btn-arrow" aria-hidden="true">↗</span></a>
-            <a href="#tentang" class="btn btn-outline"><span data-i18n="hero_secondary">Kenali LokaRaya</span><span class="btn-arrow" aria-hidden="true">→</span></a>
+  <main>
+
+    <!-- ============ 1. BERANDA TRAVEL ============ -->
+    <section class="hero" id="beranda-travel">
+      <picture class="hero-media">
+        <img src="assets/images/hero-pad.webp" alt="Panorama Bukit Pulau Padar saat matahari terbit, Teluk Komodo, Nusantara" fetchpriority="high" data-i18n-alt="altHero">
+      </picture>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-annot reveal" data-i18n="heroAnnot">Operator lokal sejak 2014 — kantor di Kalimantan Tengah, jangkauan seluruh Nusantara</p>
+        <h1 class="hero-title reveal">
+          <span data-i18n="heroTitle1">Jelajah Nusantara</span>
+          <em data-i18n="heroTitle2">tanpa repot.</em>
+        </h1>
+        <p class="hero-lead reveal" data-i18n="heroLead">Kami merancang perjalanan private dan grup ke pulau, candi, dan kampung budaya terbaik Indonesia — dengan itinerary jelas, harga transparan, dan pemandu yang benar-benar mengenal tanahnya.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-solid" data-wa href="#" target="_blank" rel="noopener" data-i18n="heroCta1">Rancang Trip Saya</a>
+          <a class="btn btn-ghost" href="#paket-perjalanan" data-i18n="heroCta2">Lihat Paket Perjalanan</a>
+        </div>
+
+        <div class="hero-stats reveal" aria-label="Pencapaian (contoh angka)">
+          <div class="stat">
+            <span class="stat-num counter" data-target="11">0</span>
+            <span class="stat-suffix" data-i18n="statYears">tahun mengantar tamu</span>
           </div>
-          <div class="hero-points">
-            <div><span class="point-icon">✳</span><span data-i18n="hero_point_1">Pemandu lokal</span></div>
-            <div><span class="point-icon">⌖</span><span data-i18n="hero_point_2">Rute fleksibel</span></div>
-            <div><span class="point-icon">◇</span><span data-i18n="hero_point_3">Harga transparan</span></div>
+          <div class="stat">
+            <span class="stat-num counter" data-target="40">0</span><span class="stat-plus">+</span>
+            <span class="stat-suffix" data-i18n="statDest">destinasi terpetakan</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num counter" data-target="97">0</span><span class="stat-plus">%</span>
+            <span class="stat-suffix" data-i18n="statRate">tamu merekomendasikan</span>
+          </div>
+          <p class="stat-note" data-i18n="statNote">* Angka pencapaian adalah contoh ilustrasi demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. TENTANG OPERATOR ============ -->
+    <section class="about section" id="tentang-operator">
+      <div class="wrap narrow">
+        <p class="sec-annot reveal"><span class="idx">01</span><span data-i18n="aboutAnnot">Tentang Operator</span></p>
+        <h2 class="sec-title reveal" data-i18n="aboutTitle">Perjalanan yang dirancang oleh orang yang tinggal di tanahnya.</h2>
+
+        <div class="about-band">
+          <figure class="about-photo reveal">
+            <img src="assets/images/about-operator.webp" alt="Perahu tradisional Indonesia bersandar di pantai tropis" loading="lazy" data-i18n-alt="altAbout">
+            <figcaption class="photo-note" data-i18n="aboutPhotoNote">Perahu tamu kami di Teluk Kiluan — foto dokumentasi (contoh)</figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="reveal" data-i18n="aboutP1"><strong>Rantau Raya</strong> adalah operator perjalanan lokal yang berdiri sejak 2014. Kami mulai dari satu perahu dan satu keyakinan: tamu layak melihat Nusantara sebagaimana yang kami lihat setiap hari — bukan lewat kaca bus.</p>
+            <p class="reveal" data-i18n="aboutP2">Hari ini tim kami terdiri dari pemandu bersertifikat HPI, perencana trip, dan nakhoda yang tumbuh di pulau-pulau yang mereka antarkan. Setiap rute diuji sendiri sebelum dijual, dan setiap trip memakai supplier lokal yang kami kenal pribadi.</p>
+            <p class="reveal" data-i18n="aboutP3">Kami mengkhususkan diri pada trip kecil — maksimal 12 tamu — agar perjalanan tetap personal, fleksibel, dan ringan bagi lingkungan setempat.</p>
+            <ul class="about-commit reveal">
+              <li><span class="tick" aria-hidden="true">—</span><span data-i18n="commit1">Harga transparan: tidak ada biaya tersembunyi di tengah jalan.</span></li>
+              <li><span class="tick" aria-hidden="true">—</span><span data-i18n="commit2">Pemandu lokal bersertifikat, berbahasa Indonesia &amp; Inggris.</span></li>
+              <li><span class="tick" aria-hidden="true">—</span><span data-i18n="commit3">Komitmen wisata bertanggung jawab: supplier lokal, sampah pulang bareng.</span></li>
+            </ul>
+            <div class="about-cta reveal">
+              <a class="link-arrow" data-wa href="#" target="_blank" rel="noopener"><span data-i18n="aboutCta">Ngobrol langsung dengan founder</span><span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="hero-image">
-        <img src="assets/images/01-hero-temple-lake.webp" alt="Pura di tepi danau dengan pegunungan sebagai latar di Bali" width="1600" height="1100" fetchpriority="high">
-        <div class="hero-image-gradient"></div>
-        <div class="hero-image-caption"><span data-i18n="hero_image_kicker">DESTINASI PILIHAN</span><strong>Bali, Indonesia</strong><small data-i18n="hero_image_note">Budaya, alam, dan ketenangan dalam satu perjalanan.</small></div>
-        <div class="image-index"><span>01</span><i></i><span>10</span></div>
-        <div class="hero-vertical-note">LOKARAYA TOUR <b>·</b> EXPLORE MORE, LIVE BETTER</div>
-      </div>
-      <div class="hero-bottomline"><span data-i18n="hero_bottom">Perjalanan dimulai dari rasa ingin tahu.</span><a href="#tentang"><span data-i18n="scroll_label">GULIR UNTUK MENJELAJAH</span><b>↓</b></a></div>
-    </section>
 
-    <!-- TRUST STRIP -->
-    <section class="trust-strip container" aria-label="Keunggulan LokaRaya Tour">
-      <div class="trust-item"><span class="trust-icon">⌖</span><div><strong data-i18n="trust_1_title">Destinasi pilihan</strong><small data-i18n="trust_1_desc">Tempat yang layak dikenang</small></div></div>
-      <div class="trust-item"><span class="trust-icon">✳</span><div><strong data-i18n="trust_2_title">Pemandu profesional</strong><small data-i18n="trust_2_desc">Ramah dan mengenal lokalitas</small></div></div>
-      <div class="trust-item"><span class="trust-icon">◇</span><div><strong data-i18n="trust_3_title">Harga transparan</strong><small data-i18n="trust_3_desc">Rincian jelas sejak awal</small></div></div>
-      <div class="trust-item"><span class="trust-icon">↗</span><div><strong data-i18n="trust_4_title">Rencana fleksibel</strong><small data-i18n="trust_4_desc">Disesuaikan dengan perjalanan Anda</small></div></div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about-section" id="tentang">
-      <div class="container about-grid">
-        <div class="about-visual reveal">
-          <img src="assets/images/10-hidden-cove.webp" alt="Teluk biru tersembunyi di antara tebing hijau Nusa Penida" width="1200" height="800" loading="lazy">
-          <div class="about-photo-label"><span>DISCOVER INDONESIA</span><strong data-i18n="about_photo_label">Alam yang memanggil untuk dijelajahi.</strong></div>
-          <span class="about-photo-number">01 / 10</span>
-        </div>
-        <div class="about-copy reveal">
-          <p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="about_eyebrow">TENTANG LOKARAYA</span></p>
-          <h2 data-i18n="about_title">Bukan hanya tempat yang dituju. <em>Tetapi rasa yang dibawa pulang.</em></h2>
-          <p class="body-copy" data-i18n="about_desc">LokaRaya Tour adalah konsep layanan perjalanan untuk membantu Anda mengenal Indonesia dengan lebih dekat. Dari lanskap alam hingga kekayaan budaya, setiap rencana disusun agar perjalanan terasa nyaman, terarah, dan sesuai minat Anda.</p>
-          <p class="body-copy body-copy-muted" data-i18n="about_desc_2">Kami mengutamakan komunikasi yang jelas, pilihan perjalanan yang fleksibel, serta perhatian pada detail dari awal perencanaan hingga hari kepulangan.</p>
-          <a class="underlined-link" href="#kontak"><span data-i18n="about_cta">Ceritakan rencana perjalanan Anda</span><b>↗</b></a>
-          <div class="about-note"><span class="about-note-mark">✳</span><span data-i18n="about_note">Dari perjalanan singkat hingga petualangan lintas pulau, mulai dari rencana yang tepat.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHY US -->
-    <section class="why-section section section-dark">
-      <div class="container">
-        <div class="section-heading heading-light reveal">
-          <div><p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="why_eyebrow">ALASAN UNTUK BERANGKAT</span></p><h2 data-i18n="why_title">Lebih dekat dengan tempat.<br><em>Lebih dekat dengan ceritanya.</em></h2></div>
-          <p data-i18n="why_intro">Perjalanan yang baik dimulai dari persiapan yang matang. Kami membantu menyatukan tujuan, waktu, dan pengalaman yang ingin Anda rasakan.</p>
-        </div>
-        <div class="why-grid">
-          <article class="why-card reveal"><span class="why-no">01</span><span class="why-icon">⌖</span><h3 data-i18n="why_1_title">Pemandu yang mengenal tempat</h3><p data-i18n="why_1_desc">Dapatkan konteks lokal, rekomendasi, dan wawasan yang membuat kunjungan lebih berarti.</p></article>
-          <article class="why-card reveal"><span class="why-no">02</span><span class="why-icon">✳</span><h3 data-i18n="why_2_title">Itinerary sesuai ritme Anda</h3><p data-i18n="why_2_desc">Atur tempo perjalanan, aktivitas, dan waktu bebas sesuai kebutuhan rombongan.</p></article>
-          <article class="why-card reveal"><span class="why-no">03</span><span class="why-icon">◇</span><h3 data-i18n="why_3_title">Rincian biaya yang jelas</h3><p data-i18n="why_3_desc">Ketahui layanan yang termasuk dan yang belum termasuk sebelum menyetujui perjalanan.</p></article>
-          <article class="why-card reveal"><span class="why-no">04</span><span class="why-icon">↗</span><h3 data-i18n="why_4_title">Dukungan sebelum berangkat</h3><p data-i18n="why_4_desc">Diskusikan pertanyaan dan kebutuhan khusus agar persiapan perjalanan lebih nyaman.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ITINERARY -->
-    <section class="itinerary-section section" id="itinerary">
-      <div class="container itinerary-layout">
-        <div class="itinerary-intro reveal">
-          <p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="itinerary_eyebrow">CONTOH RUTE PERJALANAN</span></p>
-          <h2 data-i18n="itinerary_title">Empat hari.<br><em>Beragam sisi Bali.</em></h2>
-          <p class="body-copy" data-i18n="itinerary_desc">Lihat contoh perjalanan yang memadukan suasana budaya, alam Ubud, pesisir, dan waktu untuk menikmati Bali dengan santai.</p>
-          <div class="itinerary-facts"><div><strong>04</strong><span data-i18n="itinerary_days">HARI PERJALANAN</span></div><i></i><div><strong>03</strong><span data-i18n="itinerary_themes">TEMA PENGALAMAN</span></div></div>
-          <a href="#paket" class="btn btn-dark"><span data-i18n="itinerary_cta">Lihat paket perjalanan</span><span class="btn-arrow">↗</span></a>
-        </div>
-        <div class="itinerary-content reveal">
-          <div class="itinerary-topline"><span data-i18n="itinerary_top">RANGKAIAN PERJALANAN</span><span data-i18n="itinerary_duration">4 HARI / 3 MALAM</span></div>
-          <div class="itinerary-list" id="itineraryList">
-            <article class="itinerary-item is-open">
-              <button class="itinerary-trigger" type="button" aria-expanded="true"><span class="day-number">01</span><span class="day-title"><strong data-i18n="day1_title">Kedatangan & suasana Bali</strong><small data-i18n="day1_sub">Penjemputan · Check-in · Waktu bebas</small></span><span class="day-plus" aria-hidden="true">+</span></button>
-              <div class="itinerary-panel"><div class="day-detail"><p data-i18n="day1_desc">Penjemputan di bandara, perjalanan menuju penginapan, dan waktu santai untuk menikmati suasana sekitar.</p><span>09.00 — 18.00</span></div><img src="assets/images/02-ulun-danu-temple.webp" alt="Pura Ulun Danu di Bali" loading="lazy" width="1200" height="800"></div>
-            </article>
-            <article class="itinerary-item">
-              <button class="itinerary-trigger" type="button" aria-expanded="false"><span class="day-number">02</span><span class="day-title"><strong data-i18n="day2_title">Budaya & hijau Ubud</strong><small data-i18n="day2_sub">Pura · Sawah · Air terjun</small></span><span class="day-plus" aria-hidden="true">+</span></button>
-              <div class="itinerary-panel"><div class="day-detail"><p data-i18n="day2_desc">Jelajahi kekayaan budaya, lanskap sawah, dan alam Ubud dalam satu hari yang seimbang.</p><span>08.00 — 17.00</span></div><img src="assets/images/08-forest-waterfall.webp" alt="Air terjun di tengah hutan tropis" loading="lazy" width="1200" height="800"></div>
-            </article>
-            <article class="itinerary-item">
-              <button class="itinerary-trigger" type="button" aria-expanded="false"><span class="day-number">03</span><span class="day-title"><strong data-i18n="day3_title">Panorama pesisir & pulau</strong><small data-i18n="day3_sub">Pantai · Tebing · Laut biru</small></span><span class="day-plus" aria-hidden="true">+</span></button>
-              <div class="itinerary-panel"><div class="day-detail"><p data-i18n="day3_desc">Nikmati pemandangan laut, teluk berair jernih, dan waktu untuk mengabadikan momen perjalanan.</p><span>08.30 — 17.30</span></div><img src="assets/images/06-nusa-penida.webp" alt="Pantai dan tebing Nusa Penida" loading="lazy" width="1200" height="800"></div>
-            </article>
-            <article class="itinerary-item">
-              <button class="itinerary-trigger" type="button" aria-expanded="false"><span class="day-number">04</span><span class="day-title"><strong data-i18n="day4_title">Waktu bebas & kepulangan</strong><small data-i18n="day4_sub">Oleh-oleh · Check-out · Transfer</small></span><span class="day-plus" aria-hidden="true">+</span></button>
-              <div class="itinerary-panel"><div class="day-detail"><p data-i18n="day4_desc">Nikmati waktu terakhir untuk membeli oleh-oleh sebelum transfer menuju bandara.</p><span>08.00 — Selesai</span></div><img src="assets/images/04-tropical-beach.webp" alt="Pantai tropis berpasir putih" loading="lazy" width="1200" height="800"></div>
-            </article>
-          </div>
-          <p class="itinerary-disclaimer" data-i18n="itinerary_disclaimer">*Rute ini adalah contoh. Urutan destinasi dapat disesuaikan dengan cuaca, ketersediaan, dan kebutuhan peserta.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PACKAGES -->
-    <section class="packages-section section" id="paket">
-      <div class="container">
-        <div class="section-heading packages-heading reveal">
-          <div><p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="packages_eyebrow">PILIH CARA MENJELAJAH</span></p><h2 data-i18n="packages_title">Temukan perjalanan<br><em>yang terasa milik Anda.</em></h2></div>
-          <p data-i18n="packages_desc">Paket berikut merupakan contoh penawaran. Durasi, destinasi, fasilitas, dan harga akhir perlu dikonfirmasi sesuai tanggal serta jumlah peserta.</p>
-        </div>
-        <div class="package-grid">
-          <article class="package-card reveal">
-            <div class="package-image"><img src="assets/images/03-mountain-panorama.webp" alt="Pegunungan dan danau di Indonesia" loading="lazy" width="1200" height="800"><span class="package-tag" data-i18n="package_tag_1">SINGKAT & SANTAI</span></div>
-            <div class="package-body"><div class="package-meta"><span data-i18n="package_1_type">JELAJAH BALI</span><span>3D / 2N</span></div><h3 data-i18n="package_1_title">Bali Essentials</h3><p data-i18n="package_1_desc">Pilihan untuk menikmati destinasi utama dengan tempo yang santai.</p><div class="package-bottom"><div><small data-i18n="price_from">Contoh harga mulai</small><strong>Rp2.500.000<small data-i18n="per_person"> / orang</small></strong></div><a href="#kontak" class="package-link" data-package="Bali Essentials" aria-label="Tanyakan paket Bali Essentials">↗</a></div></div>
+        <div class="edge-grid reveal" aria-label="Keunggulan operator">
+          <article class="edge-card">
+            <span class="edge-idx" aria-hidden="true">01</span>
+            <h3 data-i18n="edge1Title">Trip kecil, maksimal 12 tamu</h3>
+            <p data-i18n="edge1Body">Grup kecil berarti jadwal melentur, antrian foto tidak panjang, dan pemandu sempat mengobrol dengan setiap tamu.</p>
           </article>
-          <article class="package-card package-featured reveal">
-            <div class="package-image"><img src="assets/images/05-island-adventure.webp" alt="Wisatawan menikmati pemandangan alam dari bukit" loading="lazy" width="1200" height="800"><span class="package-tag" data-i18n="package_tag_2">PILIHAN PETUALANGAN</span></div>
-            <div class="package-body"><div class="package-meta"><span data-i18n="package_2_type">ALAM & BUDAYA</span><span>4D / 3N</span></div><h3 data-i18n="package_2_title">Island Explorer</h3><p data-i18n="package_2_desc">Perpaduan pengalaman budaya, lanskap hijau, dan pesisir pilihan.</p><div class="package-bottom"><div><small data-i18n="price_from">Contoh harga mulai</small><strong>Rp4.200.000<small data-i18n="per_person"> / orang</small></strong></div><a href="#kontak" class="package-link" data-package="Island Explorer" aria-label="Tanyakan paket Island Explorer">↗</a></div></div>
+          <article class="edge-card">
+            <span class="edge-idx" aria-hidden="true">02</span>
+            <h3 data-i18n="edge2Title">Rute diuji sebelum dijual</h3>
+            <p data-i18n="edge2Body">Setiap jalur — termasuk jam perahu dan titik istirahat — dijajak tim sendiri lebih dulu, jadi tak ada kejutan buruk.</p>
           </article>
-          <article class="package-card reveal">
-            <div class="package-image"><img src="assets/images/07-komodo-dragon.webp" alt="Komodo di habitat alaminya" loading="lazy" width="1200" height="800"><span class="package-tag" data-i18n="package_tag_3">EKSPLORASI LEBIH JAUH</span></div>
-            <div class="package-body"><div class="package-meta"><span data-i18n="package_3_type">PETUALANGAN NUSANTARA</span><span>5D / 4N</span></div><h3 data-i18n="package_3_title">Beyond the Islands</h3><p data-i18n="package_3_desc">Inspirasi perjalanan lintas destinasi untuk pengalaman yang lebih luas.</p><div class="package-bottom"><div><small data-i18n="price_from">Contoh harga mulai</small><strong>Rp6.800.000<small data-i18n="per_person"> / orang</small></strong></div><a href="#kontak" class="package-link" data-package="Beyond the Islands" aria-label="Tanyakan paket Beyond the Islands">↗</a></div></div>
+          <article class="edge-card">
+            <span class="edge-idx" aria-hidden="true">03</span>
+            <h3 data-i18n="edge3Title">Harga jujur di muka</h3>
+            <p data-i18n="edge3Body">Rincian biaya ditulis jelas di tiap paket. Yang tak termasuk pun kami sebut — bukan disembunyikan.</p>
+          </article>
+          <article class="edge-card">
+            <span class="edge-idx" aria-hidden="true">04</span>
+            <h3 data-i18n="edge4Title">Darurat 24/7 selama trip</h3>
+            <p data-i18n="edge4Body">Nomor darurat aktif sejak Anda mendarat sampai pulang. Mobil cadangan dan mitra klinik siap di tiap kota rute.</p>
           </article>
         </div>
-        <div class="custom-trip reveal"><div><span class="custom-icon">✳</span><div><strong data-i18n="custom_title">Punya rencana perjalanan sendiri?</strong><p data-i18n="custom_desc">Ceritakan destinasi, tanggal, dan gaya perjalanan yang Anda inginkan. Kami bantu susun opsi yang sesuai.</p></div></div><a href="#kontak" class="btn btn-outline-light"><span data-i18n="custom_cta">Rancang perjalanan khusus</span><span class="btn-arrow">↗</span></a></div>
-        <p class="price-note" data-i18n="price_note">*Harga di atas hanya ilustrasi desain, bukan penawaran resmi. Perbarui harga dan fasilitas sebelum website dipublikasikan.</p>
       </div>
     </section>
 
-    <!-- GALLERY -->
-    <section class="gallery-section section" id="galeri">
-      <div class="container">
-        <div class="section-heading gallery-heading reveal">
-          <div><p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="gallery_eyebrow">POTONGAN KEINDAHAN NUSANTARA</span></p><h2 data-i18n="gallery_title">Momen indah,<br><em>di setiap perjalanan.</em></h2></div>
-          <p data-i18n="gallery_desc">Dari danau pegunungan hingga pesisir tropis, biarkan tiap tempat memberi alasan baru untuk menjelajah.</p>
-        </div>
-        <div class="masonry-gallery">
-          <button class="gallery-tile tile-tall reveal" type="button" data-full="assets/images/09-borobudur-sunrise.webp" data-alt-id="Candi Borobudur pada suasana matahari terbit" data-alt-en="Borobudur Temple at sunrise"><img src="assets/images/09-borobudur-sunrise.webp" alt="Candi Borobudur pada suasana matahari terbit" loading="lazy"><span class="gallery-caption"><small>01 / CULTURE</small><strong data-i18n="gallery_1">Warisan Nusantara</strong></span><span class="gallery-open">↗</span></button>
-          <button class="gallery-tile tile-wide reveal" type="button" data-full="assets/images/06-nusa-penida.webp" data-alt-id="Teluk dan tebing Nusa Penida" data-alt-en="Nusa Penida bay and cliffs"><img src="assets/images/06-nusa-penida.webp" alt="Teluk dan tebing Nusa Penida" loading="lazy"><span class="gallery-caption"><small>02 / COAST</small><strong data-i18n="gallery_2">Pesisir biru</strong></span><span class="gallery-open">↗</span></button>
-          <button class="gallery-tile tile-normal reveal" type="button" data-full="assets/images/08-forest-waterfall.webp" data-alt-id="Air terjun di hutan tropis" data-alt-en="Waterfall in a tropical forest"><img src="assets/images/08-forest-waterfall.webp" alt="Air terjun di hutan tropis" loading="lazy"><span class="gallery-caption"><small>03 / NATURE</small><strong data-i18n="gallery_3">Teduh alam</strong></span><span class="gallery-open">↗</span></button>
-          <button class="gallery-tile tile-normal reveal" type="button" data-full="assets/images/04-tropical-beach.webp" data-alt-id="Pantai tropis dengan pasir putih dan pohon kelapa" data-alt-en="Tropical white sand beach with palm trees"><img src="assets/images/04-tropical-beach.webp" alt="Pantai tropis dengan pasir putih dan pohon kelapa" loading="lazy"><span class="gallery-caption"><small>04 / ESCAPE</small><strong data-i18n="gallery_4">Waktu untuk jeda</strong></span><span class="gallery-open">↗</span></button>
-          <button class="gallery-tile tile-wide reveal" type="button" data-full="assets/images/03-mountain-panorama.webp" data-alt-id="Panorama gunung dan lembah hijau" data-alt-en="Mountain panorama and green valley"><img src="assets/images/03-mountain-panorama.webp" alt="Panorama gunung dan lembah hijau" loading="lazy"><span class="gallery-caption"><small>05 / HIGHLAND</small><strong data-i18n="gallery_5">Bentang pegunungan</strong></span><span class="gallery-open">↗</span></button>
-          <button class="gallery-tile tile-normal reveal" type="button" data-full="assets/images/05-island-adventure.webp" data-alt-id="Wisatawan menikmati petualangan alam" data-alt-en="Traveller enjoying an outdoor adventure"><img src="assets/images/05-island-adventure.webp" alt="Wisatawan menikmati petualangan alam" loading="lazy"><span class="gallery-caption"><small>06 / ADVENTURE</small><strong data-i18n="gallery_6">Langkah baru</strong></span><span class="gallery-open">↗</span></button>
-        </div>
-      </div>
-    </section>
+    <!-- ============ 3. DESTINASI WISATA (+ detail) ============ -->
+    <section class="destinasi section section-alt" id="destinasi-wisata">
+      <div class="wrap">
+        <p class="sec-annot reveal"><span class="idx">02</span><span data-i18n="destAnnot">Destinasi Wisata</span></p>
+        <h2 class="sec-title reveal" data-i18n="destTitle">Tiga arah perjalanan yang paling sering diminta tamu kami.</h2>
+        <p class="sec-sub reveal" data-i18n="destSub">Semua rute di bawah bisa dipadupadankan. Klik “Detail rute” untuk melihat highlight, durasi ideal, akses, dan tips di lokasi.</p>
 
-    <!-- TESTIMONIAL -->
-    <section class="testimonial-section section section-dark" id="testimoni">
-      <div class="container testimonial-layout">
-        <div class="testimonial-intro reveal"><p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="testi_eyebrow">CERITA SETELAH PERJALANAN</span></p><h2 data-i18n="testi_title">Kenangan baik<br><em>layak dibagikan.</em></h2><p data-i18n="testi_desc">Bagian ini disiapkan untuk menampilkan pengalaman nyata dari pelanggan LokaRaya Tour.</p><div class="slider-controls"><button type="button" id="testimonialPrev" aria-label="Ulasan sebelumnya">←</button><span id="testimonialCount">01 / 03</span><button type="button" id="testimonialNext" aria-label="Ulasan berikutnya">→</button></div></div>
-        <div class="testimonial-stage reveal" aria-live="polite">
-          <div class="quote-mark">“</div>
-          <div class="testimonial-slides" id="testimonialSlides">
-            <article class="testimonial-slide is-active"><p data-i18n="testi_1_quote">Pengalaman perjalanan yang menyenangkan dimulai dari rencana yang jelas. Tambahkan ulasan asli pelanggan Anda di bagian ini.</p><div class="testimonial-person"><span class="person-avatar">LR</span><span><strong data-i18n="testi_1_name">Nama pelanggan</strong><small data-i18n="testi_1_meta">Contoh tampilan ulasan</small></span></div></article>
-            <article class="testimonial-slide"><p data-i18n="testi_2_quote">Ceritakan pengalaman pelanggan tentang pemandu, destinasi, kenyamanan, dan hal yang paling berkesan selama perjalanan.</p><div class="testimonial-person"><span class="person-avatar">LR</span><span><strong data-i18n="testi_2_name">Nama pelanggan</strong><small data-i18n="testi_2_meta">Contoh tampilan ulasan</small></span></div></article>
-            <article class="testimonial-slide"><p data-i18n="testi_3_quote">Gunakan bagian ini untuk menampilkan cerita autentik yang telah mendapat izin dari pelanggan.</p><div class="testimonial-person"><span class="person-avatar">LR</span><span><strong data-i18n="testi_3_name">Nama pelanggan</strong><small data-i18n="testi_3_meta">Contoh tampilan ulasan</small></span></div></article>
+        <div class="dest-grid">
+          <article class="dest-card reveal">
+            <figure class="dest-photo">
+              <img src="assets/images/dest-nusa.webp" alt="Karst dan lagun Nusa Penida, Bali dilihat dari udara" loading="lazy" data-i18n-alt="altDestNusa">
+              <span class="dest-badge" data-i18n="destNusaBadge">Pulau &amp; Pantai</span>
+            </figure>
+            <div class="dest-body">
+              <h3>Nusa Penida &amp; Bali Timur</h3>
+              <p class="dest-desc" data-i18n="destNusaDesc">Karst menjulang, lagun biru toska, dan pantai yang masih sepi di sisi timur Bali. Musim terbaik April–Oktober.</p>
+              <div class="dest-meta"><span data-i18n="destNusaMeta">3–4 hari ideal · akses fast boat ±45 mnt</span></div>
+              <button type="button" class="link-arrow dest-detail-btn" data-detail="detail-destinasi"><span data-i18n="destDetailBtn">Detail rute</span><span class="arrow" aria-hidden="true">&darr;</span></button>
+            </div>
+          </article>
+
+          <article class="dest-card reveal">
+            <figure class="dest-photo">
+              <img src="assets/images/dest-borobudur.webp" alt="Candi Borobudur saat matahari terbit berkabut, Jawa Tengah" loading="lazy" data-i18n-alt="altDestBorobudur">
+              <span class="dest-badge" data-i18n="destBoroBadge">Budaya &amp; Sejarah</span>
+            </figure>
+            <div class="dest-body">
+              <h3>Borobudur, Prambanan &amp; Yogyakarta</h3>
+              <p class="dest-desc" data-i18n="destBoroDesc">Sunrise di stupa tertua dunia, keraton, dan kampung batik. Nyaman diajak sepanjang tahun; paling indah Juni–Agustus.</p>
+              <div class="dest-meta"><span data-i18n="destBoroMeta">2–3 hari ideal · akses kereta/pesawat langsung</span></div>
+              <button type="button" class="link-arrow dest-detail-btn" data-detail="detail-destinasi"><span data-i18n="destDetailBtn">Detail rute</span><span class="arrow" aria-hidden="true">&darr;</span></button>
+            </div>
+          </article>
+
+          <article class="dest-card reveal">
+            <figure class="dest-photo">
+              <img src="assets/images/dest-lombok.webp" alt="Garis pantai Lombok dengan air laut bening dilihat dari udara" loading="lazy" data-i18n-alt="altDestLombok">
+              <span class="dest-badge" data-i18n="destLombokBadge">Pulau &amp; Pantai</span>
+            </figure>
+            <div class="dest-body">
+              <h3>Lombok &amp; Gili Trawangan</h3>
+              <p class="dest-desc" data-i18n="destLombokDesc">Rinjani yang tenang, pantai selatan berpasir putih, dan tiga pulau kecil tanpa kendaraan bermotor. Musim terbaik Mei–September.</p>
+              <div class="dest-meta"><span data-i18n="destLombokMeta">4–5 hari ideal · akses pesawat langsung</span></div>
+              <button type="button" class="link-arrow dest-detail-btn" data-detail="detail-destinasi"><span data-i18n="destDetailBtn">Detail rute</span><span class="arrow" aria-hidden="true">&darr;</span></button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Detail Destinasi (dikelompokkan di bawah menu Destinasi) -->
+        <div class="detail-block reveal" id="detail-destinasi">
+          <h3 class="detail-title" data-i18n="detailDestTitle">Detail Destinasi — highlight, akses, dan tips</h3>
+          <div class="detail-cols">
+            <article class="detail-col">
+              <h4>Nusa Penida &amp; Bali Timur</h4>
+              <ul>
+                <li data-i18n="ddNusa1">Highlight: Kelingking, Diamond Beach, Blue Lagoon.</li>
+                <li data-i18n="ddNusa2">Aktivitas: snorkeling Manta Point, sunrise 05.30.</li>
+                <li data-i18n="ddNusa3">Durasi kunjungan: 3 hari 2 malam.</li>
+                <li data-i18n="ddNusa4">Akses: fast boat dari Sanur (±45 menit).</li>
+                <li data-i18n="ddNusa5">Tips: jalur karst berbatu — pakai sepatu trekking ringan.</li>
+              </ul>
+            </article>
+            <article class="detail-col">
+              <h4>Borobudur &amp; Yogyakarta</h4>
+              <ul>
+                <li data-i18n="ddBoro1">Highlight: sunrise Borobudur, Prambanan, Malioboro.</li>
+                <li data-i18n="ddBoro2">Aktivitas: kelas batik, kuliner malam, keraton.</li>
+                <li data-i18n="ddBoro3">Durasi kunjungan: 2 hari 1 malam.</li>
+                <li data-i18n="ddBoro4">Akses: kereta/pesawat langsung, parkir candi tersedia.</li>
+                <li data-i18n="ddBoro5">Tips: kuota tiket sunrise terbatas — kami kunci H-14.</li>
+              </ul>
+            </article>
+            <article class="detail-col">
+              <h4>Lombok &amp; Gili</h4>
+              <ul>
+                <li data-i18n="ddLombok1">Highlight: Bukit Merese, Tanjung Aan, Gili Air.</li>
+                <li data-i18n="ddLombok2">Aktivitas: snorkeling dengan penyu, sunset horse-riding.</li>
+                <li data-i18n="ddLombok3">Durasi kunjungan: 4 hari 3 malam.</li>
+                <li data-i18n="ddLombok4">Akses: pesawat ke Lombok, boat cepat antar-gili.</li>
+                <li data-i18n="ddLombok5">Tips: April–Juni laut tenang, terbaik untuk snorkeling.</li>
+              </ul>
+            </article>
           </div>
-          <div class="testimonial-dots" id="testimonialDots"><button class="is-active" type="button" aria-label="Tampilkan ulasan 1"></button><button type="button" aria-label="Tampilkan ulasan 2"></button><button type="button" aria-label="Tampilkan ulasan 3"></button></div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="faq-section section" id="faq">
-      <div class="container faq-layout">
-        <div class="faq-intro reveal"><p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="faq_eyebrow">ADA YANG INGIN DITANYAKAN?</span></p><h2 data-i18n="faq_title">Hal yang perlu<br><em>Anda ketahui.</em></h2><p class="body-copy" data-i18n="faq_desc">Temukan jawaban awal untuk pertanyaan yang sering muncul sebelum merencanakan perjalanan.</p><a href="#kontak" class="underlined-link"><span data-i18n="faq_contact">Masih ada pertanyaan? Hubungi kami</span><b>↗</b></a></div>
-        <div class="faq-list reveal">
-          <article class="faq-item is-open"><button class="faq-question" type="button" aria-expanded="true"><span data-i18n="faq_1_q">Bagaimana cara memesan paket wisata?</span><b>+</b></button><div class="faq-answer"><p data-i18n="faq_1_a">Hubungi tim melalui formulir atau WhatsApp. Sampaikan tanggal, jumlah peserta, dan destinasi yang diinginkan. Rincian serta ketersediaan akan dikonfirmasi sebelum pemesanan.</p></div></article>
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="faq_2_q">Apakah itinerary dapat disesuaikan?</span><b>+</b></button><div class="faq-answer"><p data-i18n="faq_2_a">Ya. Rute, tempo perjalanan, dan beberapa aktivitas dapat dibicarakan sesuai waktu, minat, dan kondisi destinasi.</p></div></article>
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="faq_3_q">Apakah harga sudah termasuk tiket pesawat?</span><b>+</b></button><div class="faq-answer"><p data-i18n="faq_3_a">Belum tentu. Setiap penawaran perlu mencantumkan dengan jelas layanan yang termasuk dan tidak termasuk, seperti tiket pesawat, akomodasi, makan, transportasi, dan tiket masuk.</p></div></article>
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="faq_4_q">Apakah tersedia perjalanan privat atau rombongan?</span><b>+</b></button><div class="faq-answer"><p data-i18n="faq_4_a">Pilihan privat maupun rombongan dapat dibahas saat konsultasi. Ketersediaan bergantung pada destinasi, tanggal, dan jumlah peserta.</p></div></article>
-          <article class="faq-item"><button class="faq-question" type="button" aria-expanded="false"><span data-i18n="faq_5_q">Bagaimana ketentuan pembayaran dan pembatalan?</span><b>+</b></button><div class="faq-answer"><p data-i18n="faq_5_a">Ketentuan pembayaran, uang muka, perubahan jadwal, dan pembatalan harus dicantumkan pada penawaran resmi sebelum pelanggan melakukan pembayaran.</p></div></article>
+    <!-- ============ 4. PAKET PERJALANAN (+ itinerary) ============ -->
+    <section class="paket section" id="paket-perjalanan">
+      <div class="wrap">
+        <p class="sec-annot reveal"><span class="idx">03</span><span data-i18n="paketAnnot">Paket Perjalanan</span></p>
+        <h2 class="sec-title reveal" data-i18n="paketTitle">Harga jujur, rincian terbuka.</h2>
+        <p class="sec-sub reveal" data-i18n="paketSub">Tiga paket paling sering dipilih. Semua harga adalah <strong>harga indikatif per orang</strong> untuk grup berjalan — angka contoh demo, final menyesuaikan tanggal dan jumlah tamu.</p>
+
+        <div class="paket-grid">
+          <article class="paket-card reveal">
+            <div class="paket-head">
+              <span class="paket-tag" data-i18n="pk1Tag">Open Trip</span>
+              <h3 data-i18n="pk1Name">Nusa Penida 3D2N</h3>
+              <p class="paket-price"><span class="cur">Rp</span>1.850<span class="unit">K<span data-i18n="perPax">/orang</span></span></p>
+              <p class="paket-min" data-i18n="pk1Min">Beranggar minimal 4 tamu · keberangkatan mingguan</p>
+            </div>
+            <ul class="paket-list">
+              <li class="in" data-i18n="pk1F1">Hotel elegan 1 kamar (termasuk)</li>
+              <li class="in" data-i18n="pk1F2">Fast boat PP &amp; mobil tour (termasuk)</li>
+              <li class="in" data-i18n="pk1F3">Snorkeling 2 spot + dokumentasi (termasuk)</li>
+              <li class="in" data-i18n="pk1F4">Pemandu &amp; tiket masuk (termasuk)</li>
+              <li class="out" data-i18n="pk1F5">Tiket pesawat ke Bali (tidak termasuk)</li>
+            </ul>
+            <a class="btn btn-outline" data-wa href="#" target="_blank" rel="noopener" data-i18n="pk1Cta">Tanya Jadwal</a>
+          </article>
+
+          <article class="paket-card paket-featured reveal">
+            <span class="paket-flag" data-i18n="pkFlag">Paling Dipilih</span>
+            <div class="paket-head">
+              <span class="paket-tag" data-i18n="pk2Tag">Private Trip</span>
+              <h3 data-i18n="pk2Name">Borobudur &amp; Yogyakarta 3D2N</h3>
+              <p class="paket-price"><span class="cur">Rp</span>2.450<span class="unit">K<span data-i18n="perPax">/orang</span></span></p>
+              <p class="paket-min" data-i18n="pk2Min">Berangkat kapan saja · 2–8 tamu</p>
+            </div>
+            <ul class="paket-list">
+              <li class="in" data-i18n="pk2F1">Hotel heritage (termasuk)</li>
+              <li class="in" data-i18n="pk2F2">Sunrise Borobudur + Prambanan (termasuk)</li>
+              <li class="in" data-i18n="pk2F3">Kelas batik &amp; kuliner malam (termasuk)</li>
+              <li class="in" data-i18n="pk2F4">Mobil private + pemandu (termasuk)</li>
+              <li class="out" data-i18n="pk2F5">Makan di luar itinerary (tidak termasuk)</li>
+            </ul>
+            <a class="btn btn-solid" data-wa href="#" target="_blank" rel="noopener" data-i18n="pk2Cta">Kunci Tanggal Saya</a>
+          </article>
+
+          <article class="paket-card reveal">
+            <div class="paket-head">
+              <span class="paket-tag" data-i18n="pk3Tag">Private Trip</span>
+              <h3 data-i18n="pk3Name">Lombok &amp; Gili 4D3N</h3>
+              <p class="paket-price"><span class="cur">Rp</span>3.150<span class="unit">K<span data-i18n="perPax">/orang</span></span></p>
+              <p class="paket-min" data-i18n="pk3Min">Berangkat kapan saja · 2–10 tamu</p>
+            </div>
+            <ul class="paket-list">
+              <li class="in" data-i18n="pk3F1">Resort pantai (termasuk)</li>
+              <li class="in" data-i18n="pk3F2">Island hopping 3 Gili (termasuk)</li>
+              <li class="in" data-i18n="pk3F3">Sunset Bukit Merese (termasuk)</li>
+              <li class="in" data-i18n="pk3F4">Mobil private + pemandu (termasuk)</li>
+              <li class="out" data-i18n="pk3F5">Tiket pesawat ke Lombok (tidak termasuk)</li>
+            </ul>
+            <a class="btn btn-outline" data-wa href="#" target="_blank" rel="noopener" data-i18n="pk3Cta">Minta Penawaran</a>
+          </article>
+        </div>
+        <p class="paket-note reveal" data-i18n="paketNote">Syarat umum: DP 30% mengunci tanggal, pelunasan H-7. Pembatalan H-14 dikembalikan 70%. Semua angka di halaman ini adalah contoh demo.</p>
+
+        <!-- Detail Paket & Itinerary -->
+        <div class="detail-block reveal" id="detail-paket-itinerary">
+          <h3 class="detail-title" data-i18n="itinTitle">Contoh Itinerary — Borobudur &amp; Yogyakarta 3D2N</h3>
+          <ol class="itin-list">
+            <li>
+              <span class="itin-day" data-i18n="itinD1">Hari 1</span>
+              <div>
+                <h4 data-i18n="itinD1t">Jemput &amp; Prambanan</h4>
+                <p data-i18n="itinD1b">Penjemputan stasiun/bandara 09.00 → hotel → Candi Prambanan sore → Malioboro malam.</p>
+              </div>
+            </li>
+            <li>
+              <span class="itin-day" data-i18n="itinD2">Hari 2</span>
+              <div>
+                <h4 data-i18n="itinD2t">Sunrise Borobudur</h4>
+                <p data-i18n="itinD2b">Gerbang candi 04.30 → sunrise &amp; turun stupa → kelas batik siang → keraton sore.</p>
+              </div>
+            </li>
+            <li>
+              <span class="itin-day" data-i18n="itinD3">Hari 3</span>
+              <div>
+                <h4 data-i18n="itinD3t">Kampung Budaya &amp; Antar Jemput</h4>
+                <p data-i18n="itinD3b">Sarapan gudeg → kampung wisata Pentingsari → antar bandara (selesai ±14.00).</p>
+              </div>
+            </li>
+          </ol>
+          <p class="itin-note" data-i18n="itinNote">Akomodasi: hotel heritage kota. Rundown dapat disesuaikan saat konsultasi.</p>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="contact-section section" id="kontak">
-      <div class="container">
-        <div class="contact-heading reveal"><div><p class="eyebrow"><span class="eyebrow-mark"></span><span data-i18n="contact_eyebrow">MULAI RENCANAKAN PERJALANAN</span></p><h2 data-i18n="contact_title">Perjalanan berikutnya<br><em>dimulai dari sini.</em></h2></div><p data-i18n="contact_intro">Ceritakan destinasi yang ingin Anda kunjungi. Kami akan membantu menyiapkan langkah awal untuk perjalanan Anda.</p></div>
-        <div class="contact-grid">
-          <div class="contact-info reveal">
-            <div class="contact-detail"><span class="contact-icon">⌖</span><div><small data-i18n="contact_location_label">LOKASI</small><strong data-i18n="contact_location">Ubud, Bali, Indonesia</strong></div></div>
-            <div class="contact-detail"><span class="contact-icon">◷</span><div><small data-i18n="contact_hours_label">JAM LAYANAN</small><strong data-i18n="contact_hours">Senin – Sabtu, 09.00 – 17.00 WITA</strong></div></div>
-            <div class="contact-detail"><span class="contact-icon">✉</span><div><small data-i18n="contact_email_label">EMAIL CONTOH</small><strong>hello@example.com</strong></div></div>
-            <div class="contact-detail"><span class="contact-icon">↗</span><div><small data-i18n="contact_whatsapp_label">WHATSAPP CONTOH</small><strong>+62 812-3456-7890</strong></div></div>
-            <div class="contact-social"><span data-i18n="follow_label">IKUTI PERJALANAN KAMI</span><div><a href="#kontak" aria-label="Instagram">ig</a><a href="#kontak" aria-label="Facebook">f</a><a href="#kontak" aria-label="YouTube">▶</a><a href="#kontak" aria-label="TikTok">♪</a></div></div>
-            <div class="map-frame"><iframe title="Peta lokasi contoh Ubud, Bali" src="https://www.google.com/maps?q=Ubud%2C%20Bali%2C%20Indonesia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><span data-i18n="map_caption">Lokasi contoh — sesuaikan dengan alamat bisnis.</span></div>
+    <!-- ============ 5. AKTIVITAS & PENGALAMAN (+ transportasi + panduan) ============ -->
+    <section class="aktivitas section section-alt" id="aktivitas-pengalaman">
+      <div class="wrap">
+        <p class="sec-annot reveal"><span class="idx">04</span><span data-i18n="actAnnot">Aktivitas &amp; Pengalaman</span></p>
+        <h2 class="sec-title reveal" data-i18n="actTitle">Yang benar-benar Anda lakukan selama trip.</h2>
+        <p class="sec-sub reveal" data-i18n="actSub">Bukan sekadar “city tour” — ini aktivitas yang kami kerjakan sendiri bersama tamu.</p>
+
+        <div class="act-band">
+          <figure class="act-photo reveal">
+            <img src="assets/images/act-snorkel.webp" alt="Wisatawan snorkeling di perairan jernih Karimunjawa" loading="lazy" data-i18n-alt="altActSnorkel">
+          </figure>
+          <div class="act-copy reveal">
+            <span class="act-idx" aria-hidden="true">01</span>
+            <h3 data-i18n="act1Title">Snorkeling dengan arus tenang</h3>
+            <p data-i18n="act1Body">Titik-titik yang kami pilih dangkal dan terlindung, cocok untuk pemula. Alat, pelampung, dan instruktur pendamping sudah termasuk; dokumentasi underwater kami kirim malam itu juga.</p>
           </div>
-          <form class="contact-form reveal" id="contactForm" novalidate>
-            <div class="form-intro"><strong data-i18n="form_title">Ceritakan rencana Anda</strong><span data-i18n="form_note">Isi detail singkat berikut. Pesan akan disiapkan melalui WhatsApp.</span></div>
-            <div class="form-row"><label><span data-i18n="form_name">Nama lengkap</span><input type="text" name="name" autocomplete="name" required minlength="2" placeholder="Nama Anda" data-i18n-placeholder="form_name_ph"></label><label><span data-i18n="form_email">Email</span><input type="email" name="email" autocomplete="email" required placeholder="nama@email.com" data-i18n-placeholder="form_email_ph"></label></div>
-            <div class="form-row"><label><span data-i18n="form_phone">Nomor WhatsApp</span><input type="tel" name="phone" autocomplete="tel" required placeholder="+62..." data-i18n-placeholder="form_phone_ph"></label><label><span data-i18n="form_interest">Minat perjalanan</span><select name="interest" required><option value="" data-i18n="form_select">Pilih minat</option><option value="Bali" data-i18n="form_opt_1">Wisata Bali</option><option value="Wisata alam" data-i18n="form_opt_2">Wisata alam</option><option value="Wisata budaya" data-i18n="form_opt_3">Wisata budaya</option><option value="Custom trip" data-i18n="form_opt_4">Perjalanan khusus</option></select></label></div>
-            <label><span data-i18n="form_message">Ceritakan rencana perjalanan</span><textarea name="message" rows="5" required minlength="10" placeholder="Destinasi, tanggal, jumlah peserta, dan kebutuhan lainnya..." data-i18n-placeholder="form_message_ph"></textarea></label>
-            <p class="form-error" id="formError" role="alert" aria-live="polite"></p>
-            <button class="btn btn-primary form-submit" type="submit"><span data-i18n="form_submit">Kirim melalui WhatsApp</span><span class="btn-arrow">↗</span></button>
-            <p class="form-privacy" data-i18n="form_privacy">Dengan mengirim formulir, Anda akan diarahkan ke WhatsApp untuk meninjau dan mengirim pesan. Tidak ada data yang disimpan di website ini.</p>
+        </div>
+
+        <div class="act-band band-flip">
+          <figure class="act-photo reveal">
+            <img src="assets/images/act-kuliner.webp" alt="Penjual sate bakar di pasar tradisional Yogyakarta" loading="lazy" data-i18n-alt="altActKuliner">
+          </figure>
+          <div class="act-copy reveal">
+            <span class="act-idx" aria-hidden="true">02</span>
+            <h3 data-i18n="act2Title">Kuliner pasar, bukan restoran turis</h3>
+            <p data-i18n="act2Body">Kami makan di tempat yang sama dengan warga: angkringan, pasar pagi, warung kaki lima. Pemandu menjelaskan tiap hidangan — dan tingkat kepedasan disesuaikan permintaan Anda.</p>
+          </div>
+        </div>
+
+        <div class="act-band">
+          <figure class="act-photo reveal">
+            <img src="assets/images/dest-borobudur.webp" alt="Sunrise berkabut di stupa Candi Borobudur" loading="lazy" data-i18n-alt="altActBorobudur">
+          </figure>
+          <div class="act-copy reveal">
+            <span class="act-idx" aria-hidden="true">03</span>
+            <h3 data-i18n="act3Title">Budaya langsung dari pelakunya</h3>
+            <p data-i18n="act3Body">Kelas batik diajar perajin, ramelan dipandu sesepuh kampung. Anda pulang membawa kain yang Anda sendai warnai sendiri — bukan suvenir cetakan.</p>
+          </div>
+        </div>
+
+        <!-- Transportasi & Akomodasi -->
+        <div class="detail-block reveal" id="transportasi-akomodasi">
+          <h3 class="detail-title" data-i18n="transTitle">Transportasi &amp; Akomodasi</h3>
+          <div class="detail-cols">
+            <article class="detail-col">
+              <h4 data-i18n="transCol1">Transportasi</h4>
+              <ul>
+                <li data-i18n="trans1">Mobil private ber-AC (Avanza–Innova sesuai jumlah tamu).</li>
+                <li data-i18n="trans2">Fast boat berjadwal &amp; boat charter privat.</li>
+                <li data-i18n="trans3">Driver lokal yang paham jalur alternatif.</li>
+              </ul>
+            </article>
+            <article class="detail-col">
+              <h4 data-i18n="transCol2">Akomodasi</h4>
+              <ul>
+                <li data-i18n="trans4">Hotel elegan / heritage / resort pantai sesuai paket.</li>
+                <li data-i18n="trans5">Kamar dibersihkan harian; sarapan termasuk.</li>
+                <li data-i18n="trans6">Upgrade kamar tersedia dengan selisih tarif.</li>
+              </ul>
+            </article>
+            <figure class="detail-photo reveal">
+              <img src="assets/images/akomodasi-resort.webp" alt="Kolam resort tropis dengan gazebo dan palem" loading="lazy" data-i18n-alt="altResort">
+            </figure>
+          </div>
+        </div>
+
+        <!-- Panduan Perjalanan -->
+        <div class="detail-block reveal" id="panduan-perjalanan">
+          <h3 class="detail-title" data-i18n="guideTitle">Panduan Perjalanan — persiapan sebelum berangkat</h3>
+          <div class="guide-grid">
+            <div class="guide-item">
+              <h4 data-i18n="guide1t">Barang bawaan inti</h4>
+              <p data-i18n="guide1b">Sepatu trekking ringan, topi, tabir surya SPF 50, obat pribadi, dan pakaian berlengan panjang untuk masuk candi.</p>
+            </div>
+            <div class="guide-item">
+              <h4 data-i18n="guide2t">Cuaca &amp; musim</h4>
+              <p data-i18n="guide2b">Maret–Oktober umumnya cerah di jalur pulau; November–Februari hujan singkat di sore. Kami kirim prakiraan H-3.</p>
+            </div>
+            <div class="guide-item">
+              <h4 data-i18n="guide3t">Aturan destinasi</h4>
+              <p data-i18n="guide3b">Di kawasan candi berlaku aturan berpakaian; di kawasan konservasi dilarang menyentuh karang dan memberi makan ikan.</p>
+            </div>
+            <div class="guide-item">
+              <h4 data-i18n="guide4t">Keselamatan</h4>
+              <p data-i18n="guide4b">Setiap trip memakai busana pelampung untuk aktivitas air, dan tim kami menyimpan kontak klinik mitra di tiap kota rute.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. GALERI PERJALANAN ============ -->
+    <section class="galeri section" id="galeri-perjalanan">
+      <div class="wrap">
+        <p class="sec-annot reveal"><span class="idx">05</span><span data-i18n="galAnnot">Galeri Perjalanan</span></p>
+        <h2 class="sec-title reveal" data-i18n="galTitle">Potret dari jalan.</h2>
+        <p class="sec-sub reveal" data-i18n="galSub">Klik foto untuk memperbesar. Dokumentasi trip tamu &amp; tim kami.</p>
+
+        <div class="gal-grid" id="galGrid">
+          <figure class="gal-item gal-tall">
+            <img src="assets/images/hero-pad.webp" alt="Pemandangan Pulau Padar dengan teluk berlekuk saat sunrise" loading="lazy" data-i18n-alt="altGal1">
+            <figcaption class="gal-cap"><span data-i18n="gal1Cap">Pulau Padar, NTT</span></figcaption>
+          </figure>
+          <figure class="gal-item">
+            <img src="assets/images/act-snorkel.webp" alt="Snorkeling di air jernih Karimunjawa" loading="lazy" data-i18n-alt="altGal2">
+            <figcaption class="gal-cap"><span data-i18n="gal2Cap">Snorkeling, Jepara</span></figcaption>
+          </figure>
+          <figure class="gal-item">
+            <img src="assets/images/dest-nusa.webp" alt="Karst Nusa Penida dari udara" loading="lazy" data-i18n-alt="altGal3">
+            <figcaption class="gal-cap"><span data-i18n="gal3Cap">Nusa Penida, Bali</span></figcaption>
+          </figure>
+          <figure class="gal-item">
+            <img src="assets/images/act-kuliner.webp" alt="Sate dibakar di pasar tradisional" loading="lazy" data-i18n-alt="altGal4">
+            <figcaption class="gal-cap"><span data-i18n="gal4Cap">Pasar Malam, Yogyakarta</span></figcaption>
+          </figure>
+          <figure class="gal-item">
+            <img src="assets/images/dest-borobudur.webp" alt="Candi Borobudur saat sunrise berkabut" loading="lazy" data-i18n-alt="altGal5">
+            <figcaption class="gal-cap"><span data-i18n="gal5Cap">Borobudur, Jawa Tengah</span></figcaption>
+          </figure>
+          <figure class="gal-item">
+            <img src="assets/images/akomodasi-resort.webp" alt="Kolam resort tropis" loading="lazy" data-i18n-alt="altGal6">
+            <figcaption class="gal-cap"><span data-i18n="gal6Cap">Resort Tamu, Lombok</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="video-embed reveal">
+          <h3 class="video-title" data-i18n="videoTitle">Rasakan suasananya dalam 60 detik</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ" title="Video perjalanan Rantau Raya" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="video-note" data-i18n="videoNote">* Video demo — ganti dengan film profil bisnis Anda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONI (dikelompokkan di menu Galeri) ============ -->
+    <section class="testimoni section section-alt" id="testimoni">
+      <div class="wrap narrow">
+        <p class="sec-annot reveal"><span class="idx">06</span><span data-i18n="testiAnnot">Testimoni</span></p>
+        <h2 class="sec-title reveal" data-i18n="testiTitle">Kata tamu yang sudah berlayar.</h2>
+
+        <div class="testi-slider reveal" id="testiSlider">
+          <div class="testi-track" id="testiTrack">
+            <article class="testi-slide">
+              <p class="testi-quote">“Rute yang direkomendasikan jauh lebih bagus dari yang kami rencanakan sendiri. Pemandunya tahu jam tepat kapan pulau sepi.”</p>
+              <p class="testi-name">Sarah &amp; Dimas</p>
+              <p class="testi-trip">Nusa Penida 3D2N</p>
+            </article>
+            <article class="testi-slide">
+              <p class="testi-quote">“Bawa orang tua 68 tahun tetap nyaman. Ritme perjalanan dilambatkan tanpa perlu kami minta dua kali.”</p>
+              <p class="testi-name">Keluarga Hartono</p>
+              <p class="testi-trip">Borobudur &amp; Yogyakarta 3D2N</p>
+            </article>
+            <article class="testi-slide">
+              <p class="testi-quote">“Harga di brosur = harga di tagihan. Nol biaya siluman. Itu alasan kami pesan trip kedua.”</p>
+              <p class="testi-name">Reza Pratama</p>
+              <p class="testi-trip">Lombok &amp; Gili 4D3N</p>
+            </article>
+          </div>
+          <div class="testi-nav">
+            <button type="button" id="testiPrev" class="testi-arrow" aria-label="Testimoni sebelumnya"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="testi-dots" id="testiDots" role="tablist" aria-label="Pilih testimoni"></div>
+            <button type="button" id="testiNext" class="testi-arrow" aria-label="Testimoni berikutnya"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+        <p class="testi-note reveal" data-i18n="testiNote">* Testimoni di atas adalah contoh untuk keperluan demo.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq section" id="faq">
+      <div class="wrap narrow">
+        <p class="sec-annot reveal"><span class="idx">07</span><span data-i18n="faqAnnot">FAQ</span></p>
+        <h2 class="sec-title reveal" data-i18n="faqTitle">Yang paling sering ditanyakan.</h2>
+
+        <div class="faq-list" id="faqList">
+          <article class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq1q">Berapa minimum orang untuk berangkat?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><p data-i18n="faq1a">Open trip berjalan minimal 4 tamu dan tanggalnya terjadwal; private trip berangkat mulai 2 tamu kapan saja.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq2q">Apakah harga sudah termasuk tiket pesawat?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><p data-i18n="faq2a">Tidak. Semua transportasi di dalam rute sudah termasuk, tetapi tiket pesawat menuju kota awal rute di luar harga paket agar Anda bebas memilih titik naik.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq3q">Bagaimana sistem pembayaran dan pembatalan?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><p data-i18n="faq3a">DP 30% mengunci tanggal, pelunasan H-7 sebelum keberangkatan. Pembatalan H-14 atau lebih dikembalikan 70%; kurang dari itu menyesuaikan kebijakan supplier.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq4q">Apakah trip cocok untuk anak-anak atau lansia?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><p data-i18n="faq4a">Sangat cocok. Ritme private trip bisa dilambatkan, dan kami menyiapkan jalur alternatif tanpa trekking untuk tamu lansia — cukup beri tahu saat konsultasi.</p></div>
+          </article>
+          <article class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span data-i18n="faq5q">Apakah pemandu bisa berbahasa Inggris?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a"><p data-i18n="faq5a">Ya, pemandu kami tersertifikasi dan aktif berbahasa Inggris. Untuk bahasa lain (Mandarin, dll.) kami sediakan pemandu dengan permintaan khusus.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. KONTAK ============ -->
+    <section class="kontak section section-alt" id="kontak">
+      <div class="wrap">
+        <p class="sec-annot reveal"><span class="idx">08</span><span data-i18n="kontakAnnot">Kontak</span></p>
+        <h2 class="sec-title reveal" data-i18n="kontakTitle">Ceritakan trip yang Anda bayangkan.</h2>
+        <p class="sec-sub reveal" data-i18n="kontakSub">Isi formulir singkat ini — pesan otomatis terbuka di WhatsApp kami, siap kirim.</p>
+
+        <div class="kontak-grid">
+          <form class="kontak-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="fNama" data-i18n="fName">Nama</label>
+              <input type="text" id="fNama" name="nama" required autocomplete="name" data-i18n-ph="fNamePh" placeholder="Nama lengkap Anda">
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="fTujuan" data-i18n="fDest">Destinasi yang diminati</label>
+              <select id="fTujuan" name="tujuan" required>
+                <option value="" data-i18n="fDestPh">— Pilih salah satu —</option>
+                <option value="Nusa Penida & Bali Timur">Nusa Penida &amp; Bali Timur</option>
+                <option value="Borobudur & Yogyakarta">Borobudur &amp; Yogyakarta</option>
+                <option value="Lombok & Gili">Lombok &amp; Gili</option>
+                <option value="Custom" data-i18n="fDestCustom">Belum menentu / lainnya</option>
+              </select>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="fTanggal" data-i18n="fDate">Perkiraan tanggal</label>
+              <input type="date" id="fTanggal" name="tanggal">
+            </div>
+            <div class="field">
+              <label for="fJumlah" data-i18n="fPax">Jumlah tamu</label>
+              <input type="number" id="fJumlah" name="jumlah" min="1" max="12" value="2" required>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="field field-full">
+              <label for="fPesan" data-i18n="fMsg">Pesan</label>
+              <textarea id="fPesan" name="pesan" rows="4" data-i18n-ph="fMsgPh" placeholder="Contoh: kami 2 dewasa + 1 anak, suka pantai tenang…"></textarea>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-solid btn-full">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-2.92-.61-2.27-1.02-3.7-3.4-3.81-3.56-.11-.16-.91-1.26-.86-2.39.05-1.13.65-1.67.88-1.9.23-.23.48-.28.64-.28h.46c.15 0 .35-.06.54.43.2.51.68 1.78.74 1.9.06.13.1.28.01.44-.09.16-.16.26-.31.42-.16.16-.33.35-.24.65.09.3.5.98 1.08 1.58.74.78 1.37 1.03 1.66 1.15.29.12.46.1.63-.06.17-.16.65-.7.82-.94.17-.24.35-.2.58-.11.24.09 1.5.73 1.76.86.26.13.43.2.5.31.06.11.06.65-.18 1.33z"/></svg>
+              <span data-i18n="fSubmit">Kirim via WhatsApp</span>
+            </button>
+            <p class="form-ok" id="formOk" hidden data-i18n="fOk">Pesan Anda sudah disiapkan di WhatsApp — tinggal tekan kirim.</p>
           </form>
+
+          <div class="kontak-side">
+            <div class="kontak-cards reveal">
+              <a class="kontak-card" data-wa href="#" target="_blank" rel="noopener">
+                <span class="kc-label" data-i18n="kcWa">WhatsApp</span>
+                <span class="kc-value">+62 812-3456-7890</span>
+              </a>
+              <a class="kontak-card" href="mailto:halo@rantauraya.example.com">
+                <span class="kc-label">Email</span>
+                <span class="kc-value">halo@rantauraya.example.com</span>
+              </a>
+              <a class="kontak-card" href="https://instagram.com/rantauraya.travel" target="_blank" rel="noopener">
+                <span class="kc-label">Instagram</span>
+                <span class="kc-value">@rantauraya.travel</span>
+              </a>
+              <a class="kontak-card" href="https://facebook.com/rantauraya.travel" target="_blank" rel="noopener">
+                <span class="kc-label">Facebook</span>
+                <span class="kc-value">Rantau Raya Travel</span>
+              </a>
+            </div>
+            <div class="kontak-alamat reveal">
+              <span class="kc-label" data-i18n="kcAddr">Kantor</span>
+              <p data-i18n="kcAddrValue">Jl. Cendana Raya No. 12, Palangka Raya, Kalimantan Tengah 73111 · Senin–Sabtu 08.00–18.00 WIB</p>
+            </div>
+            <div class="map-frame reveal">
+              <iframe src="https://www.google.com/maps?q=Palangka%20Raya%2C%20Kalimantan%20Tengah&output=embed" title="Lokasi kantor Rantau Raya di Google Maps" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-main">
-      <div class="footer-brand"><a class="brand brand-light" href="#beranda"><span class="brand-symbol"><svg viewBox="0 0 52 52" fill="none"><path d="M4 39 20.4 15.5 27.1 25l6.2-8.1L48 39H4Z" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"/><path d="m12 39 8.2-11.7 6.8 8 6.7-8.9L42 39" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 44h36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span><span class="brand-name"><strong>LokaRaya</strong><small>TOUR</small></span></a><p data-i18n="footer_tagline">Jelajahi lebih jauh. Hidupkan cerita.</p></div>
-      <div class="footer-nav"><span data-i18n="footer_explore">JELAJAHI</span><a href="#tentang" data-i18n="nav_about">Tentang Kami</a><a href="#itinerary" data-i18n="nav_itinerary">Itinerary</a><a href="#paket" data-i18n="nav_packages">Paket Wisata</a><a href="#galeri" data-i18n="nav_gallery">Galeri</a></div>
-      <div class="footer-nav"><span data-i18n="footer_help">BANTUAN</span><a href="#faq" data-i18n="nav_faq">FAQ</a><a href="#kontak" data-i18n="nav_contact">Kontak</a><a href="#kontak" data-i18n="footer_terms">Syarat & Ketentuan</a><a href="#kontak" data-i18n="footer_privacy">Kebijakan Privasi</a></div>
-      <div class="footer-contact"><span data-i18n="footer_contact">HUBUNGI</span><strong>+62 812-3456-7890</strong><strong>hello@example.com</strong><a href="#kontak" class="footer-cta" data-i18n="footer_cta">Rencanakan perjalanan ↗</a></div>
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#beranda-travel" aria-label="Rantau Raya — kembali ke atas">
+          <span class="brand-mark brand-mark-invert" aria-hidden="true">RR</span>
+          <span class="brand-word">
+            <span class="brand-name">Rantau Raya</span>
+            <span class="brand-tag" data-i18n="brandTagF">Travel &amp; Wisata</span>
+          </span>
+        </a>
+        <p class="footer-desc" data-i18n="footerDesc">Operator perjalanan lokal untuk trip private &amp; grup ke destinasi terbaik Nusantara. Kami antar tamu sejak 2014.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a href="#tentang-operator" data-i18n="navAbout">Tentang</a>
+        <a href="#destinasi-wisata" data-i18n="navDestinasi">Destinasi</a>
+        <a href="#paket-perjalanan" data-i18n="navPaket">Paket</a>
+        <a href="#aktivitas-pengalaman" data-i18n="navAktivitas">Aktivitas</a>
+        <a href="#galeri-perjalanan" data-i18n="navGaleri">Galeri</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak" data-i18n="navKontak">Kontak</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© 2026 Rantau Raya. <span data-i18n="footerRights">Seluruh hak cipta dilindungi.</span></p>
+        <p class="footer-demo" data-i18n="footerDemo">Situs demo VEBBEWEB — semua konten (testimoni, harga, pencapaian) adalah contoh.</p>
+      </div>
     </div>
-    <div class="container footer-bottom"><span>© <span id="currentYear">2026</span> LokaRaya Tour. <span data-i18n="footer_rights">Hak cipta dilindungi.</span></span><span data-i18n="footer_note">Website demo — perbarui detail bisnis sebelum publikasi.</span><a href="#top" data-i18n="back_top">Kembali ke atas ↑</a></div>
   </footer>
 
-  <a class="whatsapp-float" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="Hubungi LokaRaya Tour melalui WhatsApp"><span class="whatsapp-icon">◉</span><span data-i18n="whatsapp_label">WhatsApp</span></a>
-  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+  <a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Hubungi kami di WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-2.92-.61-2.27-1.02-3.7-3.4-3.81-3.56-.11-.16-.91-1.26-.86-2.39.05-1.13.65-1.67.88-1.9.23-.23.48-.28.64-.28h.46c.15 0 .35-.06.54.43.2.51.68 1.78.74 1.9.06.13.1.28.01.44-.09.16-.16.26-.31.42-.16.16-.33.35-.24.65.09.3.5.98 1.08 1.58.74.78 1.37 1.03 1.66 1.15.29.12.46.1.63-.06.17-.16.65-.7.82-.94.17-.24.35-.2.58-.11.24.09 1.5.73 1.76.86.26.13.43.2.5.31.06.11.06.65-.18 1.33z"/></svg>
+  </a>
 
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Galeri foto">
-    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup foto">×</button>
-    <button class="lightbox-prev" id="lightboxPrev" type="button" aria-label="Foto sebelumnya">←</button>
-    <figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
-    <button class="lightbox-next" id="lightboxNext" type="button" aria-label="Foto berikutnya">→</button>
+  <button type="button" class="back-top" id="backTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5m-7 7l7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto" hidden>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Tutup galeri">&times;</button>
+    <button type="button" class="lb-arrow lb-prev" id="lbPrev" aria-label="Foto sebelumnya"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <figure class="lb-stage">
+      <img src="" alt="" id="lbImg">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button type="button" class="lb-arrow lb-next" id="lbNext" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
 
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
 </body>
 </html>

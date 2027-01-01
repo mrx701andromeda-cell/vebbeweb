@@ -1,0 +1,13 @@
+KONFIGURASI DAN INTEGRASI — SVARA SANCTUARY
+===========================================
+
+1. WHATSAPP RESERVATION
+   Seluruh tombol reservasi dan formulir reservasi cepat mengarahkan pesan terstruktur
+   ke https://wa.me/{WA_NUMBER}?text=... tanpa server backend.
+
+2. GOOGLE MAPS EMBED (TANPA API KEY)
+   Untuk akurasi titik pin tertinggi, salin kode semat (Share > Embed a map)
+   dari Google Maps lokasi spa Anda ke atribut src iframe di index.html.
+
+3. SEO & DOMAIN
+   Perbarui placeholder `https://domain-anda.com/` di robots.txt dan sitemap.xml.

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pondok Rimbun">
+  <path d="M12 28C12 16 20 10 34 10h18v26c0 12-8 18-22 18H12V28Z" fill="#1B1A17"/>
+  <path d="M21 38c0-9 5-15 11-15s11 6 11 15" fill="none" stroke="#C9A762" stroke-width="2.6"/>
+  <circle cx="32" cy="29" r="3" fill="#C9A762"/>
+  <line x1="20" y1="43" x2="44" y2="43" stroke="#F6F2EA" stroke-width="2.2"/>
+</svg>

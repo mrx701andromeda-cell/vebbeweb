@@ -1,0 +1,10 @@
+CHECKLIST SEBELUM PUBLIKASI — SVARA SANCTUARY
+=============================================
+
+[ ] Ganti seluruh label "(Contoh)" / "(Sample)" dengan data resmi spa Anda.
+[ ] Perbarui nomor WhatsApp, alamat, jam buka, dan Instagram.
+[ ] Ganti harga treatment, paket, promo, dan nama terapis.
+[ ] Pastikan foto maksimal 6 file unik di assets/images/ berformat WebP ringan.
+[ ] Perbarui embed Google Maps serta domain pada robots.txt & sitemap.xml.
+[ ] Uji responsivitas di desktop (1440px), tablet (768px), dan ponsel (360px).
+[ ] Uji tombol ID | EN, filter treatment, pilihan durasi 60/90 menit, dan form WhatsApp.

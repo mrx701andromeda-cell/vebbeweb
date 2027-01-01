@@ -1,0 +1,25 @@
+CHECKLIST SEBELUM PUBLIKASI — LUMA VILLA
+========================================
+
+KONTEN & IDENTITAS
+[ ] Brand demo "Luma Villa" sudah diganti sesuai nama properti asli.
+[ ] Nomor WhatsApp, email, alamat, koordinat, dan sosial media sudah diperbarui.
+[ ] Seluruh tarif contoh, ulasan tamu, kebijakan, dan legalitas sudah asli.
+[ ] Teks Bahasa Indonesia (ID) dan Inggris (EN) sudah diperiksa lengkap.
+[ ] Total foto unik di `assets/images/` tetap <= 10 file WebP ringan.
+
+FUNGSI & RESPONSIVITAS
+[ ] Semua menu navigasi (maks. 8) menuju bagian yang tepat secara halus.
+[ ] Menu HP & tablet dapat di-scroll penuh dan langsung tertutup mulus saat
+    berpindah ke layar desktop.
+[ ] Tidak ada scroll horizontal pada layar HP, tablet, maupun desktop.
+[ ] Filter tipe unit villa, panel detail unit, filter galeri, modal Lightbox,
+    slider ulasan tamu, dan accordion FAQ berfungsi tanpa error.
+[ ] 2 video facade YouTube memuat video yang sesuai saat diklik.
+[ ] Formulir reservasi memvalidasi input dan membuka WhatsApp dengan benar.
+[ ] Peta Google Maps sudah mengarah ke titik lokasi properti sebenarnya.
+
+SEO & PERFORMA
+[ ] `CONTOH-DOMAIN-ANDA.com` sudah diganti pada index.html, robots.txt, sitemap.xml.
+[ ] SSL/HTTPS aktif pada hosting tujuan.
+[ ] Telah diuji pada Chrome, Safari, dan Firefox versi terbaru.

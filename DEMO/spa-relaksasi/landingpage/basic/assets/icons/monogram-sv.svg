@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+  <path d="M8.5 1H35.5A7.5 7.5 0 0 0 43 8.5V35.5A7.5 7.5 0 0 0 35.5 43H8.5A7.5 7.5 0 0 0 1 35.5V8.5A7.5 7.5 0 0 0 8.5 1Z" fill="#1D3C85"/>
+  <path d="M10.5 4.2H33.5A9 9 0 0 0 39.8 10.5V33.5A9 9 0 0 0 33.5 39.8H10.5A9 9 0 0 0 4.2 33.5V10.5A9 9 0 0 0 10.5 4.2Z" stroke="#F5F7FB" stroke-opacity="0.5" stroke-width="0.9"/>
+  <text x="22" y="29" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#F5F7FB">S</text>
+</svg>

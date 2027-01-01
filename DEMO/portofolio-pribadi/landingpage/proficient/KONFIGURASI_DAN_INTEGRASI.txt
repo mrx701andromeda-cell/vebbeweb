@@ -1,0 +1,36 @@
+KONFIGURASI DAN INTEGRASI — DIMAS ARDHANA
+=========================================
+
+1. Domain Placeholder SEO
+-------------------------
+Ganti seluruh kemunculan `DOMAIN_ANDA.com` dengan domain asli Anda pada file:
+- `index.html` (`<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, Schema.org `url` & `image`)
+- `robots.txt` (`Sitemap:`)
+- `sitemap.xml` (`<loc>`)
+
+2. Integrasi Formulir WhatsApp
+------------------------------
+Formulir di `#kontak` divalidasi langsung di browser (nama minimal 2 karakter,
+format email valid, pilihan layanan wajib, ringkasan minimal 12 karakter).
+Setelah valid, pesan diformat rapi sesuai bahasa aktif (`ID` atau `EN`) lalu
+dibuka ke `https://wa.me/6281234567890?text=...` melalui tautan tab baru yang
+aman (`rel="noopener noreferrer"`).
+
+3. Video Embed (Maksimal 1)
+---------------------------
+Format default: `https://www.youtube-nocookie.com/embed/ScMzIvxBSi4?autoplay=1&rel=0`.
+Ganti `ScMzIvxBSi4` dengan ID video Anda. Karena memakai pattern facade, tidak
+ada permintaan jaringan ke YouTube sebelum pengunjung menekan tombol putar.
+
+4. Google Maps
+--------------
+Iframe peta memakai query koordinat tanpa API key:
+`https://www.google.com/maps?q=-6.8796,107.6038&z=14&output=embed`
+Ganti koordinat sesuai lokasi bisnis atau gunakan URL embed dari Google Maps > Share > Embed a map.
+
+5. Hosting & Deployment
+-----------------------
+Cukup unggah seluruh isi folder `landing-page-proficient-portofolio-pribadi/`
+ke root `public_html/` (cPanel/shared hosting) atau layanan hosting statis
+seperti Netlify, Cloudflare Pages, atau Vercel. Pastikan SSL/HTTPS aktif agar
+Open Graph, canonical, dan tautan eksternal berjalan optimal.

@@ -1,0 +1,14 @@
+KONFIGURASI & INTEGRASI — SEREIN HOTEL
+======================================
+
+1. WhatsApp Reservasi:
+   Ubah `WA_NUMBER` di `assets/js/script.js` dan tautan `wa.me/` di `index.html`
+   dengan format kode negara tanpa tanda plus (contoh: 6281234567890).
+
+2. Google Maps:
+   Ganti tautan `https://maps.google.com/?q=Bandung,+Indonesia` di `index.html`
+   dengan tautan lokasi resmi Google Maps hotel Anda.
+
+3. Video Embed (Maksimal 2 slot):
+   Ubah nilai `url` pada array `VIDEOS` di `assets/js/script.js` ke tautan
+   YouTube atau Vimeo resmi milik hotel.

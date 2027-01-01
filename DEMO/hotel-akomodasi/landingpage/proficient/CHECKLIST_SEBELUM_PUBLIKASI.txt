@@ -1,0 +1,19 @@
+CHECKLIST SEBELUM PUBLIKASI — AURELIA STAY
+========================================================================
+
+[ ] 1. Nama brand, deskripsi singkat, dan teks About sudah diganti dengan identitas resmi.
+[ ] 2. Seluruh data contoh (tarif kamar, paket, promo LEMBAH15, ulasan tamu, kapasitas,
+       dan rating) sudah diganti dengan data aktual serta dihapus label "(contoh)".
+[ ] 3. Nomor WhatsApp sudah diganti di `assets/js/script.js` dan semua link `wa.me` di `index.html`.
+[ ] 4. Alamat fisik, email, jam operasional, dan tautan media sosial sudah benar.
+[ ] 5. Embed Google Maps sudah mengarah ke titik pin properti yang tepat.
+[ ] 6. ID video YouTube di `assets/js/script.js` sudah diganti dengan video resmi (maks. 1 video).
+[ ] 7. Total file foto di `assets/images/` tetap <= 8 file WebP teroptimasi dengan alt text sesuai.
+[ ] 8. Placeholder `https://DOMAIN-ANDA.COM` sudah diganti di `index.html`, `robots.txt`,
+       dan `sitemap.xml`.
+[ ] 9. Cek kedua bahasa (ID dan EN) — pastikan seluruh tombol, modal, galeri, FAQ, dan pesan
+       validasi form tampil rapi tanpa teks terpotong.
+[ ] 10. Uji tampilan pada HP, tablet, dan desktop — pastikan tidak ada scroll horizontal.
+[ ] 11. Uji semua tautan menu navigasi (maks. 7), filter kamar, modal Detail Kamar,
+        filter galeri, Lightbox, slider testimoni, FAQ Accordion, dan form WhatsApp.
+[ ] 12. Pastikan SSL/HTTPS aktif di hosting sebelum submit `sitemap.xml` ke Google Search Console.

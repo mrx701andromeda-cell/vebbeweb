@@ -1,168 +1,282 @@
 <!doctype html>
 <html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17231d">
-  <meta name="description" content="Temukan cita rasa istimewa di Sore & Seduh. Sajian artisan, kopi pilihan, dan suasana hangat untuk setiap momen.">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://example.com/">
-  <link rel="sitemap" type="application/xml" href="sitemap.xml">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sore & Seduh — Ruang Rasa, Cerita, dan Kebersamaan">
-  <meta property="og:description" content="Restoran dan kafe dengan sajian artisan, kopi pilihan, dan suasana hangat.">
-  <meta property="og:image" content="assets/images/restaurant-interior.jpg">
-  <title>Sore & Seduh — Restoran & Kafe</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Restaurant",
-    "name":"Sore & Seduh",
-    "servesCuisine":["Indonesian","Modern Cafe","Coffee"],
-    "priceRange":"$$",
-    "acceptsReservations":true,
-    "telephone":"+6281234567890",
-    "address":{"@type":"PostalAddress","streetAddress":"Jl. Raya Seminyak No. 18","addressLocality":"Badung","addressRegion":"Bali","addressCountry":"ID"},
-    "openingHours":["Mo-Su 08:00-22:00"]
-  }
-  </script>
-</head>
-<body>
-  <div class="announcement"><span data-id="Dibuat untuk momen yang ingin dinikmati lebih lama." data-en="Made for moments worth lingering over.">Dibuat untuk momen yang ingin dinikmati lebih lama.</span></div>
-  <header class="site-header" id="top">
-    <a class="brand" href="#home" aria-label="Sore & Seduh home">
-      <span class="brand-mark">S<span>&</span>S</span><span class="brand-name">SORE <i>&</i> SEDUH<small>RESTAURANT · COFFEE · STORIES</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Navigasi utama">
-      <a href="#home" data-id="Beranda" data-en="Home">Beranda</a>
-      <a href="#story" data-id="Cerita Kami" data-en="Our Story">Cerita Kami</a>
-      <a href="#menu" data-id="Menu" data-en="Menu">Menu</a>
-      <a href="#experience" data-id="Pengalaman" data-en="Experience">Pengalaman</a>
-      <a href="#gallery" data-id="Galeri" data-en="Gallery">Galeri</a>
-      <a href="#reviews" data-id="Ulasan" data-en="Reviews">Ulasan</a>
-      <a href="#contact" data-id="Kontak" data-en="Contact">Kontak</a>
-    </nav>
-    <div class="header-actions">
-      <button class="lang-switch" type="button" aria-label="Switch language"><span class="lang-id active">ID</span><span class="lang-divider">/</span><span class="lang-en">EN</span></button>
-      <a class="button button-dark header-cta" href="#contact" data-id="Pesan Meja" data-en="Book a Table">Pesan Meja</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kopi Tumbuh — Sangrai Spesialti, Dapur & Ruang Seduh</title>
+    <meta name="description" content="Kopi Tumbuh: restoran & kafe sangrai spesialti dengan menu harian, kopi single-origin, area taman kaca, reservasi meja, dan catering acara." />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="canonical" href="https://contoh-kopitumbuh.id/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kopi Tumbuh — Sangrai Spesialti, Dapur & Ruang Seduh" />
+    <meta property="og:description" content="Kafe sangrai spesialti dan dapur sepanjang hari dengan reservasi WhatsApp." />
+    <meta property="og:image" content="assets/images/kt-01-hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Kopi Tumbuh","url":"https://contoh-kopitumbuh.id/","telephone":"+62-812-3456-7890","openingHours":"Mo-Su 07:00-22:00","address":{"@type":"PostalAddress","streetAddress":"Jl. Senopati Raya No. 42 (Contoh)","addressLocality":"Jakarta Selatan","addressCountry":"ID"}}
+    </script>
+  </head>
+  <body>
+    <aside class="side-rail" aria-label="Navigasi Bab">
+      <div>
+        <a href="#beranda-restoran" class="brand"><img src="assets/icons/logo-kt.svg" alt="" /><span class="brand-name">Kopi Tumbuh</span></a>
+        <nav class="rail-nav">
+          <a href="#beranda-restoran" class="active"><span class="mono" style="font-size:11px">01</span> <span data-id="Beranda" data-en="Home">Beranda</span></a>
+          <a href="#tentang-restoran"><span class="mono" style="font-size:11px">02</span> <span data-id="Cerita" data-en="Story">Cerita</span></a>
+          <a href="#menu-makanan"><span class="mono" style="font-size:11px">03</span> <span data-id="Menu" data-en="Menu">Menu</span></a>
+          <a href="#paket-promo"><span class="mono" style="font-size:11px">04</span> <span data-id="Promo" data-en="Offers">Promo</span></a>
+          <a href="#suasana-area"><span class="mono" style="font-size:11px">05</span> <span data-id="Ruang" data-en="Spaces">Ruang</span></a>
+          <a href="#reservasi-meja"><span class="mono" style="font-size:11px">06</span> <span data-id="Reservasi" data-en="Reserve">Reservasi</span></a>
+          <a href="#galeri-kuliner"><span class="mono" style="font-size:11px">07</span> <span data-id="Galeri" data-en="Gallery">Galeri</span></a>
+          <a href="#kontak"><span class="mono" style="font-size:11px">08</span> <span data-id="Kontak" data-en="Contact">Kontak</span></a>
+        </nav>
+      </div>
+      <div style="border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:grid;gap:12px">
+        <div class="lang-box"><button type="button" class="lang-btn active" data-lang="id">ID</button><button type="button" class="lang-btn" data-lang="en">EN</button></div>
+        <a href="#reservasi-meja" class="btn btn-lime" style="width:100%" data-id="Reservasi Meja ↗" data-en="Reserve a Table ↗">Reservasi Meja ↗</a>
+      </div>
+    </aside>
+
+    <header class="mob-bar">
+      <a href="#beranda-restoran" class="brand"><img src="assets/icons/logo-kt.svg" alt="" /><span class="brand-name" style="font-size:21px">Kopi Tumbuh</span></a>
+      <div style="display:flex;gap:8px;align-items:center">
+        <div class="lang-box"><button type="button" class="lang-btn active" data-lang="id">ID</button><button type="button" class="lang-btn" data-lang="en">EN</button></div>
+        <button type="button" id="open-drawer" class="icon-btn" aria-label="Menu">☰</button>
+      </div>
+    </header>
+
+    <div id="kt-drawer" class="drawer" role="dialog" aria-modal="true">
+      <div class="drawer-panel">
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="brand-name">Kopi Tumbuh</span><button type="button" id="close-drawer" class="icon-btn">×</button></div>
+        <nav class="drawer-links">
+          <a href="#beranda-restoran"><span>Beranda</span><span class="mono" style="color:#c8ff00">01</span></a>
+          <a href="#tentang-restoran"><span>Cerita</span><span class="mono" style="color:#c8ff00">02</span></a>
+          <a href="#menu-makanan"><span>Menu</span><span class="mono" style="color:#c8ff00">03</span></a>
+          <a href="#paket-promo"><span>Promo</span><span class="mono" style="color:#c8ff00">04</span></a>
+          <a href="#suasana-area"><span>Ruang</span><span class="mono" style="color:#c8ff00">05</span></a>
+          <a href="#reservasi-meja"><span>Reservasi</span><span class="mono" style="color:#c8ff00">06</span></a>
+          <a href="#galeri-kuliner"><span>Galeri</span><span class="mono" style="color:#c8ff00">07</span></a>
+          <a href="#kontak"><span>Kontak</span><span class="mono" style="color:#c8ff00">08</span></a>
+        </nav>
+      </div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-image" role="img" aria-label="Interior restoran yang hangat"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content reveal">
-        <p class="eyebrow light" data-id="RESTORAN · KAFE · RUANG CERITA" data-en="RESTAURANT · CAFÉ · A PLACE FOR STORIES">RESTORAN · KAFE · RUANG CERITA</p>
-        <h1 data-id="Temukan rasa.<br><em>Rayakan momen.</em>" data-en="Find your flavour.<br><em>Stay for the moment.</em>">Temukan rasa.<br><em>Rayakan momen.</em></h1>
-        <p class="hero-copy" data-id="Dari kopi pertama di pagi hari hingga makan malam yang panjang, selalu ada cerita yang terasa lebih hangat di sini." data-en="From your first morning coffee to a long, unhurried dinner, every story feels a little warmer here.">Dari kopi pertama di pagi hari hingga makan malam yang panjang, selalu ada cerita yang terasa lebih hangat di sini.</p>
-        <div class="hero-actions"><a class="button button-light" href="#menu" data-id="Jelajahi Menu" data-en="Explore the Menu">Jelajahi Menu</a><a class="text-link light-link" href="#story" data-id="Kenali Sore & Seduh" data-en="Discover Sore & Seduh">Kenali Sore & Seduh <span>↗</span></a></div>
-      </div>
-      <div class="hero-note"><span>01 — 07</span><span data-id="RASA YANG PUNYA CERITA" data-en="FLAVOUR WITH A STORY">RASA YANG PUNYA CERITA</span></div>
-      <a class="scroll-cue" href="#story"><span></span><small data-id="GULIR UNTUK MENJELAJAH" data-en="SCROLL TO EXPLORE">GULIR UNTUK MENJELAJAH</small></a>
-    </section>
-
-    <section class="intro section-pad" id="story">
-      <div class="intro-label reveal"><span class="eyebrow" data-id="01 / CERITA KAMI" data-en="01 / OUR STORY">01 / CERITA KAMI</span><span class="vertical-rule"></span><span class="muted" data-id="LEBIH DARI SEKADAR TEMPAT MAKAN" data-en="MORE THAN A PLACE TO EAT">LEBIH DARI SEKADAR TEMPAT MAKAN</span></div>
-      <div class="intro-grid">
-        <div class="intro-heading reveal"><h2 data-id="Tempat kecil untuk <em>rasa yang besar.</em>" data-en="A little place for <em>the biggest feelings.</em>">Tempat kecil untuk <em>rasa yang besar.</em></h2><span class="handwritten">made with warmth</span></div>
-        <div class="intro-copy reveal"><p class="lead" data-id="Kami percaya makanan yang baik selalu punya cara untuk mendekatkan orang." data-en="We believe good food has a way of bringing people closer.">Kami percaya makanan yang baik selalu punya cara untuk mendekatkan orang.</p><p data-id="Sore & Seduh lahir dari kecintaan pada bahan lokal, racikan yang dibuat dengan teliti, dan percakapan yang tidak perlu terburu-buru. Kami menyatukan dapur yang jujur dengan bar kopi yang penuh rasa ingin tahu — dalam ruang yang terasa akrab sejak langkah pertama." data-en="Sore & Seduh was born from a love of local ingredients, thoughtful craft, and conversations that never need to be rushed. We bring an honest kitchen together with a curious coffee bar, all in a space that feels familiar from the very first step.">Sore & Seduh lahir dari kecintaan pada bahan lokal, racikan yang dibuat dengan teliti, dan percakapan yang tidak perlu terburu-buru. Kami menyatukan dapur yang jujur dengan bar kopi yang penuh rasa ingin tahu — dalam ruang yang terasa akrab sejak langkah pertama.</p><a class="text-link" href="#experience" data-id="Lihat yang membuat kami berbeda" data-en="What makes us different">Lihat yang membuat kami berbeda <span>↗</span></a></div>
-      </div>
-      <div class="intro-photo reveal"><img src="assets/images/brunch-table.jpg" alt="Hidangan tersaji di meja restoran" loading="lazy"><div class="photo-caption"><span>01</span><span data-id="DIBUAT DENGAN HATI, DISAJIKAN DENGAN CERITA." data-en="MADE WITH HEART, SERVED WITH A STORY.">DIBUAT DENGAN HATI, DISAJIKAN DENGAN CERITA.</span></div></div>
-    </section>
-
-    <section class="menu-section section-pad" id="menu">
-      <div class="section-top reveal"><div><span class="eyebrow" data-id="02 / PILIHAN DARI DAPUR" data-en="02 / FROM OUR KITCHEN">02 / PILIHAN DARI DAPUR</span><h2 data-id="Favorit yang <em>selalu dirindukan.</em>" data-en="Favourites you'll <em>come back for.</em>">Favorit yang <em>selalu dirindukan.</em></h2></div><p data-id="Bahan pilihan, rasa yang seimbang, dan sentuhan kreatif di setiap sajian." data-en="Thoughtful ingredients, balanced flavours, and a creative touch in every plate.">Bahan pilihan, rasa yang seimbang, dan sentuhan kreatif di setiap sajian.</p></div>
-      <div class="menu-filters reveal" role="tablist" aria-label="Filter menu">
-        <button class="filter-btn active" data-filter="all" data-id="Semua" data-en="All" role="tab" aria-selected="true">Semua</button>
-        <button class="filter-btn" data-filter="food" data-id="Hidangan" data-en="Kitchen" role="tab" aria-selected="false">Hidangan</button>
-        <button class="filter-btn" data-filter="coffee" data-id="Kopi & Minuman" data-en="Coffee & Drinks" role="tab" aria-selected="false">Kopi & Minuman</button>
-        <button class="filter-btn" data-filter="sweet" data-id="Manis" data-en="Sweets" role="tab" aria-selected="false">Manis</button>
-      </div>
-      <div class="menu-grid">
-        <article class="menu-card reveal" data-category="food"><div class="menu-img"><img src="assets/images/grilled-chicken.jpg" alt="Grilled chicken dengan sayuran" loading="lazy"><span class="menu-number">01</span></div><div class="menu-meta"><h3 data-id="Ayam Panggang Rempah" data-en="Spiced Roast Chicken">Ayam Panggang Rempah</h3><span>Rp 78K</span></div><p data-id="Ayam panggang berbumbu, sayuran musiman, dan saus herba." data-en="Herb-marinated roast chicken, seasonal vegetables, and a bright herb sauce.">Ayam panggang berbumbu, sayuran musiman, dan saus herba.</p></article>
-        <article class="menu-card reveal" data-category="food"><div class="menu-img"><img src="assets/images/mushroom-pasta.jpg" alt="Pasta segar dengan saus" loading="lazy"><span class="menu-number">02</span></div><div class="menu-meta"><h3 data-id="Pasta Saus Jamur" data-en="Wild Mushroom Pasta">Pasta Saus Jamur</h3><span>Rp 72K</span></div><p data-id="Pasta al dente, jamur pilihan, parmesan, dan aroma thyme." data-en="Al dente pasta, seasonal mushrooms, parmesan, and fragrant thyme.">Pasta al dente, jamur pilihan, parmesan, dan aroma thyme.</p></article>
-        <article class="menu-card reveal" data-category="coffee"><div class="menu-img"><img src="assets/images/iced-coffee.jpg" alt="Es kopi susu" loading="lazy"><span class="menu-number">03</span></div><div class="menu-meta"><h3 data-id="Es Kopi Susu Sore" data-en="Sore Iced Latte">Es Kopi Susu Sore</h3><span>Rp 38K</span></div><p data-id="Espresso house blend, susu segar, dan sentuhan gula aren." data-en="House-blend espresso, fresh milk, and a hint of palm sugar.">Espresso house blend, susu segar, dan sentuhan gula aren.</p></article>
-        <article class="menu-card reveal" data-category="sweet"><div class="menu-img"><img src="assets/images/chocolate-cake.jpg" alt="Kue cokelat" loading="lazy"><span class="menu-number">04</span></div><div class="menu-meta"><h3 data-id="Cokelat Ganache Cake" data-en="Chocolate Ganache Cake">Cokelat Ganache Cake</h3><span>Rp 45K</span></div><p data-id="Kue cokelat lembut dengan ganache pekat dan krim ringan." data-en="A tender chocolate cake layered with rich ganache and light cream.">Kue cokelat lembut dengan ganache pekat dan krim ringan.</p></article>
-        <article class="menu-card reveal" data-category="food"><div class="menu-img"><img src="assets/images/garden-salad.jpg" alt="Salad segar" loading="lazy"><span class="menu-number">05</span></div><div class="menu-meta"><h3 data-id="Garden Bowl" data-en="Garden Bowl">Garden Bowl</h3><span>Rp 58K</span></div><p data-id="Sayuran segar, biji-bijian, alpukat, dan dressing citrus." data-en="Fresh greens, grains, avocado, and a lively citrus dressing.">Sayuran segar, biji-bijian, alpukat, dan dressing citrus.</p></article>
-        <article class="menu-card reveal" data-category="coffee"><div class="menu-img"><img src="assets/images/brunch-table.jpg" alt="Kopi latte art" loading="lazy"><span class="menu-number">06</span></div><div class="menu-meta"><h3 data-id="Flat White" data-en="Flat White">Flat White</h3><span>Rp 34K</span></div><p data-id="Double espresso dengan susu steamed bertekstur halus." data-en="Double espresso finished with silky, finely textured steamed milk.">Double espresso dengan susu steamed bertekstur halus.</p></article>
-      </div>
-      <p class="menu-disclaimer" data-id="*Menu dan harga merupakan contoh, dapat berubah mengikuti ketersediaan bahan." data-en="*Menu and prices are illustrative and may change with ingredient availability.">*Menu dan harga merupakan contoh, dapat berubah mengikuti ketersediaan bahan.</p>
-    </section>
-
-    <section class="experience section-pad" id="experience">
-      <div class="experience-image"><img src="assets/images/coffee-barista.jpg" alt="Suasana interior kafe" loading="lazy"></div>
-      <div class="experience-content reveal"><span class="eyebrow light" data-id="03 / PENGALAMAN SORE & SEDUH" data-en="03 / THE SORE & SEDUH EXPERIENCE">03 / PENGALAMAN SORE & SEDUH</span><h2 data-id="Datang untuk rasa.<br><em>Tinggal untuk suasana.</em>" data-en="Come for the flavour.<br><em>Stay for the feeling.</em>">Datang untuk rasa.<br><em>Tinggal untuk suasana.</em></h2><p data-id="Sudut nyaman untuk bekerja, meja panjang untuk berbagi, dan aroma kopi yang menyambut sejak pintu dibuka. Kami menyiapkan ruang agar setiap kunjungan punya kesan tersendiri." data-en="A cosy corner to work, a long table to share, and the aroma of coffee greeting you at the door. We shape our space so every visit leaves its own little memory.">Sudut nyaman untuk bekerja, meja panjang untuk berbagi, dan aroma kopi yang menyambut sejak pintu dibuka. Kami menyiapkan ruang agar setiap kunjungan punya kesan tersendiri.</p>
-        <div class="feature-list"><div><span>01</span><p data-id="Bahan segar pilihan lokal" data-en="Fresh, locally sourced ingredients">Bahan segar pilihan lokal</p></div><div><span>02</span><p data-id="Kopi diracik oleh barista" data-en="Coffee crafted by our baristas">Kopi diracik oleh barista</p></div><div><span>03</span><p data-id="Ruang hangat untuk semua momen" data-en="A warm space for every occasion">Ruang hangat untuk semua momen</p></div></div>
-        <a class="button button-outline-light" href="#contact" data-id="Rencanakan Kunjungan" data-en="Plan Your Visit">Rencanakan Kunjungan</a>
-      </div>
-    </section>
-
-    <section class="gallery-section section-pad" id="gallery">
-      <div class="section-top reveal"><div><span class="eyebrow" data-id="04 / SEPOTONG CERITA" data-en="04 / A GLIMPSE OF US">04 / SEPOTONG CERITA</span><h2 data-id="Suasana yang ingin <em>diulang.</em>" data-en="A feeling worth <em>coming back to.</em>">Suasana yang ingin <em>diulang.</em></h2></div><p data-id="Setiap sudut menyimpan cerita. Ini beberapa momen dari meja kami." data-en="Every corner holds a story. Here are a few moments from our tables.">Setiap sudut menyimpan cerita. Ini beberapa momen dari meja kami.</p></div>
-      <div class="gallery-grid">
-        <button class="gallery-item gallery-tall reveal" data-full="assets/images/restaurant-interior.jpg" aria-label="Lihat foto interior restoran"><img src="assets/images/restaurant-interior.jpg" alt="Interior restoran dengan meja tertata" loading="lazy"><span>01 / THE SPACE ↗</span></button>
-        <button class="gallery-item reveal" data-full="assets/images/coffee-barista.jpg" aria-label="Lihat foto kopi"><img src="assets/images/coffee-barista.jpg" alt="Barista menyiapkan kopi" loading="lazy"><span>02 / COFFEE RITUAL ↗</span></button>
-        <button class="gallery-item reveal" data-full="assets/images/garden-salad.jpg" aria-label="Lihat foto hidangan"><img src="assets/images/garden-salad.jpg" alt="Hidangan segar penuh warna" loading="lazy"><span>03 / FRESH & LOCAL ↗</span></button>
-        <button class="gallery-item reveal" data-full="assets/images/brunch-table.jpg" aria-label="Lihat foto makanan"><img src="assets/images/brunch-table.jpg" alt="Sajian brunch di meja" loading="lazy"><span>04 / GOOD FOOD ↗</span></button>
-      </div>
-    </section>
-
-    <section class="reviews section-pad" id="reviews">
-      <div class="reviews-head reveal"><span class="eyebrow" data-id="05 / KATA MEREKA" data-en="05 / KIND WORDS">05 / KATA MEREKA</span><h2 data-id="Cerita baik selalu <em>dibagikan.</em>" data-en="Good stories are <em>meant to be shared.</em>">Cerita baik selalu <em>dibagikan.</em></h2></div>
-      <div class="review-slider reveal">
-        <div class="review-track">
-          <article class="review-slide active"><div class="stars">★★★★★</div><blockquote data-id="“Tempatnya nyaman, makanannya enak, dan kopinya serius dibuat dengan baik. Selalu jadi pilihan kalau ingin quality time.”" data-en="“Such a lovely space, delicious food, and coffee clearly made with care. My go-to place for quality time.”">“Tempatnya nyaman, makanannya enak, dan kopinya serius dibuat dengan baik. Selalu jadi pilihan kalau ingin quality time.”</blockquote><p>— Nadia P. <span data-id="PENGUNJUNG" data-en="GUEST">PENGUNJUNG</span></p></article>
-          <article class="review-slide"><div class="stars">★★★★★</div><blockquote data-id="“Detail interiornya cantik tanpa terasa berlebihan. Menu brunch-nya menarik dan pelayanannya ramah.”" data-en="“Beautiful interior without trying too hard. The brunch menu is thoughtful and the service is warm.”">“Detail interiornya cantik tanpa terasa berlebihan. Menu brunch-nya menarik dan pelayanannya ramah.”</blockquote><p>— Kevin R. <span data-id="PENGUNJUNG" data-en="GUEST">PENGUNJUNG</span></p></article>
-          <article class="review-slide"><div class="stars">★★★★★</div><blockquote data-id="“Suka sekali dengan suasananya. Cocok untuk kerja sebentar, ngobrol lama, atau sekadar menikmati kopi.”" data-en="“Love the atmosphere. Perfect for a little work session, a long catch-up, or simply enjoying a good cup of coffee.”">“Suka sekali dengan suasananya. Cocok untuk kerja sebentar, ngobrol lama, atau sekadar menikmati kopi.”</blockquote><p>— Maya S. <span data-id="PENGUNJUNG" data-en="GUEST">PENGUNJUNG</span></p></article>
+    <main>
+      <section id="beranda-restoran">
+        <div class="hero">
+          <img class="hero-bg" src="assets/images/kt-01-hero.webp" alt="Interior utama Kopi Tumbuh" />
+          <div class="hero-scrim"></div>
+          <div class="wrap hero-body">
+            <p class="kicker" style="color:#c8ff00" data-id="01 · Sangrai Spesialti & Dapur Harian · Jakarta Selatan" data-en="01 · Specialty Roastery & Kitchen · South Jakarta">01 · Sangrai Spesialti & Dapur Harian · Jakarta Selatan</p>
+            <h1 class="hero-h1" data-id="Seduhan tajam. Ruang tenang. Masakan jujur." data-en="Sharp pours. Calm rooms. Honest plates.">Seduhan tajam. Ruang tenang. Masakan jujur.</h1>
+            <p class="hero-sub" data-id="Biji kopi nusantara sangrai mingguan, menu sepanjang hari, serta paviliun taman kaca." data-en="Weekly small-batch Indonesian roasts, all-day plates, and a daylight glass courtyard.">Biji kopi nusantara sangrai mingguan, menu sepanjang hari, serta paviliun taman kaca.</p>
+            <div class="hero-cta">
+              <a href="#reservasi-meja" class="btn btn-lime" data-id="Reservasi Meja ↗" data-en="Reserve a Table ↗">Reservasi Meja ↗</a>
+              <a href="#menu-makanan" style="font-size:14px;font-weight:700;text-decoration:underline;text-decoration-color:#c8ff00;text-underline-offset:4px" data-id="Lihat Menu" data-en="Explore Menu">Lihat Menu</a>
+            </div>
+          </div>
         </div>
-        <div class="slider-controls"><button class="slider-prev" aria-label="Ulasan sebelumnya">←</button><span class="slider-count">01 <i>/</i> 03</span><button class="slider-next" aria-label="Ulasan berikutnya">→</button></div>
-      </div>
-    </section>
-
-    <section class="faq-section section-pad" id="faq">
-      <div class="faq-intro reveal"><span class="eyebrow" data-id="06 / PERLU TAHU" data-en="06 / GOOD TO KNOW">06 / PERLU TAHU</span><h2 data-id="Ada yang ingin <em>ditanyakan?</em>" data-en="A little something <em>you'd like to know?</em>">Ada yang ingin <em>ditanyakan?</em></h2><p data-id="Temukan jawaban singkat sebelum berkunjung." data-en="A few helpful answers before you visit.">Temukan jawaban singkat sebelum berkunjung.</p></div>
-      <div class="faq-list reveal">
-        <details><summary><span data-id="Apakah perlu reservasi sebelum datang?" data-en="Do I need a reservation?">Apakah perlu reservasi sebelum datang?</span><b>+</b></summary><p data-id="Tidak wajib, tetapi reservasi disarankan terutama untuk akhir pekan atau rombongan. Hubungi kami melalui WhatsApp untuk memastikan ketersediaan meja." data-en="Walk-ins are welcome, but reservations are recommended for weekends and larger groups. Contact us on WhatsApp to check table availability.">Tidak wajib, tetapi reservasi disarankan terutama untuk akhir pekan atau rombongan. Hubungi kami melalui WhatsApp untuk memastikan ketersediaan meja.</p></details>
-        <details><summary><span data-id="Apakah tersedia pilihan vegetarian?" data-en="Are vegetarian options available?">Apakah tersedia pilihan vegetarian?</span><b>+</b></summary><p data-id="Ya, kami memiliki beberapa pilihan vegetarian. Silakan informasikan kebutuhan khusus kepada tim kami saat memesan." data-en="Yes, we offer a selection of vegetarian dishes. Let our team know about any dietary requirements when ordering.">Ya, kami memiliki beberapa pilihan vegetarian. Silakan informasikan kebutuhan khusus kepada tim kami saat memesan.</p></details>
-        <details><summary><span data-id="Apakah bisa mengadakan acara privat?" data-en="Can I host a private event?">Apakah bisa mengadakan acara privat?</span><b>+</b></summary><p data-id="Kami menerima permintaan acara privat dan gathering kecil sesuai ketersediaan ruang. Hubungi tim kami untuk membicarakan kebutuhan acara." data-en="We welcome enquiries for private gatherings and intimate events, subject to availability. Get in touch to discuss your plans.">Kami menerima permintaan acara privat dan gathering kecil sesuai ketersediaan ruang. Hubungi tim kami untuk membicarakan kebutuhan acara.</p></details>
-        <details><summary><span data-id="Jam berapa Sore & Seduh buka?" data-en="What are your opening hours?">Jam berapa Sore & Seduh buka?</span><b>+</b></summary><p data-id="Kami buka setiap hari pukul 08.00–22.00 WITA. Jam operasional dapat berubah pada hari libur tertentu." data-en="We're open daily from 8:00 AM to 10:00 PM (GMT+8). Hours may vary on selected public holidays.">Kami buka setiap hari pukul 08.00–22.00 WITA. Jam operasional dapat berubah pada hari libur tertentu.</p></details>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="contact-image"></div><div class="contact-overlay"></div>
-      <div class="contact-content section-pad reveal"><span class="eyebrow light" data-id="07 / SAMPAI JUMPA" data-en="07 / SEE YOU SOON">07 / SAMPAI JUMPA</span><h2 data-id="Meja sudah siap.<br><em>Kapan kamu datang?</em>" data-en="Your table is waiting.<br><em>When shall we see you?</em>">Meja sudah siap.<br><em>Kapan kamu datang?</em></h2><p data-id="Bawa cerita, ajak orang tersayang, dan biarkan kami menyiapkan sisanya." data-en="Bring a story, invite your favourite people, and let us take care of the rest.">Bawa cerita, ajak orang tersayang, dan biarkan kami menyiapkan sisanya.</p>
-        <form class="contact-form" id="contactForm" novalidate>
-          <div class="form-row"><label><span data-id="Nama" data-en="Name">Nama</span><input name="name" type="text" required minlength="2" placeholder="Nama kamu" data-placeholder-id="Nama kamu" data-placeholder-en="Your name"></label><label><span data-id="Email" data-en="Email">Email</span><input name="email" type="email" required placeholder="nama@email.com"></label></div>
-          <div class="form-row"><label><span data-id="Tanggal kunjungan" data-en="Visit date">Tanggal kunjungan</span><input name="date" type="date" required></label><label><span data-id="Jumlah tamu" data-en="Guests">Jumlah tamu</span><select name="guests" required><option value="" data-id="Pilih jumlah tamu" data-en="Select guests">Pilih jumlah tamu</option><option>1–2</option><option>3–4</option><option>5–6</option><option>7+</option></select></label></div>
-          <label><span data-id="Pesan tambahan (opsional)" data-en="A note (optional)">Pesan tambahan (opsional)</span><textarea name="message" rows="3" placeholder="Ada permintaan khusus?" data-placeholder-id="Ada permintaan khusus?" data-placeholder-en="Any special requests?"></textarea></label>
-          <button class="button button-light form-submit" type="submit"><span data-id="Kirim Reservasi via WhatsApp" data-en="Send Reservation via WhatsApp">Kirim Reservasi via WhatsApp</span><span>↗</span></button>
-          <p class="form-note" data-id="Formulir akan membuka WhatsApp dengan detail reservasi. Reservasi dikonfirmasi oleh tim kami." data-en="This form opens WhatsApp with your reservation details. Our team will confirm your booking.">Formulir akan membuka WhatsApp dengan detail reservasi. Reservasi dikonfirmasi oleh tim kami.</p>
-          <p class="form-error" role="alert" aria-live="polite"></p>
-        </form>
-        <div class="map-wrap">
-          <div class="map-heading"><span class="eyebrow light" data-id="TEMUKAN KAMI" data-en="FIND US">TEMUKAN KAMI</span><p data-id="Area Seminyak, Bali · Lokasi contoh untuk demo" data-en="Seminyak area, Bali · Sample location for this demo">Area Seminyak, Bali · Lokasi contoh untuk demo</p></div>
-          <iframe title="Peta lokasi Sore & Seduh di Seminyak, Bali" src="https://www.google.com/maps?q=Seminyak%2C%20Bali&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="metrics-strip">
+          <div class="wrap metrics-grid" style="padding:0">
+            <div class="metric"><strong>07–22</strong><span data-id="Jam buka harian (WIB)" data-en="Daily hours (WIB)">Jam buka harian (WIB)</span></div>
+            <div class="metric"><strong>120</strong><span data-id="Kapasitas kursi (contoh)" data-en="Seating (sample)">Kapasitas kursi (contoh)</span></div>
+            <div class="metric"><strong>6</strong><span data-id="Biji musiman (contoh)" data-en="Origins (sample)">Biji musiman (contoh)</span></div>
+            <div class="metric"><strong>4.8/5</strong><span data-id="Rating tamu (contoh)" data-en="Guest rating (sample)">Rating tamu (contoh)</span></div>
+          </div>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="footer">
-    <div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">S<span>&</span>S</span><span class="brand-name">SORE <i>&</i> SEDUH<small>RESTAURANT · COFFEE · STORIES</small></span></a><p data-id="Rasa yang baik. Ruang yang hangat.<br>Cerita yang terus berlanjut." data-en="Good flavours. Warm spaces.<br>Stories that keep unfolding.">Rasa yang baik. Ruang yang hangat.<br>Cerita yang terus berlanjut.</p><div class="footer-social"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> SORE & SEDUH. <span data-id="SELURUH HAK DILINDUNGI." data-en="ALL RIGHTS RESERVED.">SELURUH HAK DILINDUNGI.</span></span><a href="#top" data-id="KEMBALI KE ATAS ↑" data-en="BACK TO TOP ↑">KEMBALI KE ATAS ↑</a><span>DESIGNED WITH CARE</span></div>
-  </footer>
+      <section id="tentang-restoran" class="sec sec-glacier reveal">
+        <div class="wrap split">
+          <div>
+            <p class="kicker" data-id="02 · Tentang Restoran" data-en="02 · About the Cafe">02 · Tentang Restoran</p>
+            <div class="tabs" style="margin-top:16px">
+              <button type="button" class="active" data-story="story" data-id="Cerita" data-en="Story">Cerita</button>
+              <button type="button" data-story="vision" data-id="Visi & Misi" data-en="Vision & Mission">Visi & Misi</button>
+              <button type="button" data-story="craft" data-id="Bahan Pilihan" data-en="Ingredients">Bahan Pilihan</button>
+            </div>
+            <h2 id="story-title" class="sec-title" style="margin-top:20px"></h2>
+            <p id="story-body" style="margin-top:14px;font-size:15px;color:#526270"></p>
+          </div>
+          <button type="button" class="photo-tile" data-lb="4"><img src="assets/images/kt-05-roast.webp" loading="lazy" alt="Sangrai kopi Kopi Tumbuh" /><div class="photo-cap"><span class="mono">KT-05</span>Penyangraian batch kecil mingguan</div></button>
+        </div>
+      </section>
 
-  <a class="whatsapp-float" href="https://wa.me/6281234567890?text=Halo%20Sore%20%26%20Seduh%2C%20saya%20ingin%20bertanya%20tentang%20reservasi." target="_blank" rel="noopener" aria-label="Chat WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 3 23.6L.9 31l7.6-2A15.1 15.1 0 1 0 16 .8Zm0 27.4a12.2 12.2 0 0 1-6.2-1.7l-.4-.2-4.5 1.2 1.2-4.4-.3-.5A12.3 12.3 0 1 1 16 28.2Zm6.8-9.2c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.9.2s-1 1.2-1.2 1.4c-.2.3-.5.3-.9.1a10.1 10.1 0 0 1-3-1.8 11.3 11.3 0 0 1-2.1-2.6c-.2-.4 0-.6.2-.8l.6-.7.4-.7c.1-.3 0-.5 0-.7l-1.1-2.7c-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5s-1.3 1.3-1.3 3.1 1.3 3.6 1.5 3.9c.2.2 2.6 4 6.3 5.5.9.4 1.6.6 2.1.7.9.3 1.8.2 2.4.1.8-.1 2.2-.9 2.5-1.7.3-.9.3-1.6.2-1.7-.1-.2-.4-.3-.8-.5Z"/></svg></a>
-  <button class="back-top" aria-label="Kembali ke atas">↑</button>
-  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto"><button class="lightbox-close" aria-label="Tutup">×</button><img src="" alt=""></div>
-  <script src="script.js"></script>
-</body>
+      <section id="menu-makanan" class="sec sec-white reveal">
+        <div class="wrap">
+          <div class="sec-head">
+            <div><p class="kicker" data-id="03 · Menu Makanan" data-en="03 · Kitchen Menu">03 · Menu Makanan</p><h2 class="sec-title" data-id="Dapur Sepanjang Hari" data-en="All-Day Kitchen">Dapur Sepanjang Hari</h2></div>
+            <div class="tabs">
+              <button type="button" class="active" data-ff="all" data-id="Semua" data-en="All">Semua</button>
+              <button type="button" data-ff="brunch">Brunch</button>
+              <button type="button" data-ff="main" data-id="Utama" data-en="Mains">Utama</button>
+              <button type="button" data-ff="pastry">Pastry</button>
+            </div>
+          </div>
+          <div id="detail-menu" class="g-3">
+            <article class="dish-card" data-fc="brunch"><button type="button" class="photo-tile" data-dish="tartine"><img src="assets/images/kt-03-plate.webp" loading="lazy" alt="Sourdough Tartine" /><div class="photo-cap"><span class="mono">FD-01 · Rp58.000*</span>Sourdough Tartine Alpukat</div></button><div class="dish-body"><p style="font-size:12px;color:#526270">Gluten · Susu · Telur</p><button type="button" class="btn-link" style="margin-top:10px;align-self:flex-start" data-dish="tartine" data-id="Detail Menu" data-en="Dish Details">Detail Menu</button></div></article>
+            <article class="dish-card" data-fc="main"><button type="button" class="photo-tile" data-dish="sei"><img src="assets/images/kt-01-hero.webp" loading="lazy" alt="Sei Sapi Sambal Matah" /><div class="photo-cap"><span class="mono">FD-02 · Rp74.000*</span>Nasi Sambal Matah Sei Sapi</div></button><div class="dish-body"><p style="font-size:12px;color:#526270">Telur · Kedelai</p><button type="button" class="btn-link" style="margin-top:10px;align-self:flex-start" data-dish="sei" data-id="Detail Menu" data-en="Dish Details">Detail Menu</button></div></article>
+            <article class="dish-card" data-fc="main"><button type="button" class="photo-tile" data-dish="pasta"><img src="assets/images/kt-03-plate.webp" loading="lazy" alt="Rigatoni Jamur" /><div class="photo-cap"><span class="mono">FD-03 · Rp68.000*</span>Rigatoni Jamur Panggang</div></button><div class="dish-body"><p style="font-size:12px;color:#526270">Gluten · Susu</p><button type="button" class="btn-link" style="margin-top:10px;align-self:flex-start" data-dish="pasta" data-id="Detail Menu" data-en="Dish Details">Detail Menu</button></div></article>
+            <article class="dish-card" data-fc="pastry"><button type="button" class="photo-tile" data-dish="croissant"><img src="assets/images/kt-06-catering.webp" loading="lazy" alt="Croissant Mentega" /><div class="photo-cap"><span class="mono">FD-04 · Rp34.000*</span>Croissant Mentega & Berry</div></button><div class="dish-body"><p style="font-size:12px;color:#526270">Gluten · Susu · Telur</p><button type="button" class="btn-link" style="margin-top:10px;align-self:flex-start" data-dish="croissant" data-id="Detail Menu" data-en="Dish Details">Detail Menu</button></div></article>
+          </div>
+
+          <div id="menu-minuman" class="split" style="margin-top:60px;padding-top:40px;border-top:1px solid #141c24">
+            <button type="button" class="photo-tile" data-lb="1"><img src="assets/images/kt-02-espresso.webp" loading="lazy" alt="Espresso Bar Kopi Tumbuh" /><div class="photo-cap"><span class="mono">KT-02</span>Latte panas & iced citrus espresso tonic</div></button>
+            <div>
+              <p class="kicker" data-id="Menu Minuman" data-en="Beverage Bar">Menu Minuman</p>
+              <div class="tabs" style="margin:12px 0">
+                <button type="button" class="active" data-drink="espresso">Espresso</button>
+                <button type="button" data-drink="filter">Manual Brew</button>
+                <button type="button" data-drink="noncoffee" data-id="Non-Kopi" data-en="Non-Coffee">Non-Kopi</button>
+              </div>
+              <ul id="drink-list" class="drink-list"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="paket-promo" class="sec sec-slate reveal">
+        <div class="wrap">
+          <p class="kicker" data-id="04 · Paket & Promo" data-en="04 · Offers">04 · Paket & Promo</p>
+          <h2 class="sec-title" data-id="Bundling Harian & Biji Kopi (Contoh)" data-en="Daily Bundles (Sample)">Bundling Harian & Biji Kopi (Contoh)</h2>
+          <div class="g-3" style="margin-top:32px">
+            <div class="promo-card"><span class="mono" style="font-size:11px;color:#c8ff00">PRM-01</span><h3 class="display" style="font-size:28px;margin-top:8px">Morning Ritual Combo</h3><p class="mono" style="font-weight:700;margin-top:6px">Rp56.000* (contoh)</p><p style="font-size:13px;color:#d2dce3;margin-top:12px">Croissant hangat + Kopi Susu / Americano (Sen–Jum 07.00–10.30).</p></div>
+            <div class="promo-card promo-hot"><span class="mono" style="font-size:11px">PRM-02</span><h3 class="display" style="font-size:28px;margin-top:8px">Lunch Table for Two</h3><p class="mono" style="font-weight:700;margin-top:6px">Rp165.000* (contoh)</p><p style="font-size:13px;margin-top:12px">2 menu utama + 2 minuman signature atau teh dingin (11.30–14.30).</p></div>
+            <div class="promo-card"><span class="mono" style="font-size:11px;color:#c8ff00">PRM-03</span><h3 class="display" style="font-size:28px;margin-top:8px">Bean & Brew Bundle</h3><p class="mono" style="font-weight:700;margin-top:6px">Rp135.000* (contoh)</p><p style="font-size:13px;color:#d2dce3;margin-top:12px">250g biji kopi sangrai lokal + 1 seduhan manual gratis.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="suasana-area" class="sec sec-glacier reveal">
+        <div class="wrap">
+          <div class="sec-head">
+            <div><p class="kicker" data-id="05 · Suasana & Area" data-en="05 · Dining Spaces">05 · Suasana & Area</p><h2 class="sec-title" data-id="Tiga Suasana dalam Satu Atap" data-en="Three Rooms Under One Roof">Tiga Suasana dalam Satu Atap</h2></div>
+            <div class="tabs"><button type="button" class="active" data-space="bar" data-id="Bar Utama" data-en="Main Bar">Bar Utama</button><button type="button" data-space="court" data-id="Taman Kaca" data-en="Courtyard">Taman Kaca</button><button type="button" data-space="priv" data-id="Ruang Privat" data-en="Private">Ruang Privat</button></div>
+          </div>
+          <div class="split">
+            <img id="sp-img" src="assets/images/kt-01-hero.webp" loading="lazy" alt="Area Kopi Tumbuh" style="width:100%;aspect-ratio:16/10;object-fit:cover" />
+            <div><p id="sp-meta" class="mono" style="font-size:11px;color:#526270"></p><h3 id="sp-title" class="display" style="font-size:36px;margin-top:6px"></h3><p id="sp-desc" style="margin-top:10px;color:#526270"></p></div>
+          </div>
+          <div id="fasilitas-restoran" class="g-6" style="margin-top:40px;padding-top:28px;border-top:1px solid #d2dce3">
+            <div style="background:#fff;border:1px solid #d2dce3;padding:14px;font-size:12px;font-weight:700">Wi-Fi Cepat</div>
+            <div style="background:#fff;border:1px solid #d2dce3;padding:14px;font-size:12px;font-weight:700">Stop Kontak</div>
+            <div style="background:#fff;border:1px solid #d2dce3;padding:14px;font-size:12px;font-weight:700">Area Parkir</div>
+            <div style="background:#fff;border:1px solid #d2dce3;padding:14px;font-size:12px;font-weight:700">Ramah Keluarga</div>
+            <div style="background:#fff;border:1px solid #d2dce3;padding:14px;font-size:12px;font-weight:700">Akses Kursi Roda</div>
+            <div style="background:#fff;border:1px solid #d2dce3;padding:14px;font-size:12px;font-weight:700">QRIS / Kartu</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservasi-meja" class="sec sec-white reveal">
+        <div class="wrap split" style="align-items:start">
+          <div class="res-box">
+            <p class="kicker" style="color:#c8ff00" data-id="06 · Reservasi Non-Otomatis" data-en="06 · Manual Request">06 · Reservasi Non-Otomatis</p>
+            <h2 class="display" style="font-size:32px;margin:6px 0 18px" data-id="Reservasi Meja via WhatsApp" data-en="Reserve via WhatsApp">Reservasi Meja via WhatsApp</h2>
+            <form id="res-form" novalidate>
+              <div class="g-2" style="gap:12px"><div class="field"><label for="r-name">Nama *</label><input id="r-name" type="text" placeholder="Nama lengkap" /></div><div class="field"><label for="r-phone">WhatsApp *</label><input id="r-phone" type="tel" placeholder="0812xxxxxxxx" /></div></div>
+              <div class="g-3" style="gap:12px"><div class="field"><label for="r-date">Tanggal *</label><input id="r-date" type="date" /></div><div class="field"><label for="r-area">Area</label><select id="r-area"><option>Bar Utama</option><option>Taman Kaca</option><option>Ruang Privat</option></select></div><div class="field"><label for="r-guests">Tamu</label><select id="r-guests"><option>2</option><option>4</option><option>6</option><option>8+</option></select></div></div>
+              <p id="r-err" class="err">Mohon isi nama, nomor WA valid, dan tanggal.</p>
+              <button type="submit" class="btn btn-lime" data-id="Validasi & Kirim ↗" data-en="Validate & Send ↗">Validasi & Kirim ↗</button>
+            </form>
+            <div id="r-ok" class="ok-box"><strong style="font-size:13px">Siap dikirim ke WhatsApp</strong><pre id="r-pre"></pre><a id="r-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-lime">Buka WhatsApp ↗</a></div>
+          </div>
+          <div id="catering-acara" style="display:grid;gap:14px">
+            <p class="kicker" data-id="Catering & Acara Privat" data-en="Catering & Private Events">Catering & Acara Privat</p>
+            <h2 class="display" style="font-size:34px">Kopi Tumbuh di Acara Anda</h2>
+            <div style="background:#f4f7f8;border:1px solid #d2dce3;padding:18px"><strong>CAT-01 · Coffee Break Kantor</strong><p style="font-size:13px;color:#526270;margin-top:4px">Min. 20 pax · Rp65.000/pax* (contoh)</p></div>
+            <div style="background:#f4f7f8;border:1px solid #d2dce3;padding:18px"><strong>CAT-02 · Mobile Espresso Bar</strong><p style="font-size:13px;color:#526270;margin-top:4px">50–200 cangkir · Mulai Rp3,8 jt* (contoh)</p></div>
+            <div style="background:#f4f7f8;border:1px solid #d2dce3;padding:18px"><strong>CAT-03 · Private Room Event</strong><p style="font-size:13px;color:#526270;margin-top:4px">12–20 pax · Min. Rp2,5 jt* (contoh)</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeri-kuliner" class="sec sec-glacier reveal">
+        <div class="wrap">
+          <div class="sec-head">
+            <div><p class="kicker" data-id="07 · Galeri Kuliner" data-en="07 · Gallery">07 · Galeri Kuliner</p><h2 class="sec-title" data-id="Arsip Visual Hemat Hosting" data-en="Lightweight Gallery">Arsip Visual Hemat Hosting</h2></div>
+            <span class="mono" style="font-size:12px;color:#526270">6 WebP (~293 KB total)</span>
+          </div>
+          <div class="g-3">
+            <button type="button" class="photo-tile" data-lb="0"><img src="assets/images/kt-01-hero.webp" loading="lazy" alt="Interior" /><div class="photo-cap"><span class="mono">KT-01</span>Bar Utama</div></button>
+            <button type="button" class="photo-tile" data-lb="1"><img src="assets/images/kt-02-espresso.webp" loading="lazy" alt="Minuman" /><div class="photo-cap"><span class="mono">KT-02</span>Espresso & Tonic</div></button>
+            <button type="button" class="photo-tile" data-lb="2"><img src="assets/images/kt-03-plate.webp" loading="lazy" alt="Makanan" /><div class="photo-cap"><span class="mono">KT-03</span>Sourdough Tartine</div></button>
+            <button type="button" class="photo-tile" data-lb="3"><img src="assets/images/kt-04-courtyard.webp" loading="lazy" alt="Taman" /><div class="photo-cap"><span class="mono">KT-04</span>Taman Kaca</div></button>
+            <button type="button" class="photo-tile" data-lb="4"><img src="assets/images/kt-05-roast.webp" loading="lazy" alt="Sangrai" /><div class="photo-cap"><span class="mono">KT-05</span>Mesin Sangrai</div></button>
+            <button type="button" class="photo-tile" data-lb="5"><img src="assets/images/kt-06-catering.webp" loading="lazy" alt="Catering" /><div class="photo-cap"><span class="mono">KT-06</span>Meja Catering</div></button>
+          </div>
+          <div class="g-2" style="margin-top:32px">
+            <div class="vid-slot" style="position:relative;aspect-ratio:16/9;background:#141c24;overflow:hidden"><img src="assets/images/kt-02-espresso.webp" loading="lazy" alt="Video 1" style="width:100%;height:100%;object-fit:cover;opacity:.7" /><button type="button" class="btn btn-lime" data-load-video="M7lc1UVf-VE" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">▶ Putar Video 01</button></div>
+            <div class="vid-slot" style="position:relative;aspect-ratio:16/9;background:#141c24;overflow:hidden"><img src="assets/images/kt-05-roast.webp" loading="lazy" alt="Video 2" style="width:100%;height:100%;object-fit:cover;opacity:.7" /><button type="button" class="btn btn-lime" data-load-video="dQw4w9WgXcQ" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)">▶ Putar Video 02</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimoni" class="sec sec-slate">
+        <div class="wrap">
+          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:14px">
+            <p class="kicker" data-id="Kata Tamu (Contoh)" data-en="Guest Notes (Sample)">Kata Tamu (Contoh)</p>
+            <div style="display:flex;align-items:center;gap:8px"><span id="rev-idx" class="mono" style="font-size:12px">01 / 03</span><button type="button" id="rev-prev" class="icon-btn">←</button><button type="button" id="rev-next" class="icon-btn">→</button></div>
+          </div>
+          <blockquote id="rev-q" class="display" style="font-size:clamp(1.8rem,3.6vw,3rem);line-height:1.08;margin-top:26px"></blockquote>
+          <p id="rev-n" style="margin-top:18px;font-weight:700;color:#c8ff00"></p><p id="rev-r" style="font-size:12px;color:#a8b8c7"></p>
+        </div>
+      </section>
+
+      <section id="faq-kebijakan" class="sec sec-white reveal">
+        <div class="wrap">
+          <p class="kicker">FAQ & Kebijakan</p>
+          <h2 class="sec-title" data-id="Informasi Sebelum Berkunjung" data-en="Before You Visit">Informasi Sebelum Berkunjung</h2>
+          <div class="faq-list" style="margin-top:24px">
+            <div class="faq-item open"><button type="button" class="faq-q" aria-expanded="true"><span>Apakah reservasi dikonfirmasi otomatis?</span><span>▾</span></button><div class="faq-a">Tidak. Permintaan dikirim ke WhatsApp resmi untuk dikonfirmasi ketersediaan meja.</div></div>
+            <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>Kapan jam ramai kunjungan?</span><span>▾</span></button><div class="faq-a">Hari kerja 08.30–10.00 & 12.00–13.30. Akhir pekan mulai 09.30–15.00 WIB.</div></div>
+            <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span>Metode pembayaran apa yang tersedia?</span><span>▾</span></button><div class="faq-a">QRIS, kartu debit/kredit, transfer untuk catering, dan tunai.</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" class="sec sec-glacier">
+        <div id="lokasi-jam-buka" class="wrap split" style="align-items:start">
+          <div>
+            <p class="kicker" data-id="08 · Lokasi & Kontak" data-en="08 · Location & Contact">08 · Lokasi & Kontak</p>
+            <h2 class="sec-title" data-id="Temukan Kami di Senopati" data-en="Find Us in Senopati">Temukan Kami di Senopati</h2>
+            <p style="margin-top:16px;font-size:14px">Jl. Senopati Raya No. 42, Jakarta Selatan (Contoh)<br />Sen–Min 07.00–22.00 WIB · +62 812-3456-7890</p>
+            <form id="c-form" class="light-form" novalidate style="margin-top:22px;background:#fff;border:1px solid #d2dce3;padding:20px">
+              <div class="field"><label for="c-name">Nama *</label><input id="c-name" type="text" /></div>
+              <div class="field"><label for="c-email">Email *</label><input id="c-email" type="email" /></div>
+              <div class="field"><label for="c-msg">Pesan *</label><textarea id="c-msg" rows="3"></textarea></div>
+              <p id="c-err" class="err" style="color:#8a1c1c">Lengkapi nama, email valid, dan pesan.</p>
+              <button type="submit" class="btn btn-slate">Kirim Pesan via WhatsApp ↗</button>
+            </form>
+          </div>
+          <div style="border:1px solid #d2dce3;background:#fff">
+            <div style="padding:10px 16px;border-bottom:1px solid #d2dce3;display:flex;justify-content:space-between;font-size:12px"><strong class="mono">Senopati · Jakarta</strong><a href="https://maps.google.com/?q=Jl.+Senopati+Jakarta+Selatan" target="_blank" rel="noopener noreferrer" class="btn-link">Google Maps ↗</a></div>
+            <iframe class="map-el" title="Peta contoh Kopi Tumbuh" src="https://www.openstreetmap.org/export/embed.html?bbox=106.8035%2C-6.2355%2C106.8175%2C-6.2245&layer=mapnik&marker=-6.2300%2C106.8105" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-end">
+          <div><div class="brand"><img src="assets/icons/logo-kt.svg" alt="" /><span class="brand-name">Kopi Tumbuh</span></div><p style="margin-top:10px;font-size:12px;color:#a8b8c7">© 2026 Kopi Tumbuh · Data contoh untuk keperluan demo.</p></div>
+          <button type="button" id="ft-top" class="btn btn-lime">↑ Ke Atas</button>
+        </div>
+      </footer>
+    </main>
+
+    <div class="float-wrap">
+      <button type="button" id="kt-top" class="btn top-btn" aria-label="Ke Atas">↑</button>
+      <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="btn btn-lime">WhatsApp</a>
+    </div>
+
+    <div id="kt-lb" class="modal" role="dialog" aria-modal="true"><div class="modal-card modal-dark"><div class="modal-top"><span id="lb-meta" class="mono" style="font-size:12px;color:#c8ff00"></span><button type="button" id="lb-close" class="icon-btn">×</button></div><div class="lb-stage"><img id="lb-img" src="" alt="" /><button type="button" id="lb-prev" class="lb-arrow" style="left:10px">←</button><button type="button" id="lb-next" class="lb-arrow" style="right:10px">→</button></div><div id="lb-cap" style="padding:14px 18px;font-size:14px"></div></div></div>
+    <div id="kt-dm" class="modal" role="dialog" aria-modal="true"><div class="modal-card"><div class="modal-top" style="border-bottom-color:#d2dce3"><span id="dm-code" class="mono" style="font-size:12px"></span><button type="button" id="dm-close" class="icon-btn" style="color:#141c24;border-color:#141c24">×</button></div><div id="dm-body" style="padding:24px"></div></div></div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
 </html>

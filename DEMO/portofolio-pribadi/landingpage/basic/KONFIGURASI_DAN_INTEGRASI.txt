@@ -1,0 +1,16 @@
+KONFIGURASI DAN INTEGRASI
+=========================
+
+1. INTEGRASI WHATSAPP:
+   Formulir kontak memvalidasi nama, email, dan pesan di browser tanpa server,
+   lalu membuka https://wa.me/<WA_NUMBER>?text=<pesan terstruktur>.
+
+2. INTEGRASI PETA:
+   Saat ini menggunakan embed OpenStreetMap area Bandung (bebas API key).
+   Anda dapat mengganti atribut src iframe pada #kontak dengan kode embed Google Maps resmi.
+
+3. SEO & CANONICAL:
+   Ganti "https://contoh-domain-klien.com/" pada:
+   - index.html (<link rel="canonical">)
+   - robots.txt
+   - sitemap.xml

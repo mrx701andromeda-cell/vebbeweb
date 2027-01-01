@@ -1,0 +1,28 @@
+INVENTARIS FOTO LINENOVA
+========================
+Total foto unik: 8 (maksimal sesuai paket).
+Foto dilayani melalui Pexels CDN dengan auto-compress dan ukuran responsif.
+File foto tidak dibundel di ZIP supaya ukuran hosting tetap ringan.
+Koneksi internet diperlukan agar foto dari CDN tampil.
+
+01 Hero / pakaian dilipat
+   https://images.pexels.com/photos/8346218/pexels-photo-8346218.jpeg
+02 Tentang / interior laundry
+   https://images.pexels.com/photos/3639870/pexels-photo-3639870.jpeg
+03 Mesin cuci
+   https://images.pexels.com/photos/11213210/pexels-photo-11213210.jpeg
+04 Setrika pakaian
+   https://images.pexels.com/photos/5202923/pexels-photo-5202923.jpeg
+05 Deterjen
+   https://images.pexels.com/photos/5591581/pexels-photo-5591581.jpeg
+06 Handuk bersih
+   https://images.pexels.com/photos/6466227/pexels-photo-6466227.jpeg
+07 Petugas menangani laundry (foto tambahan)
+   https://www.pexels.com/photo/woman-doing-laundry-8774373/
+08 Tas pakaian di fasilitas laundry (foto tambahan)
+   https://www.pexels.com/photo/a-person-holding-a-plastic-bag-with-laundry-8774520/
+
+Kualitas tampil:
+- Thumbnail: kandidat 720 px dan 1150 px melalui srcset.
+- Lightbox: gambar diperbesar hingga 2100 px.
+- Hero: fetchpriority=high; foto lainnya lazy loading.

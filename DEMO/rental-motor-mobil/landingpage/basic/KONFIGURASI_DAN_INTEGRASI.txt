@@ -1,0 +1,17 @@
+KONFIGURASI DAN INTEGRASI — LINTAS RODA
+=======================================
+
+1. INTEGRASI WHATSAPP
+   Seluruh tombol konsultasi, cek ketersediaan kendaraan, dan formulir pemesanan cepat
+   mengarahkan pengunjung ke https://wa.me/{WA_NUMBER}?text=... tanpa server backend.
+
+2. GOOGLE MAPS EMBED (TANPA API KEY)
+   Menggunakan URL embed standar Google Maps berbasis alamat.
+   Untuk hasil pin paling akurat, buka lokasi garasi Anda di Google Maps > Bagikan > Sematkan peta,
+   lalu tempel nilai atribut src ke iframe di index.html.
+
+3. SEO DASAR & DOMAIN
+   Perbarui domain `https://domain-anda.com/` pada berkas:
+   - robots.txt
+   - sitemap.xml
+   Tambahkan og:image apabila website sudah online di domain publik.

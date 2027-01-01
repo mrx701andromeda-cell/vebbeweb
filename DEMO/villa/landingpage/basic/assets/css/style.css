@@ -1,0 +1,1841 @@
+/* ==========================================================================
+   TERAS SENJA — VEBBEWEB D006 (Landing Page Basic | Villa)
+   Palet   : Ink Black (#161411), Warm Ivory (#F6F2E9), Aged Brass (#8F6C3A / #C5A267)
+   Tipografi: Bricolage Grotesque (Display & Angka) + DM Sans (Teks & Microcopy)
+   ========================================================================== */
+
+:root {
+  /* Palet Utama */
+  --ink: #161411;
+  --ink-soft: #25211C;
+  --ink-muted: #524B41;
+  --ivory: #F6F2E9;
+  --ivory-deep: #ECE5D6;
+  --linen: #E3DAC7;
+  --brass: #8F6C3A;       /* Kontras WCAG AA >= 4.5:1 di atas ivory */
+  --brass-dark: #745529;
+  --brass-light: #C5A267; /* Kontras WCAG AA di atas ink black */
+  --brass-pale: rgba(197, 162, 103, 0.22);
+  --hairline: rgba(22, 20, 17, 0.13);
+  --hairline-dark: rgba(246, 242, 233, 0.15);
+  --white-warm: #FCF9F3;
+
+  /* Tipografi */
+  --font-display: 'Bricolage Grotesque', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Layout & Ruang */
+  --container-max: 1220px;
+  --gutter: clamp(1.15rem, 4vw, 2.5rem);
+  --header-h: 72px;
+
+  /* Gerak & Easing */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 190ms;
+}
+
+/* Reset Ringkas & Dasar */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 12px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--ivory);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+/* Tekstur Kertas Halus (SVG inline tanpa request jaringan) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Utilitas Kontainer & Tipografi */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+  line-height: 1.06;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.num {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+.micro {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--brass-dark);
+  margin-bottom: 0.85rem;
+}
+
+.section-kicker::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+.surface-ink .section-kicker {
+  color: var(--brass-light);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+  margin: 0 0 1rem;
+}
+
+.section-lead {
+  max-width: 62ch;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.surface-ink .section-lead {
+  color: rgba(246, 242, 233, 0.78);
+}
+
+.section-pad {
+  padding-block: clamp(4.2rem, 8vw, 7.2rem);
+}
+
+.surface-ivory {
+  background-color: var(--ivory);
+  color: var(--ink);
+}
+
+.surface-linen {
+  background-color: var(--ivory-deep);
+  color: var(--ink);
+}
+
+.surface-ink {
+  background-color: var(--ink);
+  color: var(--ivory);
+}
+
+/* Divider Lengkung Arsitektural Antar Bagian */
+.arch-divider {
+  width: 100%;
+  height: clamp(28px, 4.2vw, 54px);
+  display: block;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.arch-divider svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Tombol Khas Teras Senja (Notched Chamfer / Arched Edge) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.65rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-height: 46px;
+  border-radius: 14px 4px 14px 4px;
+  transition: transform var(--dur) var(--ease),
+              background-color var(--dur) var(--ease),
+              border-color var(--dur) var(--ease),
+              color var(--dur) var(--ease);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--ink);
+  color: var(--ivory);
+  border: 1px solid var(--ink);
+}
+
+.btn-primary:hover {
+  background-color: var(--brass-dark);
+  border-color: var(--brass-dark);
+}
+
+.surface-ink .btn-primary {
+  background-color: var(--brass-light);
+  color: var(--ink);
+  border-color: var(--brass-light);
+}
+
+.surface-ink .btn-primary:hover {
+  background-color: var(--ivory);
+  border-color: var(--ivory);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ink);
+  border: 1px solid rgba(22, 20, 17, 0.34);
+}
+
+.btn-outline:hover {
+  border-color: var(--ink);
+  background-color: rgba(22, 20, 17, 0.04);
+}
+
+.surface-ink .btn-outline {
+  color: var(--ivory);
+  border-color: rgba(246, 242, 233, 0.35);
+}
+
+.surface-ink .btn-outline:hover {
+  border-color: var(--brass-light);
+  color: var(--brass-light);
+}
+
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--ink);
+  border-bottom: 1px solid var(--brass);
+  padding-bottom: 0.25rem;
+  white-space: nowrap;
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+.btn-link:hover {
+  color: var(--brass-dark);
+  border-color: var(--ink);
+}
+
+.btn svg,
+.btn-link svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   HEADER / TOP BAR CONTRACT (3 Zona: Wordmark | 4 Nav Link | 1 CTA)
+   Total navigasi = 5 menu (sesuai batas paket Landing Page Basic)
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  height: var(--header-h);
+  background-color: rgba(246, 242, 233, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.62rem;
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  transition: transform var(--dur) var(--ease);
+}
+
+.brand-mark:hover .brand-logo {
+  transform: scale(1.06);
+}
+
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-desktop a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+  position: relative;
+  padding-block: 0.3rem;
+  transition: color var(--dur) var(--ease);
+}
+
+.nav-desktop a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background-color: var(--brass);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur) var(--ease);
+}
+
+.nav-desktop a:hover,
+.nav-desktop a.is-active {
+  color: var(--ink);
+}
+
+.nav-desktop a:hover::after,
+.nav-desktop a.is-active::after {
+  transform: scaleX(1);
+}
+
+.header-action {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.header-cta {
+  padding: 0.62rem 1.25rem;
+  min-height: 40px;
+  font-size: 0.87rem;
+}
+
+/* Pengalih Bahasa Minimalis (ID / EN) */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.18rem;
+  border: 1px solid var(--hairline);
+  border-radius: 10px 3px 10px 3px;
+  background-color: rgba(252, 249, 243, 0.7);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  padding: 0.28rem 0.52rem;
+  min-height: 30px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--ink-muted);
+  border-radius: 7px 2px 7px 2px;
+  white-space: nowrap;
+  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.is-active {
+  background-color: var(--ink);
+  color: var(--ivory);
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px 4px 12px 4px;
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+}
+
+.menu-toggle svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Mobile Menu Drawer */
+.mobile-nav {
+  position: fixed;
+  top: var(--header-h);
+  left: 0;
+  right: 0;
+  /* Menu bisa digulir jika lebih tinggi dari layar */
+  max-height: calc(100vh - var(--header-h));
+  max-height: calc(100dvh - var(--header-h));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--ivory);
+  border-bottom: 1px solid var(--hairline);
+  padding: 1.25rem var(--gutter) 1.75rem;
+  z-index: 55;
+  transform: translateY(-108%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 240ms var(--ease), opacity 200ms var(--ease);
+}
+
+.mobile-nav.is-open {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-nav li {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.mobile-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.95rem 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink);
+  min-height: 48px;
+}
+
+.mobile-nav .mobile-cta-wrap {
+  padding-top: 1.15rem;
+  border-bottom: 0;
+}
+
+.mobile-nav .btn {
+  width: 100%;
+}
+
+/* ==========================================================================
+   SISTEM BINGKAI FOTO KREATIF (Non-Petak Arsitektural)
+   ========================================================================== */
+.photo-frame {
+  position: relative;
+  margin: 0;
+  background-color: var(--linen);
+  overflow: hidden;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms var(--ease);
+}
+
+.photo-frame:hover img {
+  transform: scale(1.035);
+}
+
+/* 1. Pavilion Arch — Hero Utama */
+.frame-pavilion-arch {
+  border-radius: 999px 999px 18px 18px;
+  aspect-ratio: 4 / 4.5;
+}
+
+/* 2. Diagonal Leaf — Tentang Villa */
+.frame-leaf-diagonal {
+  border-radius: 132px 18px 132px 18px;
+  aspect-ratio: 4 / 3.15;
+}
+
+/* 3. Chamfered Architectural Ticket — Tipe Villa & Galeri */
+.frame-ticket-chamfer {
+  clip-path: polygon(
+    28px 0%,
+    calc(100% - 28px) 0%,
+    100% 28px,
+    100% calc(100% - 28px),
+    calc(100% - 28px) 100%,
+    28px 100%,
+    0% calc(100% - 28px),
+    0% 28px
+  );
+  aspect-ratio: 4 / 3;
+}
+
+/* 4. Quarter Dome Curve — Fasilitas */
+.frame-quarter-dome {
+  border-radius: 18px 156px 18px 18px;
+  aspect-ratio: 4 / 3.1;
+}
+
+/* 5. Botanical Oval Medallion — Pengalaman Senja */
+.frame-botanical-oval {
+  border-radius: 50% / 38%;
+  aspect-ratio: 3 / 3.9;
+}
+
+/* 6. Inverted Arch — Kamar Mandi & Galeri */
+.frame-inverted-arch {
+  border-radius: 18px 18px 140px 140px;
+  aspect-ratio: 3 / 3.9;
+}
+
+/* 7. Stepped Folio Corner — Galeri */
+.frame-stepped-folio {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 34px) 0,
+    calc(100% - 34px) 22px,
+    100% 22px,
+    100% 100%,
+    34px 100%,
+    34px calc(100% - 22px),
+    0 calc(100% - 22px)
+  );
+  aspect-ratio: 4 / 3;
+}
+
+/* 8. Stadium Asymmetric — Galeri */
+.frame-stadium-asymmetric {
+  border-radius: 999px 22px 22px 999px;
+  aspect-ratio: 4 / 3;
+}
+
+/* Bingkai luar aksen garis kuningan (offset shadowless frame) */
+.framed-stage {
+  position: relative;
+}
+
+.framed-stage::before {
+  content: "";
+  position: absolute;
+  inset: 14px -14px -14px 14px;
+  border: 1px solid rgba(143, 108, 58, 0.42);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.framed-stage > * {
+  position: relative;
+  z-index: 1;
+}
+
+.stage-arch::before {
+  border-radius: 999px 999px 18px 18px;
+}
+
+.stage-leaf::before {
+  border-radius: 132px 18px 132px 18px;
+  inset: -12px 14px 12px -14px;
+}
+
+.stage-dome::before {
+  border-radius: 18px 156px 18px 18px;
+}
+
+/* Stempel Segel Khas Brand */
+.seal-badge {
+  width: 124px;
+  height: 124px;
+  display: block;
+  user-select: none;
+}
+
+.seal-badge--hero {
+  position: absolute;
+  left: -46px;
+  bottom: 24px;
+  z-index: 4;
+  width: 132px;
+  height: 132px;
+  background: radial-gradient(circle, rgba(246, 242, 233, 0.94) 58%, rgba(246, 242, 233, 0) 72%);
+  border-radius: 50%;
+  transform: rotate(-10deg);
+}
+
+/* ==========================================================================
+   1. HERO SECTION (#beranda-villa)
+   ========================================================================== */
+.hero {
+  padding-top: clamp(2.4rem, 5vw, 4.4rem);
+  padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: clamp(2.2rem, 5vw, 4.8rem);
+  align-items: center;
+}
+
+.hero-eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  margin-bottom: 1.25rem;
+}
+
+.hero-eyebrow .sep {
+  color: var(--brass);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 5.6vw, 4.75rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.036em;
+  color: var(--ink);
+  text-wrap: balance;
+  margin: 0 0 1.4rem;
+}
+
+.hero-title em {
+  font-style: normal;
+  color: var(--brass-dark);
+}
+
+.hero-desc {
+  font-size: clamp(1rem, 1.4vw, 1.12rem);
+  color: var(--ink-muted);
+  max-width: 50ch;
+  margin: 0 0 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.hero-visual {
+  position: relative;
+  padding-left: 18px;
+  padding-right: 12px;
+}
+
+/* Catatan tipis arsitektural (paper slip, bukan glossy pill) */
+.hero-slip {
+  position: absolute;
+  right: -4px;
+  top: 32px;
+  z-index: 4;
+  background-color: var(--white-warm);
+  border: 1px solid var(--hairline);
+  padding: 0.72rem 1rem;
+  max-width: 196px;
+  border-radius: 12px 2px 12px 2px;
+}
+
+.hero-slip strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.hero-slip span {
+  display: block;
+  font-size: 0.77rem;
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+/* Strip Angka Ringkas Bawah Hero (Full-width row) */
+.hero-ledger {
+  margin-top: clamp(2.8rem, 5.5vw, 4.4rem);
+  padding-top: 1.65rem;
+  border-top: 1px solid var(--hairline);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.ledger-item dt {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.3rem;
+}
+
+.ledger-item dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.ledger-note {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+/* ==========================================================================
+   2. TENTANG VILLA & KEUNGGULAN (#tentang-villa)
+   ========================================================================== */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: clamp(2.4rem, 5vw, 4.8rem);
+  align-items: center;
+}
+
+.about-copy p {
+  margin: 0 0 1.15rem;
+  color: var(--ink-muted);
+  max-width: 58ch;
+}
+
+.about-copy p:first-of-type {
+  color: var(--ink);
+  font-size: 1.06rem;
+}
+
+.values-list {
+  margin: 2.6rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.8rem;
+  border-top: 1px solid var(--hairline);
+  padding-top: 2rem;
+}
+
+.value-num {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 3.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--brass-dark);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.5rem;
+}
+
+.value-item h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin: 0 0 0.45rem;
+  color: var(--ink);
+}
+
+.value-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   3. TIPE VILLA & UNIT (#tipe-villa-unit) — Ink Black Surface
+   ========================================================================== */
+.unit-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+  margin-bottom: 2.4rem;
+}
+
+/* Segmented Filter Control (Interaktif, berfungsi switching unit) */
+.unit-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.35rem;
+  border: 1px solid var(--hairline-dark);
+  border-radius: 16px 4px 16px 4px;
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.unit-tab {
+  padding: 0.62rem 1.15rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: rgba(246, 242, 233, 0.72);
+  border-radius: 11px 3px 11px 3px;
+  min-height: 40px;
+  white-space: nowrap;
+  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+
+.unit-tab:hover {
+  color: var(--ivory);
+}
+
+.unit-tab.is-active {
+  background-color: var(--brass-light);
+  color: var(--ink);
+}
+
+.unit-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4.2rem);
+  align-items: center;
+}
+
+.unit-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.9rem;
+  font-size: 0.84rem;
+  color: var(--brass-light);
+  margin-bottom: 0.85rem;
+}
+
+.unit-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.55rem);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  color: var(--ivory);
+}
+
+.unit-desc {
+  color: rgba(246, 242, 233, 0.8);
+  margin: 0 0 1.65rem;
+  max-width: 52ch;
+}
+
+.unit-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 1.6rem;
+  padding-block: 1.35rem;
+  border-top: 1px solid var(--hairline-dark);
+  border-bottom: 1px solid var(--hairline-dark);
+  margin-bottom: 1.75rem;
+}
+
+.unit-spec-label {
+  font-size: 0.78rem;
+  color: rgba(246, 242, 233, 0.62);
+  margin-bottom: 0.15rem;
+}
+
+.unit-spec-val {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ivory);
+  font-variant-numeric: tabular-nums;
+}
+
+.unit-directory {
+  margin-top: 3rem;
+  border-top: 1px solid var(--hairline-dark);
+  padding-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.unit-summary-row {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(197, 162, 103, 0.35);
+}
+
+.unit-summary-row h3 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin: 0 0 0.35rem;
+  color: var(--ivory);
+}
+
+.unit-summary-row p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: rgba(246, 242, 233, 0.72);
+}
+
+.unit-summary-row .rate {
+  display: block;
+  margin-top: 0.55rem;
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  color: var(--brass-light);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   4. DETAIL UNIT & DENAH SKEMATIK (#detail-unit-villa)
+   ========================================================================== */
+.detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(2.2rem, 5vw, 4.4rem);
+  align-items: center;
+}
+
+.detail-bath-wrap {
+  max-width: 420px;
+  margin-inline: auto;
+  width: 100%;
+}
+
+.detail-list {
+  list-style: none;
+  margin: 1.6rem 0 2rem;
+  padding: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.detail-list li {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.42fr) minmax(0, 1fr);
+  gap: 0.8rem 1.4rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--hairline);
+  font-size: 0.93rem;
+}
+
+.detail-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.detail-list span {
+  color: var(--ink-muted);
+}
+
+/* Denah Skematik Arsitektural SVG */
+.plan-card {
+  background-color: var(--white-warm);
+  border: 1px solid var(--hairline);
+  padding: 1.25rem;
+  border-radius: 18px 4px 18px 4px;
+}
+
+.plan-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 0.8rem;
+  border-top: 1px solid var(--hairline);
+  padding-top: 0.65rem;
+}
+
+/* ==========================================================================
+   5. FASILITAS VILLA (#fasilitas-villa)
+   ========================================================================== */
+.facility-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2.2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.facility-rows {
+  margin: 1.8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.facility-rows li {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 0.25rem 1.1rem;
+  padding-block: 1.15rem;
+  border-top: 1px solid var(--hairline);
+  align-items: start;
+}
+
+.facility-rows li:last-child {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.facility-rows .idx {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--brass-dark);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.facility-rows h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.facility-rows p {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   6. PENGALAMAN MENGINAP (#pengalaman-menginap)
+   ========================================================================== */
+.experience-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2.4rem, 5vw, 4.8rem);
+  align-items: center;
+}
+
+.ritual-timeline {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--hairline);
+}
+
+.ritual-timeline li {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 0.5rem 1.4rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.ritual-time {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--brass-dark);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.ritual-timeline h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.ritual-timeline p {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--ink-muted);
+}
+
+.experience-visual {
+  max-width: 390px;
+  margin-inline: auto;
+  width: 100%;
+  text-align: center;
+}
+
+.oval-plinth {
+  margin-top: 1.1rem;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   7. PAKET & PENAWARAN (#paket-penawaran) + 8. LAYANAN TAMBAHAN (#layanan-tambahan)
+   ========================================================================== */
+.packages-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+  align-items: stretch;
+}
+
+.package-card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.75rem;
+  border: 1px solid var(--hairline);
+  background-color: var(--white-warm);
+  border-radius: 26px 4px 26px 4px;
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+.package-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brass);
+}
+
+.package-card--featured {
+  background-color: var(--ink);
+  color: var(--ivory);
+  border-color: var(--ink);
+}
+
+.package-card--featured:hover {
+  border-color: var(--brass-light);
+}
+
+.package-num {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  color: var(--brass-dark);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 0.7rem;
+}
+
+.package-card--featured .package-num {
+  color: var(--brass-light);
+}
+
+.package-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+}
+
+.package-price {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.4vw, 1.95rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin: 0.8rem 0 0.25rem;
+}
+
+.package-term {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin: 0 0 1.25rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.package-card--featured .package-term {
+  color: rgba(246, 242, 233, 0.7);
+  border-color: var(--hairline-dark);
+}
+
+.package-benefits {
+  list-style: none;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  font-size: 0.91rem;
+  flex: 1;
+}
+
+.package-benefits li {
+  padding-block: 0.36rem;
+  color: var(--ink-muted);
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+
+.package-benefits li::before {
+  content: "—";
+  color: var(--brass);
+  flex-shrink: 0;
+}
+
+.package-card--featured .package-benefits li {
+  color: rgba(246, 242, 233, 0.85);
+}
+
+.package-card--featured .package-benefits li::before {
+  color: var(--brass-light);
+}
+
+.package-card .btn {
+  width: 100%;
+}
+
+.package-disclaimer {
+  margin-top: 1.4rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+/* Layanan Tambahan */
+.extras-section {
+  margin-top: clamp(3.6rem, 6vw, 5.2rem);
+  padding-top: clamp(2.8rem, 5vw, 4rem);
+  border-top: 1px solid var(--hairline);
+}
+
+.extras-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.6rem 2rem;
+}
+
+.extra-item {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(143, 108, 58, 0.4);
+}
+
+.extra-item h3 {
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+}
+
+.extra-item p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   9. GALERI DASAR (#galeri) — 6 Foto Unik, Bingkai Kreatif, TANPA Lightbox
+   ========================================================================== */
+.gallery-intro {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.25rem 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.gallery-mosaic {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2.2rem 1.8rem;
+  align-items: start;
+}
+
+.gallery-item figcaption {
+  margin-top: 0.85rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  border-bottom: 1px solid var(--hairline);
+  padding-bottom: 0.55rem;
+}
+
+.gallery-item figcaption strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.gallery-item figcaption span {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  color: var(--brass-dark);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+/* Posisi asimetris mosaik majalah arsitektur */
+.g-slot-1 { grid-column: span 5; }
+.g-slot-2 { grid-column: span 4; margin-top: 2rem; }
+.g-slot-3 { grid-column: span 3; }
+.g-slot-4 { grid-column: span 3; margin-top: -1rem; }
+.g-slot-5 { grid-column: span 5; margin-top: 1.25rem; }
+.g-slot-6 { grid-column: span 4; }
+
+.g-slot-1 .photo-frame { border-radius: 18px 140px 18px 18px; aspect-ratio: 4 / 3.1; }
+.g-slot-2 .photo-frame { border-radius: 120px 18px 120px 18px; aspect-ratio: 4 / 3.2; }
+.g-slot-3 .photo-frame { border-radius: 18px 18px 130px 130px; aspect-ratio: 3 / 3.8; }
+.g-slot-4 .photo-frame { border-radius: 50% / 38%; aspect-ratio: 3 / 3.85; }
+.g-slot-5 .photo-frame {
+  clip-path: polygon(26px 0%, calc(100% - 26px) 0%, 100% 26px, 100% calc(100% - 26px), calc(100% - 26px) 100%, 26px 100%, 0% calc(100% - 26px), 0% 26px);
+  aspect-ratio: 4 / 3;
+}
+.g-slot-6 .photo-frame {
+  clip-path: polygon(0 0, calc(100% - 30px) 0, calc(100% - 30px) 22px, 100% 22px, 100% 100%, 30px 100%, 30px calc(100% - 22px), 0 calc(100% - 22px));
+  aspect-ratio: 4 / 3.1;
+}
+
+/* ==========================================================================
+   10. KONTAK & FORMULIR WHATSAPP (#kontak)
+   ========================================================================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(2.4rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.contact-direct {
+  margin: 2rem 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.contact-direct li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.contact-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--brass-light);
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+.contact-direct strong {
+  display: block;
+  font-size: 0.84rem;
+  color: rgba(246, 242, 233, 0.66);
+  font-weight: 500;
+}
+
+.contact-direct a,
+.contact-direct span {
+  color: var(--ivory);
+  font-size: 0.96rem;
+}
+
+.contact-direct a:hover {
+  color: var(--brass-light);
+}
+
+.social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.4rem;
+  margin-top: 1.5rem;
+}
+
+.social-row a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: rgba(246, 242, 233, 0.85);
+  border-bottom: 1px solid rgba(197, 162, 103, 0.4);
+  padding-bottom: 0.2rem;
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+.social-row a:hover {
+  color: var(--brass-light);
+  border-color: var(--brass-light);
+}
+
+.social-row svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Formulir Guestbook Arsitektural */
+.guestbook-card {
+  background-color: var(--ivory);
+  color: var(--ink);
+  padding: clamp(1.75rem, 3.5vw, 2.6rem);
+  border-radius: 28px 6px 28px 6px;
+}
+
+.guestbook-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin: 0 0 0.35rem;
+}
+
+.guestbook-card .card-sub {
+  margin: 0 0 1.6rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem 1.2rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field--full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.78rem 0.95rem;
+  background-color: var(--white-warm);
+  border: 1px solid rgba(22, 20, 17, 0.22);
+  border-radius: 10px 3px 10px 3px;
+  font-size: 0.94rem;
+  color: var(--ink);
+  transition: border-color var(--dur) var(--ease);
+  min-height: 46px;
+}
+
+.field textarea {
+  min-height: 98px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--brass-dark);
+  outline: none;
+}
+
+.field-error {
+  font-size: 0.78rem;
+  color: #9B2C2C;
+  min-height: 1.05em;
+}
+
+.form-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.form-feedback {
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  color: var(--brass-dark);
+  min-height: 1.2em;
+}
+
+.form-feedback.is-error {
+  color: #9B2C2C;
+}
+
+/* Google Maps Embed */
+.map-block {
+  margin-top: clamp(2.8rem, 5vw, 4rem);
+  border-top: 1px solid var(--hairline-dark);
+  padding-top: 2rem;
+}
+
+.map-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem 2rem;
+  margin-bottom: 1rem;
+}
+
+.map-head h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 0;
+  color: var(--ivory);
+}
+
+.map-frame {
+  width: 100%;
+  height: clamp(260px, 34vw, 350px);
+  border: 1px solid var(--hairline-dark);
+  border-radius: 22px 6px 22px 6px;
+  overflow: hidden;
+  background-color: var(--ink-soft);
+}
+
+.map-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(0.28) contrast(0.95);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.site-footer {
+  background-color: #100E0C;
+  color: rgba(246, 242, 233, 0.76);
+  padding-block: clamp(3rem, 5vw, 4.2rem) 2.2rem;
+  border-top: 1px solid rgba(197, 162, 103, 0.24);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr) auto;
+  gap: 2.2rem 2.6rem;
+  align-items: start;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.72rem;
+  font-family: var(--font-display);
+  font-size: 1.62rem;
+  font-weight: 700;
+  color: var(--ivory);
+  letter-spacing: -0.03em;
+  margin: 0 0 0.75rem;
+}
+
+.footer-logo {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.footer-note {
+  margin: 0;
+  max-width: 38ch;
+  font-size: 0.89rem;
+  line-height: 1.6;
+}
+
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--brass-light);
+  margin: 0 0 0.85rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-col li {
+  margin-bottom: 0.45rem;
+  font-size: 0.88rem;
+}
+
+.footer-col a:hover {
+  color: var(--ivory);
+}
+
+.footer-seal {
+  width: 98px;
+  height: 98px;
+  opacity: 0.9;
+  filter: invert(0.88) sepia(0.28) saturate(0.7);
+}
+
+.guestbook-card .btn-primary {
+  background-color: var(--ink);
+  color: var(--ivory);
+  border-color: var(--ink);
+}
+
+.guestbook-card .btn-primary:hover {
+  background-color: var(--brass-dark);
+  border-color: var(--brass-dark);
+}
+
+.detail-bath-caption {
+  margin-top: 0.85rem;
+  text-align: center;
+}
+
+.extras-heading {
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  font-weight: 600;
+}
+
+.gallery-lead-narrow {
+  max-width: 40ch;
+}
+
+.map-ext-link {
+  color: var(--brass-light);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: 2.6rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(246, 242, 233, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.8rem;
+  color: rgba(246, 242, 233, 0.56);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-grid,
+  .about-grid,
+  .unit-showcase,
+  .detail-grid,
+  .facility-grid,
+  .experience-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    max-width: 520px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .seal-badge--hero {
+    left: -14px;
+    bottom: 16px;
+    width: 108px;
+    height: 108px;
+  }
+
+  .hero-slip {
+    right: 6px;
+    top: 18px;
+  }
+
+  .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .extras-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+  }
+
+  .g-slot-1,
+  .g-slot-2,
+  .g-slot-3,
+  .g-slot-4,
+  .g-slot-5,
+  .g-slot-6 {
+    grid-column: span 1;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .nav-desktop,
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .values-list,
+  .unit-directory {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  :root {
+    --header-h: 64px;
+  }
+
+  .packages-grid,
+  .extras-grid,
+  .gallery-mosaic,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .framed-stage::before {
+    display: none;
+  }
+
+  .hero-visual {
+    padding-inline: 0;
+  }
+
+  .hero-slip {
+    position: static;
+    max-width: none;
+    margin-top: 0.9rem;
+    display: inline-block;
+  }
+
+  .seal-badge--hero {
+    width: 90px;
+    height: 90px;
+    left: 6px;
+    bottom: 12px;
+  }
+
+  .detail-list li {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+
+  .ritual-timeline li {
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 0.35rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Menu HP/tablet tidak boleh tampil di ukuran desktop */
+@media (min-width: 861px) {
+  .mobile-nav,
+  .mobile-nav.is-open {
+    display: none;
+  }
+}

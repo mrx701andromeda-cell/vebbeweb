@@ -1,882 +1,393 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#171717">
-
-<!-- =========================================================
-     VEBBEWEB - SEO BASIC (EDIT BAGIAN INI SAAT ADA PELANGGAN)
-     Ganti semua data contoh di bawah dengan data pelanggan.
-
-     1) TITLE:
-        Nama bisnis + jenis layanan + lokasi (jika relevan).
-     2) META DESCRIPTION:
-        Ringkasan asli tentang bisnis, layanan, dan lokasi.
-     3) ROBOTS:
-        index,follow untuk website pelanggan yang sudah siap online.
-        Jika ini hanya demo publik dan tidak ingin diindeks,
-        ubah sementara menjadi noindex,follow.
-     4) CANONICAL / SEO URL:
-        Ganti domainpelanggan.com dengan domain resmi pelanggan.
-        Untuk landing page satu halaman di halaman utama,
-        akhiri URL dengan garis miring (/).
-     5) H1, H2, H3 dan ALT TEXT:
-        Letaknya di bagian BODY, bukan di HEAD. Cari penanda
-        SEO BASIC di bawah dan sesuaikan dengan konten pelanggan.
-
-     Jangan menambahkan meta keywords. Google tidak menggunakan
-     meta keywords sebagai faktor pengindeksan/peringkat.
-========================================================= -->
-<title>Aruna Maheswari | Portofolio Desain Kreatif</title>
-<meta name="description" content="Lihat portofolio Aruna Maheswari yang menampilkan profil, keahlian, pengalaman, dan pilihan karya desain kreatif.">
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://domainpelanggan.com/">
-<!-- ===== AKHIR BLOK SEO BASIC ===== -->
-
-<!-- SEO PROFICIENT (OPSIONAL - AKTIFKAN HANYA JIKA MASUK RUANG LINGKUP)
-     Open Graph mengatur tampilan pratinjau tautan saat dibagikan.
-     Ganti domain dan gambar dengan aset milik pelanggan sebelum mengaktifkan.
-<meta property="og:type" content="website">
-<meta property="og:title" content="Aruna Maheswari | Portofolio Desain Kreatif">
-<meta property="og:description" content="Lihat portofolio Aruna Maheswari yang menampilkan profil, keahlian, pengalaman, dan pilihan karya desain kreatif.">
-<meta property="og:url" content="https://domainpelanggan.com/">
-<meta property="og:image" content="https://domainpelanggan.com/gambar-pratinjau.jpg">
--->
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<style>
-:root{
-  --bg:#f7f6f2;
-  --dark:#191919;
-  --muted:#77756f;
-  --accent:#b68b52;
-  --line:#e7e3dc;
-  --white:#fff;
-  --serif:'Playfair Display',serif;
-  --sans:'DM Sans',sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:var(--sans);background:var(--bg);color:var(--dark);line-height:1.65}
-button,a{font:inherit}
-a{color:inherit;text-decoration:none}
-button{cursor:pointer}
-img{display:block;width:100%;object-fit:cover}
-.container{width:min(1160px,calc(100% - 48px));margin:auto}
-.demo-label{
- position:fixed;z-index:1000;left:18px;bottom:18px;
- background:#191919;color:#fff;padding:9px 14px;border-radius:5px;
- font-size:10px;letter-spacing:1.5px;font-weight:700;
- box-shadow:0 5px 20px #0002
-}
-header{
- position:sticky;top:0;z-index:100;background:#f7f6f2ed;
- backdrop-filter:blur(14px);border-bottom:1px solid var(--line)
-}
-.navbar{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-.logo{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:-.7px}
-.logo span{color:var(--accent)}
-.nav-links{display:flex;align-items:center;gap:30px}
-.nav-links a{font-size:12px;font-weight:600;color:#555;transition:.2s}
-.nav-links a:hover{color:var(--accent)}
-.nav-actions{display:flex;align-items:center;gap:12px}
-.lang-btn,.menu-btn{
- border:1px solid var(--line);background:transparent;border-radius:4px;
- padding:9px 12px;font-size:11px;font-weight:700;color:var(--dark)
-}
-.menu-btn{display:none;font-size:17px}
-.section{padding:105px 0}
-.eyebrow{
- display:flex;align-items:center;gap:10px;color:var(--accent);
- font-size:10px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase
-}
-.eyebrow:before{content:"";width:28px;height:1px;background:var(--accent)}
-.section-heading{
- font-family:var(--serif);font-size:clamp(34px,5vw,53px);
- line-height:1.15;font-weight:500;letter-spacing:-1.3px
-}
-.section-intro{max-width:530px;color:var(--muted);font-size:14px;margin-top:17px}
-.btn{
- display:inline-flex;align-items:center;justify-content:center;gap:11px;
- padding:14px 21px;background:var(--dark);color:white;border:1px solid var(--dark);
- font-size:11px;font-weight:700;letter-spacing:.4px;transition:.25s
-}
-.btn:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
-.btn-outline{background:transparent;color:var(--dark);border-color:#c9c4bb}
-.btn-outline:hover{color:#fff}
-
-/* HERO */
-.hero{padding:75px 0 95px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:75px}
-.hero-copy{padding:25px 0}
-.hero h1{
- font-family:var(--serif);font-size:clamp(48px,6.4vw,78px);
- line-height:1.06;letter-spacing:-2px;font-weight:500;margin:24px 0
-}
-.hero h1 em{color:var(--accent);font-weight:500}
-.hero-description{max-width:490px;color:var(--muted);font-size:15px;line-height:1.9}
-.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero-meta{display:flex;gap:35px;margin-top:55px;padding-top:25px;border-top:1px solid var(--line)}
-.meta-item strong{display:block;font-family:var(--serif);font-size:25px;font-weight:500}
-.meta-item span{font-size:10px;color:var(--muted);letter-spacing:.7px}
-.hero-visual{position:relative;padding:0 18px 25px 0}
-.hero-photo{height:560px;overflow:hidden;background:#e5dfd5}
-.hero-photo img{height:100%;object-position:center 30%}
-.hero-caption{
- position:absolute;right:0;bottom:0;background:var(--white);
- padding:19px 25px;min-width:210px;box-shadow:0 10px 35px #00000012
-}
-.hero-caption span{font-size:9px;letter-spacing:1.5px;color:var(--accent);font-weight:700}
-.hero-caption strong{display:block;font-family:var(--serif);font-size:19px;font-weight:500}
-
-/* ABOUT */
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:85px;align-items:center}
-.about-photo-wrap{position:relative;padding:0 30px 30px 0}
-.about-photo{height:490px;background:#e4dfd6}
-.about-photo img{height:100%}
-.about-photo-wrap:after{
- content:"";position:absolute;right:0;bottom:0;width:65%;height:65%;
- border:1px solid var(--accent);z-index:-1
-}
-.about-copy .section-heading{margin-top:20px}
-.about-copy p{font-size:14px;color:var(--muted);margin-top:20px;line-height:1.95}
-.about-details{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
-.detail{border-top:1px solid var(--line);padding-top:14px}
-.detail span{font-size:10px;color:var(--muted);display:block}
-.detail strong{font-size:13px;font-weight:600;display:block;margin-top:4px}
-.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}
-.skill{border:1px solid var(--line);padding:8px 12px;font-size:10px;color:#666}
-
-/* SERVICES */
-.services-section{background:#eeece6}
-.section-top{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:45px}
-.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service-card{
- background:var(--bg);border:1px solid #e7e3dc;padding:15px;
- transition:.25s;min-width:0
-}
-.service-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #0000000d}
-.service-photo{height:205px;overflow:hidden;background:#dedbd3}
-.service-photo img{height:100%;transition:transform .5s}
-.service-card:hover .service-photo img{transform:scale(1.045)}
-.service-content{padding:23px 10px 15px}
-.service-number{font-size:10px;color:var(--accent);font-weight:700;letter-spacing:1.5px}
-.service-card h3{font-family:var(--serif);font-size:24px;font-weight:500;margin:10px 0}
-.service-card p{font-size:12px;color:var(--muted);line-height:1.85;min-height:68px}
-.service-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:19px}
-.service-tags span{font-size:9px;color:#777;background:#eeece6;padding:6px 9px}
-
-/* PORTFOLIO */
-.portfolio-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px 25px;margin-top:45px}
-.project-card{min-width:0}
-.project-image{height:330px;overflow:hidden;background:#e5e0d8;position:relative}
-.project-image img{height:100%;transition:transform .5s}
-.project-card:hover .project-image img{transform:scale(1.04)}
-.project-info{display:flex;justify-content:space-between;gap:15px;padding-top:17px}
-.project-info h3{font-family:var(--serif);font-size:21px;font-weight:500}
-.project-info p{font-size:11px;color:var(--muted);margin-top:4px}
-.project-type{font-size:9px;letter-spacing:1px;color:var(--accent);white-space:nowrap;padding-top:7px}
-
-/* QUOTE */
-.quote-section{background:#20201e;color:#fff;text-align:center;padding:100px 0}
-.quote-mark{font-family:var(--serif);font-size:65px;color:var(--accent);line-height:1}
-.quote-text{font-family:var(--serif);font-size:clamp(26px,4vw,42px);line-height:1.4;max-width:820px;margin:15px auto 25px}
-.quote-author{font-size:10px;letter-spacing:2px;color:#c4bdb1}
-
-/* CONTACT */
-.contact-grid{display:grid;grid-template-columns:1fr .85fr;gap:80px;align-items:start}
-.contact-copy .section-heading{margin-top:20px}
-.contact-copy>p{font-size:14px;color:var(--muted);max-width:470px;margin-top:20px}
-.contact-list{margin-top:35px;display:grid;gap:19px}
-.contact-item{display:flex;align-items:center;gap:15px}
-.contact-icon{width:42px;height:42px;display:grid;place-items:center;background:#eeece6;color:var(--accent)}
-.contact-item small{display:block;font-size:10px;color:var(--muted)}
-.contact-item strong{font-size:13px;font-weight:600}
-.contact-panel{background:#eeece6;padding:35px}
-.contact-panel h3{font-family:var(--serif);font-size:27px;font-weight:500}
-.contact-panel p{font-size:12px;color:var(--muted);margin:12px 0 25px}
-.contact-panel .btn{width:100%}
-.social-links{display:flex;gap:18px;margin-top:25px}
-.social-links a{font-size:17px;color:#777;transition:.2s}
-.social-links a:hover{color:var(--accent)}
-
-/* FOOTER */
-footer{background:#191919;color:#fff;padding:28px 0}
-.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.footer-inner p{font-size:10px;color:#aaa}
-.footer-logo{font-family:var(--serif);font-size:20px}
-
-/* WHATSAPP */
-.whatsapp-float{
- position:fixed;right:23px;bottom:23px;z-index:900;
- width:55px;height:55px;border-radius:50%;background:#25d366;color:white;
- display:grid;place-items:center;font-size:27px;
- box-shadow:0 7px 25px #0003;transition:.25s
-}
-.whatsapp-float:hover{transform:translateY(-4px) scale(1.04)}
-
-/* PREVIEW MODAL */
-.preview-modal{
- position:fixed;inset:0;z-index:2000;background:#000b;
- display:none;align-items:center;justify-content:center;padding:20px
-}
-.preview-modal.active{display:flex}
-.preview-box{
- width:min(1100px,100%);height:min(800px,92vh);
- background:#f7f6f2;display:flex;flex-direction:column;border-radius:7px;overflow:hidden
-}
-.preview-toolbar{
- display:flex;align-items:center;justify-content:space-between;gap:15px;
- padding:13px 18px;background:#191919;color:#fff;flex-wrap:wrap
-}
-.preview-title{font-size:11px;font-weight:700;letter-spacing:.5px}
-.preview-controls{display:flex;align-items:center;gap:7px}
-.preview-controls button,.preview-close{
- background:#333;color:#fff;border:0;padding:8px 12px;font-size:10px;border-radius:3px
-}
-.preview-controls button.active{background:var(--accent)}
-.preview-close{font-size:17px;padding:5px 10px}
-.preview-stage{flex:1;min-height:0;background:#d8d8d8;display:flex;justify-content:center;overflow:auto;padding:15px}
-#previewFrame{border:0;background:var(--bg);width:100%;height:100%;transition:width .25s;box-shadow:0 3px 15px #0002}
-#previewFrame.tablet{width:768px}
-#previewFrame.mobile{width:390px}
-
-/* RESPONSIVE */
-@media(max-width:900px){
- .hero-grid{gap:35px}
- .hero-photo{height:470px}
- .about-grid{gap:45px}
- .service-grid{gap:14px}
- .service-photo{height:170px}
- .contact-grid{gap:40px}
-}
-@media(max-width:700px){
- .container{width:min(100% - 34px,560px)}
- .navbar{height:68px}
- .menu-btn{display:block}
- .nav-links{
-  display:none;position:absolute;top:68px;left:0;right:0;
-  background:var(--bg);padding:20px 25px 25px;border-bottom:1px solid var(--line);
-  flex-direction:column;align-items:flex-start;gap:18px
- }
- .nav-links.open{display:flex}
- .nav-actions{margin-left:auto}
- .hero{padding:45px 0 70px}
- .hero-grid{grid-template-columns:1fr;gap:35px}
- .hero-copy{padding:0}
- .hero h1{font-size:clamp(46px,12vw,66px)}
- .hero-meta{margin-top:35px;gap:25px}
- .hero-visual{padding-right:12px}
- .hero-photo{height:430px}
- .section{padding:75px 0}
- .about-grid{grid-template-columns:1fr;gap:40px}
- .about-photo{height:390px}
- .about-photo-wrap{max-width:440px}
- .section-top{display:block}
- .section-top .section-intro{margin-bottom:0}
- .service-grid{grid-template-columns:1fr;gap:18px}
- .service-photo{height:230px}
- .service-card p{min-height:0}
- .portfolio-grid{grid-template-columns:1fr;gap:28px}
- .project-image{height:280px}
- .contact-grid{grid-template-columns:1fr;gap:35px}
- .contact-panel{padding:27px}
- .footer-inner{flex-direction:column;align-items:flex-start}
-}
-@media(max-width:390px){
- .hero-photo{height:360px}
- .hero-meta{gap:17px}
- .meta-item strong{font-size:21px}
- .project-image{height:235px}
- .preview-modal{padding:7px}
- .preview-box{height:96vh}
- .preview-toolbar{padding:10px}
-}
-@media(min-width:1500px){
- .container{width:min(1320px,calc(100% - 100px))}
- .hero-photo{height:650px}
- .project-image{height:390px}
-}
-</style>
-
-<style id="vbw-return-examples-style">
-.vbw-return-examples{
-  position:fixed;left:16px;bottom:18px;z-index:9998;
-  display:inline-flex;align-items:center;justify-content:center;
-  min-width:96px;min-height:42px;padding:0 18px;
-  border:1px solid rgba(228,199,127,.82);border-radius:999px;
-  background:#171717;color:#f0d99b;
-  box-shadow:0 8px 24px rgba(0,0,0,.25);
-  font-family:inherit;font-size:13px;font-weight:700;line-height:1.2;text-decoration:none;
-  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
-}
-.vbw-return-examples:hover{transform:translateY(-2px);background:#302819;box-shadow:0 11px 28px rgba(0,0,0,.3)}
-.vbw-return-examples:focus-visible{outline:3px solid #e4c77f;outline-offset:3px}
-.vbw-return-examples-raised{bottom:68px}
-@media(max-width:600px){
-  .vbw-return-examples{left:12px;bottom:12px;min-height:40px;min-width:88px;padding:0 16px;font-size:12px}
-  .vbw-return-examples.vbw-return-examples-raised{bottom:66px}
-}
-</style>
-</head>
-
-<body>
-
-<div class="demo-label">DEMO PAKET SILVER - VEBBEWEB</div>
-
-<header id="siteHeader">
- <div class="container navbar">
-  <a href="#home" class="logo">Aruna<span>.</span></a>
-
-  <nav class="nav-links" id="navLinks">
-   <a href="#home" data-id="navHome">Beranda</a>
-   <a href="#about" data-id="navAbout">Tentang</a>
-   <a href="#services" data-id="navServices">Layanan</a>
-   <a href="#portfolio" data-id="navPortfolio">Portofolio</a>
-   <a href="#contact" data-id="navContact">Kontak</a>
-  </nav>
-
-  <div class="nav-actions">
-   <button class="lang-btn" id="langBtn">EN</button>
-   <button class="menu-btn" id="menuBtn" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
-  </div>
- </div>
-</header>
-
-<main id="siteContent">
-
-<!-- HERO -->
-<section class="hero" id="home">
- <div class="container hero-grid">
-  <div class="hero-copy">
-   <div class="eyebrow" data-id="heroEyebrow">Kreativitas dengan tujuan</div>
-   
-<!-- =========================================================
-     SEO BASIC - KONTEN HALAMAN (EDIT SESUAI BISNIS PELANGGAN)
-     - H1: judul utama; gunakan satu H1 yang menjelaskan bisnis.
-     - H2/H3: susun sebagai judul bagian dan subbagian.
-     - ALT TEXT: sesuaikan atribut alt pada SETIAP <img> dengan
-       isi foto yang sebenarnya; jangan menumpuk kata kunci.
-     - Pastikan lokasi, nama usaha, layanan, harga, dan kontak
-       sesuai informasi asli dari pelanggan.
-========================================================= -->
-<h1 data-id="heroTitle">Menciptakan visual yang <em>bermakna.</em></h1>
-   <p class="hero-description" data-id="heroDesc">
-    Saya Aruna Maheswari, desainer kreatif yang membantu bisnis membangun identitas merek dan menyampaikan cerita melalui visual yang kuat.
-   </p>
-
-   <div class="hero-buttons">
-    <a href="#portfolio" class="btn"><span data-id="heroButton">Lihat Karya</span><i class="fa-solid fa-arrow-right"></i></a>
-    <button class="btn btn-outline" id="previewBtn"><i class="fa-regular fa-eye"></i><span data-id="previewButton">Pratinjau Website</span></button>
-   </div>
-
-   <div class="hero-meta">
-    <div class="meta-item"><strong>05+</strong><span data-id="metaExperience">Tahun Pengalaman</span></div>
-    <div class="meta-item"><strong>40+</strong><span data-id="metaProjects">Proyek Kreatif</span></div>
-    <div class="meta-item"><strong>25+</strong><span data-id="metaClients">Klien Puas</span></div>
-   </div>
-  </div>
-
-  <div class="hero-visual">
-   <div class="hero-photo">
-    <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=85"
-     alt="Potret profesional seorang perempuan kreatif"
-     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80'">
-   </div>
-   <div class="hero-caption">
-    <span data-id="heroCaptionSmall">CREATIVE DESIGNER</span>
-    <strong>Aruna Maheswari</strong>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- ABOUT -->
-<section class="section" id="about">
- <div class="container about-grid">
-  <div class="about-photo-wrap">
-   <div class="about-photo">
-    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=85"
-     alt="Ruang kerja kreatif dengan meja dan perlengkapan desain"
-     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80'">
-   </div>
-  </div>
-
-  <div class="about-copy">
-   <div class="eyebrow" data-id="aboutEyebrow">Mengenal saya</div>
-   <h2 class="section-heading" data-id="aboutTitle">Mengubah ide menjadi identitas yang berkarakter.</h2>
-   <p data-id="aboutP1">
-    Saya percaya bahwa desain bukan hanya tentang membuat sesuatu terlihat indah. Desain yang baik harus memiliki tujuan, menyampaikan pesan, dan membangun hubungan dengan orang yang melihatnya.
-   </p>
-   <p data-id="aboutP2">
-    Melalui perpaduan strategi merek dan pendekatan visual, saya membantu individu maupun bisnis menemukan karakter yang tepat untuk tampil lebih konsisten dan profesional.
-   </p>
-
-   <div class="about-details">
-    <div class="detail"><span data-id="detailName">Nama</span><strong>Aruna Maheswari</strong></div>
-    <div class="detail"><span data-id="detailRole">Bidang</span><strong data-id="detailRoleValue">Desain Kreatif</strong></div>
-    <div class="detail"><span data-id="detailLocation">Lokasi</span><strong data-id="detailLocationValue">Indonesia</strong></div>
-    <div class="detail"><span data-id="detailAvailability">Ketersediaan</span><strong data-id="detailAvailabilityValue">Terbuka untuk proyek</strong></div>
-   </div>
-
-   <div class="skills">
-    <span class="skill">Brand Strategy</span>
-    <span class="skill">Visual Identity</span>
-    <span class="skill">Graphic Design</span>
-    <span class="skill">Art Direction</span>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- SERVICES -->
-<section class="section services-section" id="services">
- <div class="container">
-  <div class="section-top">
-   <div>
-    <div class="eyebrow" data-id="servicesEyebrow">Apa yang saya kerjakan</div>
-    <h2 class="section-heading" data-id="servicesTitle" style="margin-top:18px">Layanan Kreatif</h2>
-   </div>
-   <p class="section-intro" data-id="servicesIntro">
-    Solusi kreatif untuk membantu merek Anda tampil lebih konsisten, menarik, dan memiliki arah yang jelas.
-   </p>
-  </div>
-
-  <div class="service-grid">
-
-   <!-- BRAND IDENTITY: logo, warna, tipografi -->
-   <article class="service-card">
-    <div class="service-photo">
-     <img src="https://images.unsplash.com/photo-1634942536790-253a5b8a2b3b?auto=format&fit=crop&w=900&q=85"
-      alt="Contoh proses desain identitas merek, logo, warna, dan tipografi"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80'">
-    </div>
-    <div class="service-content">
-     <span class="service-number">01 / BRAND IDENTITY</span>
-     <h3 data-id="service1Title">Identitas Merek</h3>
-     <p data-id="service1Desc">
-      Membangun karakter visual bisnis melalui desain logo, pemilihan warna, tipografi, dan panduan identitas merek.
-     </p>
-     <div class="service-tags">
-      <span data-id="tagLogo">Desain Logo</span>
-      <span data-id="tagColor">Palet Warna</span>
-      <span data-id="tagGuide">Panduan Merek</span>
-     </div>
-    </div>
-   </article>
-
-   <!-- VISUAL DESIGN: poster, social media, promotional design -->
-   <article class="service-card">
-    <div class="service-photo">
-     <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=900&q=85"
-      alt="Contoh desain grafis dan materi visual untuk promosi"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558655146-364adaf1fcc9?auto=format&fit=crop&w=900&q=80'">
-    </div>
-    <div class="service-content">
-     <span class="service-number">02 / VISUAL DESIGN</span>
-     <h3 data-id="service2Title">Desain Visual</h3>
-     <p data-id="service2Desc">
-      Membuat materi visual untuk kebutuhan komunikasi dan promosi, mulai dari konten media sosial hingga desain kampanye.
-     </p>
-     <div class="service-tags">
-      <span data-id="tagSocial">Media Sosial</span>
-      <span data-id="tagPoster">Poster</span>
-      <span data-id="tagCampaign">Materi Promosi</span>
-     </div>
-    </div>
-   </article>
-
-   <!-- BRAND CONSULTING: strategy, planning, business discussion -->
-   <article class="service-card">
-    <div class="service-photo">
-     <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
-      alt="Diskusi dan perencanaan strategi merek bersama tim bisnis"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80'">
-    </div>
-    <div class="service-content">
-     <span class="service-number">03 / BRAND CONSULTING</span>
-     <h3 data-id="service3Title">Konsultasi Merek</h3>
-     <p data-id="service3Desc">
-      Membantu menentukan arah merek melalui diskusi, analisis karakter bisnis, strategi komunikasi, dan perencanaan visual.
-     </p>
-     <div class="service-tags">
-      <span data-id="tagStrategy">Strategi Merek</span>
-      <span data-id="tagAnalysis">Analisis</span>
-      <span data-id="tagDirection">Arah Kreatif</span>
-     </div>
-    </div>
-   </article>
-
-  </div>
- </div>
-</section>
-
-<!-- PORTFOLIO -->
-<section class="section" id="portfolio">
- <div class="container">
-  <div class="eyebrow" data-id="portfolioEyebrow">Pilihan karya</div>
-  <h2 class="section-heading" data-id="portfolioTitle" style="margin-top:18px">Proyek Terpilih</h2>
-  <p class="section-intro" data-id="portfolioIntro">
-   Beberapa contoh pendekatan visual dan konsep kreatif dalam membangun komunikasi sebuah merek.
-  </p>
-
-  <div class="portfolio-grid">
-   <article class="project-card">
-    <div class="project-image">
-     <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?auto=format&fit=crop&w=1000&q=85"
-      alt="Contoh karya desain identitas visual dan branding"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1000&q=80'">
-    </div>
-    <div class="project-info">
-     <div><h3 data-id="project1Title">Identitas Visual</h3><p data-id="project1Desc">Konsep identitas dan karakter merek</p></div>
-     <span class="project-type">BRANDING</span>
-    </div>
-   </article>
-
-   <article class="project-card">
-    <div class="project-image">
-     <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1000&q=85"
-      alt="Contoh karya desain grafis dan komposisi visual"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=80'">
-    </div>
-    <div class="project-info">
-     <div><h3 data-id="project2Title">Desain Kampanye</h3><p data-id="project2Desc">Materi komunikasi visual promosi</p></div>
-     <span class="project-type">DESIGN</span>
-    </div>
-   </article>
-
-   <article class="project-card">
-    <div class="project-image">
-     <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
-      alt="Contoh konsep ruang dan suasana kerja kreatif"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80'">
-    </div>
-    <div class="project-info">
-     <div><h3 data-id="project3Title">Creative Workspace</h3><p data-id="project3Desc">Konsep suasana dan pengalaman visual</p></div>
-     <span class="project-type">ART DIRECTION</span>
-    </div>
-   </article>
-
-   <article class="project-card">
-    <div class="project-image">
-     <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85"
-      alt="Contoh kegiatan perencanaan dan strategi bisnis"
-      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=80'">
-    </div>
-    <div class="project-info">
-     <div><h3 data-id="project4Title">Strategi Kreatif</h3><p data-id="project4Desc">Perencanaan arah dan komunikasi merek</p></div>
-     <span class="project-type">STRATEGY</span>
-    </div>
-   </article>
-  </div>
- </div>
-</section>
-
-<!-- QUOTE -->
-<section class="quote-section">
- <div class="container">
-  <div class="quote-mark">“</div>
-  <p class="quote-text" data-id="quoteText">
-   Desain yang baik bukan hanya menarik perhatian, tetapi juga membuat sebuah cerita mudah diingat.
-  </p>
-  <span class="quote-author">ARUNA MAHESWARI · CREATIVE DESIGNER</span>
- </div>
-</section>
-
-<!-- CONTACT -->
-<section class="section" id="contact">
- <div class="container contact-grid">
-  <div class="contact-copy">
-   <div class="eyebrow" data-id="contactEyebrow">Mari berkolaborasi</div>
-   <h2 class="section-heading" data-id="contactTitle">Punya ide menarik? Mari wujudkan bersama.</h2>
-   <p data-id="contactDesc">
-    Ceritakan kebutuhan dan rencana proyek Anda. Saya terbuka untuk berdiskusi dan menjajaki kemungkinan kolaborasi kreatif.
-   </p>
-
-   <div class="contact-list">
-    <div class="contact-item">
-     <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
-     <div><small data-id="contactEmailLabel">Email</small><strong>hello@arunamaheswari.com</strong></div>
-    </div>
-    <div class="contact-item">
-     <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
-     <div><small data-id="contactLocationLabel">Lokasi</small><strong data-id="contactLocation">Indonesia · Terbuka untuk proyek jarak jauh</strong></div>
-    </div>
-   </div>
-
-  </div>
-
-  <div class="contact-panel">
-   <h3 data-id="panelTitle">Mari mulai percakapan.</h3>
-   <p data-id="panelDesc">Hubungi saya melalui WhatsApp untuk membahas kebutuhan proyek, ide, atau peluang kolaborasi.</p>
-   <a class="btn" id="contactWa" href="https://wa.me/6281234567890" target="_blank" rel="noopener">
-    <i class="fa-brands fa-whatsapp"></i><span data-id="contactButton">Hubungi via WhatsApp</span>
-   </a>
-  </div>
- </div>
-</section>
-
-</main>
-
-<footer>
- <div class="container footer-inner">
-  <div class="footer-logo">Aruna<span style="color:var(--accent)">.</span></div>
-  <p data-id="footerText">© 2026 Aruna Maheswari. Seluruh hak cipta dilindungi.</p>
- </div>
-</footer>
-
-<a class="whatsapp-float" href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="Hubungi melalui WhatsApp">
- <i class="fa-brands fa-whatsapp"></i>
-</a>
-
-<!-- PREVIEW -->
-<div class="preview-modal" id="previewModal">
- <div class="preview-box">
-  <div class="preview-toolbar">
-   <span class="preview-title" data-id="previewTitle">Pratinjau Tampilan Website</span>
-   <div class="preview-controls">
-    <button class="active" data-size="desktop"><i class="fa-solid fa-desktop"></i> Desktop</button>
-    <button data-size="tablet"><i class="fa-solid fa-tablet-screen-button"></i> Tablet</button>
-    <button data-size="mobile"><i class="fa-solid fa-mobile-screen-button"></i> HP</button>
-   </div>
-   <button class="preview-close" id="previewClose" aria-label="Tutup pratinjau"><i class="fa-solid fa-xmark"></i></button>
-  </div>
-  <div class="preview-stage">
-   <iframe id="previewFrame" title="Pratinjau website Aruna Maheswari"></iframe>
-  </div>
- </div>
-</div>
-
-<script>
-const translations = {
- id:{
-  navHome:"Beranda",navAbout:"Tentang",navServices:"Layanan",navPortfolio:"Portofolio",navContact:"Kontak",
-  heroEyebrow:"Kreativitas dengan tujuan",
-  heroTitle:'Menciptakan visual yang <em>bermakna.</em>',
-  heroDesc:"Saya Aruna Maheswari, desainer kreatif yang membantu bisnis membangun identitas merek dan menyampaikan cerita melalui visual yang kuat.",
-  heroButton:"Lihat Karya",previewButton:"Pratinjau Website",
-  metaExperience:"Tahun Pengalaman",metaProjects:"Proyek Kreatif",metaClients:"Klien Puas",
-  heroCaptionSmall:"DESAINER KREATIF",
-  aboutEyebrow:"Mengenal saya",
-  aboutTitle:"Mengubah ide menjadi identitas yang berkarakter.",
-  aboutP1:"Saya percaya bahwa desain bukan hanya tentang membuat sesuatu terlihat indah. Desain yang baik harus memiliki tujuan, menyampaikan pesan, dan membangun hubungan dengan orang yang melihatnya.",
-  aboutP2:"Melalui perpaduan strategi merek dan pendekatan visual, saya membantu individu maupun bisnis menemukan karakter yang tepat untuk tampil lebih konsisten dan profesional.",
-  detailName:"Nama",detailRole:"Bidang",detailRoleValue:"Desain Kreatif",
-  detailLocation:"Lokasi",detailLocationValue:"Indonesia",
-  detailAvailability:"Ketersediaan",detailAvailabilityValue:"Terbuka untuk proyek",
-  servicesEyebrow:"Apa yang saya kerjakan",servicesTitle:"Layanan Kreatif",
-  servicesIntro:"Solusi kreatif untuk membantu merek Anda tampil lebih konsisten, menarik, dan memiliki arah yang jelas.",
-  service1Title:"Identitas Merek",
-  service1Desc:"Membangun karakter visual bisnis melalui desain logo, pemilihan warna, tipografi, dan panduan identitas merek.",
-  tagLogo:"Desain Logo",tagColor:"Palet Warna",tagGuide:"Panduan Merek",
-  service2Title:"Desain Visual",
-  service2Desc:"Membuat materi visual untuk kebutuhan komunikasi dan promosi, mulai dari konten media sosial hingga desain kampanye.",
-  tagSocial:"Media Sosial",tagPoster:"Poster",tagCampaign:"Materi Promosi",
-  service3Title:"Konsultasi Merek",
-  service3Desc:"Membantu menentukan arah merek melalui diskusi, analisis karakter bisnis, strategi komunikasi, dan perencanaan visual.",
-  tagStrategy:"Strategi Merek",tagAnalysis:"Analisis",tagDirection:"Arah Kreatif",
-  portfolioEyebrow:"Pilihan karya",portfolioTitle:"Proyek Terpilih",
-  portfolioIntro:"Beberapa contoh pendekatan visual dan konsep kreatif dalam membangun komunikasi sebuah merek.",
-  project1Title:"Identitas Visual",project1Desc:"Konsep identitas dan karakter merek",
-  project2Title:"Desain Kampanye",project2Desc:"Materi komunikasi visual promosi",
-  project3Title:"Ruang Kerja Kreatif",project3Desc:"Konsep suasana dan pengalaman visual",
-  project4Title:"Strategi Kreatif",project4Desc:"Perencanaan arah dan komunikasi merek",
-  quoteText:"Desain yang baik bukan hanya menarik perhatian, tetapi juga membuat sebuah cerita mudah diingat.",
-  contactEyebrow:"Mari berkolaborasi",
-  contactTitle:"Punya ide menarik? Mari wujudkan bersama.",
-  contactDesc:"Ceritakan kebutuhan dan rencana proyek Anda. Saya terbuka untuk berdiskusi dan menjajaki kemungkinan kolaborasi kreatif.",
-  contactEmailLabel:"Email",contactLocationLabel:"Lokasi",
-  contactLocation:"Indonesia · Terbuka untuk proyek jarak jauh",
-  panelTitle:"Mari mulai percakapan.",
-  panelDesc:"Hubungi saya melalui WhatsApp untuk membahas kebutuhan proyek, ide, atau peluang kolaborasi.",
-  contactButton:"Hubungi via WhatsApp",
-  footerText:"© 2026 Aruna Maheswari. Seluruh hak cipta dilindungi.",
-  previewTitle:"Pratinjau Tampilan Website"
- },
- en:{
-  navHome:"Home",navAbout:"About",navServices:"Services",navPortfolio:"Portfolio",navContact:"Contact",
-  heroEyebrow:"Creativity with purpose",
-  heroTitle:'Creating visuals with <em>meaning.</em>',
-  heroDesc:"I'm Aruna Maheswari, a creative designer helping businesses build brand identities and tell their stories through powerful visuals.",
-  heroButton:"View My Work",previewButton:"Website Preview",
-  metaExperience:"Years Experience",metaProjects:"Creative Projects",metaClients:"Happy Clients",
-  heroCaptionSmall:"CREATIVE DESIGNER",
-  aboutEyebrow:"A little about me",
-  aboutTitle:"Turning ideas into identities with character.",
-  aboutP1:"I believe design is more than making something look beautiful. Good design should have a purpose, communicate a message, and build a connection with its audience.",
-  aboutP2:"By combining brand strategy with visual thinking, I help individuals and businesses discover the right character to present themselves consistently and professionally.",
-  detailName:"Name",detailRole:"Field",detailRoleValue:"Creative Design",
-  detailLocation:"Location",detailLocationValue:"Indonesia",
-  detailAvailability:"Availability",detailAvailabilityValue:"Open for projects",
-  servicesEyebrow:"What I do",servicesTitle:"Creative Services",
-  servicesIntro:"Creative solutions to help your brand look consistent, engaging, and move in the right direction.",
-  service1Title:"Brand Identity",
-  service1Desc:"Building a business's visual character through logo design, color selection, typography, and brand identity guidelines.",
-  tagLogo:"Logo Design",tagColor:"Color Palette",tagGuide:"Brand Guidelines",
-  service2Title:"Visual Design",
-  service2Desc:"Creating visual materials for communication and promotion, from social media content to campaign design.",
-  tagSocial:"Social Media",tagPoster:"Posters",tagCampaign:"Promotional Design",
-  service3Title:"Brand Consulting",
-  service3Desc:"Helping define brand direction through discussion, business character analysis, communication strategy, and visual planning.",
-  tagStrategy:"Brand Strategy",tagAnalysis:"Analysis",tagDirection:"Creative Direction",
-  portfolioEyebrow:"Selected work",portfolioTitle:"Featured Projects",
-  portfolioIntro:"A selection of visual approaches and creative concepts for building brand communication.",
-  project1Title:"Visual Identity",project1Desc:"Brand identity and character concept",
-  project2Title:"Campaign Design",project2Desc:"Promotional visual communication",
-  project3Title:"Creative Workspace",project3Desc:"Atmosphere and visual experience concept",
-  project4Title:"Creative Strategy",project4Desc:"Brand direction and communication planning",
-  quoteText:"Good design doesn't just capture attention; it makes a story memorable.",
-  contactEyebrow:"Let's collaborate",
-  contactTitle:"Have an interesting idea? Let's bring it to life.",
-  contactDesc:"Tell me about your needs and project plans. I'm open to discussing creative collaborations and new opportunities.",
-  contactEmailLabel:"Email",contactLocationLabel:"Location",
-  contactLocation:"Indonesia · Available for remote projects",
-  panelTitle:"Let's start a conversation.",
-  panelDesc:"Contact me on WhatsApp to discuss your project needs, ideas, or collaboration opportunities.",
-  contactButton:"Contact via WhatsApp",
-  footerText:"© 2026 Aruna Maheswari. All rights reserved.",
-  previewTitle:"Website Preview"
- }
-};
-
-let currentLang = "id";
-
-function setLanguage(lang){
- currentLang = lang;
- document.documentElement.lang = lang;
- document.querySelectorAll("[data-id]").forEach(el=>{
-  const key = el.dataset.id;
-  if(translations[lang][key] !== undefined){
-   el.innerHTML = translations[lang][key];
-  }
- });
- document.getElementById("langBtn").textContent = lang === "id" ? "EN" : "ID";
-}
-
-document.getElementById("langBtn").addEventListener("click",()=>{
- setLanguage(currentLang === "id" ? "en" : "id");
-});
-
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
-
-menuBtn.addEventListener("click",()=>{
- navLinks.classList.toggle("open");
- const icon = menuBtn.querySelector("i");
- icon.className = navLinks.classList.contains("open")
-  ? "fa-solid fa-xmark"
-  : "fa-solid fa-bars";
-});
-
-navLinks.querySelectorAll("a").forEach(link=>{
- link.addEventListener("click",()=>{
-  navLinks.classList.remove("open");
-  menuBtn.querySelector("i").className = "fa-solid fa-bars";
- });
-});
-
-/* PREVIEW MODAL */
-const previewModal = document.getElementById("previewModal");
-const previewFrame = document.getElementById("previewFrame");
-
-document.getElementById("previewBtn").addEventListener("click",()=>{
- const headerClone = document.getElementById("siteHeader").cloneNode(true);
- const page = document.getElementById("siteContent").cloneNode(true);
- [headerClone, page].forEach(root=>{
-  root.querySelectorAll("#vbwReturnExamples, .vbw-return-examples").forEach(el=>el.remove());
- });
-
- const styles = [...document.querySelectorAll("style:not(#vbw-return-examples-style)")]
-  .map(style=>style.outerHTML).join("");
-
- const previewHTML = `
- <!DOCTYPE html>
- <html lang="${currentLang}">
- <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raka Pradipta — Desainer Produk &amp; Identitas Ruang | Portofolio Pribadi</title>
+  <meta name="description" content="Portofolio pribadi dwibahasa Raka Pradipta: desainer produk digital, identitas ruang, dan fotografer editorial di Bandung. Lengkap dengan studi kasus, layanan, galeri foto ringan WebP, dan kontak WhatsApp.">
+  <meta property="og:title" content="Raka Pradipta — Desainer Produk &amp; Identitas Ruang">
+  <meta property="og:description" content="Portofolio pribadi satu halaman bergaya retro-modern dengan navigasi rel vertikal dan dukungan bahasa Indonesia &amp; Inggris.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/01-hero-raka-portrait.webp">
+  <link rel="canonical" href="https://contoh-domain-klien.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  ${styles}
-  <style>
-   header{position:relative}
-   .demo-label, #vbwReturnExamples, .vbw-return-examples{display:none!important}
-   .whatsapp-float{position:fixed}
-   body{overflow-x:hidden}
-  </style>
- </head>
- <body>${headerClone.outerHTML}${page.outerHTML}
- <a class="whatsapp-float" href="https://wa.me/6281234567890" target="_blank" rel="noopener">
-  <i class="fa-brands fa-whatsapp"></i>
- </a>
- <script>
-  const fMenuBtn = document.getElementById("menuBtn");
-  const fNavLinks = document.getElementById("navLinks");
-  if(fMenuBtn && fNavLinks){
-   fMenuBtn.addEventListener("click",()=>{
-    fNavLinks.classList.toggle("open");
-    const icon = fMenuBtn.querySelector("i");
-    if(icon){
-     icon.className = fNavLinks.classList.contains("open") ? "fa-solid fa-xmark" : "fa-solid fa-bars";
-    }
-   });
-   fNavLinks.querySelectorAll("a").forEach(link=>{
-    link.addEventListener("click",()=>{
-     fNavLinks.classList.remove("open");
-     const icon = fMenuBtn.querySelector("i");
-     if(icon) icon.className = "fa-solid fa-bars";
-    });
-   });
-  }
- <\/script>
-</body></html>`;
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Anchored Left Vertical Storytelling Rail (Desktop >= 1024px) -->
+  <aside class="rail" aria-label="Navigasi bab vertikal">
+    <a href="#beranda-personal" aria-label="Raka Pradipta"><img src="assets/icons/monogram-rp.svg" alt="RP" width="30" height="30"></a>
+    <nav class="rail-chapters" aria-label="Daftar bab">
+      <a href="#beranda-personal" class="is-active">01</a>
+      <a href="#tentang-saya">02</a>
+      <a href="#keahlian-kompetensi">03</a>
+      <a href="#layanan-profesional">04</a>
+      <a href="#portofolio-proyek">05</a>
+      <a href="#detail-studi-kasus">06</a>
+      <a href="#pengalaman-kerja">07</a>
+      <a href="#pendidikan-sertifikasi">08</a>
+      <a href="#galeri">09</a>
+      <a href="#kontak">10</a>
+    </nav>
+    <div class="rail-counter tabular"><strong id="rail-current">01</strong>/ 10</div>
+  </aside>
 
- previewFrame.srcdoc = previewHTML;
- previewModal.classList.add("active");
- document.body.style.overflow = "hidden";
-});
+  <div class="shell">
+    <!-- Header (5 menu maksimal + pengalih bahasa ID/EN) -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#beranda-personal" class="brand">
+          <img class="mobile-mark" src="assets/icons/monogram-rp.svg" alt="RP" width="26" height="26">
+          <span>Raka Pradipta</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Navigasi utama">
+          <a href="#beranda-personal" data-id="Profil" data-en="Profile">Profil</a>
+          <a href="#keahlian-kompetensi" data-id="Keahlian" data-en="Skills">Keahlian</a>
+          <a href="#portofolio-proyek" data-id="Karya" data-en="Works">Karya</a>
+          <a href="#pengalaman-kerja" data-id="Rekam" data-en="Track">Rekam</a>
+          <a href="#kontak" data-id="Kontak" data-en="Contact">Kontak</a>
+        </nav>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+            <button type="button" data-lang-btn="id" class="is-active" aria-pressed="true">ID</button>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+      <nav class="nav-mobile" id="nav-mobile" aria-label="Menu seluler">
+        <a class="mobile-link" href="#beranda-personal"><span data-id="Profil" data-en="Profile">Profil</span><span>01</span></a>
+        <a class="mobile-link" href="#keahlian-kompetensi"><span data-id="Keahlian" data-en="Skills">Keahlian</span><span>02</span></a>
+        <a class="mobile-link" href="#portofolio-proyek"><span data-id="Karya" data-en="Works">Karya</span><span>03</span></a>
+        <a class="mobile-link" href="#pengalaman-kerja"><span data-id="Rekam" data-en="Track">Rekam</span><span>04</span></a>
+        <a class="mobile-link" href="#kontak"><span data-id="Kontak" data-en="Contact">Kontak</span><span>05</span></a>
+      </nav>
+    </header>
 
-document.getElementById("previewClose").addEventListener("click",closePreview);
+    <main>
+      <!-- 01 BERANDA PERSONAL -->
+      <section id="beranda-personal" class="section">
+        <svg class="topo-bg" viewBox="0 0 1200 640" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path d="M-60 460C110 410 210 270 390 295C560 318 650 165 860 190C1040 212 1140 90 1280 120" stroke="rgba(27,36,43,0.08)" stroke-width="1.2"/>
+  <path d="M-40 500C130 455 245 315 415 342C585 370 675 215 885 238C1065 258 1155 140 1290 165" stroke="rgba(58,74,85,0.06)" stroke-width="1"/>
+  <path d="M720 420C820 380 930 420 960 505C990 590 880 650 760 615C650 584 620 460 720 420Z" stroke="rgba(27,36,43,0.08)" stroke-width="1.2"/>
+  <path d="M745 452C818 424 892 454 912 510C932 566 855 604 776 582C700 561 676 480 745 452Z" stroke="rgba(58,74,85,0.06)" stroke-width="1"/>
+</svg>
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <p class="kicker tabular" data-id="Bab 01 · Profil &amp; Posisi" data-en="Chapter 01 · Profile &amp; Positioning">Bab 01 · Profil &amp; Posisi</p>
+              <h1 class="h1">Raka Pradipta</h1>
+              <p class="role-sub" data-id="Desainer Produk, Identitas Ruang &amp; Fotografer Editorial" data-en="Product Designer, Spatial Identity &amp; Editorial Photographer">Desainer Produk, Identitas Ruang &amp; Fotografer Editorial</p>
+              <p class="lead" data-id="Saya membantu studio arsitektur, jenama lokal, dan tim produk membangun sistem visual yang jernih—dari penunjuk arah fisik hingga antarmuka digital yang terasa membumi." data-en="I help architecture studios, independent brands, and product teams shape clear visual systems—from physical wayfinding monoliths to grounded digital interfaces.">Saya membantu studio arsitektur, jenama lokal, dan tim produk membangun sistem visual yang jernih—dari penunjuk arah fisik hingga antarmuka digital yang terasa membumi.</p>
+              <p class="note-sm" style="margin-top:18px" data-id="Keahlian utama: Identitas Visual · Desain Produk Digital · Wayfinding &amp; Dokumentasi Ruang" data-en="Core focus: Visual Identity · Digital Product Design · Wayfinding &amp; Spatial Photography">Keahlian utama: Identitas Visual · Desain Produk Digital · Wayfinding &amp; Dokumentasi Ruang</p>
+              <div class="hero-actions">
+                <a href="#kontak" class="btn-lime" data-id="Diskusi Proyek ↗" data-en="Start a Project ↗">Diskusi Proyek ↗</a>
+                <a href="#portofolio-proyek" class="btn-text" data-id="Jelajahi Karya" data-en="Explore Works">Jelajahi Karya</a>
+              </div>
+              <div class="hero-coord tabular">
+                <img src="assets/icons/topo-marker.svg" alt="" width="16" height="16">
+                <span>6.9175° S · 107.6191° E · Bandung, Indonesia</span>
+              </div>
+            </div>
+            <figure class="hero-portrait">
+              <div class="rp-frame-shell"><div class="rp-frame-viewport rp-frame-viewport--portrait">
+                <img src="assets/images/01-hero-raka-portrait.webp" alt="Potret editorial Raka Pradipta berdiri di dekat jendela studio beton di Bandung" width="896" height="1200" fetchpriority="high">
+              </div></div>
+              <figcaption class="rp-cap"><span data-id="Studio Cimanuk · Dokumentasi Personal 01" data-en="Cimanuk Studio · Personal Plate 01">Studio Cimanuk · Dokumentasi Personal 01</span><span>01 / 06</span></figcaption>
+            </figure>
+          </div>
+          <div class="hero-metrics tabular">
+            <div><div class="metric-val">8+ thn</div><div class="metric-lbl" data-id="Pengalaman lintas disiplin (contoh)" data-en="Cross-discipline practice (sample)">Pengalaman lintas disiplin (contoh)</div></div>
+            <div><div class="metric-val">34</div><div class="metric-lbl" data-id="Proyek selesai sejak 2018 (contoh)" data-en="Projects shipped since 2018 (sample)">Proyek selesai sejak 2018 (contoh)</div></div>
+            <div><div class="metric-val">12</div><div class="metric-lbl" data-id="Kota &amp; kawasan disurvei (contoh)" data-en="Cities &amp; districts surveyed (sample)">Kota &amp; kawasan disurvei (contoh)</div></div>
+            <div><div class="metric-val">ID / EN</div><div class="metric-lbl" data-id="Siap kolaborasi lokal &amp; global" data-en="Local &amp; global collaboration">Siap kolaborasi lokal &amp; global</div></div>
+          </div>
+          <p class="note-sm" style="margin-top:12px" data-id="Ringkasan data contoh (demo)" data-en="Sample summary figures (demo)">Ringkasan data contoh (demo)</p>
+        </div>
+      </section>
 
-previewModal.addEventListener("click",e=>{
- if(e.target === previewModal) closePreview();
-});
+      <!-- 02 TENTANG SAYA -->
+      <section id="tentang-saya" class="section section--pure">
+        <div class="container">
+          <div class="split-grid">
+            <figure>
+              <div class="rp-frame-shell"><div class="rp-frame-viewport">
+                <img src="assets/images/02-studio-workspace.webp" alt="Meja kerja studio desain dengan peta topografi, penggaris baja, buku catatan, dan cangkir kopi" width="1200" height="896" loading="lazy">
+              </div></div>
+              <figcaption class="rp-cap"><span data-id="Meja riset &amp; peta kontur · Studio Bandung" data-en="Research desk &amp; contour atlas · Bandung Studio">Meja riset &amp; peta kontur · Studio Bandung</span><span>02 / 06</span></figcaption>
+            </figure>
+            <div>
+              <p class="kicker tabular" data-id="Bab 02 · Tentang Saya" data-en="Chapter 02 · About Me">Bab 02 · Tentang Saya</p>
+              <h2 class="h2" data-id="Berangkat dari observasi lapangan, bermuara pada kejelasan bentuk." data-en="Grounded in field observation, resolved in disciplined form.">Berangkat dari observasi lapangan, bermuara pada kejelasan bentuk.</h2>
+              <div class="prose">
+                <p data-id="Sejak 2018, saya mendampingi pendiri usaha, kurator ruang budaya, dan tim teknologi di Bandung maupun Jakarta untuk merapikan cara mereka tampil di hadapan audiens. Setiap proyek dimulai dari pemetaan konteks nyata." data-en="Since 2018, I have worked with founders, exhibition curators, and product teams across Bandung and Jakarta to sharpen how they show up. Every project starts by mapping real context rather than borrowing a template.">Sejak 2018, saya mendampingi pendiri usaha, kurator ruang budaya, dan tim teknologi di Bandung maupun Jakarta untuk merapikan cara mereka tampil di hadapan audiens. Setiap proyek dimulai dari pemetaan konteks nyata.</p>
+                <p data-id="Sebuah identitas yang baik harus tetap terbaca jelas saat dicetak kecil di label kemasan, berdiri kokoh di pelat baja halaman galeri, maupun tampil ringan di layar ponsel pengguna." data-en="Strong identity work stays legible when printed small on packaging, milled into slate steel inside a gallery courtyard, or loaded quickly on a mobile screen.">Sebuah identitas yang baik harus tetap terbaca jelas saat dicetak kecil di label kemasan, berdiri kokoh di pelat baja halaman galeri, maupun tampil ringan di layar ponsel pengguna.</p>
+              </div>
+            </div>
+          </div>
+          <div class="values-wrap">
+            <p class="kicker" data-id="Tiga Nilai Kerja" data-en="Three Working Principles">Tiga Nilai Kerja</p>
+            <div class="values-grid">
+              <div class="value-item"><span class="note-sm tabular">01</span><h3 class="h3" style="margin-top:6px" data-id="Konteks Sebelum Estetika" data-en="Context Before Ornament">Konteks Sebelum Estetika</h3><p data-id="Keputusan warna, tipografi, dan komposisi selalu berpijak pada kebutuhan audiens serta kondisi tempat karya digunakan." data-en="Color, typography, and framing always follow audience habits and the real environment where the work lives.">Keputusan warna, tipografi, dan komposisi selalu berpijak pada kebutuhan audiens serta kondisi tempat karya digunakan.</p></div>
+              <div class="value-item"><span class="note-sm tabular">02</span><h3 class="h3" style="margin-top:6px" data-id="Ringan &amp; Tahan Lama" data-en="Lightweight &amp; Durable">Ringan &amp; Tahan Lama</h3><p data-id="Aset visual, foto, dan tata letak dirancang rapi agar cepat dibuka, mudah dirawat, dan tidak cepat usang." data-en="Visual systems, photographs, and layouts are kept lean to load fast, maintain easily, and outlast passing trends.">Aset visual, foto, dan tata letak dirancang rapi agar cepat dibuka, mudah dirawat, dan tidak cepat usang.</p></div>
+              <div class="value-item"><span class="note-sm tabular">03</span><h3 class="h3" style="margin-top:6px" data-id="Kolaborasi Tanpa Berbelit" data-en="Clear Direct Collaboration">Kolaborasi Tanpa Berbelit</h3><p data-id="Alur kerja transparan dalam tahapan jelas mulai dari riset singkat hingga serah terima berkas siap pakai." data-en="Transparent milestones from brief site research through production-ready handoff files.">Alur kerja transparan dalam tahapan jelas mulai dari riset singkat hingga serah terima berkas siap pakai.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-function closePreview(){
- previewModal.classList.remove("active");
- document.body.style.overflow = "";
-}
+      <!-- 03 KEAHLIAN & KOMPETENSI -->
+      <section id="keahlian-kompetensi" class="section">
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 03 · Keahlian &amp; Kompetensi" data-en="Chapter 03 · Skills &amp; Competencies">Bab 03 · Keahlian &amp; Kompetensi</p>
+          <h2 class="h2" data-id="Peta kapabilitas teknis dan bidang spesialisasi." data-en="Technical capabilities and focused disciplines.">Peta kapabilitas teknis dan bidang spesialisasi.</h2>
+          <p class="lead" data-id="Kombinasi kepekaan editorial, ketelitian sistem antarmuka, dan dokumentasi fotografi nyata." data-en="Combining editorial restraint, structured interface systems, and documentary photography.">Kombinasi kepekaan editorial, ketelitian sistem antarmuka, dan dokumentasi fotografi nyata.</p>
+          <div class="skills-list">
+            <div class="skill-row"><div><h3 class="h3" data-id="Strategi &amp; Identitas Visual" data-en="Brand Strategy &amp; Visual Identity">Strategi &amp; Identitas Visual</h3><p class="note-sm">Branding · Tipografi · Sistem Logo</p></div><p class="note-sm" style="font-family:var(--font-sans);font-size:14px" data-id="Penyusunan karakter merek, pedoman pakai, dan kemasan fisik." data-en="Brand positioning, usage manuals, and tactile print packaging.">Penyusunan karakter merek, pedoman pakai, dan kemasan fisik.</p><div><div class="note-sm tabular" style="display:flex;justify-content:space-between"><span>Demo</span><strong>92%</strong></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:92%"></div></div></div></div>
+            <div class="skill-row"><div><h3 class="h3" data-id="Desain Produk &amp; Antarmuka (UI/UX)" data-en="Product &amp; Interface Design (UI/UX)">Desain Produk &amp; Antarmuka (UI/UX)</h3><p class="note-sm">Web · Aplikasi · Design System</p></div><p class="note-sm" style="font-family:var(--font-sans);font-size:14px" data-id="Arsitektur informasi, wireframing, dan tata letak responsif." data-en="Information architecture, wireframing, and responsive layout craft.">Arsitektur informasi, wireframing, dan tata letak responsif.</p><div><div class="note-sm tabular" style="display:flex;justify-content:space-between"><span>Demo</span><strong>88%</strong></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:88%"></div></div></div></div>
+            <div class="skill-row"><div><h3 class="h3" data-id="Wayfinding &amp; Identitas Ruang" data-en="Wayfinding &amp; Environmental Graphics">Wayfinding &amp; Identitas Ruang</h3><p class="note-sm">Arsitektur Grafis · Papan Arah</p></div><p class="note-sm" style="font-family:var(--font-sans);font-size:14px" data-id="Penandaan kawasan budaya, kafe, dan fasilitas publik." data-en="Signage plans for cultural venues, hospitality, and courtyards.">Penandaan kawasan budaya, kafe, dan fasilitas publik.</p><div><div class="note-sm tabular" style="display:flex;justify-content:space-between"><span>Demo</span><strong>84%</strong></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:84%"></div></div></div></div>
+            <div class="skill-row"><div><h3 class="h3" data-id="Fotografi Editorial &amp; Optimasi Web" data-en="Editorial Photography &amp; Web Optimization">Fotografi Editorial &amp; Optimasi Web</h3><p class="note-sm">Potret · Ruang · Produk · WebP</p></div><p class="note-sm" style="font-family:var(--font-sans);font-size:14px" data-id="Pemotretan cahaya alami dan kompresi gambar HD ringan." data-en="Natural-light shooting and lightweight HD WebP delivery.">Pemotretan cahaya alami dan kompresi gambar HD ringan.</p><div><div class="note-sm tabular" style="display:flex;justify-content:space-between"><span>Demo</span><strong>86%</strong></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:86%"></div></div></div></div>
+          </div>
+          <div class="skills-footer">
+            <p><strong>Tools:</strong> Figma · Adobe Illustrator · Lightroom Classic · Capture One · HTML5 &amp; CSS3 · Notion</p>
+            <p class="note-sm" data-id="Skala penguasaan bersifat contoh demo." data-en="Proficiency bars are sample demo indicators.">Skala penguasaan bersifat contoh demo.</p>
+          </div>
+        </div>
+      </section>
 
-document.querySelectorAll(".preview-controls button").forEach(button=>{
- button.addEventListener("click",()=>{
-  document.querySelectorAll(".preview-controls button").forEach(b=>b.classList.remove("active"));
-  button.classList.add("active");
-  previewFrame.className = "";
-  if(button.dataset.size !== "desktop"){
-   previewFrame.classList.add(button.dataset.size);
-  }
- });
-});
+      <!-- 04 LAYANAN PROFESIONAL & KEUNGGULAN -->
+      <section id="layanan-profesional" class="section section--dark">
+        <svg class="topo-bg" viewBox="0 0 1200 640" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path d="M-60 460C110 410 210 270 390 295C560 318 650 165 860 190C1040 212 1140 90 1280 120" stroke="rgba(201,243,29,0.12)" stroke-width="1.2"/>
+  <path d="M-40 500C130 455 245 315 415 342C585 370 675 215 885 238C1065 258 1155 140 1290 165" stroke="rgba(242,246,245,0.07)" stroke-width="1"/>
+  <path d="M720 420C820 380 930 420 960 505C990 590 880 650 760 615C650 584 620 460 720 420Z" stroke="rgba(201,243,29,0.12)" stroke-width="1.2"/>
+</svg>
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 04 · Layanan Profesional" data-en="Chapter 04 · Professional Services">Bab 04 · Layanan Profesional</p>
+          <h2 class="h2" data-id="Ruang lingkup jasa yang terfokus dan siap diukur." data-en="Focused scopes built for clear outcomes.">Ruang lingkup jasa yang terfokus dan siap diukur.</h2>
+          <p class="lead" data-id="Terbuka untuk proyek lepas, peluncuran merek, dan konsultasi visual jangka pendek." data-en="Available for independent commissions, brand launches, and short-term visual direction.">Terbuka untuk proyek lepas, peluncuran merek, dan konsultasi visual jangka pendek.</p>
+          <div class="services-grid">
+            <article class="service-card"><span class="kicker tabular">01</span><h3 class="h3" style="margin-top:12px" data-id="Identitas Visual &amp; Kemasan" data-en="Visual Identity &amp; Packaging">Identitas Visual &amp; Kemasan</h3><p style="margin-top:10px;color:#c9d6dd;font-size:14px" data-id="Riset singkat, monogram/wordmark, palet warna, tipografi, dan aplikasi cetak dasar." data-en="Discovery brief, monogram/wordmark, color &amp; type palette, and essential print applications.">Riset singkat, monogram/wordmark, palet warna, tipografi, dan aplikasi cetak dasar.</p><div class="service-meta"><span data-id="Cocok untuk: UMKM kurasi, roastery, studio arsitektur." data-en="Best for: Specialty roasteries, studios, retail brands.">Cocok untuk: UMKM kurasi, roastery, studio arsitektur.</span><strong style="color:var(--glacier)" data-id="Keluaran: Pedoman merek &amp; berkas siap cetak." data-en="Deliverable: Brand book &amp; press-ready files.">Keluaran: Pedoman merek &amp; berkas siap cetak.</strong></div></article>
+            <article class="service-card"><span class="kicker tabular">02</span><h3 class="h3" style="margin-top:12px" data-id="Desain Antarmuka Landing Page" data-en="Landing Page UI Direction">Desain Antarmuka Landing Page</h3><p style="margin-top:10px;color:#c9d6dd;font-size:14px" data-id="Struktur cerita halaman, desain responsif desktop-tablet-HP, serta arah fotografi." data-en="Story sequencing, responsive layouts, and photography art direction.">Struktur cerita halaman, desain responsif desktop-tablet-HP, serta arah fotografi.</p><div class="service-meta"><span data-id="Cocok untuk: Konsultan, kreator, agensi kecil." data-en="Best for: Consultants, creators, boutique studios.">Cocok untuk: Konsultan, kreator, agensi kecil.</span><strong style="color:var(--glacier)" data-id="Keluaran: Prototipe Figma siap dikembangkan." data-en="Deliverable: Structured Figma build-ready files.">Keluaran: Prototipe Figma siap dikembangkan.</strong></div></article>
+            <article class="service-card"><span class="kicker tabular">03</span><h3 class="h3" style="margin-top:12px" data-id="Wayfinding &amp; Grafis Lingkungan" data-en="Wayfinding &amp; Spatial Graphics">Wayfinding &amp; Grafis Lingkungan</h3><p style="margin-top:10px;color:#c9d6dd;font-size:14px" data-id="Pemetaan titik arah, desain papan informasi, dan spesifikasi bahan." data-en="Visitor flow mapping, totem/plaque design, and material specifications.">Pemetaan titik arah, desain papan informasi, dan spesifikasi bahan.</p><div class="service-meta"><span data-id="Cocok untuk: Ruang pamer, galeri, hotel butik." data-en="Best for: Galleries, cultural spaces, boutique hotels.">Cocok untuk: Ruang pamer, galeri, hotel butik.</span><strong style="color:var(--glacier)" data-id="Keluaran: Gambar kerja ukuran nyata untuk vendor." data-en="Deliverable: Full-scale fabrication drawings.">Keluaran: Gambar kerja ukuran nyata untuk vendor.</strong></div></article>
+            <article class="service-card"><span class="kicker tabular">04</span><h3 class="h3" style="margin-top:12px" data-id="Fotografi Editorial Ringkas" data-en="Compact Editorial Photography">Fotografi Editorial Ringkas</h3><p style="margin-top:10px;color:#c9d6dd;font-size:14px" data-id="Pemotretan potret profil, suasana ruang kerja, dan produk utama dalam satu sesi." data-en="Portraits, studio atmosphere, and hero product plates in one focused session.">Pemotretan potret profil, suasana ruang kerja, dan produk utama dalam satu sesi.</p><div class="service-meta"><span data-id="Cocok untuk: Website, profil usaha, publikasi pers." data-en="Best for: Websites, press kits, company profiles.">Cocok untuk: Website, profil usaha, publikasi pers.</span><strong style="color:var(--glacier)" data-id="Keluaran: Foto HD terkompresi WebP ringan." data-en="Deliverable: Curated HD lightweight WebP photos.">Keluaran: Foto HD terkompresi WebP ringan.</strong></div></article>
+          </div>
+          <div class="edges-wrap">
+            <p class="kicker" data-id="Keunggulan Kerja Sama" data-en="Why Work Together">Keunggulan Kerja Sama</p>
+            <h3 class="h2" style="font-size:28px" data-id="Mengapa klien kembali berkolaborasi." data-en="Practical advantages clients value.">Mengapa klien kembali berkolaborasi.</h3>
+            <div class="edges-grid">
+              <div class="edge-item"><span class="kicker tabular">01</span><h4 class="h3" style="margin-top:8px" data-id="Komunikasi Langsung" data-en="Direct Principal Access">Komunikasi Langsung</h4><p data-id="Berdiskusi langsung dengan perancang yang mengerjakan proyek dari awal hingga serah terima." data-en="Work directly with the designer executing every milestone without account layers.">Berdiskusi langsung dengan perancang yang mengerjakan proyek dari awal hingga serah terima.</p></div>
+              <div class="edge-item"><span class="kicker tabular">02</span><h4 class="h3" style="margin-top:8px" data-id="Performa &amp; Keterbacaan" data-en="Performance &amp; Legibility">Performa &amp; Keterbacaan</h4><p data-id="Desain dan foto dioptimasi agar tajam namun tetap ringan di jaringan seluler." data-en="Layouts and photography are tuned to stay crisp yet fast on mobile connections.">Desain dan foto dioptimasi agar tajam namun tetap ringan di jaringan seluler.</p></div>
+              <div class="edge-item"><span class="kicker tabular">03</span><h4 class="h3" style="margin-top:8px" data-id="Dokumentasi Rapi" data-en="Orderly Handoff">Dokumentasi Rapi</h4><p data-id="Seluruh berkas diserahkan terstruktur lengkap dengan panduan penggantian praktis." data-en="Files ship cleanly labeled with straightforward replacement guides.">Seluruh berkas diserahkan terstruktur lengkap dengan panduan penggantian praktis.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-document.addEventListener("keydown",e=>{
- if(e.key === "Escape" && previewModal.classList.contains("active")){
-  closePreview();
- }
-});
+      <!-- 05 PORTOFOLIO PROYEK -->
+      <section id="portofolio-proyek" class="section section--pure">
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 05 · Portofolio Proyek" data-en="Chapter 05 · Selected Works">Bab 05 · Portofolio Proyek</p>
+          <h2 class="h2" data-id="Karya pilihan lintas medium." data-en="Featured projects across mediums.">Karya pilihan lintas medium.</h2>
+          <p class="lead" data-id="Tiga studi utama (data contoh demo) yang mempertemukan grafis fisik, antarmuka digital, dan kemasan." data-en="Three core commissions (sample demo entries) spanning spatial signage, digital UI, and packaging.">Tiga studi utama (data contoh demo) yang mempertemukan grafis fisik, antarmuka digital, dan kemasan.</p>
+          <div class="grid-3">
+            <article>
+              <div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/03-case-wayfinding.webp" alt="Monolit penunjuk arah baja slate dan batu kapur dengan aksen lime" width="1200" height="896" loading="lazy"></div></div>
+              <div class="project-meta tabular">01 · <span data-id="Identitas Ruang" data-en="Spatial Identity">Identitas Ruang</span> · 2025</div>
+              <h3 class="h3" style="margin-top:6px">Selasar Wayfinding Totem</h3>
+              <p style="margin-top:8px;font-size:14px;color:var(--slate-mid)" data-id="Monolit penunjuk arah baja slate dan batu kapur untuk menyatukan jalur galeri dan taman patung." data-en="Slate-steel and pale limestone monolith unifying gallery reception and sculpture garden circulation.">Monolit penunjuk arah baja slate dan batu kapur untuk menyatukan jalur galeri dan taman patung.</p>
+              <p class="project-result" data-id="Alur kunjungan lebih ringkas (contoh)." data-en="Clearer visitor routing noted in sample review.">Alur kunjungan lebih ringkas (contoh).</p>
+            </article>
+            <article>
+              <div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/04-case-digital-product.webp" alt="Tablet dan ponsel matte abu-abu gelap di atas batu travertine terang" width="1200" height="896" loading="lazy"></div></div>
+              <div class="project-meta tabular">02 · <span data-id="Produk Digital" data-en="Digital Product">Produk Digital</span> · 2024</div>
+              <h3 class="h3" style="margin-top:6px" data-id="Antarmuka Katalog Arsip" data-en="Archive Catalog Interface">Antarmuka Katalog Arsip</h3>
+              <p style="margin-top:8px;font-size:14px;color:var(--slate-mid)" data-id="Antarmuka katalog tablet dan ponsel monokrom yang mengutamakan kecepatan muat dan kejelasan foto." data-en="Monochrome tablet and mobile catalog prioritizing load speed and clear photography.">Antarmuka katalog tablet dan ponsel monokrom yang mengutamakan kecepatan muat dan kejelasan foto.</p>
+              <p class="project-result" data-id="Waktu pencarian produk lebih singkat (contoh)." data-en="Faster showroom lookup time (sample).">Waktu pencarian produk lebih singkat (contoh).</p>
+            </article>
+            <article>
+              <div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/05-case-packaging-identity.webp" alt="Kemasan kopi kraft dan kartu emboss pada balok beton pucat" width="1200" height="896" loading="lazy"></div></div>
+              <div class="project-meta tabular">03 · <span data-id="Identitas &amp; Kemasan" data-en="Identity &amp; Packaging">Identitas &amp; Kemasan</span> · 2024</div>
+              <h3 class="h3" style="margin-top:6px" data-id="Kopi Lereng Utara" data-en="Lereng Utara Coffee">Kopi Lereng Utara</h3>
+              <p style="margin-top:8px;font-size:14px;color:var(--slate-mid)" data-id="Kotak kertas bertekstur, kartu emboss buta, dan kemasan kopi kraft beraksen pita lime redup." data-en="Textured boxes, blind-debossed cards, and kraft pouches tied with muted lime ribbon.">Kotak kertas bertekstur, kartu emboss buta, dan kemasan kopi kraft beraksen pita lime redup.</p>
+              <p class="project-result" data-id="Identitas lini edisi musiman pertama (contoh)." data-en="Inaugural seasonal reserve identity (sample).">Identitas lini edisi musiman pertama (contoh).</p>
+            </article>
+          </div>
+          <div class="archive-wrap">
+            <p class="note-sm" data-id="Indeks Proyek Tambahan (Contoh)" data-en="Additional Archive Index (Sample)">Indeks Proyek Tambahan (Contoh)</p>
+            <div class="archive-row tabular"><span class="note-sm">04</span><strong>Peta Jalan Kaki Dago Atas</strong><span>Editorial &amp; Kartografi</span><span class="note-sm">Desainer · 2023</span></div>
+            <div class="archive-row tabular"><span class="note-sm">05</span><strong>Profil Digital Arsitek Loka</strong><span>Landing Page</span><span class="note-sm">UI &amp; Foto · 2023</span></div>
+            <div class="archive-row tabular"><span class="note-sm">06</span><strong>Identitas Pameran Tekstil Priangan</strong><span>Grafis Pameran</span><span class="note-sm">Art Director · 2022</span></div>
+          </div>
+        </div>
+      </section>
 
-/* DEFAULT LANGUAGE */
-setLanguage("id");
-</script>
+      <!-- 06 DETAIL STUDI KASUS -->
+      <section id="detail-studi-kasus" class="section section--dim">
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 06 · Detail Studi Kasus" data-en="Chapter 06 · Case Study Detail">Bab 06 · Detail Studi Kasus</p>
+          <h2 class="h2" data-id="Selasar Wayfinding Totem — Merapikan Orientasi Pengunjung." data-en="Selasar Wayfinding Totem — Calm Orientation on a Concrete Campus.">Selasar Wayfinding Totem — Merapikan Orientasi Pengunjung.</h2>
+          <p class="lead" data-id="Contoh studi kasus demo: latar belakang, tantangan, pendekatan, proses, dan dampak terukur." data-en="Sample demo case study covering background, challenge, process, and measured outcome.">Contoh studi kasus demo: latar belakang, tantangan, pendekatan, proses, dan dampak terukur.</p>
+          <div class="split-grid" style="margin-top:40px">
+            <div>
+              <figure>
+                <div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/03-case-wayfinding.webp" alt="Dokumentasi monolith wayfinding terpasang" width="1200" height="896" loading="lazy"></div></div>
+                <figcaption class="rp-cap"><span data-id="Prototipe terpasang · Bandung Utara (Contoh)" data-en="Installed prototype · North Bandung (Sample)">Prototipe terpasang · Bandung Utara (Contoh)</span><span>03 / 06</span></figcaption>
+              </figure>
+              <div class="case-stats tabular">
+                <div><strong>14</strong><span data-id="Titik penanda (contoh)" data-en="Signpoints (sample)">Titik penanda (contoh)</span></div>
+                <div><strong>−42%</strong><span data-id="Pertanyaan arah (contoh)" data-en="Desk queries (sample)">Pertanyaan arah (contoh)</span></div>
+                <div><strong>6 mgg</strong><span data-id="Durasi proyek (contoh)" data-en="Duration (sample)">Durasi proyek (contoh)</span></div>
+              </div>
+            </div>
+            <div class="case-blocks">
+              <div class="case-block"><div><span class="note-sm tabular">01</span><h3 class="h3" data-id="Latar Belakang" data-en="Background">Latar Belakang</h3></div><p data-id="Kawasan galeri dua lantai menghubungkan taman luar dan ruang kuliah lewat dinding beton panjang sehingga pengunjung baru kerap melewatkan pintu masuk sekunder." data-en="The two-wing gallery connects outdoor courtyards and a lecture hall along long concrete walls, causing first-time guests to miss secondary entrances.">Kawasan galeri dua lantai menghubungkan taman luar dan ruang kuliah lewat dinding beton panjang sehingga pengunjung baru kerap melewatkan pintu masuk sekunder.</p></div>
+              <div class="case-block"><div><span class="note-sm tabular">02</span><h3 class="h3" data-id="Tantangan" data-en="Challenge">Tantangan</h3></div><p data-id="Menghadirkan penunjuk arah tahan cuaca tropis tanpa merusak ketenangan arsitektur beton, namun tetap terbaca dari jarak lebih dari 15 meter." data-en="Delivering weather-durable signage that respects calm concrete architecture while remaining legible beyond 15 meters.">Menghadirkan penunjuk arah tahan cuaca tropis tanpa merusak ketenangan arsitektur beton, namun tetap terbaca dari jarak lebih dari 15 meter.</p></div>
+              <div class="case-block"><div><span class="note-sm tabular">03</span><h3 class="h3" data-id="Pendekatan &amp; Proses" data-en="Approach &amp; Process">Pendekatan &amp; Proses</h3></div><p data-id="Audit rute jalan kaki selama dua hari diikuti uji tinggi huruf serta perpaduan baja slate gelap, batu kapur terang, dan satu garis vertikal aksen lime." data-en="Two-day visitor path mapping followed by letter-height testing combining slate steel, pale limestone, and a crisp lime vertical marker.">Audit rute jalan kaki selama dua hari diikuti uji tinggi huruf serta perpaduan baja slate gelap, batu kapur terang, dan satu garis vertikal aksen lime.</p></div>
+              <div class="case-block"><div><span class="note-sm tabular">04</span><h3 class="h3" data-id="Hasil &amp; Kontribusi" data-en="Contribution &amp; Outcome">Hasil &amp; Kontribusi</h3></div><p data-id="Bertanggung jawab dari pemetaan alur hingga pengawasan cetak. Catatan contoh resepsionis mencatat penurunan nyata pertanyaan arah." data-en="Led flow mapping through fabrication supervision. Sample reception logs recorded a clear drop in repeat directional questions.">Bertanggung jawab dari pemetaan alur hingga pengawasan cetak. Catatan contoh resepsionis mencatat penurunan nyata pertanyaan arah.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
+      <!-- 07 PENGALAMAN KERJA -->
+      <section id="pengalaman-kerja" class="section">
+        <div class="container">
+          <div class="split-grid split-grid--reverse">
+            <div>
+              <p class="kicker tabular" data-id="Bab 07 · Pengalaman Kerja" data-en="Chapter 07 · Career Track">Bab 07 · Pengalaman Kerja</p>
+              <h2 class="h2" data-id="Jejak perjalanan profesional." data-en="Professional timeline.">Jejak perjalanan profesional.</h2>
+              <div class="timeline">
+                <article class="timeline-item"><div class="timeline-head tabular"><span>2022 — Sekarang</span><span>Bandung</span></div><h3 class="h3" style="margin-top:6px" data-id="Desainer Independen &amp; Konsultan Identitas" data-en="Independent Designer &amp; Identity Consultant">Desainer Independen &amp; Konsultan Identitas</h3><p class="note-sm" style="margin-top:4px;font-family:var(--font-sans);font-size:13px">Praktik Pribadi Raka Pradipta</p><p style="margin-top:8px;font-size:14px;color:var(--slate-mid)" data-id="Menangani identitas merek, landing page responsif, sistem wayfinding, dan fotografi editorial." data-en="Leading brand identity systems, responsive landing pages, wayfinding plans, and editorial shoots.">Menangani identitas merek, landing page responsif, sistem wayfinding, dan fotografi editorial.</p></article>
+                <article class="timeline-item"><div class="timeline-head tabular"><span>2019 — 2022</span><span>Jakarta &amp; Remote</span></div><h3 class="h3" style="margin-top:6px">Senior Product &amp; Brand Designer</h3><p class="note-sm" style="margin-top:4px;font-family:var(--font-sans);font-size:13px">Studio Garis Utara (Contoh)</p><p style="margin-top:8px;font-size:14px;color:var(--slate-mid)" data-id="Memimpin pengembangan sistem desain antarmuka web dan membimbing dua desainer junior." data-en="Led web UI design systems and mentored two junior designers.">Memimpin pengembangan sistem desain antarmuka web dan membimbing dua desainer junior.</p></article>
+                <article class="timeline-item"><div class="timeline-head tabular"><span>2018 — 2019</span><span>Bandung</span></div><h3 class="h3" style="margin-top:6px" data-id="Desainer Grafis &amp; Fotografer Studio" data-en="Graphic Designer &amp; Studio Photographer">Desainer Grafis &amp; Fotografer Studio</h3><p class="note-sm" style="margin-top:4px;font-family:var(--font-sans);font-size:13px">Kolaborasi Ruang Cipta (Contoh)</p><p style="margin-top:8px;font-size:14px;color:var(--slate-mid)" data-id="Menyusun grafis pameran, katalog cetak terbatas, serta dokumentasi arsitektur." data-en="Produced exhibition graphics, limited printed catalogs, and architectural photography.">Menyusun grafis pameran, katalog cetak terbatas, serta dokumentasi arsitektur.</p></article>
+              </div>
+              <p class="note-sm" style="margin-top:12px" data-id="Riwayat kerja di atas adalah data contoh demo." data-en="Career entries above are sample demo data.">Riwayat kerja di atas adalah data contoh demo.</p>
+            </div>
+            <figure style="align-self:center">
+              <div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/06-field-survey-bandung.webp" alt="Perbukitan berkabut dan jalur kontur perkebunan teh di Bandung Utara saat fajar" width="1200" height="896" loading="lazy"></div></div>
+              <figcaption class="rp-cap"><span data-id="Survei kontur · Bandung Utara (Contoh)" data-en="Contour survey · North Bandung (Sample)">Survei kontur · Bandung Utara (Contoh)</span><span>06 / 06</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
 
-<a id="vbwReturnExamples" class="vbw-return-examples vbw-return-examples-raised" target="_top" href="../../../paket.html?show=examples&amp;family=landing&amp;level=basic" aria-label="Kembali ke contoh website" style="position:fixed!important;left:12px!important;bottom:72px!important;z-index:2147483647!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-width:88px!important;min-height:40px!important;padding:0 16px!important;border:1px solid rgba(228,199,127,.92)!important;border-radius:999px!important;background:#171717!important;color:#f0d99b!important;box-shadow:0 8px 24px rgba(0,0,0,.30)!important;font-family:inherit!important;font-size:12px!important;font-weight:700!important;line-height:1.2!important;text-decoration:none!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;white-space:nowrap!important;isolation:isolate!important;">Kembali</a>
+      <!-- 08 PENDIDIKAN & SERTIFIKASI -->
+      <section id="pendidikan-sertifikasi" class="section section--pure">
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 08 · Pendidikan &amp; Sertifikasi" data-en="Chapter 08 · Education &amp; Certifications">Bab 08 · Pendidikan &amp; Sertifikasi</p>
+          <h2 class="h2" data-id="Fondasi akademik dan pengembangan kompetensi." data-en="Academic foundation and credentials.">Fondasi akademik dan pengembangan kompetensi.</h2>
+          <div class="edu-grid">
+            <div class="edu-col">
+              <h3 data-id="PENDIDIKAN FORMAL (CONTOH)" data-en="FORMAL EDUCATION (SAMPLE)">PENDIDIKAN FORMAL (CONTOH)</h3>
+              <div class="edu-item"><span class="note-sm tabular">2013 — 2017</span><h4 class="h3" style="margin-top:4px">S1 Desain Komunikasi Visual</h4><p style="font-size:13px;color:var(--slate-mid)">Institut Teknologi Bandung (Contoh)</p></div>
+              <div class="edu-item"><span class="note-sm tabular">2020</span><h4 class="h3" style="margin-top:4px" data-id="Program Pendek Interaksi Manusia &amp; Komputer" data-en="Short Program in HCI">Program Pendek Interaksi Manusia &amp; Komputer</h4><p style="font-size:13px;color:var(--slate-mid)" data-id="Kelas Profesional Daring (Contoh)" data-en="Online Professional Track (Sample)">Kelas Profesional Daring (Contoh)</p></div>
+            </div>
+            <div class="edu-col">
+              <h3 data-id="SERTIFIKASI &amp; PENCAPAIAN (CONTOH)" data-en="CERTIFICATIONS &amp; RECOGNITION (SAMPLE)">SERTIFIKASI &amp; PENCAPAIAN (CONTOH)</h3>
+              <div class="edu-item"><span class="note-sm tabular">2024</span><h4 class="h3" style="margin-top:4px" data-id="Sertifikasi Aksesibilitas Web Dasar" data-en="Web Accessibility Fundamentals">Sertifikasi Aksesibilitas Web Dasar</h4><p style="font-size:13px;color:var(--slate-mid)">Lembaga Kompetensi Digital (Contoh)</p></div>
+              <div class="edu-item"><span class="note-sm tabular">2023</span><h4 class="h3" style="margin-top:4px" data-id="Finalis Desain Wayfinding Nasional" data-en="National Wayfinding Finalist">Finalis Desain Wayfinding Nasional</h4><p style="font-size:13px;color:var(--slate-mid)">Forum Grafis Indonesia (Contoh)</p></div>
+              <div class="edu-item"><span class="note-sm tabular">2021</span><h4 class="h3" style="margin-top:4px" data-id="Workshop Fotografi Arsitektur" data-en="Architectural Photography Workshop">Workshop Fotografi Arsitektur</h4><p style="font-size:13px;color:var(--slate-mid)">Komunitas Lensa Bandung (Contoh)</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09 GALERI (Dasar, tanpa Lightbox, 6 foto WebP ringan) -->
+      <section id="galeri" class="section">
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 09 · Galeri Dokumentasi" data-en="Chapter 09 · Field &amp; Studio Gallery">Bab 09 · Galeri Dokumentasi</p>
+          <h2 class="h2" data-id="Enam bingkai terpilih dari studio dan lapangan." data-en="Six curated plates from studio and site.">Enam bingkai terpilih dari studio dan lapangan.</h2>
+          <p class="lead" data-id="Galeri dasar dengan satu bentuk bingkai khas seragam. Seluruh enam foto berformat WebP ringan (total 553 KB)." data-en="Basic gallery framed consistently in one signature chamfered silhouette. Six lightweight HD WebP images (553 KB total).">Galeri dasar dengan satu bentuk bingkai khas seragam. Seluruh enam foto berformat WebP ringan (total 553 KB).</p>
+          <div class="grid-3">
+            <figure><div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/01-hero-raka-portrait.webp" alt="Potret editorial studio Raka Pradipta" width="896" height="1200" loading="lazy"></div></div><figcaption class="rp-cap"><span>Cimanuk, Bandung · 84 KB</span><span>01 / 06</span></figcaption></figure>
+            <figure><div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/02-studio-workspace.webp" alt="Meja riset dan peta kontur studio" width="1200" height="896" loading="lazy"></div></div><figcaption class="rp-cap"><span>Studio Raka · 106 KB</span><span>02 / 06</span></figcaption></figure>
+            <figure><div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/03-case-wayfinding.webp" alt="Monolit wayfinding baja slate" width="1200" height="896" loading="lazy"></div></div><figcaption class="rp-cap"><span>Galeri Contoh · 124 KB</span><span>03 / 06</span></figcaption></figure>
+            <figure><div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/04-case-digital-product.webp" alt="Sistem antarmuka katalog tablet dan ponsel" width="1200" height="896" loading="lazy"></div></div><figcaption class="rp-cap"><span>Produk Digital · 88 KB</span><span>04 / 06</span></figcaption></figure>
+            <figure><div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/05-case-packaging-identity.webp" alt="Identitas dan kemasan kopi kraft" width="1200" height="896" loading="lazy"></div></div><figcaption class="rp-cap"><span>Studio Produk · 59 KB</span><span>05 / 06</span></figcaption></figure>
+            <figure><div class="rp-frame-shell"><div class="rp-frame-viewport"><img src="assets/images/06-field-survey-bandung.webp" alt="Survei punggungan pegunungan Bandung Utara" width="1200" height="896" loading="lazy"></div></div><figcaption class="rp-cap"><span>Bandung Utara · 93 KB</span><span>06 / 06</span></figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 KONTAK -->
+      <section id="kontak" class="section section--dark">
+        <svg class="topo-bg" viewBox="0 0 1200 640" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path d="M-60 460C110 410 210 270 390 295C560 318 650 165 860 190C1040 212 1140 90 1280 120" stroke="rgba(201,243,29,0.12)" stroke-width="1.2"/>
+  <path d="M-40 500C130 455 245 315 415 342C585 370 675 215 885 238C1065 258 1155 140 1290 165" stroke="rgba(242,246,245,0.07)" stroke-width="1"/>
+  <path d="M720 420C820 380 930 420 960 505C990 590 880 650 760 615C650 584 620 460 720 420Z" stroke="rgba(201,243,29,0.12)" stroke-width="1.2"/>
+</svg>
+        <div class="container">
+          <p class="kicker tabular" data-id="Bab 10 · Kontak &amp; Kolaborasi" data-en="Chapter 10 · Contact &amp; Collaboration">Bab 10 · Kontak &amp; Kolaborasi</p>
+          <h2 class="h2" data-id="Mari memetakan proyek Anda berikutnya." data-en="Let us map out your next project.">Mari memetakan proyek Anda berikutnya.</h2>
+          <p class="lead" data-id="Hubungi langsung via WhatsApp atau kirim ringkasan kebutuhan melalui formulir." data-en="Reach out directly on WhatsApp or send a structured inquiry via the form.">Hubungi langsung via WhatsApp atau kirim ringkasan kebutuhan melalui formulir.</p>
+          <div class="contact-grid">
+            <div>
+              <dl class="contact-dl">
+                <div class="contact-row"><dt>WhatsApp</dt><dd><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="tabular">+62 812-3456-7890</a></dd></div>
+                <div class="contact-row"><dt>Email</dt><dd><a href="mailto:halo@rakapradipta.example">halo@rakapradipta.example</a></dd></div>
+                <div class="contact-row"><dt data-id="Alamat" data-en="Address">Alamat</dt><dd>Jl. Cimanuk No. 18, Bandung 40115 (Contoh)</dd></div>
+                <div class="contact-row"><dt data-id="Media Sosial" data-en="Social">Media Sosial</dt><dd class="social-links"><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://behance.net" target="_blank" rel="noopener noreferrer">Behance</a></dd></div>
+              </dl>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="btn-lime" data-id="Hubungi via WhatsApp ↗" data-en="Chat on WhatsApp ↗">Hubungi via WhatsApp ↗</a>
+              <div class="rp-frame-shell rp-frame-shell--dark" style="margin-top:28px">
+                <div class="rp-frame-viewport rp-frame-viewport--map">
+                  <iframe title="Peta lokasi studio Raka Pradipta di Bandung (lokasi contoh)" src="https://www.openstreetmap.org/export/embed.html?bbox=107.6060%2C-6.9140%2C107.6320%2C-6.8970&amp;layer=mapnik&amp;marker=-6.9055%2C107.6191" loading="lazy"></iframe>
+                </div>
+              </div>
+              <p class="note-sm" style="margin-top:10px" data-id="Nomor WhatsApp dan alamat di atas adalah placeholder contoh." data-en="WhatsApp number and address above are sample placeholders.">Nomor WhatsApp dan alamat di atas adalah placeholder contoh.</p>
+            </div>
+            <div class="form-panel">
+              <h3 class="h3" style="font-size:24px" data-id="Kirim Ringkasan Kebutuhan" data-en="Send a Brief Inquiry">Kirim Ringkasan Kebutuhan</h3>
+              <p class="note-sm" style="margin-top:6px;font-family:var(--font-sans);font-size:13px" data-id="Divalidasi di browser lalu diteruskan otomatis ke WhatsApp." data-en="Validated locally and forwarded directly to WhatsApp.">Divalidasi di browser lalu diteruskan otomatis ke WhatsApp.</p>
+              <form id="contact-form" novalidate>
+                <div class="field"><label for="f-name" data-id="Nama Lengkap" data-en="Full Name">Nama Lengkap</label><input id="f-name" type="text" required placeholder="Misal: Nadya Kusuma" data-ph-id="Misal: Nadya Kusuma" data-ph-en="e.g. Nadya Kusuma"></div>
+                <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" required placeholder="nama@perusahaan.com" data-ph-id="nama@perusahaan.com" data-ph-en="name@company.com"></div>
+                <div class="field"><label for="f-topic" data-id="Topik Proyek" data-en="Project Topic">Topik Proyek</label><select id="f-topic"><option>Identitas Visual &amp; Kemasan</option><option>Desain Landing Page</option><option>Wayfinding &amp; Grafis Ruang</option><option>Fotografi Editorial</option></select></div>
+                <div class="field"><label for="f-message" data-id="Pesan Singkat" data-en="Short Brief">Pesan Singkat</label><textarea id="f-message" rows="4" required placeholder="Ceritakan singkat kebutuhan atau target waktu." data-ph-id="Ceritakan singkat kebutuhan atau target waktu." data-ph-en="Share scope or target timeline."></textarea></div>
+                <p id="form-feedback" class="form-feedback" role="status"></p>
+                <button type="submit" class="btn-lime" style="width:100%;margin-top:10px" data-id="Lanjutkan ke WhatsApp ↗" data-en="Continue to WhatsApp ↗">Lanjutkan ke WhatsApp ↗</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div style="display:flex;align-items:center;gap:10px"><img src="assets/icons/monogram-rp.svg" alt="RP" width="28" height="28"><strong style="font-family:var(--font-serif);font-size:20px;color:var(--glacier)">Raka Pradipta</strong></div>
+            <p style="margin-top:12px;font-size:14px;max-width:340px" data-id="Desainer Produk, Identitas Ruang &amp; Fotografer Editorial · Bandung." data-en="Product Designer, Spatial Identity &amp; Editorial Photographer · Bandung.">Desainer Produk, Identitas Ruang &amp; Fotografer Editorial · Bandung.</p>
+            <p style="margin-top:10px;font-size:12px;color:#7d919e" data-id="Portofolio demo: angka, riwayat, sertifikasi, dan alamat ditandai sebagai contoh." data-en="Demo portfolio: metrics, career entries, certifications, and address are marked as samples.">Portofolio demo: angka, riwayat, sertifikasi, dan alamat ditandai sebagai contoh.</p>
+          </div>
+          <div>
+            <h3 style="font-family:var(--font-mono);font-size:12px;color:var(--glacier)" data-id="Navigasi Bab" data-en="Chapters">Navigasi Bab</h3>
+            <ul style="margin-top:12px;display:flex;flex-direction:column;gap:8px;font-size:14px">
+              <li><a href="#beranda-personal" data-id="Profil" data-en="Profile">Profil</a></li>
+              <li><a href="#keahlian-kompetensi" data-id="Keahlian" data-en="Skills">Keahlian</a></li>
+              <li><a href="#portofolio-proyek" data-id="Karya" data-en="Works">Karya</a></li>
+              <li><a href="#pengalaman-kerja" data-id="Rekam" data-en="Track">Rekam</a></li>
+              <li><a href="#kontak" data-id="Kontak" data-en="Contact">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-family:var(--font-mono);font-size:12px;color:var(--glacier)" data-id="Kontak Cepat" data-en="Quick Contact">Kontak Cepat</h3>
+            <p style="margin-top:12px;font-size:13px">halo@rakapradipta.example<br>+62 812-3456-7890</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Raka Pradipta.</span>
+          <a href="#beranda-personal" data-id="Kembali ke Atas ↑" data-en="Back to Top ↑">Kembali ke Atas ↑</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>

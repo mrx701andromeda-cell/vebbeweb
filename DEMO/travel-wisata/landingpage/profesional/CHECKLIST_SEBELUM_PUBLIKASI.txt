@@ -1,0 +1,32 @@
+CHECKLIST SEBELUM PUBLIKASI — CAKRAWALA TRIP
+============================================
+
+IDENTITAS & KONTEN
+[ ] Nama brand demo "Cakrawala Trip" sudah diganti sesuai identitas usaha.
+[ ] Nomor WhatsApp, email, alamat, dan tautan media sosial sudah diganti data asli.
+[ ] Seluruh harga paket, testimoni, legalitas, dan angka statistik contoh sudah
+    diperbarui dengan data nyata dan label "(Contoh)" / "(Sample)" sudah dihapus.
+[ ] Terjemahan Bahasa Indonesia (ID) dan Bahasa Inggris (EN) sudah dicek menyeluruh.
+[ ] Jumlah foto unik di `assets/images/` tetap <= 10 file WebP ringan.
+
+TEKNIS & INTERAKSI
+[ ] Semua tautan navigasi (maks. 8 menu) berpindah halus ke bagian yang benar.
+[ ] Menu hamburger di HP & tablet dapat dibuka, di-scroll hingga bawah, dan
+    otomatis tertutup mulus saat berpindah ke layar desktop.
+[ ] Tidak ada scroll horizontal pada ukuran HP (360–430px), tablet (768–1024px),
+    maupun desktop (1280px–1920px).
+[ ] Filter destinasi, panel detail destinasi, filter paket, tab itinerary harian,
+    tab transportasi/akomodasi, filter galeri, dan modal Lightbox berjalan lancar.
+[ ] 2 tombol putar video YouTube memuat video yang benar.
+[ ] Slider testimoni dan accordion FAQ berfungsi di keyboard maupun layar sentuh.
+[ ] Validasi formulir kontak menolak input kosong/salah dan membuka pesan
+    WhatsApp terstruktur ketika valid.
+[ ] Peta Google Maps sudah mengarah ke lokasi bisnis sebenarnya.
+
+SEO & KEAMANAN
+[ ] `CONTOH-DOMAIN-ANDA.com` di `index.html`, `robots.txt`, dan `sitemap.xml`
+    sudah diganti ke domain HTTPS aktif.
+[ ] Favicon, `<title>`, meta description, Open Graph image, dan Schema JSON-LD
+    sudah sesuai.
+[ ] SSL/HTTPS sudah aktif di hosting produksi.
+[ ] Dites ulang pada Chrome, Safari, dan Firefox versi terbaru.

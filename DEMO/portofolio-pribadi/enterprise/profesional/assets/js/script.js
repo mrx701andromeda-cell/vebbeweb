@@ -238,6 +238,7 @@
       if (mobTheme) mobTheme.addEventListener("click", () => { toggleTheme(); renderChrome(); });
       header.querySelector("#ra-mobile-open").addEventListener("click", () => {
         header.querySelector("#ra-mobile-drawer").classList.toggle("hidden");
+        fitDrawer();
       });
       const searchBtn = header.querySelector("#ra-search-open");
       if (searchBtn) searchBtn.addEventListener("click", openSearch);
@@ -323,6 +324,15 @@
       document.body.appendChild(mb);
     }
   }
+
+  // Tinggi menu HP/tablet = sisa layar di bawah header
+  function fitDrawer() {
+    const drawer = document.getElementById("ra-mobile-drawer");
+    if (!drawer || drawer.classList.contains("hidden")) return;
+    const top = Math.max(0, Math.round(drawer.getBoundingClientRect().top));
+    drawer.style.setProperty("--ra-drawer-top", top + "px");
+  }
+  window.addEventListener("resize", fitDrawer);
 
   // Velocity-Tilt Spring Cursor Preview
   function initCursorPreview() {
@@ -485,7 +495,9 @@
     applyTranslations();
     initScrollProgress();
     initJakartaClock();
-    initCursorPreview();
+    // Pratinjau gambar yang mengikuti kursor dimatikan (mengganggu saat scroll).
+    // Untuk menyalakan lagi, hapus tanda // pada baris berikut:
+    // initCursorPreview();
     initObservers();
   });
 })();

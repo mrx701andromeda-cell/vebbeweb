@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sentosadrive.id/sitemap.xml
+# Ganti domain contoh di bawah dengan domain asli sebelum publikasi
+Sitemap: https://veloradrive-contoh.com/sitemap.xml

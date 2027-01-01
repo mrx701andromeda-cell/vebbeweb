@@ -1,0 +1,18 @@
+================================================================================
+CHECKLIST SEBELUM PUBLIKASI — NAVA HABITAT (PROPERTI)
+================================================================================
+
+[ ] Nama brand "Nava Habitat", logo, dan favicon.svg sudah diganti identitas asli.
+[ ] Nomor WhatsApp di script.js dan index.html sudah diganti nomor aktif.
+[ ] Email, alamat kantor, jam operasional, dan tautan media sosial sudah benar.
+[ ] Seluruh label "(Contoh)" / "(Sample)" sudah diganti data aktual.
+[ ] Harga, status ketersediaan unit, luas tanah/bangunan, dan legalitas (SHM/HGB)
+    sudah diverifikasi tim pemasaran.
+[ ] Seluruh 6 foto WebP sudah diganti foto resmi (maks. 8 foto unik).
+[ ] ID video YouTube (maks. 1 embed) sudah diuji dan dapat diputar.
+[ ] Embed Google Maps mengarah ke lokasi proyek/galeri yang tepat.
+[ ] Semua teks sudah diperiksa dalam Bahasa Indonesia maupun Bahasa Inggris.
+[ ] Domain placeholder "https://domain-properti-anda.com/" di index.html,
+    sitemap.xml, dan robots.txt sudah diganti domain resmi HTTPS.
+[ ] Formulir jadwal survei sudah diuji dan membuka pesan WhatsApp yang sesuai.
+[ ] Tampilan sudah dicek di ponsel, tablet, dan desktop tanpa scroll horizontal.

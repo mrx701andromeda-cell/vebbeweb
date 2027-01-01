@@ -1,0 +1,38 @@
+KONFIGURASI & INTEGRASI — AURELIA STAY
+========================================================================
+
+1. NOMOR WHATSAPP
+   - Buka `assets/js/script.js`, cari bagian `CONFIG`:
+       whatsappNumber: '6281234567890'
+     Ganti dengan nomor WhatsApp bisnis menggunakan kode negara tanpa tanda `+`, spasi, atau `-`.
+   - Ganti juga tautan statis `https://wa.me/6281234567890` di `index.html` (bagian Kontak,
+     Hero, Detail Kamar, Paket, Promo, dan tombol mengambang) agar seragam.
+
+2. VIDEO EMBED YOUTUBE (MAKS. 1 VIDEO)
+   - Buka `assets/js/script.js`, cari bagian `CONFIG`:
+       youtubeVideoId: 'LXb3EKWsInQ'
+     Ganti dengan ID 11 karakter video YouTube properti Anda (bagian setelah `v=` atau `youtu.be/`).
+   - Jika video tidak digunakan, cukup hapus elemen `<div class="video-stage">...</div>` di `index.html`.
+
+3. GOOGLE MAPS EMBED & KOORDINAT
+   - Buka `index.html` pada bagian `#kontak`.
+   - Ganti URL `src` di dalam `<iframe title="Peta lokasi contoh Aurelia Stay" ...>` dengan
+     tautan embed Google Maps resmi lokasi hotel Anda.
+   - Ganti juga tautan `https://maps.google.com/?q=-7.6381,110.4225` dan label koordinat
+     `7°38′17″S · 110°25′21″E` di halaman agar sesuai alamat aktual.
+
+4. DOMAIN, CANONICAL, SITEMAP & ROBOTS
+   - Ganti seluruh teks `https://DOMAIN-ANDA.COM` dengan domain aktif HTTPS Anda pada:
+     * `index.html` (tag `<link rel="canonical">`, `og:url`, `og:image`, dan JSON-LD)
+     * `robots.txt`
+     * `sitemap.xml`
+
+5. MEDIA SOSIAL & EMAIL
+   - Perbarui alamat email contoh `halo@aureliastay.example` serta tautan Instagram, YouTube,
+     dan TikTok di bagian `#kontak` file `index.html`.
+
+6. FORMULIR PERTANYAAN
+   - Formulir divalidasi langsung di browser (nama, nomor WA, check-in, check-out > check-in,
+     dan jumlah tamu 1–12).
+   - Setelah lolos validasi, pengunjung mendapat tautan langsung menuju WhatsApp dengan isi
+     pesan yang sudah terformat rapi (tanpa menyimpan data ke server).

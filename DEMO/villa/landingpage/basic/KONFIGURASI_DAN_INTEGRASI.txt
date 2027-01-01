@@ -1,0 +1,31 @@
+KONFIGURASI DAN INTEGRASI
+================================================================
+
+1. INTEGRASI WHATSAPP
+   - Format nomor wajib: kode negara tanpa tanda +, spasi, atau strip.
+     Contoh Indonesia: 6281234567890
+   - Lokasi perubahan:
+     a. assets/js/script.js  -> variabel `WHATSAPP_NUMBER`
+     b. index.html           -> semua tautan `https://wa.me/6281234567890`
+   - Perilaku formulir:
+     Formulir pada bagian #kontak TIDAK mengirim data ke server/database.
+     Setelah lulus validasi nama, nomor telepon, dan tanggal check-in, browser
+     akan membuka WhatsApp dengan pesan terformat rapi (juga tersedia tautan manual
+     bila pemblokir popup browser aktif).
+
+2. INTEGRASI GOOGLE MAPS
+   - Cari elemen `<iframe title="Peta lokasi contoh Teras Senja..."` di bagian #kontak file index.html.
+   - Buka Google Maps -> cari lokasi villa asli -> klik "Bagikan" -> pilih "Sematkan peta" ->
+     salin URL pada atribut src="..." lalu tempelkan menggantikan src iframe yang lama.
+   - Perbarui juga tautan "Buka di Google Maps" tepat di atas peta.
+
+3. KONFIGURASI DOMAIN & SEO DASAR
+   Ganti domain placeholder "https://contoh-terassenja.com/" dengan domain asli Anda pada:
+   - index.html  -> `<link rel="canonical" ...>` dan `<meta property="og:url" ...>`
+   - robots.txt  -> baris `Sitemap:`
+   - sitemap.xml -> tag `<loc>` dan tanggal `<lastmod>`
+
+4. HOSTING & SSL/HTTPS
+   - Website dapat diunggah langsung ke folder `public_html` pada hosting statis / shared hosting
+     cPanel, Netlify, Cloudflare Pages, atau Vercel tanpa proses build.
+   - Pastikan sertifikat SSL (HTTPS) aktif dari penyedia hosting Anda.

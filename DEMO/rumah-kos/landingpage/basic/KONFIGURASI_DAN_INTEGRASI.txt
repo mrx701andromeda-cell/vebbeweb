@@ -1,0 +1,38 @@
+====================================================================
+KONFIGURASI DAN INTEGRASI — PAVILIUN PAGI
+====================================================================
+
+1. INTEGRASI WHATSAPP
+   - Format tautan: https://wa.me/<nomor>?text=<pesan_terenkode>
+   - Contoh aktif di template: 6281234567890
+   - Ubah di dua tempat:
+     a) assets/js/script.js -> baris `var WHATSAPP_NUMBER = '...';`
+     b) index.html -> semua tautan `https://wa.me/6281234567890`
+   - Pastikan nomor diawali kode negara (62) tanpa tanda +, spasi, atau tanda minus.
+
+2. INTEGRASI PETA LOKASI
+   - Saat ini halaman menggunakan embed OpenStreetMap (tanpa API key) pada
+     bagian #lokasi-lingkungan agar langsung tampil saat diuji secara lokal
+     maupun di hosting mana pun.
+   - Untuk memakai embed Google Maps:
+     1) Buka Google Maps, cari alamat bisnis Anda.
+     2) Klik "Bagikan" -> tab "Sematkan peta" -> "Salin HTML".
+     3) Ganti nilai `src="..."` pada <iframe> di bagian #lokasi-lingkungan
+        index.html dengan URL dari atribut src kode sematan Google Maps.
+   - Perbarui juga tautan tombol "Buka di Google Maps" dan "Petunjuk Arah"
+     (ganti koordinat -6.8898,107.6140 dengan titik lokasi bisnis Anda).
+
+3. DOMAIN, CANONICAL, ROBOTS.TXT & SITEMAP.XML
+   Ganti placeholder "https://contoh-domain-anda.com/" dengan domain resmi Anda
+   (gunakan https:// jika SSL sudah aktif) pada file:
+   - index.html  -> <link rel="canonical" href="...">
+   - robots.txt  -> baris Sitemap:
+   - sitemap.xml -> tag <loc> dan perbarui <lastmod> ke tanggal publikasi.
+
+4. HOSTING & SSL
+   - Unggah seluruh isi folder landing-page-basic-rumah-kos/ ke direktori
+     publik hosting (umumnya public_html/ atau htdocs/).
+   - Pastikan file index.html berada langsung di dalam root public_html/,
+     bukan bersarang di subfolder tambahan.
+   - Aktifkan SSL/HTTPS melalui panel hosting Anda agar Clipboard API dan
+     pemuatan Google Fonts berjalan lancar.

@@ -1,0 +1,9 @@
+CHECKLIST SEBELUM PUBLIKASI
+===========================
+[ ] Ganti nomor WhatsApp contoh `6281234567890` di `index.html` dan `assets/js/script.js`.
+[ ] Ganti alamat, email, Instagram, dan titik koordinat peta.
+[ ] Perbarui tarif bulanan/tahunan, deposit, status unit, serta aturan khusus putra/putri/campur.
+[ ] Ganti testimoni contoh dengan ulasan penghuni asli yang telah diizinkan.
+[ ] Pastikan domain canonical, OG URL, `robots.txt`, dan `sitemap.xml` sudah memakai domain aktif.
+[ ] Uji navigasi scroll dan perpindahan ukuran layar HP/tablet/desktop di browser perangkat asli.
+[ ] Aktifkan SSL/HTTPS di hosting.

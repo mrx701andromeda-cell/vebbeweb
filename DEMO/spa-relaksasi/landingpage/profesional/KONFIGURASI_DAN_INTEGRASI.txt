@@ -1,0 +1,29 @@
+========================================================================
+KONFIGURASI & INTEGRASI — TIRTA SENJA (SPA & RELAKSASI)
+========================================================================
+
+1. FORMULIR RESERVASI -> WHATSAPP
+   - Formulir memvalidasi nama, nomor WhatsApp, dan tanggal kunjungan
+     langsung di browser menggunakan JavaScript murni (`assets/js/script.js`).
+   - Saat valid, tautan `https://wa.me/<NOMOR_WA>?text=<PESAN>` dibuka
+     secara otomatis beserta tautan cadangan di kotak konfirmasi.
+   - Ganti `WHATSAPP_NUMBER` pada bagian atas `assets/js/script.js`
+     serta link WhatsApp di `index.html` (format angka kode negara
+     tanpa tanda + atau spasi).
+
+2. PETA LOKASI (OPENSTREETMAP EMBED)
+   - Menggunakan embed OpenStreetMap gratis tanpa memerlukan API key.
+   - Ganti atribut `src` pada `<iframe>` di bagian `#lokasi-faq` serta
+     tautan Google Maps di `index.html` sesuai koordinat asli spa Anda.
+
+3. SEO, OPENGRAPH & STRUCTURED DATA
+   - `index.html` sudah dilengkapi meta title, meta description,
+     canonical URL, OpenGraph, Twitter Card, favicon SVG, & JSON-LD
+     `DaySpa`.
+   - Ganti seluruh `https://contoh-domain-spa.com` pada `index.html`,
+     `robots.txt`, dan `sitemap.xml` dengan domain resmi Anda.
+
+4. BILINGUAL (INDONESIA DEFAULT & ENGLISH)
+   - Toggle `ID / EN` di header desktop maupun di drawer HP/tablet
+     mengganti seluruh teks halaman, atribut `lang`, `title`, alt text,
+     placeholder form, pilihan layanan, dan pesan WhatsApp secara instan.

@@ -1,0 +1,71 @@
+================================================================
+CHECKLIST SEBELUM PUBLIKASI
+Rantau Raya — Travel & Wisata · Landing Page Proficient
+================================================================
+Centang satu per satu. Semua item WAJIB sebelum website online.
+
+KONTEN & IDENTITAS
+[ ] Nama bisnis sudah menggantikan seluruh "Rantau Raya"
+[ ] Logo/monogram sudah disesuaikan (favicon.svg + brand-mark)
+[ ] Semua teks contoh (testimoni, harga, angka pencapaian)
+    sudah diganti data asli ATAU dibiarkan dengan label
+    "contoh" bila masih demo
+[ ] Tidak ada teks placeholder tersisa (cari kata "contoh",
+    "example", "demo")
+[ ] Deskripsi bisnis di section Tentang sudah final
+
+KONTAK & INTEGRASI
+[ ] Nomor WhatsApp diganti di assets/js/script.js (WA_NUMBER)
+    dan TES: klik tombol WhatsApp mengapung -> chat terbuka
+    ke nomor yang benar
+[ ] Pesan pembuka WhatsApp dua bahasa sudah sesuai
+[ ] Google Maps sudah menunjukkan lokasi bisnis yang benar
+[ ] Tautan Instagram, Facebook, dan email sudah diganti
+[ ] Alamat & jam operasional konsisten di 3 tempat: section
+    Kontak, schema JSON-LD, dan teks footer
+[ ] Video YouTube sudah diganti video bisnis (jika ada)
+
+FOTO & ASET
+[ ] 8 foto diganti foto asli bisnis (maksimal 8, format WebP)
+[ ] Alt text setiap foto sudah sesuai foto baru
+[ ] Tidak ada foto melanggar hak cipta
+
+BAHASA
+[ ] Tes tombol ID/EN: semua teks berpindah bahasa, termasuk
+    placeholder formulir dan alt gambar
+[ ] Tidak ada campuran bahasa yang tidak disengaja di mode EN
+
+FUNGSI
+[ ] Semua menu navigasi melompat ke bagian yang benar
+[ ] Menu mobile terbuka/menutup, tertutup otomatis saat link diklik
+[ ] Galeri: klik membuka lightbox, panah & tombol Esc berfungsi
+[ ] FAQ terbuka/tutup, hanya satu yang terbuka
+[ ] Slider testimoni jalan otomatis, panah & dots berfungsi
+[ ] Formulir: kosong -> muncul pesan error; terisi -> WhatsApp
+    terbuka dengan pesan terformat
+[ ] Tombol kembali ke atas muncul setelah scroll dan berfungsi
+[ ] Tombol "Detail rute" kartu destinasi melompat ke blok detail
+
+SEO & TEKNIS
+[ ] Domain placeholder www.rantauraya.example.com sudah diganti
+    di index.html, robots.txt, sitemap.xml
+[ ] Meta title & description sudah unik dan memuat kata kunci
+    bisnis
+[ ] Favicon tampil di tab browser
+[ ] SSL/HTTPS aktif; semua URL internal relatif (aman HTTPS)
+
+PERANGKAT
+[ ] Desktop 1920px & 1366px: layout rapi, tanpa scroll horizontal
+[ ] Tablet 768px: menu mobile aktif, grid menyusut dengan benar
+[ ] HP 375px: semua tombol tersentuh, teks terbaca, tanpa
+    scroll horizontal
+[ ] Kecepatan: gambar tampil cepat (total aset ±1 MB)
+
+SAAT INI
+--------
+Semua item di atas SUDAH dikerjakan di sisi website kecuali
+penggantian data bisnis (nomor WhatsApp, domain, foto asli,
+nama brand) yang menunggu data Anda. Nilai [ ] menunggu
+tindakan Anda; fungsi website sendiri sudah diuji.
+
+VEBBEWEB — Landing Page Proficient

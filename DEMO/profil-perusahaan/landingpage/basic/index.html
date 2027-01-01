@@ -1,755 +1,934 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aksara Nusa — Arsitektur, Konstruksi &amp; Infrastruktur</title>
+  <meta name="description" content="Aksara Nusa (contoh profil perusahaan) adalah mitra perancangan arsitektur, konstruksi gedung, dan infrastruktur urban di Indonesia. Hubungi langsung via WhatsApp." />
+  <link rel="canonical" href="https://contoh-aksaranusa.co.id/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
-    <!-- Basic On-Page SEO & Metadata -->
-    <title>PT Nusa Graha Konstruksi — Jasa Konstruksi Komersial &amp; Rekayasa Sipil</title>
-    <meta
-      name="description"
-      content="PT Nusa Graha Konstruksi adalah mitra konstruksi gedung komersial, rancang bangun, dan fasilitas industri di Jabodetabek dengan standar ISO 9001 dan transparansi biaya."
-    />
-    <meta
-      name="keywords"
-      content="kontraktor komersial jakarta, jasa konstruksi gedung, rancang bangun design and build, konstruksi gudang industri, PT Nusa Graha Konstruksi"
-    />
-    <meta name="author" content="PT Nusa Graha Konstruksi" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://nusagraha.co.id/" />
+  <!-- Open Graph Dasar -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Aksara Nusa — Arsitektur, Konstruksi &amp; Infrastruktur" />
+  <meta property="og:description" content="Profil perusahaan satu halaman bernuansa Editorial Swiss Minimalism dengan 6 foto fotografi nyata HD WebP ringan, 2 bahasa ID/EN, dan konsultasi WhatsApp." />
+  <meta property="og:image" content="assets/images/01-gedung-arsitektur-utama.webp" />
+  <meta property="og:url" content="https://contoh-aksaranusa.co.id/" />
 
-    <!-- Open Graph Dasar & Social Share -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="PT Nusa Graha Konstruksi" />
-    <meta property="og:locale" content="id_ID" />
-    <meta property="og:locale:alternate" content="en_US" />
-    <meta property="og:url" content="https://nusagraha.co.id/" />
-    <meta property="og:title" content="PT Nusa Graha Konstruksi — Jasa Konstruksi Komersial &amp; Rekayasa Sipil" />
-    <meta
-      property="og:description"
-      content="Mitra konstruksi komersial, rancang bangun, dan fasilitas industri terpadu sejak 2012 di Jakarta Selatan."
-    />
-    <meta property="og:image" content="assets/images/hero-architecture.jpg" />
-    <meta
-      property="og:image:alt"
-      content="Gedung perkantoran komersial modern hasil konstruksi PT Nusa Graha Konstruksi di Jakarta"
-    />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="PT Nusa Graha Konstruksi — Profil Perusahaan" />
-    <meta
-      name="twitter:description"
-      content="Mitra konstruksi komersial, rancang bangun, dan fasilitas industri terpadu sejak 2012 di Jakarta Selatan."
-    />
-    <meta name="twitter:image" content="assets/images/hero-architecture.jpg" />
+  <!-- Tipografi: Cormorant Garamond (Editorial Serif) + Manrope (Sans Antarmuka) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="alternate icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="apple-touch-icon" href="favicon.svg" />
-    <meta name="theme-color" content="#0F172A" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a href="#konten-utama" class="sr-only" data-i18n="skip_link">Langsung ke konten utama</a>
 
-    <!-- Structured Data (Schema.org On-Page SEO) -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "GeneralContractor",
-        "name": "PT Nusa Graha Konstruksi",
-        "description": "Perusahaan jasa konstruksi umum, rancang bangun, dan rekayasa sipil komersial di Jakarta Selatan sejak 2012.",
-        "telephone": "+62-21-7591-4420",
-        "email": "proyek@nusagraha.co.id",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Jl. TB Simatupang Kav. 38, Cilandak Barat",
-          "addressLocality": "Jakarta Selatan",
-          "postalCode": "12430",
-          "addressCountry": "ID"
-        }
-      }
-    </script>
+  <!-- HEADER: 3 Zona Bersih, Maksimal 5 Menu + Pengalih Bahasa ID/EN -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda-perusahaan" class="brand-mark">
+        <img
+          src="assets/icons/logo-aksara-nusa.svg"
+          alt="Logo Aksara Nusa"
+          width="34"
+          height="34"
+          class="brand-logo"
+        />
+        <span>Aksara Nusa</span>
+      </a>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#konten-utama" data-i18n="skip_link">Lewati ke konten utama</a>
+      <nav class="nav-desktop" aria-label="Navigasi utama" data-i18n-aria="nav_aria">
+        <a href="#profil-sejarah" data-i18n="nav_profile">Profil</a>
+        <a href="#layanan-utama" data-i18n="nav_services">Layanan</a>
+        <a href="#portofolio-proyek" data-i18n="nav_projects">Proyek</a>
+        <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
+      </nav>
 
-    <header class="site-header" id="site-header">
-      <div class="container header-inner">
-        <a href="#beranda" class="brand-wordmark" aria-label="PT Nusa Graha Konstruksi">
-          Nusa Graha
-        </a>
-
-        <nav class="primary-nav" aria-label="Navigasi Utama" data-i18n-aria="nav_aria">
-          <a href="#tentang" class="nav-link" data-i18n="nav_about">Tentang</a>
-          <a href="#layanan" class="nav-link" data-i18n="nav_services">Layanan</a>
-          <a href="#keunggulan" class="nav-link" data-i18n="nav_advantages">Keunggulan</a>
-          <a href="#galeri" class="nav-link" data-i18n="nav_gallery">Galeri</a>
-          <a href="#kontak" class="nav-link" data-i18n="nav_contact">Kontak</a>
-        </nav>
-
-        <div class="header-actions">
-          <div class="lang-switch" role="group" aria-label="Pilihan Bahasa" data-i18n-aria="lang_aria">
-            <button
-              type="button"
-              class="lang-btn is-active"
-              data-lang="id"
-              aria-pressed="true"
-            >
-              ID
-            </button>
-            <button
-              type="button"
-              class="lang-btn"
-              data-lang="en"
-              aria-pressed="false"
-            >
-              EN
-            </button>
-          </div>
-          <a href="#kontak" class="btn btn-primary btn-header" data-i18n="header_cta">
-            Konsultasi
-          </a>
-          <button
-            type="button"
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            aria-expanded="false"
-            aria-controls="mobile-drawer"
-            aria-label="Buka menu navigasi"
-            data-i18n-aria="menu_open_aria"
-          >
-            <span class="hamburger-lines" aria-hidden="true">
-              <span></span>
-              <span></span>
-              <span></span>
-            </span>
-          </button>
+      <div class="header-action">
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="lang_aria">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
         </div>
+        <a href="#kontak" class="btn btn-primary header-cta" data-i18n="nav_contact">Konsultasi</a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Buka menu navigasi"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square">
+            <path d="M4 7h16M4 12h16M4 17h11" />
+          </svg>
+        </button>
       </div>
+    </div>
+  </header>
 
-      <div class="mobile-drawer" id="mobile-drawer" hidden>
-        <div class="container mobile-drawer-inner">
-          <nav class="mobile-nav" aria-label="Menu Mobile" data-i18n-aria="mobile_nav_aria">
-            <a href="#tentang" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
-            <a href="#layanan" class="mobile-nav-link" data-i18n="nav_services">Layanan</a>
-            <a href="#keunggulan" class="mobile-nav-link" data-i18n="nav_advantages">Keunggulan</a>
-            <a href="#galeri" class="mobile-nav-link" data-i18n="nav_gallery">Galeri</a>
-            <a href="#kontak" class="mobile-nav-link" data-i18n="nav_contact">Kontak</a>
-          </nav>
-          <div class="mobile-drawer-footer">
-            <div class="lang-switch" role="group" aria-label="Pilihan Bahasa" data-i18n-aria="lang_aria">
-              <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
-              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-            </div>
-            <a href="#kontak" class="btn btn-primary mobile-cta" data-i18n="hero_cta_primary">
-              Jadwalkan Konsultasi
-            </a>
-          </div>
-        </div>
-      </div>
-    </header>
+  <!-- Navigasi Mobile (5 menu identik) -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Menu navigasi mobile" aria-hidden="true">
+    <ul>
+      <li><a href="#profil-sejarah" data-i18n="nav_profile">Profil</a></li>
+      <li><a href="#layanan-utama" data-i18n="nav_services">Layanan</a></li>
+      <li><a href="#portofolio-proyek" data-i18n="nav_projects">Proyek</a></li>
+      <li><a href="#galeri" data-i18n="nav_gallery">Galeri</a></li>
+      <li class="mobile-cta-wrap">
+        <a href="#kontak" class="btn btn-primary" data-i18n="mobile_cta">Konsultasi via WhatsApp</a>
+      </li>
+    </ul>
+  </nav>
 
-    <main id="konten-utama">
-      <!-- 1. HERO SECTION -->
-      <section class="hero-section" id="beranda">
-        <div class="container">
-          <div class="hero-grid">
-            <div class="hero-copy reveal-item">
-              <p class="eyebrow-meta">
-                <span data-i18n="hero_meta_1">PT Nusa Graha Konstruksi</span>
-                <span aria-hidden="true">&middot;</span>
-                <span data-i18n="hero_meta_2">Jakarta Selatan</span>
-                <span aria-hidden="true">&middot;</span>
-                <span data-i18n="hero_meta_3">ISO 9001 &amp; 45001</span>
-              </p>
-              <h1 class="hero-title" data-i18n="hero_title">
-                Konstruksi komersial terukur dengan ketepatan jadwal dan struktur.
+  <main id="konten-utama">
+    <!-- 1. BERANDA PERUSAHAAN — ASYMMETRIC SPLIT-SCREEN HERO -->
+    <section id="beranda-perusahaan" class="hero surface-ivory">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <div>
+              <div class="hero-meta-row">
+                <span data-i18n="hero_eyebrow">PT Aksara Nusa Karya (contoh) · Jakarta &amp; Bandung</span>
+                <img
+                  src="assets/icons/emblem-line-art.svg"
+                  alt=""
+                  width="44"
+                  height="44"
+                  class="hero-meta-emblem"
+                  aria-hidden="true"
+                />
+              </div>
+
+              <h1 class="serif-h1">
+                <span data-i18n="hero_h1_1">Merancang struktur yang</span>
+                <em data-i18n="hero_h1_em">tepat</em>
+                <span data-i18n="hero_h1_2">untuk jangka panjang.</span>
               </h1>
-              <p class="hero-description" data-i18n="hero_desc">
-                Kami merancang, membangun, dan merenovasi gedung perkantoran, fasilitas logistik, serta ruang komersial untuk perusahaan di Jabodetabek dan Jawa Barat sejak 2012.
+
+              <p class="hero-desc" data-i18n="hero_desc">
+                Kami mendampingi korporasi, pengembang, dan institusi publik dari tahap studi konsep
+                arsitektur, pelaksanaan konstruksi bangunan, hingga pembangunan infrastruktur urban
+                dengan disiplin mutu yang terukur.
               </p>
-              <div class="hero-cta-row">
-                <a href="#kontak" class="btn btn-primary" data-i18n="hero_cta_primary">
-                  Jadwalkan Konsultasi
-                </a>
+
+              <div class="hero-actions">
                 <a
-                  href="https://wa.me/628118842790?text=Halo%20PT%20Nusa%20Graha%20Konstruksi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20rencana%20proyek%20konstruksi."
+                  id="hero-wa-cta"
+                  href="https://wa.me/6281234567890?text=Halo%20Aksara%20Nusa%2C%20kami%20ingin%20berdiskusi%20mengenai%20kebutuhan%20proyek%20konstruksi%20atau%20arsitektur."
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-outline wa-dynamic-link"
+                  class="btn btn-primary"
                 >
-                  <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true">
                     <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
                   </svg>
-                  <span data-i18n="hero_cta_wa">Chat WhatsApp</span>
+                  <span data-i18n="hero_cta_primary">Diskusi Proyek</span>
+                </a>
+                <a href="#portofolio-proyek" class="text-link" data-i18n="hero_cta_secondary">
+                  Lihat portofolio terpilih
                 </a>
               </div>
             </div>
 
-            <div class="hero-media reveal-item">
-              <div class="media-frame ratio-16-9">
-                <img
-                  src="assets/images/hero-architecture.jpg"
-                  alt="Gedung perkantoran komersial modern hasil konstruksi PT Nusa Graha Konstruksi di Jakarta saat senja"
-                  data-i18n-alt="alt_hero"
-                  width="1600"
-                  height="900"
-                  referrerpolicy="no-referrer"
-                  loading="eager"
-                  decoding="async"
-                />
-              </div>
-            </div>
-          </div>
-
-          <div class="metrics-strip reveal-item" aria-label="Rekam Jejak Perusahaan" data-i18n-aria="metrics_aria">
-            <div class="metric-cell">
-              <span class="metric-value">14+</span>
-              <span class="metric-label" data-i18n="metric_1_label">Tahun pengalaman sejak 2012</span>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-value">68</span>
-              <span class="metric-label" data-i18n="metric_2_label">Proyek gedung &amp; industri selesai</span>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-value">98%</span>
-              <span class="metric-label" data-i18n="metric_3_label">Serah terima tepat jadwal kontrak</span>
-            </div>
-            <div class="metric-cell">
-              <span class="metric-value">12 <span class="metric-unit" data-i18n="metric_unit_month">Bln</span></span>
-              <span class="metric-label" data-i18n="metric_4_label">Garansi pemeliharaan struktur</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 2. TENTANG BISNIS -->
-      <section class="section section-surface" id="tentang">
-        <div class="container">
-          <div class="split-layout">
-            <div class="split-media reveal-item">
-              <div class="media-frame ratio-4-3">
-                <img
-                  src="assets/images/about-engineering.jpg"
-                  alt="Tim insinyur sipil dan arsitek PT Nusa Graha Konstruksi berdiskusi meninjau cetak biru dan maket struktur bangunan"
-                  data-i18n-alt="alt_about"
-                  width="1200"
-                  height="900"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-            </div>
-
-            <div class="split-content reveal-item">
-              <p class="section-kicker" data-i18n="about_kicker">Tentang Bisnis</p>
-              <h2 class="section-title" data-i18n="about_title">
-                Mitra teknik sipil dan arsitektur dengan tata kelola konstruksi yang transparan.
-              </h2>
-              <p class="body-prose" data-i18n="about_p1">
-                Berdiri pada tahun 2012 di Jakarta Selatan, PT Nusa Graha Konstruksi melayani pengembangan aset properti korporat, mulai dari perencanaan teknis, pengurusan perizinan PBG, hingga pelaksanaan struktur dan interior siap huni.
-              </p>
-              <p class="body-prose" data-i18n="about_p2">
-                Seluruh pekerjaan dipimpin langsung oleh tenaga ahli bersertifikat SKK Konstruksi dengan dukungan pelaporan progres mingguan yang terdokumentasi secara akurat bagi pemilik proyek.
-              </p>
-
-              <dl class="company-facts">
-                <div class="fact-row">
-                  <dt data-i18n="fact_1_term">Legalitas Usaha</dt>
-                  <dd data-i18n="fact_1_val">NIB, SBUJK Kualifikasi Menengah &amp; Anggota GAPENSI</dd>
-                </div>
-                <div class="fact-row">
-                  <dt data-i18n="fact_2_term">Standar Mutu &amp; K3</dt>
-                  <dd data-i18n="fact_2_val">ISO 9001:2015 &amp; SMK3 Kemnaker RI</dd>
-                </div>
-                <div class="fact-row">
-                  <dt data-i18n="fact_3_term">Wilayah Layanan</dt>
-                  <dd data-i18n="fact_3_val">Jabodetabek, Karawang, Cikarang &amp; Bandung</dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. LAYANAN / PRODUK -->
-      <section class="section" id="layanan">
-        <div class="container">
-          <div class="section-header reveal-item">
-            <p class="section-kicker" data-i18n="services_kicker">Layanan Utama</p>
-            <h2 class="section-title" data-i18n="services_title">
-              Lingkup pekerjaan terintegrasi dari pradesain hingga serah terima gedung.
-            </h2>
-          </div>
-
-          <div class="services-layout">
-            <div class="services-list reveal-item">
-              <article class="service-item">
-                <h3 class="service-heading" data-i18n="svc_1_title">
-                  01. Konstruksi Bangunan Komersial
-                </h3>
-                <p class="service-desc" data-i18n="svc_1_desc">
-                  Pembangunan gedung kantor 3–12 lantai, ruang ritel, klinik kesehatan, dan fasilitas pendidikan dengan kontrol mutu beton serta baja struktural teruji laboratorium.
-                </p>
-              </article>
-
-              <article class="service-item">
-                <h3 class="service-heading" data-i18n="svc_2_title">
-                  02. Rancang Bangun (Design &amp; Build)
-                </h3>
-                <p class="service-desc" data-i18n="svc_2_desc">
-                  Satu kontrak terpadu mencakup desain arsitektur, kalkulasi struktur, MEP, hingga konstruksi fisik untuk memangkas waktu koordinasi dan menjaga kepastian anggaran.
-                </p>
-              </article>
-
-              <article class="service-item">
-                <h3 class="service-heading" data-i18n="svc_3_title">
-                  03. Fasilitas Industri &amp; Gudang Logistik
-                </h3>
-                <p class="service-desc" data-i18n="svc_3_desc">
-                  Konstruksi gudang bentang lebar, lantai beton berdaya dukung tinggi (heavy-duty slab), dok bongkar muat, serta sistem proteksi kebakaran kawasan industri.
-                </p>
-              </article>
-
-              <article class="service-item">
-                <h3 class="service-heading" data-i18n="svc_4_title">
-                  04. Renovasi &amp; Fit-Out Kantor Korporat
-                </h3>
-                <p class="service-desc" data-i18n="svc_4_desc">
-                  Penataan ulang ruang kerja eksekutif, lobi gedung, partisi akustik, pencahayaan hemat energi, dan pembaruan instalasi kelistrikan serta tata udara gedung aktif.
-                </p>
-              </article>
-            </div>
-
-            <div class="services-spotlight reveal-item">
-              <div class="media-frame ratio-4-3">
-                <img
-                  src="assets/images/service-atrium.jpg"
-                  alt="Interior atrium kantor modern dengan struktur baja ekspos, plafon kayu, dan pencahayaan alami"
-                  data-i18n-alt="alt_service"
-                  width="1200"
-                  height="900"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div class="spotlight-caption">
-                <h3 class="spotlight-title" data-i18n="svc_spot_title">
-                  Standar Pelaksanaan Teknis
-                </h3>
-                <p class="spotlight-text" data-i18n="svc_spot_desc">
-                  Setiap proyek dilengkapi gambar kerja as-built drawing, pengujian kuat tekan beton berkala, serta inspeksi kelayakan mekanikal dan elektrikal sebelum serah terima pertama (PHO).
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. KEUNGGULAN BISNIS -->
-      <section class="section section-surface" id="keunggulan">
-        <div class="container">
-          <div class="section-header reveal-item">
-            <p class="section-kicker" data-i18n="adv_kicker">Keunggulan Bisnis</p>
-            <h2 class="section-title" data-i18n="adv_title">
-              Alasan klien korporat dan pengembang mempercayakan proyeknya kepada kami.
-            </h2>
-          </div>
-
-          <div class="advantages-grid reveal-item">
-            <article class="advantage-card">
-              <span class="advantage-index">01</span>
-              <h3 class="advantage-heading" data-i18n="adv_1_title">
-                Transparansi RAB &amp; Jadwal Mingguan
-              </h3>
-              <p class="advantage-desc" data-i18n="adv_1_desc">
-                Rencana Anggaran Biaya disusun terperinci per item pekerjaan tanpa biaya tersembunyi, disertai laporan kurva-S dan foto progres lapangan setiap Jumat.
-              </p>
-            </article>
-
-            <article class="advantage-card">
-              <span class="advantage-index">02</span>
-              <h3 class="advantage-heading" data-i18n="adv_2_title">
-                Pengawasan Mutu &amp; K3 Tersertifikasi
-              </h3>
-              <p class="advantage-desc" data-i18n="adv_2_desc">
-                Petugas K3 Konstruksi bertugas penuh di lokasi proyek untuk memastikan nol kecelakaan kerja dan kepatuhan material terhadap spesifikasi SNI.
-              </p>
-            </article>
-
-            <article class="advantage-card">
-              <span class="advantage-index">03</span>
-              <h3 class="advantage-heading" data-i18n="adv_3_title">
-                Tim Teknik Internal Multidisiplin
-              </h3>
-              <p class="advantage-desc" data-i18n="adv_3_desc">
-                Arsitek, insinyur struktur, estimator biaya, dan koordinator MEP bekerja dalam satu tim tetap sehingga komunikasi desain dan lapangan selaras.
-              </p>
-            </article>
-
-            <article class="advantage-card">
-              <span class="advantage-index">04</span>
-              <h3 class="advantage-heading" data-i18n="adv_4_title">
-                Garansi Pemeliharaan 12 Bulan
-              </h3>
-              <p class="advantage-desc" data-i18n="adv_4_desc">
-                Masa retensi dan garansi pemeliharaan penuh selama 12 bulan pasca serah terima untuk menjamin performa struktur, atap, dan utilitas gedung.
-              </p>
-            </article>
-          </div>
-
-          <div class="testimonials-row reveal-item" aria-label="Testimoni Klien" data-i18n-aria="testi_aria">
-            <blockquote class="testimonial-card">
-              <p class="testimonial-quote" data-i18n="testi_1_quote">
-                &ldquo;Pembangunan gedung operasional kami seluas 4.200 m&sup2; di TB Simatupang selesai 6 hari lebih cepat dari jadwal kontrak dengan selisih anggaran di bawah 1,5%.&rdquo;
-              </p>
-              <footer class="testimonial-author">
-                <strong data-i18n="testi_1_name">Hendra Wijaya</strong>
-                <span aria-hidden="true">&middot;</span>
-                <span data-i18n="testi_1_role">Direktur Operasional, PT Mitra Sentra Logistik</span>
-              </footer>
-            </blockquote>
-
-            <blockquote class="testimonial-card">
-              <p class="testimonial-quote" data-i18n="testi_2_quote">
-                &ldquo;Koordinasi tim engineering sangat rapi. Pekerjaan renovasi dan fit-out tiga lantai kantor kami berjalan paralel tanpa mengganggu operasional lantai lainnya.&rdquo;
-              </p>
-              <footer class="testimonial-author">
-                <strong data-i18n="testi_2_name">Ratri Kusumawardhani</strong>
-                <span aria-hidden="true">&middot;</span>
-                <span data-i18n="testi_2_role">Head of General Affairs, Bank Perkreditan Prima</span>
-              </footer>
-            </blockquote>
-          </div>
-        </div>
-      </section>
-
-      <!-- 5. GALERI -->
-      <section class="section" id="galeri">
-        <div class="container">
-          <div class="section-header reveal-item">
-            <p class="section-kicker" data-i18n="gallery_kicker">Galeri Proyek</p>
-            <h2 class="section-title" data-i18n="gallery_title">
-              Dokumentasi pelaksanaan lapangan dan hasil konstruksi terkini.
-            </h2>
-          </div>
-
-          <div class="gallery-grid reveal-item">
-            <figure class="gallery-card">
-              <div class="media-frame ratio-4-3">
-                <img
-                  src="assets/images/gallery-inspection.jpg"
-                  alt="Inspeksi struktur baja dan beton oleh manajer proyek PT Nusa Graha Konstruksi di lapangan"
-                  data-i18n-alt="alt_gal_1"
-                  width="1200"
-                  height="900"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption class="gallery-caption">
-                <span class="gallery-meta">
-                  <span data-i18n="gal_1_loc">Jakarta Selatan</span>
-                  <span aria-hidden="true">&middot;</span>
-                  <span>2025</span>
-                </span>
-                <h3 class="gallery-title" data-i18n="gal_1_title">
-                  Supervisi Struktur Gedung Graha Cilandak
-                </h3>
-              </figcaption>
-            </figure>
-
-            <figure class="gallery-card">
-              <div class="media-frame ratio-4-3">
-                <img
-                  src="assets/images/gallery-facade.jpg"
-                  alt="Detail fasad gedung kantor berlapis kisi aluminium anodisasi dan kaca arsitektural"
-                  data-i18n-alt="alt_gal_2"
-                  width="1200"
-                  height="900"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption class="gallery-caption">
-                <span class="gallery-meta">
-                  <span data-i18n="gal_2_loc">BSD City, Tangerang</span>
-                  <span aria-hidden="true">&middot;</span>
-                  <span>2024</span>
-                </span>
-                <h3 class="gallery-title" data-i18n="gal_2_title">
-                  Pemasangan Fasad Kaca &amp; Louver Menara Artha
-                </h3>
-              </figcaption>
-            </figure>
-
-            <figure class="gallery-card">
-              <div class="media-frame ratio-4-3">
-                <img
-                  src="assets/images/gallery-logistics.jpg"
-                  alt="Kompleks gudang logistik industri modern dengan dinding beton pracetak dan area bongkar muat"
-                  data-i18n-alt="alt_gal_3"
-                  width="1200"
-                  height="900"
-                  referrerpolicy="no-referrer"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption class="gallery-caption">
-                <span class="gallery-meta">
-                  <span data-i18n="gal_3_loc">Cikarang, Bekasi</span>
-                  <span aria-hidden="true">&middot;</span>
-                  <span>2024</span>
-                </span>
-                <h3 class="gallery-title" data-i18n="gal_3_title">
-                  Pusat Distribusi &amp; Gudang Kawasan Industri
-                </h3>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. KONTAK -->
-      <section class="section section-surface" id="kontak">
-        <div class="container">
-          <div class="section-header reveal-item">
-            <p class="section-kicker" data-i18n="contact_kicker">Hubungi Kami</p>
-            <h2 class="section-title" data-i18n="contact_title">
-              Diskusikan kebutuhan proyek konstruksi atau jadwalkan survei lokasi.
-            </h2>
-          </div>
-
-          <div class="contact-grid">
-            <div class="contact-info-col reveal-item">
-              <div class="contact-details-card">
-                <h3 class="contact-subheading" data-i18n="contact_office_heading">
-                  Kantor Pusat &amp; Workshop Teknik
-                </h3>
-
-                <dl class="contact-list">
-                  <div class="contact-item">
-                    <dt data-i18n="contact_addr_label">Alamat Kantor</dt>
-                    <dd data-i18n="contact_addr_val">
-                      Jl. TB Simatupang Kav. 38, Cilandak Barat, Jakarta Selatan 12430
-                    </dd>
-                  </div>
-                  <div class="contact-item">
-                    <dt data-i18n="contact_hours_label">Jam Operasional</dt>
-                    <dd data-i18n="contact_hours_val">
-                      Senin &ndash; Jumat, 08.30 &ndash; 17.30 WIB &middot; Sabtu dengan perjanjian
-                    </dd>
-                  </div>
-                  <div class="contact-item">
-                    <dt data-i18n="contact_phone_label">Telepon &amp; WhatsApp</dt>
-                    <dd>
-                      <a href="tel:+622175914420" class="inline-link">+62 21 7591 4420</a>
-                      <span aria-hidden="true">&middot;</span>
-                      <a
-                        href="https://wa.me/628118842790?text=Halo%20PT%20Nusa%20Graha%20Konstruksi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20rencana%20proyek%20konstruksi."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="inline-link wa-dynamic-link"
-                      >
-                        +62 811 8842 790
-                      </a>
-                    </dd>
-                  </div>
-                  <div class="contact-item">
-                    <dt data-i18n="contact_email_label">Email Korporat</dt>
-                    <dd>
-                      <a href="mailto:proyek@nusagraha.co.id" class="inline-link">proyek@nusagraha.co.id</a>
-                    </dd>
-                  </div>
-                </dl>
-
-                <div class="contact-actions-bar">
-                  <a
-                    href="https://wa.me/628118842790?text=Halo%20PT%20Nusa%20Graha%20Konstruksi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20rencana%20proyek%20konstruksi."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-whatsapp wa-dynamic-link"
-                  >
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-                    </svg>
-                    <span data-i18n="contact_wa_btn">Konsultasi via WhatsApp</span>
-                  </a>
-                </div>
-
-                <div class="social-row">
-                  <span class="social-label" data-i18n="social_heading">Media Sosial Resmi:</span>
-                  <div class="social-links">
-                    <a href="https://instagram.com/nusagrahakonstruksi" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram PT Nusa Graha Konstruksi">
-                      Instagram
-                    </a>
-                    <span aria-hidden="true">&middot;</span>
-                    <a href="https://linkedin.com/company/nusa-graha-konstruksi" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn PT Nusa Graha Konstruksi">
-                      LinkedIn
-                    </a>
-                    <span aria-hidden="true">&middot;</span>
-                    <a href="https://youtube.com/@nusagrahakonstruksi" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube PT Nusa Graha Konstruksi">
-                      YouTube
-                    </a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="map-card">
-                <iframe
-                  title="Peta Lokasi Kantor PT Nusa Graha Konstruksi Jakarta Selatan"
-                  data-i18n-title="map_title"
-                  src="https://maps.google.com/maps?q=Jalan%20TB%20Simatupang%20Cilandak%20Jakarta%20Selatan&t=&z=14&ie=UTF8&iwloc=&output=embed"
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                  allowfullscreen
-                ></iframe>
-                <div class="map-footer">
-                  <span data-i18n="map_caption">Kawasan Bisnis TB Simatupang, Cilandak</span>
-                  <a
-                    href="https://maps.google.com/?q=Jalan+TB+Simatupang+Cilandak+Jakarta+Selatan"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-link"
-                    data-i18n="map_open_link"
-                  >
-                    Buka di Google Maps
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div class="contact-form-col reveal-item">
-              <form class="inquiry-form" id="inquiry-form" novalidate>
-                <h3 class="form-title" data-i18n="form_heading">Kirim Ringkasan Kebutuhan Proyek</h3>
-                <p class="form-subtitle" data-i18n="form_sub">
-                  Tim estimator kami akan merespons dalam 1 hari kerja dengan jadwal diskusi teknis awal.
-                </p>
-
-                <div class="form-group">
-                  <label for="input-name" data-i18n="form_name_label">Nama Lengkap / Perusahaan</label>
-                  <input
-                    type="text"
-                    id="input-name"
-                    name="name"
-                    required
-                    autocomplete="name"
-                    placeholder="Contoh: Budi Santoso — PT Sentra Mandiri"
-                    data-i18n-placeholder="form_name_ph"
-                  />
-                </div>
-
-                <div class="form-row-2">
-                  <div class="form-group">
-                    <label for="input-email" data-i18n="form_email_label">Email Kerja</label>
-                    <input
-                      type="email"
-                      id="input-email"
-                      name="email"
-                      required
-                      autocomplete="email"
-                      placeholder="nama@perusahaan.co.id"
-                      data-i18n-placeholder="form_email_ph"
-                    />
-                  </div>
-                  <div class="form-group">
-                    <label for="input-phone" data-i18n="form_phone_label">Nomor WhatsApp / Telepon</label>
-                    <input
-                      type="tel"
-                      id="input-phone"
-                      name="phone"
-                      required
-                      autocomplete="tel"
-                      placeholder="0812-xxxx-xxxx"
-                      data-i18n-placeholder="form_phone_ph"
-                    />
-                  </div>
-                </div>
-
-                <div class="form-group">
-                  <label for="input-service" data-i18n="form_service_label">Kategori Layanan</label>
-                  <select id="input-service" name="service">
-                    <option value="commercial" data-i18n="form_opt_1">Konstruksi Bangunan Komersial</option>
-                    <option value="design-build" data-i18n="form_opt_2">Rancang Bangun (Design &amp; Build)</option>
-                    <option value="industrial" data-i18n="form_opt_3">Fasilitas Industri &amp; Gudang Logistik</option>
-                    <option value="fitout" data-i18n="form_opt_4">Renovasi &amp; Fit-Out Kantor Korporat</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label for="input-message" data-i18n="form_msg_label">Gambaran Singkat Proyek</label>
-                  <textarea
-                    id="input-message"
-                    name="message"
-                    rows="4"
-                    required
-                    placeholder="Tuliskan perkiraan luas bangunan, lokasi proyek, dan target waktu mulai."
-                    data-i18n-placeholder="form_msg_ph"
-                  ></textarea>
-                </div>
-
-                <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
-
-                <button type="submit" class="btn btn-primary btn-submit" data-i18n="form_submit">
-                  Kirim Permintaan Konsultasi
-                </button>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- 7. FOOTER -->
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-top">
-          <div class="footer-brand-col">
-            <a href="#beranda" class="footer-wordmark">PT Nusa Graha Konstruksi</a>
-            <p class="footer-summary" data-i18n="footer_summary">
-              Perusahaan jasa konstruksi umum, rancang bangun, dan rekayasa sipil komersial yang mengutamakan mutu struktur, keselamatan kerja, serta ketepatan serah terima.
+            <p class="caption-note" data-i18n="hero_footnote">
+              Catatan demo: Seluruh angka pencapaian, proyek, sertifikasi, dan nama pimpinan merupakan data contoh.
             </p>
           </div>
 
-          <nav class="footer-nav" aria-label="Navigasi Footer" data-i18n-aria="footer_nav_aria">
-            <a href="#tentang" data-i18n="nav_about">Tentang</a>
-            <a href="#layanan" data-i18n="nav_services">Layanan</a>
-            <a href="#keunggulan" data-i18n="nav_advantages">Keunggulan</a>
-            <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
-            <a href="#kontak" data-i18n="nav_contact">Kontak</a>
-          </nav>
-
-          <div class="footer-contact-col">
-            <p class="footer-meta-line">Jl. TB Simatupang Kav. 38, Jakarta Selatan</p>
-            <p class="footer-meta-line">
-              <a href="mailto:proyek@nusagraha.co.id">proyek@nusagraha.co.id</a>
-              <span aria-hidden="true">&middot;</span>
-              <a href="tel:+622175914420">+62 21 7591 4420</a>
-            </p>
+          <div class="hero-media">
+            <div class="swiss-frame-wrap swiss-frame-wrap--ruled">
+              <figure class="swiss-frame">
+                <img
+                  src="assets/images/01-gedung-arsitektur-utama.webp"
+                  width="1200"
+                  height="896"
+                  alt="Fasad gedung perkantoran modern berbahan beton kapur hangat, kaca tinggi, dan sirip kuningan terkena cahaya pagi"
+                  data-i18n-alt="alt_01"
+                  fetchpriority="high"
+                />
+              </figure>
+            </div>
+            <div class="fig-bar">
+              <strong data-i18n="fig_01_title">Gedung Pusat Komersial — Dokumentasi Referensi</strong>
+              <span class="fig-code">FIG. 01</span>
+            </div>
           </div>
         </div>
 
-        <div class="footer-bottom">
-          <p class="copyright" data-i18n="footer_copy">
-            &copy; 2026 PT Nusa Graha Konstruksi. Seluruh hak cipta dilindungi.
-          </p>
-          <p class="footer-legal" data-i18n="footer_legal">
-            SBUJK BG002 &middot; ISO 9001:2015 &middot; ISO 45001:2018
-          </p>
+        <!-- 4 Kolom Angka Pencapaian (Contoh) -->
+        <dl class="hero-metrics" aria-label="Ringkasan pencapaian contoh" data-i18n-aria="metrics_aria">
+          <div class="metric-cell">
+            <dt data-i18n="m1_dt">Pengalaman bidang</dt>
+            <dd>12+ <span class="metric-sub" data-i18n="m1_sub">Tahun beroperasi (contoh)</span></dd>
+          </div>
+          <div class="metric-cell">
+            <dt data-i18n="m2_dt">Proyek selesai</dt>
+            <dd>48 <span class="metric-sub" data-i18n="m2_sub">Bangunan &amp; kawasan (contoh)</span></dd>
+          </div>
+          <div class="metric-cell">
+            <dt data-i18n="m3_dt">Ketepatan serah terima</dt>
+            <dd>96% <span class="metric-sub" data-i18n="m3_sub">Sesuai jadwal kontrak (contoh)</span></dd>
+          </div>
+          <div class="metric-cell">
+            <dt data-i18n="m4_dt">Tenaga ahli inti</dt>
+            <dd>34 <span class="metric-sub" data-i18n="m4_sub">Arsitek, sipil &amp; pengawas (contoh)</span></dd>
+          </div>
+        </dl>
+
+        <!-- Testimoni Contoh -->
+        <div class="hero-proof-strip">
+          <blockquote class="hero-quote" data-i18n="hero_quote">
+            “Koordinasi gambar kerja hingga inspeksi lapangan berjalan rapi dan terbuka di setiap tonggak proyek.”
+          </blockquote>
+          <span class="hero-quote-attr" data-i18n="hero_quote_attr">
+            R. Suryono — Direktur Operasional, Grup Nusantara Properti (testimoni contoh)
+          </span>
         </div>
       </div>
-    </footer>
+    </section>
 
-    <script defer src="js/main.js"></script>
-  </body>
+    <!-- 2. PROFIL & SEJARAH -->
+    <section id="profil-sejarah" class="editorial-section surface-alt">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">02</span>
+            <span class="rail-label" data-i18n="rail_02">Profil &amp; Sejarah</span>
+          </div>
+
+          <div>
+            <div class="profile-top">
+              <div>
+                <h2 class="serif-h2" data-i18n="prof_h2">Disiplin rekayasa yang berpijak pada konteks lokal.</h2>
+                <div class="profile-prose">
+                  <p data-i18n="prof_p1">
+                    Didirikan sebagai biro arsitektur dan mitra pelaksanaan konstruksi independen, Aksara Nusa
+                    memadukan ketelitian perencanaan teknis dengan kepekaan terhadap iklim tropis, material lokal,
+                    serta efisiensi biaya siklus bangunan.
+                  </p>
+                  <p data-i18n="prof_p2">
+                    Setiap penugasan—baik gedung perkantoran, fasilitas pendidikan, maupun koridor infrastruktur—
+                    dikelola satu tim terpadu mulai dari verifikasi lahan hingga pengawasan serah terima akhir
+                    agar tidak terjadi jeda tanggung jawab antara perencana dan pelaksana.
+                  </p>
+                </div>
+              </div>
+
+              <div class="swiss-frame-wrap">
+                <figure class="swiss-frame">
+                  <img
+                    src="assets/images/02-studio-arsitek-diskusi.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Tiga arsitek dan insinyur meninjau maket kayu serta gambar kerja di meja studio yang terang"
+                    data-i18n-alt="alt_02"
+                  />
+                </figure>
+                <div class="fig-bar">
+                  <strong data-i18n="fig_02_title">Koordinasi Studio &amp; Tinjauan Maket</strong>
+                  <span class="fig-code">FIG. 02</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="vm-grid">
+              <div class="vm-col">
+                <h3 data-i18n="vm_1_h">Visi</h3>
+                <p data-i18n="vm_1_p">Menjadi mitra arsitektur dan konstruksi terpercaya yang menghadirkan ruang publik serta gedung tahan waktu di Indonesia.</p>
+              </div>
+              <div class="vm-col">
+                <h3 data-i18n="vm_2_h">Misi</h3>
+                <p data-i18n="vm_2_p">Menjaga kejelasan anggaran, ketepatan gambar teknis, dan standar keselamatan kerja tanpa kompromi di setiap lokasi proyek.</p>
+              </div>
+              <div class="vm-col">
+                <h3 data-i18n="vm_3_h">Nilai Kerja</h3>
+                <p data-i18n="vm_3_p">Presisi struktural, komunikasi tertulis yang jujur, serta tanggung jawab penuh terhadap pemeliharaan lingkungan sekitar.</p>
+              </div>
+            </div>
+
+            <div class="timeline-row" aria-label="Tonggak perjalanan perusahaan contoh" data-i18n-aria="tl_aria">
+              <div>
+                <div class="tl-year">2014</div>
+                <p data-i18n="tl_1">Berdiri sebagai studio perancangan arsitektur dan struktur (contoh).</p>
+              </div>
+              <div>
+                <div class="tl-year">2017</div>
+                <p data-i18n="tl_2">Membentuk divisi pelaksanaan konstruksi gedung komersial (contoh).</p>
+              </div>
+              <div>
+                <div class="tl-year">2021</div>
+                <p data-i18n="tl_3">Memperluas layanan ke infrastruktur kawasan dan jembatan urban (contoh).</p>
+              </div>
+              <div>
+                <div class="tl-year">2025</div>
+                <p data-i18n="tl_4">Menangani kolaborasi lintas kota di Jawa dan Bali (contoh).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TIM & MANAJEMEN -->
+    <section id="tim-manajemen" class="editorial-section surface-ivory">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">03</span>
+            <span class="rail-label" data-i18n="rail_03">Tim &amp; Manajemen</span>
+          </div>
+
+          <div>
+            <h2 class="serif-h2" data-i18n="team_h2">Dipimpin praktisi lapangan yang ikut memeriksa detail.</h2>
+
+            <div class="team-grid">
+              <div class="swiss-frame-wrap">
+                <figure class="swiss-frame">
+                  <img
+                    src="assets/images/06-inspeksi-lapangan-proyek.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Dua insinyur sipil mengenakan helm keselamatan memeriksa balok beton dan gambar teknis di lokasi konstruksi"
+                    data-i18n-alt="alt_06"
+                  />
+                </figure>
+                <div class="fig-bar">
+                  <strong data-i18n="fig_06_title">Inspeksi Mutu Struktur di Lapangan</strong>
+                  <span class="fig-code">FIG. 06</span>
+                </div>
+              </div>
+
+              <ul class="team-roster">
+                <li>
+                  <span class="team-idx">01</span>
+                  <div>
+                    <h3>Ir. Hendra Wijaya</h3>
+                    <p class="team-role" data-i18n="t1_role">Direktur Utama · Rekayasa Struktur (contoh)</p>
+                    <p data-i18n="t1_desc">Mengawasi strategi proyek, penjaminan mutu kontrak, serta hubungan dengan pemilik lahan dan regulator teknis.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="team-idx">02</span>
+                  <div>
+                    <h3>Ar. Larasati Putri</h3>
+                    <p class="team-role" data-i18n="t2_role">Prinsipal Arsitektur &amp; Kawasan (contoh)</p>
+                    <p data-i18n="t2_desc">Memimpin perumusan konsep ruang, pemilihan material fasad, efisiensi cahaya alami, dan integrasi lansekap.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="team-idx">03</span>
+                  <div>
+                    <h3>Bagus Pratama, S.T.</h3>
+                    <p class="team-role" data-i18n="t3_role">Manajer Konstruksi &amp; K3 (contoh)</p>
+                    <p data-i18n="t3_desc">Mengendalikan jadwal pelaksanaan, logistik material baja dan beton, serta disiplin keselamatan kerja harian.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LAYANAN UTAMA — Ink Black Surface dengan Tab Interaktif -->
+    <section id="layanan-utama" class="editorial-section surface-ink">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">04</span>
+            <span class="rail-label" data-i18n="rail_04">Layanan Utama</span>
+          </div>
+
+          <div>
+            <h2 class="serif-h2" data-i18n="srv_h2">Tiga lini kerja terpadu untuk proyek bernilai guna tinggi.</h2>
+
+            <div class="service-tabs" role="tablist" aria-label="Pilih kelompok layanan utama" data-i18n-aria="srv_tabs_aria">
+              <button type="button" class="service-tab is-active" role="tab" aria-selected="true" data-service-tab="arsitektur" data-i18n="tab_arch">
+                01. Perancangan Arsitektur
+              </button>
+              <button type="button" class="service-tab" role="tab" aria-selected="false" data-service-tab="konstruksi" data-i18n="tab_build">
+                02. Konstruksi &amp; Pengawasan
+              </button>
+              <button type="button" class="service-tab" role="tab" aria-selected="false" data-service-tab="infrastruktur" data-i18n="tab_infra">
+                03. Infrastruktur &amp; Kawasan
+              </button>
+            </div>
+
+            <div class="service-panel">
+              <div>
+                <p id="srv-kicker" class="service-kicker">LINI 01 · STUDI &amp; DESAIN</p>
+                <h3 id="srv-title" class="service-title">Perancangan Arsitektur &amp; Teknis</h3>
+                <p id="srv-desc" class="service-desc">
+                  Penyusunan konsep arsitektur, gambar kerja terukur, pemodelan struktur, serta perhitungan
+                  rencana anggaran biaya (RAB) yang realistis sebelum tahap konstruksi dimulai.
+                </p>
+
+                <ul class="service-list">
+                  <li><span data-i18n="srv_lbl_scope">Cakupan</span><strong id="srv-scope">Pra-rancangan hingga DED</strong></li>
+                  <li><span data-i18n="srv_lbl_seg">Segmen</span><strong id="srv-seg">Korporasi, Pengembang, Institusi</strong></li>
+                  <li><span data-i18n="srv_lbl_out">Keluaran</span><strong id="srv-out">Gambar Kerja, Spesifikasi &amp; RAB</strong></li>
+                </ul>
+
+                <a
+                  id="srv-wa-cta"
+                  href="https://wa.me/6281234567890?text=Halo%20Aksara%20Nusa%2C%20kami%20ingin%20berkonsultasi%20mengenai%20layanan%20Perancangan%20Arsitektur."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  Konsultasi Layanan Ini
+                </a>
+              </div>
+
+              <div class="swiss-frame-wrap swiss-frame-wrap--ruled">
+                <figure class="swiss-frame">
+                  <img
+                    id="srv-img"
+                    src="assets/images/05-interior-atrium-korporat.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Interior lobi atrium perkantoran modern berdinding travertine dengan tangga beton dan pegangan kuningan"
+                  />
+                </figure>
+                <div class="fig-bar">
+                  <strong id="srv-fig-title">Interior Atrium Travertine &amp; Pencahayaan Alami</strong>
+                  <span id="srv-fig-code" class="fig-code">FIG. 05</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DETAIL LAYANAN — Alur Kerja 4 Tahap -->
+    <section id="detail-layanan" class="editorial-section surface-ivory">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">05</span>
+            <span class="rail-label" data-i18n="rail_05">Detail Layanan</span>
+          </div>
+
+          <div>
+            <h2 class="serif-h2" data-i18n="det_h2">Alur kerja terstruktur dari survei awal sampai serah terima.</h2>
+            <p class="lead" data-i18n="det_lead">
+              Setiap tahap memiliki dokumen persetujuan tertulis agar pemilik proyek dapat memantau biaya,
+              mutu material, dan jadwal secara transparan.
+            </p>
+
+            <div class="process-grid">
+              <article class="process-step">
+                <span class="step-code">TAHAP 01</span>
+                <h3 data-i18n="st1_h">Survei &amp; Konsep</h3>
+                <p data-i18n="st1_p">Pengukuran tapak, analisis regulasi tata ruang, kebutuhan fungsi, dan penyusunan arah desain awal.</p>
+                <span class="step-out" data-i18n="st1_o">Keluaran: Ringkasan Studi &amp; Konsep</span>
+              </article>
+              <article class="process-step">
+                <span class="step-code">TAHAP 02</span>
+                <h3 data-i18n="st2_h">Rancangan Teknis</h3>
+                <p data-i18n="st2_p">Pengembangan gambar arsitektur, struktur, utilitas MEP, spesifikasi material, serta RAB terinci.</p>
+                <span class="step-out" data-i18n="st2_o">Keluaran: Dokumen DED &amp; RAB</span>
+              </article>
+              <article class="process-step">
+                <span class="step-code">TAHAP 03</span>
+                <h3 data-i18n="st3_h">Pelaksanaan</h3>
+                <p data-i18n="st3_p">Pekerjaan konstruksi sesuai metode kerja, uji mutu beton/baja, dan laporan progres mingguan.</p>
+                <span class="step-out" data-i18n="st3_o">Keluaran: Laporan Progres &amp; Uji Mutu</span>
+              </article>
+              <article class="process-step">
+                <span class="step-code">TAHAP 04</span>
+                <h3 data-i18n="st4_h">Serah Terima</h3>
+                <p data-i18n="st4_p">Pemeriksaan daftar perbaikan akhir, penyerahan gambar terlaksana (as-built), dan masa pemeliharaan.</p>
+                <span class="step-out" data-i18n="st4_o">Keluaran: Berita Acara &amp; As-Built</span>
+              </article>
+            </div>
+
+            <div class="detail-bottom">
+              <p class="caption-note" data-i18n="det_req">
+                Persyaratan awal konsultasi: lokasi lahan, perkiraan luas bangunan, dan target jadwal pelaksanaan.
+              </p>
+              <a href="#kontak" class="btn btn-outline" data-i18n="det_cta">Jadwalkan Pertemuan Awal</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SOLUSI INDUSTRI -->
+    <section id="solusi-industri" class="editorial-section surface-alt">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">06</span>
+            <span class="rail-label" data-i18n="rail_06">Solusi Industri</span>
+          </div>
+
+          <div class="industry-split">
+            <div>
+              <h2 class="serif-h2" data-i18n="ind_h2">Disesuaikan dengan karakter operasi tiap sektor.</h2>
+              <p class="lead" data-i18n="ind_lead">
+                Pendekatan struktur dan material untuk gedung perkantoran berbeda dengan jembatan urban
+                maupun kawasan pergudangan.
+              </p>
+
+              <div class="industry-list">
+                <div class="industry-item">
+                  <h3 data-i18n="ind_1_h">Perkantoran &amp; Komersial</h3>
+                  <p data-i18n="ind_1_p">Optimalisasi pencahayaan alami, akustik ruang kerja, fasad efisien energi, dan sirkulasi pengunjung.</p>
+                </div>
+                <div class="industry-item">
+                  <h3 data-i18n="ind_2_h">Hunian Terpadu</h3>
+                  <p data-i18n="ind_2_p">Klaster perumahan dan gedung tinggal dengan sistem drainase rapi serta ruang terbuka bersama.</p>
+                </div>
+                <div class="industry-item">
+                  <h3 data-i18n="ind_3_h">Fasilitas Publik</h3>
+                  <p data-i18n="ind_3_p">Gedung pendidikan, pusat komunitas, dan ruang layanan masyarakat yang tahan pakai dan mudah dirawat.</p>
+                </div>
+                <div class="industry-item">
+                  <h3 data-i18n="ind_4_h">Infrastruktur &amp; Kawasan</h3>
+                  <p data-i18n="ind_4_p">Pekerjaan jembatan pendek-menengah, dinding penahan tanah, jalur pejalan kaki, dan utilitas kawasan.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiss-frame-wrap swiss-frame-wrap--ruled">
+              <figure class="swiss-frame">
+                <img
+                  src="assets/images/04-infrastruktur-jembatan-kota.webp"
+                  width="1050"
+                  height="784"
+                  loading="lazy"
+                  alt="Jembatan kabel beton dan baja modern melintasi koridor sungai kota dengan taman tepi sungai yang tertata"
+                  data-i18n-alt="alt_04"
+                />
+              </figure>
+              <div class="fig-bar">
+                <strong data-i18n="fig_04_title">Koridor Jembatan &amp; Infrastruktur Sungai</strong>
+                <span class="fig-code">FIG. 04</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. KEUNGGULAN & STANDAR -->
+    <section id="keunggulan-standar" class="editorial-section surface-ivory">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">07</span>
+            <span class="rail-label" data-i18n="rail_07">Keunggulan &amp; Standar</span>
+          </div>
+
+          <div class="standards-grid">
+            <div class="swiss-frame-wrap">
+              <figure class="swiss-frame">
+                <img
+                  src="assets/images/03-konstruksi-struktur-baja.webp"
+                  width="1050"
+                  height="784"
+                  loading="lazy"
+                  alt="Struktur kolom beton dan rangka baja bangunan bertingkat dalam proses konstruksi rapi dengan tower crane"
+                  data-i18n-alt="alt_03"
+                />
+              </figure>
+              <div class="fig-bar">
+                <strong data-i18n="fig_03_title">Presisi Rangka Baja &amp; Beton Bertingkat</strong>
+                <span class="fig-code">FIG. 03</span>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="serif-h2" data-i18n="std_h2">Standar mutu yang dapat diperiksa di lapangan.</h2>
+              <ul class="std-list">
+                <li>
+                  <span class="std-num">01</span>
+                  <div>
+                    <h3 data-i18n="std_1_h">Pengendalian Mutu &amp; Uji Material</h3>
+                    <p data-i18n="std_1_p">Setiap pengecoran beton dan sambungan baja mengikuti uji laboratorium berkala sesuai acuan SNI (contoh standar).</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="std-num">02</span>
+                  <div>
+                    <h3 data-i18n="std_2_h">Disiplin Keselamatan Kerja (K3)</h3>
+                    <p data-i18n="std_2_p">Briefing harian, kelengkapan alat pelindung diri, dan jalur kerja tertata guna meminimalkan risiko kecelakaan.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="std-num">03</span>
+                  <div>
+                    <h3 data-i18n="std_3_h">Transparansi Anggaran &amp; Jadwal</h3>
+                    <p data-i18n="std_3_p">Laporan kurva-S dan dokumentasi foto lapangan disampaikan rutin setiap akhir pekan kerja.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="std-num">04</span>
+                  <div>
+                    <h3 data-i18n="std_4_h">Kesiapan Legalitas &amp; Sertifikasi (Contoh)</h3>
+                    <p data-i18n="std_4_p">Placeholder untuk nomor NIB, SBU Konstruksi, maupun sertifikat manajemen mutu ISO yang dimiliki perusahaan klien.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PORTOFOLIO & PROYEK -->
+    <section id="portofolio-proyek" class="editorial-section surface-alt">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">08</span>
+            <span class="rail-label" data-i18n="rail_08">Portofolio &amp; Proyek</span>
+          </div>
+
+          <div>
+            <h2 class="serif-h2" data-i18n="prj_h2">Rekam jejak pilihan lintas skala &amp; fungsi.</h2>
+            <p class="lead" data-i18n="prj_lead">
+              Daftar berikut merupakan ilustrasi format portofolio perusahaan. Ganti dengan proyek aktual
+              beserta izin publikasi klien sebelum peluncuran.
+            </p>
+
+            <div class="project-table" role="list">
+              <div class="project-row" role="listitem">
+                <span class="project-year">2025</span>
+                <h3 class="project-name" data-i18n="p1_name">Gedung Kantor Menara Cipta (contoh)</h3>
+                <span class="project-sector" data-i18n="p1_sec">Komersial · Jakarta</span>
+                <span class="project-role" data-i18n="p1_role">Desain &amp; Konstruksi Utama</span>
+                <span class="project-scope">8.400 m²</span>
+              </div>
+              <div class="project-row" role="listitem">
+                <span class="project-year">2024</span>
+                <h3 class="project-name" data-i18n="p2_name">Jembatan Koridor Sungai Barat (contoh)</h3>
+                <span class="project-sector" data-i18n="p2_sec">Infrastruktur · Jawa Barat</span>
+                <span class="project-role" data-i18n="p2_role">Rekayasa &amp; Pengawasan</span>
+                <span class="project-scope">145 m</span>
+              </div>
+              <div class="project-row" role="listitem">
+                <span class="project-year">2023</span>
+                <h3 class="project-name" data-i18n="p3_name">Atrium Pusat Riset Mandiri (contoh)</h3>
+                <span class="project-sector" data-i18n="p3_sec">Pendidikan · Bandung</span>
+                <span class="project-role" data-i18n="p3_role">Arsitektur &amp; Interior</span>
+                <span class="project-scope">4.200 m²</span>
+              </div>
+              <div class="project-row" role="listitem">
+                <span class="project-year">2022</span>
+                <h3 class="project-name" data-i18n="p4_name">Kawasan Pergudangan Sentral (contoh)</h3>
+                <span class="project-sector" data-i18n="p4_sec">Industri · Bekasi</span>
+                <span class="project-role" data-i18n="p4_role">Struktur Baja &amp; Sipil</span>
+                <span class="project-scope">11.000 m²</span>
+              </div>
+            </div>
+
+            <p class="project-disclaimer" data-i18n="prj_disc">
+              Seluruh nama proyek, luasan, dan tahun di atas bersifat contoh untuk demo profil perusahaan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. GALERI DASAR — Tepat 6 Foto Unik, Seragam Swiss Stepped Notch, TANPA Lightbox -->
+    <section id="galeri" class="editorial-section surface-ivory">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">09</span>
+            <span class="rail-label" data-i18n="rail_09">Galeri Foto</span>
+          </div>
+
+          <div>
+            <h2 class="serif-h2" data-i18n="gal_h2">Dokumentasi ruang, tim, dan pekerjaan lapangan.</h2>
+            <p class="lead" data-i18n="gal_lead">
+              Seluruh 6 foto dokumentasi disajikan dengan satu bingkai konsisten bertingkat tipis
+              (Swiss Stepped Notch) tanpa popup lightbox agar tetap ringan di semua perangkat.
+            </p>
+
+            <div class="gallery-grid">
+              <figure class="gallery-card">
+                <div class="swiss-frame">
+                  <img
+                    src="assets/images/01-gedung-arsitektur-utama.webp"
+                    width="1200"
+                    height="896"
+                    loading="lazy"
+                    alt="Fasad gedung perkantoran modern berbahan beton kapur hangat, kaca tinggi, dan sirip kuningan terkena cahaya pagi"
+                    data-i18n-alt="alt_01"
+                  />
+                </div>
+                <figcaption class="fig-bar">
+                  <strong data-i18n="fig_01_title">Gedung Pusat Komersial — Dokumentasi Referensi</strong>
+                  <span class="fig-code">FIG. 01</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card">
+                <div class="swiss-frame">
+                  <img
+                    src="assets/images/02-studio-arsitek-diskusi.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Tiga arsitek dan insinyur meninjau maket kayu serta gambar kerja di meja studio yang terang"
+                    data-i18n-alt="alt_02"
+                  />
+                </div>
+                <figcaption class="fig-bar">
+                  <strong data-i18n="fig_02_title">Koordinasi Studio &amp; Tinjauan Maket</strong>
+                  <span class="fig-code">FIG. 02</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card">
+                <div class="swiss-frame">
+                  <img
+                    src="assets/images/03-konstruksi-struktur-baja.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Struktur kolom beton dan rangka baja bangunan bertingkat dalam proses konstruksi rapi dengan tower crane"
+                    data-i18n-alt="alt_03"
+                  />
+                </div>
+                <figcaption class="fig-bar">
+                  <strong data-i18n="fig_03_title">Presisi Rangka Baja &amp; Beton Bertingkat</strong>
+                  <span class="fig-code">FIG. 03</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card">
+                <div class="swiss-frame">
+                  <img
+                    src="assets/images/04-infrastruktur-jembatan-kota.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Jembatan kabel beton dan baja modern melintasi koridor sungai kota dengan taman tepi sungai yang tertata"
+                    data-i18n-alt="alt_04"
+                  />
+                </div>
+                <figcaption class="fig-bar">
+                  <strong data-i18n="fig_04_title">Koridor Jembatan &amp; Infrastruktur Sungai</strong>
+                  <span class="fig-code">FIG. 04</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card">
+                <div class="swiss-frame">
+                  <img
+                    src="assets/images/05-interior-atrium-korporat.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Interior lobi atrium perkantoran modern berdinding travertine dengan tangga beton dan pegangan kuningan"
+                    data-i18n-alt="alt_05"
+                  />
+                </div>
+                <figcaption class="fig-bar">
+                  <strong data-i18n="fig_05_title">Interior Atrium Travertine &amp; Pencahayaan Alami</strong>
+                  <span class="fig-code">FIG. 05</span>
+                </figcaption>
+              </figure>
+
+              <figure class="gallery-card">
+                <div class="swiss-frame">
+                  <img
+                    src="assets/images/06-inspeksi-lapangan-proyek.webp"
+                    width="1050"
+                    height="784"
+                    loading="lazy"
+                    alt="Dua insinyur sipil mengenakan helm keselamatan memeriksa balok beton dan gambar teknis di lokasi konstruksi"
+                    data-i18n-alt="alt_06"
+                  />
+                </div>
+                <figcaption class="fig-bar">
+                  <strong data-i18n="fig_06_title">Inspeksi Mutu Struktur di Lapangan</strong>
+                  <span class="fig-code">FIG. 06</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. KONTAK, WHATSAPP & GOOGLE MAPS -->
+    <section id="kontak" class="editorial-section surface-ink">
+      <div class="container">
+        <div class="rail-layout">
+          <div class="rail-index">
+            <span class="rail-num">10</span>
+            <span class="rail-label" data-i18n="rail_10">Kontak &amp; Lokasi</span>
+          </div>
+
+          <div>
+            <div class="contact-split">
+              <div>
+                <h2 class="serif-h2" data-i18n="cnt_h2">Mulai diskusi teknis bersama tim kami.</h2>
+                <p class="lead" data-i18n="cnt_lead">
+                  Sampaikan rencana lokasi, jenis bangunan, atau jadwal tender Anda. Tim kami merespons
+                  langsung melalui WhatsApp bisnis pada jam kerja.
+                </p>
+
+                <ul class="contact-list">
+                  <li>
+                    <strong data-i18n="cnt_wa_l">WhatsApp</strong>
+                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">+62 812-3456-7890 (contoh)</a>
+                  </li>
+                  <li>
+                    <strong data-i18n="cnt_mail_l">Surel</strong>
+                    <a href="mailto:halo@contoh-aksaranusa.co.id">halo@contoh-aksaranusa.co.id</a>
+                  </li>
+                  <li>
+                    <strong data-i18n="cnt_addr_l">Alamat</strong>
+                    <span>Jl. Gatot Subroto Kav. 42, Setiabudi, Jakarta Selatan (placeholder)</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="cnt_hours_l">Jam Kerja</strong>
+                    <span data-i18n="cnt_hours_v">Senin – Jumat, 08.30 – 17.30 WIB (contoh)</span>
+                  </li>
+                </ul>
+
+                <div class="social-row" aria-label="Tautan media sosial" data-i18n-aria="social_aria">
+                  <a href="https://linkedin.com/company/aksaranusa-contoh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <a href="https://instagram.com/aksaranusa.contoh" target="_blank" rel="noopener noreferrer">Instagram</a>
+                  <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-i18n="cnt_wa_direct">WhatsApp Langsung</a>
+                </div>
+              </div>
+
+              <!-- Formulir Konsultasi Validasi Browser -> WhatsApp -->
+              <div class="inquiry-card">
+                <h3 data-i18n="form_h">Formulir Permintaan Konsultasi</h3>
+                <p class="inquiry-sub" data-i18n="form_sub">Tanpa database: pesan divalidasi di browser lalu diteruskan ke WhatsApp sesuai bahasa aktif.</p>
+
+                <form id="wa-form" novalidate>
+                  <div class="form-grid">
+                    <div class="field">
+                      <label for="field-nama" data-i18n="form_name_l">Nama / Perusahaan *</label>
+                      <input id="field-nama" name="nama" type="text" placeholder="Contoh: Raka Mahendra" data-i18n-placeholder="form_name_ph" autocomplete="name" required />
+                      <span id="err-nama" class="field-error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="field">
+                      <label for="field-telepon" data-i18n="form_phone_l">No. WhatsApp *</label>
+                      <input id="field-telepon" name="telepon" type="tel" placeholder="0812xxxxxxxx" autocomplete="tel" required />
+                      <span id="err-telepon" class="field-error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="field field--full">
+                      <label for="field-layanan" data-i18n="form_srv_l">Layanan yang dibutuhkan</label>
+                      <select id="field-layanan" name="layanan">
+                        <option value="Perancangan Arsitektur" data-i18n="opt_s1">Perancangan Arsitektur</option>
+                        <option value="Konstruksi & Pengawasan" data-i18n="opt_s2">Konstruksi &amp; Pengawasan</option>
+                        <option value="Infrastruktur & Kawasan" data-i18n="opt_s3">Infrastruktur &amp; Kawasan</option>
+                      </select>
+                    </div>
+
+                    <div class="field field--full">
+                      <label for="field-lokasi" data-i18n="form_loc_l">Lokasi &amp; perkiraan skala proyek *</label>
+                      <input id="field-lokasi" name="lokasi" type="text" placeholder="Contoh: Gedung 4 lantai di Bandung, ± 2.500 m²" data-i18n-placeholder="form_loc_ph" required />
+                      <span id="err-lokasi" class="field-error" aria-live="polite"></span>
+                    </div>
+
+                    <div class="field field--full">
+                      <label for="field-catatan" data-i18n="form_note_l">Ringkasan kebutuhan (opsional)</label>
+                      <textarea id="field-catatan" name="catatan" placeholder="Target waktu mulai, status lahan, atau kebutuhan khusus lainnya." data-i18n-placeholder="form_note_ph"></textarea>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary" data-i18n="form_submit">
+                    Lanjutkan ke WhatsApp
+                  </button>
+                  <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+              </div>
+            </div>
+
+            <!-- Google Maps Embed -->
+            <div class="map-block">
+              <div class="map-head">
+                <h3 data-i18n="map_h">Peta Lokasi Kantor (Ilustrasi Jakarta Selatan)</h3>
+                <a href="https://maps.google.com/?q=Setiabudi,Jakarta+Selatan" target="_blank" rel="noopener noreferrer" class="map-link" data-i18n="map_link">
+                  Buka di Google Maps
+                </a>
+              </div>
+              <div class="map-frame">
+                <iframe
+                  title="Peta lokasi contoh Aksara Nusa di Jakarta Selatan"
+                  data-i18n-title="map_title"
+                  src="https://maps.google.com/maps?q=Setiabudi,%20Jakarta%20Selatan&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">
+            <img
+              src="assets/icons/logo-aksara-nusa-light.svg"
+              alt="Logo Aksara Nusa"
+              width="38"
+              height="38"
+              class="footer-logo"
+            />
+            <span>Aksara Nusa</span>
+          </p>
+          <p class="footer-note" data-i18n="footer_note">
+            Contoh website profil perusahaan satu halaman bernuansa Editorial Swiss Minimalism.
+            Seluruh angka, nama proyek, legalitas, dan kontak bersifat ilustrasi demo.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_h">Navigasi</h4>
+          <ul>
+            <li><a href="#beranda-perusahaan" data-i18n="footer_home">Beranda</a></li>
+            <li><a href="#profil-sejarah" data-i18n="nav_profile">Profil</a></li>
+            <li><a href="#layanan-utama" data-i18n="nav_services">Layanan</a></li>
+            <li><a href="#portofolio-proyek" data-i18n="nav_projects">Proyek</a></li>
+            <li><a href="#galeri" data-i18n="nav_gallery">Galeri</a></li>
+            <li><a href="#kontak" data-i18n="nav_contact">Konsultasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_cnt_h">Kontak Demo</h4>
+          <ul>
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">WA: +62 812-3456-7890 (contoh)</a></li>
+            <li><a href="mailto:halo@contoh-aksaranusa.co.id">halo@contoh-aksaranusa.co.id</a></li>
+            <li>Jakarta Selatan, Indonesia (placeholder)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> <span data-i18n="footer_copy">PT Aksara Nusa Karya (Demo). Ganti seluruh konten dengan identitas perusahaan asli.</span></span>
+        <span data-i18n="footer_lang_tag">Bahasa Indonesia &amp; English · Single Page</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
 </html>

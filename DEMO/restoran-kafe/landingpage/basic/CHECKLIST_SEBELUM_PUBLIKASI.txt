@@ -1,0 +1,36 @@
+CHECKLIST SEBELUM PUBLIKASI — SAJI RONA
+=======================================
+
+Konten & Identitas Bisnis
+-------------------------
+[ ] Nama brand demo "Saji Rona" sudah diganti sesuai usaha pelanggan (bila dipakai untuk klien).
+[ ] Logo header (`logo-saji-rona.svg`), footer (`logo-saji-rona-light.svg`), dan `favicon.svg` sudah sesuai.
+[ ] Seluruh harga makanan, minuman, paket, dan promo contoh sudah diperbarui.
+[ ] Label "(contoh)", "(ilustrasi)", dan "(placeholder)" sudah dibersihkan setelah diganti data asli.
+[ ] Testimoni tamu contoh sudah diganti ulasan asli atau disetujui klien.
+[ ] Keterangan alergen & jam operasional sudah diverifikasi pemilik restoran.
+
+Terjemahan 2 Bahasa (ID & EN)
+-----------------------------
+[ ] Pengalih bahasa ID / EN sudah diuji di seluruh bagian halaman.
+[ ] Seluruh teks perubahan baru sudah disinkronkan di `index.html`, `i18n.id`, dan `i18n.en`.
+[ ] Tab Detail Menu (3 hidangan) sudah dicek pada mode ID dan EN.
+
+Media & Performa
+----------------
+[ ] Total foto unik tetap <= 6 file di `assets/images/`.
+[ ] Semua foto tajam, sesuai kategori restoran/kafe, berformat WebP, dan memiliki `alt text` deskriptif.
+[ ] Tidak ada foto ilustrasi/sketsa atau watermark pihak ketiga.
+
+Tautan, Formulir & Lokasi
+-------------------------
+[ ] Nomor WhatsApp `WA_NUMBER` sudah mengarah ke admin reservasi aktif.
+[ ] Formulir reservasi cepat sudah diuji (tes input kosong, tes valid, klik tombol WhatsApp).
+[ ] Tautan Instagram, TikTok, dan email sudah benar.
+[ ] Peta lokasi sudah diganti titik Google Maps resmi bisnis.
+
+SEO & Teknis
+------------
+[ ] Domain placeholder di `index.html`, `robots.txt`, dan `sitemap.xml` sudah diganti domain asli.
+[ ] SSL/HTTPS aktif pada domain tujuan.
+[ ] Uji tampilan langsung di browser desktop, tablet, dan HP fisik (belum diuji otomatis pada perangkat fisik saat paket dibuat).

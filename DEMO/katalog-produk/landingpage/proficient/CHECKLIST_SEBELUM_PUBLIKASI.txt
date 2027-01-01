@@ -1,0 +1,17 @@
+=====================================================================
+CHECKLIST SEBELUM PUBLIKASI — FORMA GOODS
+=====================================================================
+
+[ ] Ganti brand demo "Forma Goods" dengan nama bisnis pelanggan.
+[ ] Ganti nomor WhatsApp contoh (6281234567890) di script.js & HTML.
+[ ] Ganti email, alamat showroom, jam layanan, dan tautan sosial.
+[ ] Ganti daftar produk, harga contoh, varian, dan testimoni contoh.
+[ ] Pastikan bahasa Indonesia dan Inggris sudah sesuai konten asli.
+[ ] Pastikan jumlah file foto di assets/images/ tetap <= 8 file WebP.
+[ ] Ganti ID video YouTube di assets/js/script.js.
+[ ] Ganti domain https://formagoods-contoh.com di HTML, robots.txt,
+    dan sitemap.xml.
+[ ] Perbarui lokasi Google Maps.
+[ ] Uji tombol filter kategori, pemilih varian warna, Lightbox galeri,
+    slider testimoni, FAQ accordion, validasi formulir WhatsApp, dan
+    pengalih bahasa ID/EN di HP (390px), tablet, dan desktop.

@@ -1,31 +1,31 @@
-# Panduan Penggantian Konten & SEO — Keira Putri (D106)
+# Panduan Penggantian Konten & SEO — Naya Larasati (D106)
 
-Dokumen ini mengikuti **struktur folder sebenarnya** di dalam `Keira_Putri_WEBSITE/`. Setiap potongan kode asli diambil langsung dari file HTML proyek sehingga dapat langsung dicari memakai **Ctrl+F**.
+Dokumen ini mengikuti **struktur folder sebenarnya** di dalam `Naya_Larasati_WEBSITE/`. Setiap potongan kode asli diambil langsung dari file HTML proyek sehingga dapat langsung dicari memakai **Ctrl+F**.
 
 ## Aturan Umum Sebelum Mengedit
-- **Boleh diubah:** teks di dalam `<title>`, nilai `content="..."` pada `<meta name="description">`, `og:*`, `twitter:*`, URL domain `https://keiraputri-demo.example`, teks `<h1>`/`<h2>`/`<p>`, nilai `alt="..."`, isi JSON-LD yang berupa teks/URL, serta nilai di dalam `assets/js/translations.js`.
+- **Boleh diubah:** teks di dalam `<title>`, nilai `content="..."` pada `<meta name="description">`, `og:*`, `twitter:*`, URL domain `https://nayalarasati-demo.example`, teks `<h1>`/`<h2>`/`<p>`, nilai `alt="..."`, isi JSON-LD yang berupa teks/URL, serta nilai di dalam `assets/js/translations.js`.
 - **Jangan diubah:** struktur tag HTML (`<head>`, `<meta>`, `<link>`, `<script>`), atribut `data-i18n`, `data-i18n-placeholder`, `data-i18n-aria`, `data-i18n-alt`, `data-page`, `data-lang-btn`, nama file di `pages/`, serta path relatif `assets/...` atau `../assets/...`.
 - **Sinkronisasi ID/EN:** Karena situs memakai `assets/js/translations.js` untuk meng-update teks secara dinamis saat halaman dimuat dan saat bahasa diganti, pastikan setiap perubahan teks `<h1>`, `<h2>`, paragraf, atau `alt` di HTML **juga** diperbarui pada kunci `data-i18n` yang sama di `assets/js/translations.js` (bagian `id` dan `en`).
 
 ## Cara Cepat Ganti Domain & Kontak Global (Find & Replace di Folder)
-Gunakan fitur *Search in Files* (Ctrl+Shift+F) di VS Code pada folder `Keira_Putri_WEBSITE/`:
+Gunakan fitur *Search in Files* (Ctrl+Shift+F) di VS Code pada folder `Naya_Larasati_WEBSITE/`:
 | Data Demo Asli | Ganti Dengan | Lokasi |
 |---|---|---|
-| `https://keiraputri-demo.example` | `https://domainanda.com` | 12 HTML, `sitemap.xml`, `robots.txt` |
+| `https://nayalarasati-demo.example` | `https://domainanda.com` | 12 HTML, `sitemap.xml`, `robots.txt` |
 | `6281201062026` | Nomor WA Anda format `628...` | 12 HTML & `assets/js/main.js` |
 | `+62 812-0106-2026 (Demo)` | Nomor tampilan Anda | 12 HTML & `assets/js/translations.js` |
-| `halo@keiraputri-demo.example` | Email profesional Anda | 12 HTML & `assets/js/translations.js` |
+| `halo@nayalarasati-demo.example` | Email profesional Anda | 12 HTML & `assets/js/translations.js` |
 | `Jl. Kemang Raya No. 14, Jakarta Selatan 12730 (Alamat Demo)` | Alamat studio Anda | 12 HTML & `assets/js/translations.js` |
-| `instagram.com/keiraputri.demo` | Akun Instagram Anda | Footer 12 HTML |
-| `linkedin.com/in/keiraputri-demo` | Profil LinkedIn Anda | Footer 12 HTML |
-| `behance.net/keiraputridemo` | Profil Behance Anda | Footer 12 HTML |
+| `instagram.com/nayalarasati.demo` | Akun Instagram Anda | Footer 12 HTML |
+| `linkedin.com/in/nayalarasati-demo` | Profil LinkedIn Anda | Footer 12 HTML |
+| `behance.net/nayalarasatidemo` | Profil Behance Anda | Footer 12 HTML |
 
 ---
 
 ## Panduan Penggantian Kode SEO per File HTML (12 Halaman)
 
 Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil build, penanda `Ctrl+F`, posisi pemasangan, kode pengganti lengkap, dan langkah pemeriksaan.
-### Beranda Personal — root (`Keira_Putri_WEBSITE/index.html`)
+### Beranda Personal — root (`Naya_Larasati_WEBSITE/index.html`)
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -40,10 +40,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `index.html`:**
 ```html
-<title>Keira Putri — Brand &amp; Digital Product Designer</title>
-<meta name="description" content="Portofolio pribadi Keira Putri, desainer merek dan produk digital di Jakarta. Lihat karya pilihan, studi kasus, layanan, dan peluang kolaborasi.">
+<title>Naya Larasati — Brand &amp; Digital Product Designer</title>
+<meta name="description" content="Portofolio pribadi Naya Larasati, desainer merek dan produk digital di Jakarta. Lihat karya pilihan, studi kasus, layanan, dan peluang kolaborasi.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/">
+<link rel="canonical" href="https://nayalarasati-demo.example/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -61,17 +61,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `index.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Keira Putri — Brand &amp; Digital Product Designer">
-  <meta property="og:description" content="Portofolio pribadi Keira Putri, desainer merek dan produk digital di Jakarta. Lihat karya pilihan, studi kasus, layanan, dan peluang kolaborasi.">
-  <meta property="og:url" content="https://keiraputri-demo.example/">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/hero-keira.webp">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Naya Larasati — Brand &amp; Digital Product Designer">
+  <meta property="og:description" content="Portofolio pribadi Naya Larasati, desainer merek dan produk digital di Jakarta. Lihat karya pilihan, studi kasus, layanan, dan peluang kolaborasi.">
+  <meta property="og:url" content="https://nayalarasati-demo.example/">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/hero-keira.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keira Putri — Brand &amp; Digital Product Designer">
-  <meta name="twitter:description" content="Portofolio pribadi Keira Putri, desainer merek dan produk digital di Jakarta. Lihat karya pilihan, studi kasus, layanan, dan peluang kolaborasi.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/hero-keira.webp">
+  <meta name="twitter:title" content="Naya Larasati — Brand &amp; Digital Product Designer">
+  <meta name="twitter:description" content="Portofolio pribadi Naya Larasati, desainer merek dan produk digital di Jakarta. Lihat karya pilihan, studi kasus, layanan, dan peluang kolaborasi.">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/hero-keira.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -98,10 +98,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Keira Putri",
+  "name": "Naya Larasati",
   "jobTitle": "Brand & Digital Product Designer",
-  "url": "https://keiraputri-demo.example/",
-  "image": "https://keiraputri-demo.example/assets/images/hero-keira.webp",
+  "url": "https://nayalarasati-demo.example/",
+  "image": "https://nayalarasati-demo.example/assets/images/hero-keira.webp",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Jakarta Selatan",
@@ -140,7 +140,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
       <span data-i18n="hm.hero.l3">bernapas, dan tepat guna.</span>
     </h1>
 <h2 class="h-section" data-i18n="hm.cap.t">Empat disiplin inti dalam satu alur kerja</h2>
-<img src="assets/images/hero-keira.webp" width="1376" height="768" alt="Potret Studio Keira Putri — Cahaya Jendela" data-i18n-alt="gl.c.01" fetchpriority="high">
+<img src="assets/images/hero-keira.webp" width="1376" height="768" alt="Potret Studio Naya Larasati — Cahaya Jendela" data-i18n-alt="gl.c.01" fetchpriority="high">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -158,7 +158,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Tentang Saya — `Keira_Putri_WEBSITE/pages/tentang.html`
+### Tentang Saya — `Naya_Larasati_WEBSITE/pages/tentang.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -173,10 +173,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/tentang.html`:**
 ```html
-<title>Tentang Saya — Keira Putri | Profil &amp; Nilai Kerja</title>
-<meta name="description" content="Kenali perjalanan kreatif Keira Putri, filosofi desain organik, fokus spesialisasi, dan prinsip kolaborasi bersama tim produk maupun pendiri merek.">
+<title>Tentang Saya — Naya Larasati | Profil &amp; Nilai Kerja</title>
+<meta name="description" content="Kenali perjalanan kreatif Naya Larasati, filosofi desain organik, fokus spesialisasi, dan prinsip kolaborasi bersama tim produk maupun pendiri merek.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/tentang.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/tentang.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -194,17 +194,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/tentang.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Tentang Saya — Keira Putri | Profil &amp; Nilai Kerja">
-  <meta property="og:description" content="Kenali perjalanan kreatif Keira Putri, filosofi desain organik, fokus spesialisasi, dan prinsip kolaborasi bersama tim produk maupun pendiri merek.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/tentang.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/studio-workspace.webp">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Tentang Saya — Naya Larasati | Profil &amp; Nilai Kerja">
+  <meta property="og:description" content="Kenali perjalanan kreatif Naya Larasati, filosofi desain organik, fokus spesialisasi, dan prinsip kolaborasi bersama tim produk maupun pendiri merek.">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/tentang.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/studio-workspace.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tentang Saya — Keira Putri | Profil &amp; Nilai Kerja">
-  <meta name="twitter:description" content="Kenali perjalanan kreatif Keira Putri, filosofi desain organik, fokus spesialisasi, dan prinsip kolaborasi bersama tim produk maupun pendiri merek.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/studio-workspace.webp">
+  <meta name="twitter:title" content="Tentang Saya — Naya Larasati | Profil &amp; Nilai Kerja">
+  <meta name="twitter:description" content="Kenali perjalanan kreatif Naya Larasati, filosofi desain organik, fokus spesialisasi, dan prinsip kolaborasi bersama tim produk maupun pendiri merek.">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/studio-workspace.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -235,14 +235,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Tentang Saya",
-      "item": "https://keiraputri-demo.example/pages/tentang.html"
+      "item": "https://nayalarasati-demo.example/pages/tentang.html"
     }
   ]
 }
@@ -279,7 +279,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 ```html
 <h1 class="h-page" style="max-width:780px; margin:0 auto 18px;" data-i18n="ab.t">Desainer yang menyukai kejelasan bentuk dan ketenangan ruang kosong.</h1>
 <h2 class="h-section mb-3" data-i18n="ab.s.t">Berangkat dari grafis cetak menuju produk digital modern.</h2>
-<img src="../assets/images/hero-keira.webp" width="1376" height="768" loading="lazy" alt="Potret Studio Keira Putri — Cahaya Jendela" data-i18n-alt="gl.c.01">
+<img src="../assets/images/hero-keira.webp" width="1376" height="768" loading="lazy" alt="Potret Studio Naya Larasati — Cahaya Jendela" data-i18n-alt="gl.c.01">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -313,7 +313,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Keahlian & Kompetensi — `Keira_Putri_WEBSITE/pages/keahlian.html`
+### Keahlian & Kompetensi — `Naya_Larasati_WEBSITE/pages/keahlian.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -328,10 +328,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/keahlian.html`:**
 ```html
-<title>Keahlian &amp; Kompetensi — Keira Putri | Tools &amp; Spesialisasi</title>
-<meta name="description" content="Daftar kompetensi desain identitas, UI/UX, sistem desain, pengarahan seni, serta perangkat kerja yang digunakan Keira Putri.">
+<title>Keahlian &amp; Kompetensi — Naya Larasati | Tools &amp; Spesialisasi</title>
+<meta name="description" content="Daftar kompetensi desain identitas, UI/UX, sistem desain, pengarahan seni, serta perangkat kerja yang digunakan Naya Larasati.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/keahlian.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/keahlian.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -349,17 +349,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/keahlian.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Keahlian &amp; Kompetensi — Keira Putri | Tools &amp; Spesialisasi">
-  <meta property="og:description" content="Daftar kompetensi desain identitas, UI/UX, sistem desain, pengarahan seni, serta perangkat kerja yang digunakan Keira Putri.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/keahlian.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/process-swatches.webp">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Keahlian &amp; Kompetensi — Naya Larasati | Tools &amp; Spesialisasi">
+  <meta property="og:description" content="Daftar kompetensi desain identitas, UI/UX, sistem desain, pengarahan seni, serta perangkat kerja yang digunakan Naya Larasati.">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/keahlian.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/process-swatches.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Keahlian &amp; Kompetensi — Keira Putri | Tools &amp; Spesialisasi">
-  <meta name="twitter:description" content="Daftar kompetensi desain identitas, UI/UX, sistem desain, pengarahan seni, serta perangkat kerja yang digunakan Keira Putri.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/process-swatches.webp">
+  <meta name="twitter:title" content="Keahlian &amp; Kompetensi — Naya Larasati | Tools &amp; Spesialisasi">
+  <meta name="twitter:description" content="Daftar kompetensi desain identitas, UI/UX, sistem desain, pengarahan seni, serta perangkat kerja yang digunakan Naya Larasati.">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/process-swatches.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -390,14 +390,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Keahlian & Kompetensi",
-      "item": "https://keiraputri-demo.example/pages/keahlian.html"
+      "item": "https://nayalarasati-demo.example/pages/keahlian.html"
     }
   ]
 }
@@ -468,7 +468,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Layanan Profesional — `Keira_Putri_WEBSITE/pages/layanan.html`
+### Layanan Profesional — `Naya_Larasati_WEBSITE/pages/layanan.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -483,10 +483,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/layanan.html`:**
 ```html
-<title>Layanan Profesional — Keira Putri | Ruang Lingkup &amp; Paket</title>
+<title>Layanan Profesional — Naya Larasati | Ruang Lingkup &amp; Paket</title>
 <meta name="description" content="Layanan perancangan identitas merek, antarmuka web/aplikasi, kemasan editorial, dan konsultasi sistem desain untuk bisnis maupun studio.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/layanan.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/layanan.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -504,17 +504,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/layanan.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Layanan Profesional — Keira Putri | Ruang Lingkup &amp; Paket">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Layanan Profesional — Naya Larasati | Ruang Lingkup &amp; Paket">
   <meta property="og:description" content="Layanan perancangan identitas merek, antarmuka web/aplikasi, kemasan editorial, dan konsultasi sistem desain untuk bisnis maupun studio.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/layanan.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/process-materials.webp">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/layanan.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/process-materials.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Layanan Profesional — Keira Putri | Ruang Lingkup &amp; Paket">
+  <meta name="twitter:title" content="Layanan Profesional — Naya Larasati | Ruang Lingkup &amp; Paket">
   <meta name="twitter:description" content="Layanan perancangan identitas merek, antarmuka web/aplikasi, kemasan editorial, dan konsultasi sistem desain untuk bisnis maupun studio.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/process-materials.webp">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/process-materials.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -545,14 +545,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Layanan Profesional",
-      "item": "https://keiraputri-demo.example/pages/layanan.html"
+      "item": "https://nayalarasati-demo.example/pages/layanan.html"
     }
   ]
 }
@@ -623,7 +623,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Portofolio Proyek — `Keira_Putri_WEBSITE/pages/portofolio.html`
+### Portofolio Proyek — `Naya_Larasati_WEBSITE/pages/portofolio.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -638,10 +638,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/portofolio.html`:**
 ```html
-<title>Portofolio Proyek — Keira Putri | Arsip Karya Pilihan</title>
-<meta name="description" content="Jelajahi proyek identitas visual, kemasan, web, dan publikasi karya Keira Putri lengkap dengan filter kategori.">
+<title>Portofolio Proyek — Naya Larasati | Arsip Karya Pilihan</title>
+<meta name="description" content="Jelajahi proyek identitas visual, kemasan, web, dan publikasi karya Naya Larasati lengkap dengan filter kategori.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/portofolio.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/portofolio.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -659,17 +659,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/portofolio.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Portofolio Proyek — Keira Putri | Arsip Karya Pilihan">
-  <meta property="og:description" content="Jelajahi proyek identitas visual, kemasan, web, dan publikasi karya Keira Putri lengkap dengan filter kategori.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/portofolio.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/project-skincare.webp">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Portofolio Proyek — Naya Larasati | Arsip Karya Pilihan">
+  <meta property="og:description" content="Jelajahi proyek identitas visual, kemasan, web, dan publikasi karya Naya Larasati lengkap dengan filter kategori.">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/portofolio.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/project-skincare.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Portofolio Proyek — Keira Putri | Arsip Karya Pilihan">
-  <meta name="twitter:description" content="Jelajahi proyek identitas visual, kemasan, web, dan publikasi karya Keira Putri lengkap dengan filter kategori.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/project-skincare.webp">
+  <meta name="twitter:title" content="Portofolio Proyek — Naya Larasati | Arsip Karya Pilihan">
+  <meta name="twitter:description" content="Jelajahi proyek identitas visual, kemasan, web, dan publikasi karya Naya Larasati lengkap dengan filter kategori.">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/project-skincare.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -700,14 +700,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Portofolio Proyek",
-      "item": "https://keiraputri-demo.example/pages/portofolio.html"
+      "item": "https://nayalarasati-demo.example/pages/portofolio.html"
     }
   ]
 }
@@ -778,7 +778,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Detail Studi Kasus — `Keira_Putri_WEBSITE/pages/studi-kasus.html`
+### Detail Studi Kasus — `Naya_Larasati_WEBSITE/pages/studi-kasus.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -793,10 +793,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/studi-kasus.html`:**
 ```html
-<title>Detail Studi Kasus — Keira Putri | Proses &amp; Hasil Proyek</title>
-<meta name="description" content="Bedah mendalam latar belakang, tantangan, pendekatan kreatif, kontribusi, dan hasil proyek pilihan Keira Putri.">
+<title>Detail Studi Kasus — Naya Larasati | Proses &amp; Hasil Proyek</title>
+<meta name="description" content="Bedah mendalam latar belakang, tantangan, pendekatan kreatif, kontribusi, dan hasil proyek pilihan Naya Larasati.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/studi-kasus.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/studi-kasus.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -814,17 +814,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/studi-kasus.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Detail Studi Kasus — Keira Putri | Proses &amp; Hasil Proyek">
-  <meta property="og:description" content="Bedah mendalam latar belakang, tantangan, pendekatan kreatif, kontribusi, dan hasil proyek pilihan Keira Putri.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/studi-kasus.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/project-mobile-app.webp">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Detail Studi Kasus — Naya Larasati | Proses &amp; Hasil Proyek">
+  <meta property="og:description" content="Bedah mendalam latar belakang, tantangan, pendekatan kreatif, kontribusi, dan hasil proyek pilihan Naya Larasati.">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/studi-kasus.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/project-mobile-app.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Detail Studi Kasus — Keira Putri | Proses &amp; Hasil Proyek">
-  <meta name="twitter:description" content="Bedah mendalam latar belakang, tantangan, pendekatan kreatif, kontribusi, dan hasil proyek pilihan Keira Putri.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/project-mobile-app.webp">
+  <meta name="twitter:title" content="Detail Studi Kasus — Naya Larasati | Proses &amp; Hasil Proyek">
+  <meta name="twitter:description" content="Bedah mendalam latar belakang, tantangan, pendekatan kreatif, kontribusi, dan hasil proyek pilihan Naya Larasati.">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/project-mobile-app.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -855,14 +855,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Detail Studi Kasus",
-      "item": "https://keiraputri-demo.example/pages/studi-kasus.html"
+      "item": "https://nayalarasati-demo.example/pages/studi-kasus.html"
     }
   ]
 }
@@ -933,7 +933,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Pengalaman Kerja — `Keira_Putri_WEBSITE/pages/pengalaman.html`
+### Pengalaman Kerja — `Naya_Larasati_WEBSITE/pages/pengalaman.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -948,10 +948,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/pengalaman.html`:**
 ```html
-<title>Pengalaman Kerja — Keira Putri | Riwayat Karier</title>
-<meta name="description" content="Perjalanan karier Keira Putri sebagai Senior Product Designer, Brand Lead, dan desainer independen sejak 2019.">
+<title>Pengalaman Kerja — Naya Larasati | Riwayat Karier</title>
+<meta name="description" content="Perjalanan karier Naya Larasati sebagai Senior Product Designer, Brand Lead, dan desainer independen sejak 2019.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/pengalaman.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/pengalaman.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -969,17 +969,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/pengalaman.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Pengalaman Kerja — Keira Putri | Riwayat Karier">
-  <meta property="og:description" content="Perjalanan karier Keira Putri sebagai Senior Product Designer, Brand Lead, dan desainer independen sejak 2019.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/pengalaman.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/process-collaboration.webp">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Pengalaman Kerja — Naya Larasati | Riwayat Karier">
+  <meta property="og:description" content="Perjalanan karier Naya Larasati sebagai Senior Product Designer, Brand Lead, dan desainer independen sejak 2019.">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/pengalaman.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/process-collaboration.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pengalaman Kerja — Keira Putri | Riwayat Karier">
-  <meta name="twitter:description" content="Perjalanan karier Keira Putri sebagai Senior Product Designer, Brand Lead, dan desainer independen sejak 2019.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/process-collaboration.webp">
+  <meta name="twitter:title" content="Pengalaman Kerja — Naya Larasati | Riwayat Karier">
+  <meta name="twitter:description" content="Perjalanan karier Naya Larasati sebagai Senior Product Designer, Brand Lead, dan desainer independen sejak 2019.">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/process-collaboration.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1010,14 +1010,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Pengalaman Kerja",
-      "item": "https://keiraputri-demo.example/pages/pengalaman.html"
+      "item": "https://nayalarasati-demo.example/pages/pengalaman.html"
     }
   ]
 }
@@ -1088,7 +1088,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Pendidikan & Sertifikasi — `Keira_Putri_WEBSITE/pages/pendidikan.html`
+### Pendidikan & Sertifikasi — `Naya_Larasati_WEBSITE/pages/pendidikan.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -1103,10 +1103,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/pendidikan.html`:**
 ```html
-<title>Pendidikan &amp; Sertifikasi — Keira Putri | Pelatihan &amp; Pencapaian</title>
+<title>Pendidikan &amp; Sertifikasi — Naya Larasati | Pelatihan &amp; Pencapaian</title>
 <meta name="description" content="Latar belakang akademik desain komunikasi visual, sertifikasi UX, pelatihan tipografi, dan pencapaian pilihan.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/pendidikan.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/pendidikan.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -1124,17 +1124,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/pendidikan.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Pendidikan &amp; Sertifikasi — Keira Putri | Pelatihan &amp; Pencapaian">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Pendidikan &amp; Sertifikasi — Naya Larasati | Pelatihan &amp; Pencapaian">
   <meta property="og:description" content="Latar belakang akademik desain komunikasi visual, sertifikasi UX, pelatihan tipografi, dan pencapaian pilihan.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/pendidikan.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/project-monograph.webp">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/pendidikan.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/project-monograph.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pendidikan &amp; Sertifikasi — Keira Putri | Pelatihan &amp; Pencapaian">
+  <meta name="twitter:title" content="Pendidikan &amp; Sertifikasi — Naya Larasati | Pelatihan &amp; Pencapaian">
   <meta name="twitter:description" content="Latar belakang akademik desain komunikasi visual, sertifikasi UX, pelatihan tipografi, dan pencapaian pilihan.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/project-monograph.webp">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/project-monograph.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1165,14 +1165,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Pendidikan & Sertifikasi",
-      "item": "https://keiraputri-demo.example/pages/pendidikan.html"
+      "item": "https://nayalarasati-demo.example/pages/pendidikan.html"
     }
   ]
 }
@@ -1243,7 +1243,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Proses Kerja — `Keira_Putri_WEBSITE/pages/proses.html`
+### Proses Kerja — `Naya_Larasati_WEBSITE/pages/proses.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -1258,10 +1258,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/proses.html`:**
 ```html
-<title>Proses Kerja — Keira Putri | Tahapan Kolaborasi</title>
+<title>Proses Kerja — Naya Larasati | Tahapan Kolaborasi</title>
 <meta name="description" content="Lima tahap terstruktur dari briefing awal, eksplorasi konsep, perancangan, review bersama, hingga penyerahan aset final.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/proses.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/proses.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -1279,17 +1279,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/proses.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Proses Kerja — Keira Putri | Tahapan Kolaborasi">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Proses Kerja — Naya Larasati | Tahapan Kolaborasi">
   <meta property="og:description" content="Lima tahap terstruktur dari briefing awal, eksplorasi konsep, perancangan, review bersama, hingga penyerahan aset final.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/proses.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/process-wireframes.webp">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/proses.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/process-wireframes.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Proses Kerja — Keira Putri | Tahapan Kolaborasi">
+  <meta name="twitter:title" content="Proses Kerja — Naya Larasati | Tahapan Kolaborasi">
   <meta name="twitter:description" content="Lima tahap terstruktur dari briefing awal, eksplorasi konsep, perancangan, review bersama, hingga penyerahan aset final.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/process-wireframes.webp">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/process-wireframes.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1320,14 +1320,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Proses Kerja",
-      "item": "https://keiraputri-demo.example/pages/proses.html"
+      "item": "https://nayalarasati-demo.example/pages/proses.html"
     }
   ]
 }
@@ -1398,7 +1398,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Klien & Kolaborasi — `Keira_Putri_WEBSITE/pages/klien.html`
+### Klien & Kolaborasi — `Naya_Larasati_WEBSITE/pages/klien.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -1413,10 +1413,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/klien.html`:**
 ```html
-<title>Klien &amp; Kolaborasi — Keira Putri | Mitra &amp; Kontribusi</title>
+<title>Klien &amp; Kolaborasi — Naya Larasati | Mitra &amp; Kontribusi</title>
 <meta name="description" content="Daftar merek, studio, dan organisasi demo yang pernah berkolaborasi beserta ruang lingkup kontribusi desain.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/klien.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/klien.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -1434,17 +1434,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/klien.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Klien &amp; Kolaborasi — Keira Putri | Mitra &amp; Kontribusi">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Klien &amp; Kolaborasi — Naya Larasati | Mitra &amp; Kontribusi">
   <meta property="og:description" content="Daftar merek, studio, dan organisasi demo yang pernah berkolaborasi beserta ruang lingkup kontribusi desain.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/klien.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/project-brandbook.webp">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/klien.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/project-brandbook.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Klien &amp; Kolaborasi — Keira Putri | Mitra &amp; Kontribusi">
+  <meta name="twitter:title" content="Klien &amp; Kolaborasi — Naya Larasati | Mitra &amp; Kontribusi">
   <meta name="twitter:description" content="Daftar merek, studio, dan organisasi demo yang pernah berkolaborasi beserta ruang lingkup kontribusi desain.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/project-brandbook.webp">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/project-brandbook.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1475,14 +1475,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Klien & Kolaborasi",
-      "item": "https://keiraputri-demo.example/pages/klien.html"
+      "item": "https://nayalarasati-demo.example/pages/klien.html"
     }
   ]
 }
@@ -1553,7 +1553,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Galeri Karya — `Keira_Putri_WEBSITE/pages/galeri.html`
+### Galeri Karya — `Naya_Larasati_WEBSITE/pages/galeri.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -1568,10 +1568,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/galeri.html`:**
 ```html
-<title>Galeri Karya — Keira Putri | 18 Visual Kurasi</title>
+<title>Galeri Karya — Naya Larasati | 18 Visual Kurasi</title>
 <meta name="description" content="Arsip 18 foto hasil karya desain, kemasan, studi material, proses studio, dan pengarahan seni dalam tampilan lightbox.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/galeri.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/galeri.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -1589,17 +1589,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/galeri.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Galeri Karya — Keira Putri | 18 Visual Kurasi">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Galeri Karya — Naya Larasati | 18 Visual Kurasi">
   <meta property="og:description" content="Arsip 18 foto hasil karya desain, kemasan, studi material, proses studio, dan pengarahan seni dalam tampilan lightbox.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/galeri.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/gallery-vessel.webp">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/galeri.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/gallery-vessel.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Galeri Karya — Keira Putri | 18 Visual Kurasi">
+  <meta name="twitter:title" content="Galeri Karya — Naya Larasati | 18 Visual Kurasi">
   <meta name="twitter:description" content="Arsip 18 foto hasil karya desain, kemasan, studi material, proses studio, dan pengarahan seni dalam tampilan lightbox.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/gallery-vessel.webp">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/gallery-vessel.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1630,14 +1630,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Keira Putri",
-      "item": "https://keiraputri-demo.example/"
+      "name": "Naya Larasati",
+      "item": "https://nayalarasati-demo.example/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Galeri Karya",
-      "item": "https://keiraputri-demo.example/pages/galeri.html"
+      "item": "https://nayalarasati-demo.example/pages/galeri.html"
     }
   ]
 }
@@ -1674,7 +1674,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 ```html
 <h1 class="h-page" style="max-width:780px; margin:0 auto 18px;" data-i18n="gl.t">Galeri Karya</h1>
 <h2 class="h-page" style="max-width:740px; margin:0 auto 28px; color:#FFFFFF;" data-i18n="ft.title">Mari merancang identitas dan pengalaman digital yang jernih.</h2>
-<img src="../assets/images/hero-keira.webp" width="960" height="712" loading="lazy" alt="Potret Studio Keira Putri — Cahaya Jendela" data-i18n-alt="gl.c.01">
+<img src="../assets/images/hero-keira.webp" width="960" height="712" loading="lazy" alt="Potret Studio Naya Larasati — Cahaya Jendela" data-i18n-alt="gl.c.01">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1708,7 +1708,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 4. Uji potongan JSON-LD pada *Google Rich Results Test* setelah situs online.
 
 ---
-### Testimoni & Kontak — `Keira_Putri_WEBSITE/pages/testimoni.html`
+### Testimoni & Kontak — `Naya_Larasati_WEBSITE/pages/testimoni.html`
 
 **Penanda pencarian Ctrl+F utama:**
 - Title & Meta: `<title>` dan `<meta name="description"`
@@ -1723,10 +1723,10 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 #### 1. Title, Meta Description, Robots, Canonical & Favicon
 **Kode asli di `pages/testimoni.html`:**
 ```html
-<title>Testimoni &amp; Kontak — Keira Putri | Ulasan Klien &amp; Brief</title>
+<title>Testimoni &amp; Kontak — Naya Larasati | Ulasan Klien &amp; Brief</title>
 <meta name="description" content="Baca rekomendasi klien demo, pertanyaan umum kerja sama, peta studio Jakarta, dan formulir brief proyek frontend.">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://keiraputri-demo.example/pages/testimoni.html">
+<link rel="canonical" href="https://nayalarasati-demo.example/pages/testimoni.html">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 ```
 **Kode pengganti (contoh):**
@@ -1744,17 +1744,17 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 **Kode asli di `pages/testimoni.html`:**
 ```html
 <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Keira Putri">
-  <meta property="og:title" content="Testimoni &amp; Kontak — Keira Putri | Ulasan Klien &amp; Brief">
+  <meta property="og:site_name" content="Naya Larasati">
+  <meta property="og:title" content="Testimoni &amp; Kontak — Naya Larasati | Ulasan Klien &amp; Brief">
   <meta property="og:description" content="Baca rekomendasi klien demo, pertanyaan umum kerja sama, peta studio Jakarta, dan formulir brief proyek frontend.">
-  <meta property="og:url" content="https://keiraputri-demo.example/pages/testimoni.html">
-  <meta property="og:image" content="https://keiraputri-demo.example/assets/images/gallery-wax-seals.webp">
+  <meta property="og:url" content="https://nayalarasati-demo.example/pages/testimoni.html">
+  <meta property="og:image" content="https://nayalarasati-demo.example/assets/images/gallery-wax-seals.webp">
   <meta property="og:locale" content="id_ID">
   <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Testimoni &amp; Kontak — Keira Putri | Ulasan Klien &amp; Brief">
+  <meta name="twitter:title" content="Testimoni &amp; Kontak — Naya Larasati | Ulasan Klien &amp; Brief">
   <meta name="twitter:description" content="Baca rekomendasi klien demo, pertanyaan umum kerja sama, peta studio Jakarta, dan formulir brief proyek frontend.">
-  <meta name="twitter:image" content="https://keiraputri-demo.example/assets/images/gallery-wax-seals.webp">
+  <meta name="twitter:image" content="https://nayalarasati-demo.example/assets/images/gallery-wax-seals.webp">
 ```
 **Kode pengganti (contoh):**
 ```html
@@ -1786,14 +1786,14 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Keira Putri",
-        "item": "https://keiraputri-demo.example/"
+        "name": "Naya Larasati",
+        "item": "https://nayalarasati-demo.example/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Testimoni & Kontak",
-        "item": "https://keiraputri-demo.example/pages/testimoni.html"
+        "item": "https://nayalarasati-demo.example/pages/testimoni.html"
       }
     ]
   },
@@ -1913,7 +1913,7 @@ Setiap halaman berikut menyertakan potongan kode asli persis dari file hasil bui
 ---
 ## Panduan Penggantian 18 Foto (`assets/images/`)
 
-Paket **D106 · Keira Putri** memiliki **tepat 18 foto lokal `.webp` unik**. Untuk mengganti foto tanpa mengubah HTML, simpan foto baru Anda dengan **nama file yang sama persis** dan format `.webp` (kompres di bawah ~200 KB agar cepat dimuat).
+Paket **D106 · Naya Larasati** memiliki **tepat 18 foto lokal `.webp` unik**. Untuk mengganti foto tanpa mengubah HTML, simpan foto baru Anda dengan **nama file yang sama persis** dan format `.webp` (kompres di bawah ~200 KB agar cepat dimuat).
 
 | No | Nama File | Penggunaan Utama |
 |---:|---|---|
@@ -1939,10 +1939,10 @@ Paket **D106 · Keira Putri** memiliki **tepat 18 foto lokal `.webp` unik**. Unt
 > Semua 18 foto di atas juga tampil sekaligus di halaman `pages/galeri.html` lengkap dengan filter kategori dan tampilan lightbox.
 
 ## Panduan Penggantian `sitemap.xml` dan `robots.txt`
-1. Buka `Keira_Putri_WEBSITE/robots.txt`, ganti baris `Sitemap: https://keiraputri-demo.example/sitemap.xml` menjadi domain asli Anda.
-2. Buka `Keira_Putri_WEBSITE/sitemap.xml`, lakukan *Find & Replace* `https://keiraputri-demo.example` → `https://domainanda.com`, lalu perbarui `<lastmod>` ke tanggal rilis (`YYYY-MM-DD`).
+1. Buka `Naya_Larasati_WEBSITE/robots.txt`, ganti baris `Sitemap: https://nayalarasati-demo.example/sitemap.xml` menjadi domain asli Anda.
+2. Buka `Naya_Larasati_WEBSITE/sitemap.xml`, lakukan *Find & Replace* `https://nayalarasati-demo.example` → `https://domainanda.com`, lalu perbarui `<lastmod>` ke tanggal rilis (`YYYY-MM-DD`).
 
 ## Panduan Penggantian Teks ID / EN (`assets/js/translations.js`)
-- Seluruh 355 pasangan kunci bahasa Indonesia (`id: { ... }`) dan Inggris (`en: { ... }`) tersimpan di `assets/js/translations.js` pada objek `window.KEIRA_TRANSLATIONS`.
+- Seluruh 355 pasangan kunci bahasa Indonesia (`id: { ... }`) dan Inggris (`en: { ... }`) tersimpan di `assets/js/translations.js` pada objek `window.NAYA_TRANSLATIONS`.
 - Saat mengganti kalimat, **pertahankan tanda kutip dan koma** di akhir tiap baris.
 - Jangan menghapus atau mengganti nama kunci (sebelah kiri tanda `:`), karena HTML memanggil kunci tersebut lewat `data-i18n`, `data-i18n-placeholder`, `data-i18n-alt`, dan `data-i18n-aria`.

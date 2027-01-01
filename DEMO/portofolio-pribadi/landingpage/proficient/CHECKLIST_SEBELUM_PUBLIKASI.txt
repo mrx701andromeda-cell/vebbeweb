@@ -1,0 +1,21 @@
+CHECKLIST SEBELUM PUBLIKASI
+===========================
+
+[ ] Ganti seluruh `DOMAIN_ANDA.com` di index.html, robots.txt, dan sitemap.xml
+[ ] Ganti nomor WhatsApp `6281234567890` di script.js dan index.html
+[ ] Ganti email contoh (`halo@dimasardhana.contoh`) & alamat contoh Bandung
+[ ] Perbarui tautan media sosial (Instagram, LinkedIn, Behance, Dribbble)
+[ ] Ganti seluruh teks bertanda "(Contoh)" / "(Example)" dengan data asli:
+    - Angka pengalaman & jumlah proyek
+    - Pengalaman kerja, pendidikan & sertifikasi
+    - Nama proyek, metrik hasil & studi kasus
+    - Daftar klien & testimoni
+    - Paket & estimasi harga jasa
+[ ] Ganti 6 foto di `assets/images/` dengan foto asli berformat WebP
+[ ] Perbarui `alt` text foto (di index.html & `I18N` dalam script.js)
+[ ] Ganti ID video YouTube di `SITE_CONFIG.videoEmbedUrl`
+[ ] Sesuaikan koordinat iframe Google Maps & tautan peta
+[ ] Ganti logo `assets/icons/da-mark.svg` & `favicon.svg` bila perlu
+[ ] Uji seluruh tombol, filter, Lightbox, slider, FAQ, ganti bahasa ID/EN,
+    dan scroll mobile drawer pada HP, tablet, dan desktop fisik
+[ ] Pastikan SSL/HTTPS aktif di hosting dan cek `robots.txt` / `sitemap.xml`

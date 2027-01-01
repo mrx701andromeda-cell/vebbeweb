@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://karsaoto.id/sitemap.xml
+Sitemap: https://contoh-domain-klien.com/sitemap.xml

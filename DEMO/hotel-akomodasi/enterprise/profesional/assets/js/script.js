@@ -53,12 +53,45 @@
     if (btn) applyLang(getLang() === 'id' ? 'en' : 'id');
   });
 
-  // Mobile nav drawer
+  // Mobile nav drawer: reset mobile-only state when crossing the desktop breakpoint.
   const mobileBtn = document.querySelector('[data-mobile-toggle]');
   const mobileDrawer = document.querySelector('[data-mobile-drawer]');
+  const desktopNavGroups = document.querySelectorAll('.kh-nav-group');
+  const desktopBreakpoint = window.matchMedia('(min-width: 1024px)');
+  let wasDesktop = desktopBreakpoint.matches;
+
+  const closeMobileNavigation = () => {
+    if (mobileDrawer) mobileDrawer.classList.add('hidden');
+    if (mobileBtn) mobileBtn.setAttribute('aria-expanded', 'false');
+    desktopNavGroups.forEach(group => group.classList.remove('open'));
+  };
+
   if (mobileBtn && mobileDrawer) {
-    mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+    mobileBtn.setAttribute('aria-expanded', 'false');
+    mobileBtn.addEventListener('click', () => {
+      const willOpen = mobileDrawer.classList.contains('hidden');
+      mobileDrawer.classList.toggle('hidden', !willOpen);
+      mobileBtn.setAttribute('aria-expanded', String(willOpen));
+    });
   }
+
+  const handleNavigationBreakpoint = (event) => {
+    const isDesktop = event.matches;
+    if (isDesktop !== wasDesktop) {
+      closeMobileNavigation();
+      // Prevent a stale hover target from reopening a desktop dropdown on resize.
+      document.documentElement.classList.add('kh-nav-breakpoint-reset');
+      wasDesktop = isDesktop;
+    }
+  };
+  if (desktopBreakpoint.addEventListener) {
+    desktopBreakpoint.addEventListener('change', handleNavigationBreakpoint);
+  } else {
+    desktopBreakpoint.addListener(handleNavigationBreakpoint);
+  }
+  document.addEventListener('pointermove', () => {
+    document.documentElement.classList.remove('kh-nav-breakpoint-reset');
+  }, { once: true });
 
   // Hero slow cross-fade slideshow
   const slides = document.querySelectorAll('.hero-slide');

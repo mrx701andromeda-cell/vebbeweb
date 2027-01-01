@@ -1,1307 +1,745 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sentosa Drive – Rental Mobil Eksekutif &amp; Keluarga Terpercaya</title>
-  <meta
-    name="description"
-    content="Layanan sewa mobil harian, lepas kunci, pengemudi profesional, dan antar-jemput bandara di Jabodetabek. Armada terawat usia maksimal 3 tahun dengan tarif transparan."
-  />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://sentosadrive.id/" />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>Velora Drive — Rental Mobil Pilihan | Harian, Mingguan &amp; Eksekutif</title>
+  <meta name="description" content="Layanan sewa mobil bersih dan terawat untuk kebutuhan dalam kota, keluarga, wisata, dan antar-jemput bandara. Tersedia opsi lepas kunci atau dengan sopir." />
+  <link rel="canonical" href="https://veloradrive-contoh.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
-  <!-- Open Graph & Social Meta -->
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="id_ID" />
-  <meta property="og:locale:alternate" content="en_US" />
-  <meta property="og:site_name" content="Sentosa Drive" />
-  <meta property="og:url" content="https://sentosadrive.id/" />
-  <meta property="og:title" content="Sentosa Drive – Rental Mobil Eksekutif &amp; Keluarga Terpercaya" />
-  <meta
-    property="og:description"
-    content="Armada terawat usia maksimal 3 tahun untuk kebutuhan bisnis, keluarga, dan transfer bandara Jabodetabek. Pesan unit Anda dengan tarif jelas."
-  />
-  <meta property="og:image" content="https://sentosadrive.id/assets/images/photo-01-hero-sedan.webp" />
-  <meta property="og:image:width" content="1600" />
-  <meta property="og:image:height" content="900" />
-  <meta property="og:image:alt" content="Sedan eksekutif hitam Sentosa Drive terparkir di lobi perkantoran modern" />
-
-  <!-- Twitter Card -->
+  <meta property="og:title" content="Velora Drive — Rental Mobil Pilihan" />
+  <meta property="og:description" content="Sewa mobil terawat harian, mingguan, dan bulanan. Lepas kunci atau dengan sopir, layanan antar-jemput bandara dan hotel." />
+  <meta property="og:url" content="https://veloradrive-contoh.com/" />
+  <meta property="og:image" content="assets/images/01_hero_sedan.webp" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sentosa Drive – Rental Mobil Eksekutif &amp; Keluarga Terpercaya" />
-  <meta
-    name="twitter:description"
-    content="Sewa mobil lepas kunci, dengan pengemudi, dan kontrak korporat di Jabodetabek dengan standar inspeksi 42 titik."
-  />
-  <meta name="twitter:image" content="https://sentosadrive.id/assets/images/photo-01-hero-sedan.webp" />
+  <meta name="twitter:title" content="Velora Drive — Rental Mobil Pilihan" />
+  <meta name="twitter:description" content="Armada mobil bersih dan terawat untuk mobilitas harian, keluarga, dan korporat." />
+  <meta name="twitter:image" content="assets/images/01_hero_sedan.webp" />
 
-  <!-- Preconnect & Google Fonts (Plus Jakarta Sans, DM Sans, JetBrains Mono) -->
+  <!-- Google Fonts: Condensed Display + Readable Body -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="./css/style.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 
-  <!-- Schema.org Structured Data (AutoRental & FAQPage) -->
+  <!-- Schema Markup Dasar (AutoRental - Contoh) -->
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "AutoRental",
-          "name": "Sentosa Drive",
-          "legalName": "PT Sentosa Mobilitas Nusantara",
-          "url": "https://sentosadrive.id/",
-          "logo": "https://sentosadrive.id/favicon.svg",
-          "image": "https://sentosadrive.id/assets/images/photo-01-hero-sedan.webp",
-          "description": "Layanan rental mobil eksekutif, MPV keluarga, SUV, dan kendaraan listrik untuk sewa harian, dengan pengemudi, antar-jemput bandara, serta kontrak korporat di Jabodetabek.",
-          "telephone": "+62-21-5550-8420",
-          "email": "reservasi@sentosadrive.id",
-          "priceRange": "Rp450.000 - Rp2.400.000",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Jl. Kemang Timur Raya No. 48",
-            "addressLocality": "Jakarta Selatan",
-            "addressRegion": "DKI Jakarta",
-            "postalCode": "12730",
-            "addressCountry": "ID"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": -6.2654,
-            "longitude": 106.8207
-          },
-          "openingHoursSpecification": [
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-              "opens": "00:00",
-              "closes": "23:59"
-            }
-          ],
-          "areaServed": ["Jakarta", "Bogor", "Depok", "Tangerang", "Bekasi", "Bandung", "Bali"]
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Apa saja syarat untuk menyewa mobil lepas kunci di Sentosa Drive?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Penyewa wajib melampirkan e-KTP asli, SIM A aktif, kartu keluarga atau identitas karyawan/perusahaan, serta melakukan verifikasi video singkat dan deposit jaminan yang dikembalikan penuh setelah unit kembali."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Apakah tarif sewa sudah termasuk asuransi kendaraan?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Seluruh unit dilindungi asuransi All-Risk komprehensif dengan ketentuan risiko sendiri (own risk) standar yang dijelaskan transparan sebelum serah terima."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Apakah tersedia layanan antar-jemput Bandara Soekarno-Hatta dan Halim?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tersedia 24 jam. Tim kami memantau jadwal penerbangan Anda secara aktif sehingga pengemudi siap menjemput di terminal kedatangan tepat waktu."
-              }
-            }
-          ]
-        }
-      ]
-    }
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "name": "Velora Drive (Contoh)",
+    "url": "https://veloradrive-contoh.com/",
+    "image": "https://veloradrive-contoh.com/assets/images/01_hero_sedan.webp",
+    "telephone": "+62-812-3456-7890",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Senopati Raya No. 48, Kebayoran Baru",
+      "addressLocality": "Jakarta Selatan",
+      "postalCode": "12190",
+      "addressCountry": "ID"
+    },
+    "openingHours": "Mo-Su 06:00-22:00"
+  }
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Lewati ke konten utama</a>
-
-  <!-- STICKY HEADER (3-Zone Top Bar Contract, Max 7 Navigation Links) -->
+  <!-- Sticky Header (3-Zone Contract, <= 7 nav targets) -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#beranda" class="brand-wordmark" aria-label="Sentosa Drive Beranda">
-        Sentosa Drive
+      <a href="#beranda-rental" class="brand" aria-label="Velora Drive">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M6 34V18C6 10.268 12.268 4 20 4C27.732 4 34 10.268 34 18V34" stroke="currentColor" stroke-width="2.4"/>
+          <path d="M13 15L20 29L27 15" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter"/>
+          <line x1="6" y1="34" x2="34" y2="34" stroke="#B87B5E" stroke-width="2.4"/>
+        </svg>
+        <span>Velora Drive</span>
       </a>
 
-      <nav class="primary-nav" aria-label="Navigasi utama">
-        <a href="#tentang" class="nav-link" data-i18n="nav.about">Tentang</a>
-        <a href="#armada" class="nav-link" data-i18n="nav.fleet">Armada</a>
-        <a href="#keunggulan" class="nav-link" data-i18n="nav.advantages">Keunggulan</a>
-        <a href="#galeri" class="nav-link" data-i18n="nav.gallery">Galeri</a>
-        <a href="#harga" class="nav-link" data-i18n="nav.pricing">Harga</a>
-        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
-        <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+      <nav class="nav-desktop" aria-label="Menu Utama">
+        <a href="#tentang-rental" class="nav-link" data-i18n="nav_about">Tentang</a>
+        <a href="#katalog-kendaraan" class="nav-link" data-i18n="nav_fleet">Armada</a>
+        <a href="#paket-sewa" class="nav-link" data-i18n="nav_packages">Paket</a>
+        <a href="#panduan-penyewaan" class="nav-link" data-i18n="nav_guide">Panduan</a>
+        <a href="#galeri-armada" class="nav-link" data-i18n="nav_gallery">Galeri</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Pilihan bahasa">
-          <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <div class="lang-switch" role="group" aria-label="Bahasa">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
         </div>
-
-        <a href="#kontak" class="btn btn-primary btn-sm header-cta" data-i18n="nav.cta">Pesan Unit</a>
-
-        <button
-          type="button"
-          class="mobile-menu-toggle"
-          id="mobile-menu-toggle"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-          aria-label="Buka menu navigasi"
-          data-i18n-aria="nav.menuToggle"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
+        <a href="#kontak" class="btn btn--primary btn--sm header-cta-desktop" data-i18n="nav_contact">Hubungi</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
       </div>
     </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-drawer" id="mobile-drawer" hidden>
-      <nav class="mobile-nav-list" aria-label="Navigasi seluler">
-        <a href="#tentang" class="mobile-nav-link" data-i18n="nav.about">Tentang</a>
-        <a href="#armada" class="mobile-nav-link" data-i18n="nav.fleet">Armada</a>
-        <a href="#keunggulan" class="mobile-nav-link" data-i18n="nav.advantages">Keunggulan</a>
-        <a href="#galeri" class="mobile-nav-link" data-i18n="nav.gallery">Galeri</a>
-        <a href="#harga" class="mobile-nav-link" data-i18n="nav.pricing">Harga</a>
-        <a href="#faq" class="mobile-nav-link" data-i18n="nav.faq">FAQ</a>
-        <a href="#kontak" class="mobile-nav-link" data-i18n="nav.contact">Kontak</a>
-      </nav>
-      <div class="mobile-drawer-footer">
-        <a href="#kontak" class="btn btn-primary btn-full mobile-drawer-cta" data-i18n="nav.cta">Pesan Unit</a>
-      </div>
-    </div>
   </header>
 
-  <main id="main-content">
-    <!-- 1. HERO SECTION -->
-    <section id="beranda" class="hero-section">
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-backdrop" id="mobile-backdrop"></div>
+    <div class="mobile-panel" role="dialog" aria-modal="true" aria-label="Navigasi Mobile">
+      <div class="mobile-panel-head">
+        <span class="brand" style="font-size:22px" data-i18n="mobile_menu_title">Navigasi</span>
+        <button type="button" class="icon-square-btn" id="mobile-close" aria-label="Tutup menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Menu Mobile">
+        <div class="mobile-nav-list">
+          <a href="#beranda-rental" class="mobile-nav-link" data-i18n="nav_home">Beranda</a>
+          <a href="#tentang-rental" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
+          <a href="#katalog-kendaraan" class="mobile-nav-link" data-i18n="nav_fleet">Armada</a>
+          <a href="#paket-sewa" class="mobile-nav-link" data-i18n="nav_packages">Paket</a>
+          <a href="#panduan-penyewaan" class="mobile-nav-link" data-i18n="nav_guide">Panduan</a>
+          <a href="#galeri-armada" class="mobile-nav-link" data-i18n="nav_gallery">Galeri</a>
+        </div>
+      </nav>
+      <a href="#kontak" class="btn btn--primary" data-close-drawer data-i18n="nav_contact">Hubungi</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. BERANDA RENTAL / HERO -->
+    <section class="hero" id="beranda-rental">
       <div class="container">
         <div class="hero-grid">
-          <div class="hero-copy reveal-item">
-            <p class="eyebrow-meta" data-i18n="hero.meta">Jakarta Selatan · Jabodetabek · Layanan 24 Jam</p>
-            <h1 class="hero-title" data-i18n="hero.title">
-              Armada Terawat untuk Perjalanan Bisnis dan Keluarga Anda
+          <div class="hero-copy">
+            <p class="hero-meta" data-i18n="hero_meta">Rental Mobil · Lepas Kunci &amp; Sopir · Area Kota &amp; Bandara (Contoh)</p>
+            <h1 class="hero-title">
+              <span data-i18n="hero_title_1">SEWA MOBIL</span>
+              <em data-i18n="hero_title_em">TERAWAT</em>
+              <span data-i18n="hero_title_2">UNTUK SETIAP RUTE</span>
             </h1>
-            <p class="hero-subtitle" data-i18n="hero.subtitle">
-              Nikmati penyewaan mobil harian, lepas kunci, maupun dengan pengemudi berpengalaman. Setiap unit berusia maksimal tiga tahun dan melewati pemeriksaan teknis 42 titik sebelum serah terima.
-            </p>
-            <div class="hero-actions">
-              <a href="#kontak" class="btn btn-primary btn-lg" data-i18n="hero.ctaPrimary">Cek Ketersediaan Unit</a>
-              <a href="#armada" class="btn btn-ghost-light btn-lg" data-i18n="hero.ctaSecondary">Lihat Pilihan Armada</a>
+            <p class="hero-desc" data-i18n="hero_desc">Armada mobil bersih, diperiksa sebelum keberangkatan, dan siap menemani perjalanan harian, agenda bisnis, maupun antar-jemput bandara tanpa proses rumit.</p>
+            <div class="hero-cta-offset">
+              <a href="https://wa.me/6281234567890" class="btn btn--primary" target="_blank" rel="noopener noreferrer" data-wa-general data-i18n="hero_cta_primary">Cek Ketersediaan via WhatsApp</a>
+              <a href="#katalog-kendaraan" class="btn btn--outline" data-i18n="hero_cta_secondary">Lihat Pilihan Mobil</a>
             </div>
           </div>
 
-          <div class="hero-media reveal-item">
-            <div class="media-frame media-16x9">
-              <img
-                src="./assets/images/photo-01-hero-sedan.webp"
-                alt="Sedan eksekutif hitam Sentosa Drive terparkir di depan lobi perkantoran modern pada sore hari"
-                data-i18n-alt="hero.imgAlt"
-                width="1600"
-                height="900"
-                fetchpriority="high"
-                referrerpolicy="no-referrer"
-              />
-              <div class="media-scrim" aria-hidden="true"></div>
-              <div class="hero-caption">
-                <span data-i18n="hero.captionUnit">Kelas Eksekutif · Sedan &amp; VIP MPV</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="hero.captionStatus">Siap Antar ke Lokasi Anda</span>
+          <div class="hero-visual">
+            <div class="arch-frame hero-arch-main">
+              <img src="assets/images/01_hero_sedan.webp" alt="Sedan eksekutif warna abu-perak di depan fasad lengkung krem minimalis Velora Drive" width="1280" height="720" fetchpriority="high" />
+            </div>
+            <div class="hero-overlap-panel">
+              <img src="assets/images/05_exec_interior.webp" alt="Interior kabin kulit bersih siap pakai" width="840" height="630" />
+              <div class="hero-overlap-caption">
+                <strong data-i18n="hero_overlap_title">Inspeksi 28 Titik</strong>
+                <span data-i18n="hero_overlap_desc">Rem, ban, AC, dan kebersihan kabin dicek sebelum serah terima. (Contoh)</span>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 4-Column Key Operational Metrics Strip -->
-        <div class="hero-metrics-strip reveal-item" aria-label="Ringkasan standar layanan">
-          <div class="metric-cell">
-            <div class="metric-value tabular-nums">42</div>
-            <div class="metric-label" data-i18n="hero.metric1">Titik Inspeksi Pra-Jalan</div>
-          </div>
-          <div class="metric-cell">
-            <div class="metric-value tabular-nums">&le; 3 <span data-i18n="hero.metric2Unit">Thn</span></div>
-            <div class="metric-label" data-i18n="hero.metric2">Usia Maksimal Unit</div>
-          </div>
-          <div class="metric-cell">
-            <div class="metric-value tabular-nums">90 <span data-i18n="hero.metric3Unit">Mnt</span></div>
-            <div class="metric-label" data-i18n="hero.metric3">Garansi Mobil Pengganti</div>
-          </div>
-          <div class="metric-cell">
-            <div class="metric-value tabular-nums">24/7</div>
-            <div class="metric-label" data-i18n="hero.metric4">Dukungan Bandara &amp; Darurat</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. TENTANG BISNIS -->
-    <section id="tentang" class="section section-light">
-      <div class="container">
-        <div class="split-layout items-stretch">
-          <div class="split-media reveal-item">
-            <figure class="media-figure">
-              <div class="media-frame media-4x3 media-fill">
-                <img
-                  src="./assets/images/photo-02-showroom-lounge.webp"
-                  alt="Area lobi pelayanan dan garasi serah terima armada Sentosa Drive yang bersih dan modern"
-                  data-i18n-alt="about.imgAlt"
-                  width="1200"
-                  height="900"
-                  loading="lazy"
-                  referrerpolicy="no-referrer"
-                />
-              </div>
-              <figcaption class="media-caption" data-i18n="about.caption">
-                Pusat serah terima dan perawatan berkala unit Sentosa Drive di Kemang Timur, Jakarta Selatan.
-              </figcaption>
-            </figure>
-          </div>
-
-          <div class="split-content reveal-item">
-            <p class="section-index" data-i18n="about.kicker">01. Tentang Sentosa Drive</p>
-            <h2 class="section-title" data-i18n="about.title">
-              Ketepatan Waktu dan Kebersihan Kabin Tanpa Kompromi
-            </h2>
-            <p class="section-lead" data-i18n="about.p1">
-              Beroperasi sejak 2016 di bawah naungan PT Sentosa Mobilitas Nusantara, kami melayani eksekutif perusahaan, wisatawan keluarga, hingga tamu kenegaraan dengan standar operasional yang konsisten.
-            </p>
-            <p class="section-body" data-i18n="about.p2">
-              Seluruh unit dirawat di bengkel resmi pabrikan, disterilisasi ozon setelah setiap masa sewa selesai, serta dilengkapi dokumen STNK hidup, P3K, dan asuransi All-Risk yang jelas ketentuannya.
-            </p>
-
-            <dl class="about-facts">
-              <div class="fact-row">
-                <dt data-i18n="about.fact1Label">Cakupan Pengantaran</dt>
-                <dd data-i18n="about.fact1Value">Jakarta, Bogor, Depok, Tangerang, Bekasi, Bandara Soetta &amp; Halim</dd>
-              </div>
-              <div class="fact-row">
-                <dt data-i18n="about.fact2Label">Legalitas Korporat</dt>
-                <dd data-i18n="about.fact2Value">PT resmi dengan dukungan faktur pajak PPN dan kontrak bulanan</dd>
-              </div>
-              <div class="fact-row">
-                <dt data-i18n="about.fact3Label">Pengemudi Berlisensi</dt>
-                <dd data-i18n="about.fact3Value">Terlatih rute Jabodetabek–Bandung–Jawa serta komunikatif dalam Bahasa Inggris</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. LAYANAN & ARMADA -->
-    <section id="armada" class="section section-surface">
-      <div class="container">
-        <div class="section-header-row reveal-item">
+        <div class="hero-strip">
           <div>
-            <p class="section-index" data-i18n="fleet.kicker">02. Layanan dan Pilihan Armada</p>
-            <h2 class="section-title" data-i18n="fleet.title">
-              Kendaraan Tepat untuk Setiap Agenda Perjalanan
-            </h2>
+            <div class="hero-stat-num tabular" data-i18n="stat_1_num">4 Kategori</div>
+            <div class="hero-stat-label" data-i18n="stat_1_label">City car, MPV, SUV, dan eksekutif</div>
           </div>
-
-          <div class="filter-bar" role="group" aria-label="Filter kategori armada" data-i18n-aria="fleet.filterAria">
-            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="fleet.filterAll">Semua Unit</button>
-            <button type="button" class="filter-btn" data-filter="mpv" data-i18n="fleet.filterMpv">MPV Keluarga</button>
-            <button type="button" class="filter-btn" data-filter="suv" data-i18n="fleet.filterSuv">SUV Eksekutif</button>
-            <button type="button" class="filter-btn" data-filter="city" data-i18n="fleet.filterCity">City &amp; EV</button>
-          </div>
-        </div>
-
-        <!-- 3 Core Service Modes (Editorial Numbered List) -->
-        <div class="services-strip reveal-item">
-          <article class="service-item">
-            <h3 class="service-title" data-i18n="services.s1Title">01. Sewa Lepas Kunci</h3>
-            <p class="service-desc" data-i18n="services.s1Desc">
-              Kebebasan berkendara mandiri harian atau mingguan dengan verifikasi dokumen cepat dan unit diantar ke alamat Anda.
-            </p>
-          </article>
-          <article class="service-item">
-            <h3 class="service-title" data-i18n="services.s2Title">02. Mobil dengan Pengemudi</h3>
-            <p class="service-desc" data-i18n="services.s2Desc">
-              Pengemudi berseragam rapi, menguasai rute bebas macet, siap menemani agenda rapat bisnis maupun wisata keluarga 12 jam/hari.
-            </p>
-          </article>
-          <article class="service-item">
-            <h3 class="service-title" data-i18n="services.s3Title">03. Transfer Bandara &amp; Korporat</h3>
-            <p class="service-desc" data-i18n="services.s3Desc">
-              Penjemputan Bandara Soekarno-Hatta dan Halim 24 jam dengan pemantauan jadwal terbang serta penyediaan armada kontrak perusahaan.
-            </p>
-          </article>
-        </div>
-
-        <!-- Fleet Cards Grid (Photos 03, 04, 05) -->
-        <div class="fleet-grid" id="fleet-grid">
-          <article class="fleet-card reveal-item" data-category="mpv">
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-03-mpv-family.webp"
-                alt="Armada MPV Executive 7 penumpang berwarna putih mutiara untuk perjalanan keluarga dan tamu VIP"
-                data-i18n-alt="fleet.c1Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-            </div>
-            <div class="fleet-card-body">
-              <div class="fleet-meta">
-                <span data-i18n="fleet.c1Cat">MPV Eksekutif</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="fleet.c1Seats">7 Penumpang</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="fleet.c1Trans">Otomatis</span>
-              </div>
-              <h3 class="fleet-name" data-i18n="fleet.c1Title">Zenix Hybrid &amp; Luxury MPV</h3>
-              <p class="fleet-desc" data-i18n="fleet.c1Desc">
-                Kabin senyap dengan captain seat lega, pendingin udara multi-zona, serta bagasi lapang untuk koper keluarga maupun tamu korporat.
-              </p>
-              <div class="fleet-footer">
-                <div class="fleet-price">
-                  <span class="price-prefix" data-i18n="fleet.from">Mulai</span>
-                  <strong class="tabular-nums" data-i18n="fleet.c1Price">Rp850.000</strong>
-                  <span class="price-unit" data-i18n="fleet.perDay">/hari</span>
-                </div>
-                <button
-                  type="button"
-                  class="btn btn-outline btn-sm select-unit-btn"
-                  data-unit="Zenix Hybrid & Luxury MPV"
-                  data-i18n="fleet.bookBtn"
-                >
-                  Pilih Unit
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="fleet-card reveal-item" data-category="suv">
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-04-suv-highland.webp"
-                alt="SUV Eksekutif tangguh warna abu-abu metalik melintasi jalur perbukitan beraspal"
-                data-i18n-alt="fleet.c2Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-            </div>
-            <div class="fleet-card-body">
-              <div class="fleet-meta">
-                <span data-i18n="fleet.c2Cat">SUV 4x2 / 4x4</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="fleet.c2Seats">7 Penumpang</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="fleet.c2Trans">Diesel Otomatis</span>
-              </div>
-              <h3 class="fleet-name" data-i18n="fleet.c2Title">Fortuner &amp; Pajero Sport</h3>
-              <p class="fleet-desc" data-i18n="fleet.c2Desc">
-                Ground clearance tinggi dan suspensi stabil untuk kunjungan proyek lapangan, perjalanan tol luar kota, maupun kontur pegunungan.
-              </p>
-              <div class="fleet-footer">
-                <div class="fleet-price">
-                  <span class="price-prefix" data-i18n="fleet.from">Mulai</span>
-                  <strong class="tabular-nums" data-i18n="fleet.c2Price">Rp1.150.000</strong>
-                  <span class="price-unit" data-i18n="fleet.perDay">/hari</span>
-                </div>
-                <button
-                  type="button"
-                  class="btn btn-outline btn-sm select-unit-btn"
-                  data-unit="Fortuner & Pajero Sport"
-                  data-i18n="fleet.bookBtn"
-                >
-                  Pilih Unit
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="fleet-card reveal-item" data-category="city">
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-05-compact-ev.webp"
-                alt="Mobil kota modern dan kendaraan listrik berwarna putih bersih di kawasan perkantoran urban"
-                data-i18n-alt="fleet.c3Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-            </div>
-            <div class="fleet-card-body">
-              <div class="fleet-meta">
-                <span data-i18n="fleet.c3Cat">City &amp; Electric</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="fleet.c3Seats">5 Penumpang</span>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="fleet.c3Trans">Bebas Ganjil-Genap (EV)</span>
-              </div>
-              <h3 class="fleet-name" data-i18n="fleet.c3Title">Sedan Kota &amp; Mobil Listrik EV</h3>
-              <p class="fleet-desc" data-i18n="fleet.c3Desc">
-                Lincah untuk mobilitas harian di pusat kota Jakarta dengan efisiensi energi tinggi serta opsi kendaraan listrik bebas ganjil-genap.
-              </p>
-              <div class="fleet-footer">
-                <div class="fleet-price">
-                  <span class="price-prefix" data-i18n="fleet.from">Mulai</span>
-                  <strong class="tabular-nums" data-i18n="fleet.c3Price">Rp450.000</strong>
-                  <span class="price-unit" data-i18n="fleet.perDay">/hari</span>
-                </div>
-                <button
-                  type="button"
-                  class="btn btn-outline btn-sm select-unit-btn"
-                  data-unit="Sedan Kota & Mobil Listrik EV"
-                  data-i18n="fleet.bookBtn"
-                >
-                  Pilih Unit
-                </button>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. KEUNGGULAN BISNIS -->
-    <section id="keunggulan" class="section section-light">
-      <div class="container">
-        <div class="split-layout split-reverse items-stretch">
-          <div class="split-content reveal-item">
-            <p class="section-index" data-i18n="adv.kicker">03. Mengapa Memilih Kami</p>
-            <h2 class="section-title" data-i18n="adv.title">
-              Keamanan, Kejelasan Tarif, dan Respons Darurat Nyata
-            </h2>
-            <p class="section-lead" data-i18n="adv.lead">
-              Kami merancang standar layanan agar perjalanan bisnis atau liburan keluarga Anda berjalan mulus tanpa kekhawatiran teknis maupun biaya kejutan.
-            </p>
-
-            <div class="adv-list">
-              <div class="adv-item">
-                <h3 class="adv-title" data-i18n="adv.a1Title">01. Pemeriksaan Teknis 42 Titik</h3>
-                <p class="adv-desc" data-i18n="adv.a1Desc">
-                  Tekanan ban, rem, aki, pendingin kabin, dan kelengkapan darurat diverifikasi ulang sebelum kunci diserahkan ke pelanggan.
-                </p>
-              </div>
-              <div class="adv-item">
-                <h3 class="adv-title" data-i18n="adv.a2Title">02. Penggantian Unit Maksimal 90 Menit</h3>
-                <p class="adv-desc" data-i18n="adv.a2Desc">
-                  Jika terjadi kendala teknis di area Jabodetabek, unit pengganti setara segera dikirim tanpa biaya tambahan.
-                </p>
-              </div>
-              <div class="adv-item">
-                <h3 class="adv-title" data-i18n="adv.a3Title">03. Rincian Biaya Tertulis Sejak Awal</h3>
-                <p class="adv-desc" data-i18n="adv.a3Desc">
-                  Tarif sewa, overtime pengemudi, deposit jaminan, dan ketentuan asuransi disepakati tertulis sebelum jadwal berangkat.
-                </p>
-              </div>
-              <div class="adv-item">
-                <h3 class="adv-title" data-i18n="adv.a4Title">04. Interior Bersih Bebas Bau Asap</h3>
-                <p class="adv-desc" data-i18n="adv.a4Desc">
-                  Seluruh armada menerapkan aturan bebas rokok, pembersihan jok kulit berkala, dan air mineral gratis pada paket pengemudi.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="split-media reveal-item">
-            <figure class="media-figure">
-              <div class="media-frame media-4x3 media-fill">
-                <img
-                  src="./assets/images/photo-06-chauffeur-cabin.webp"
-                  alt="Pengemudi berseragam membuka pintu kabin kulit eksekutif Sentosa Drive yang rapi dan bersih"
-                  data-i18n-alt="adv.imgAlt"
-                  width="1200"
-                  height="900"
-                  loading="lazy"
-                  referrerpolicy="no-referrer"
-                />
-              </div>
-              <figcaption class="media-caption" data-i18n="adv.caption">
-                Kabin penumpang eksekutif dengan kursi kulit terawat dan layanan pengemudi profesional berseragam.
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. GALERI INTERAKTIF (LIGHTBOX) & VIDEO EMBED -->
-    <section id="galeri" class="section section-dark">
-      <div class="container">
-        <div class="section-header-row reveal-item">
           <div>
-            <p class="section-index index-light" data-i18n="gallery.kicker">04. Galeri Armada &amp; Operasional</p>
-            <h2 class="section-title title-light" data-i18n="gallery.title">
-              Dokumentasi Perjalanan dan Kualitas Unit Kami
-            </h2>
+            <div class="hero-stat-num tabular" data-i18n="stat_2_num">06.00 – 22.00</div>
+            <div class="hero-stat-label" data-i18n="stat_2_label">Jam layanan serah terima (contoh)</div>
           </div>
-          <p class="gallery-hint" data-i18n="gallery.hint">Klik foto mana saja untuk memperbesar tampilan galeri.</p>
-        </div>
-
-        <!-- 4 Gallery Photos (Photos 07, 08, 09, 10 -> Total 10 Unique Photos Site-Wide) -->
-        <div class="gallery-grid reveal-item">
-          <button
-            type="button"
-            class="gallery-card"
-            data-gallery-index="0"
-            aria-label="Buka foto galeri 1"
-          >
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-07-cockpit-highway.webp"
-                alt="Tampilan interior kokpit pengemudi yang rapi saat melaju di jalan tol bebas hambatan"
-                data-i18n-alt="gallery.g1Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-              <div class="gallery-overlay">
-                <span class="gallery-caption" data-i18n="gallery.g1Title">Kokpit Nyaman &amp; Ergonomis</span>
-              </div>
-            </div>
-          </button>
-
-          <button
-            type="button"
-            class="gallery-card"
-            data-gallery-index="1"
-            aria-label="Buka foto galeri 2"
-          >
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-08-expressway-night.webp"
-                alt="Jalur tol malam hari menggambarkan layanan penjemputan dan dukungan darurat 24 jam"
-                data-i18n-alt="gallery.g2Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-              <div class="gallery-overlay">
-                <span class="gallery-caption" data-i18n="gallery.g2Title">Penjemputan Bandara 24 Jam</span>
-              </div>
-            </div>
-          </button>
-
-          <button
-            type="button"
-            class="gallery-card"
-            data-gallery-index="2"
-            aria-label="Buka foto galeri 3"
-          >
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-09-scenic-route.webp"
-                alt="Jalan raya lintas alam terbuka untuk perjalanan wisata keluarga dan luar kota"
-                data-i18n-alt="gallery.g3Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-              <div class="gallery-overlay">
-                <span class="gallery-caption" data-i18n="gallery.g3Title">Siap Perjalanan Luar Kota</span>
-              </div>
-            </div>
-          </button>
-
-          <button
-            type="button"
-            class="gallery-card"
-            data-gallery-index="3"
-            aria-label="Buka foto galeri 4"
-          >
-            <div class="media-frame media-4x3">
-              <img
-                src="./assets/images/photo-10-vip-mpv-exterior.webp"
-                alt="Eksterior MPV Luxury hitam mengkilap untuk layanan acara pernikahan dan tamu VVIP"
-                data-i18n-alt="gallery.g4Alt"
-                width="1200"
-                height="900"
-                loading="lazy"
-                referrerpolicy="no-referrer"
-              />
-              <div class="gallery-overlay">
-                <span class="gallery-caption" data-i18n="gallery.g4Title">Armada VIP Acara &amp; Direksi</span>
-              </div>
-            </div>
-          </button>
-        </div>
-
-        <!-- 1 External Video Embed (Spec Limit: Max 1 External Video Embed) -->
-        <div class="video-showcase reveal-item">
-          <div class="video-copy">
-            <p class="section-index index-light" data-i18n="video.kicker">Video Profil Armada</p>
-            <h3 class="video-title" data-i18n="video.title">
-              Lihat Standar Persiapan Unit Sebelum Keberangkatan
-            </h3>
-            <p class="video-desc" data-i18n="video.desc">
-              Cuplikan inspeksi kebersihan kabin, pengecekan mesin, serta kenyamanan berkendara armada executive sedan dan MPV kami di rute perkotaan.
-            </p>
-          </div>
-          <div class="video-embed-wrap">
-            <div class="media-frame media-16x9">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/5qap5aO4i9A?rel=0"
-                title="Profil Armada dan Standar Layanan Sentosa Drive"
-                data-i18n-title="video.iframeTitle"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-              ></iframe>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. PAKET DAN HARGA -->
-    <section id="harga" class="section section-light">
-      <div class="container">
-        <div class="section-header-center reveal-item">
-          <p class="section-index" data-i18n="pricing.kicker">05. Paket dan Tarif Sewa</p>
-          <h2 class="section-title" data-i18n="pricing.title">
-            Pilihan Paket Fleksibel dengan Biaya Transparan
-          </h2>
-          <p class="section-lead" data-i18n="pricing.subtitle">
-            Sesuaikan durasi dan layanan pengemudi sesuai agenda pribadi atau kebutuhan operasional perusahaan Anda.
-          </p>
-        </div>
-
-        <div class="pricing-grid reveal-item">
-          <article class="pricing-card">
-            <div class="pricing-head">
-              <p class="pricing-tier" data-i18n="pricing.p1Tier">Harian Mandiri</p>
-              <h3 class="pricing-name" data-i18n="pricing.p1Name">Paket Lepas Kunci 24 Jam</h3>
-              <div class="pricing-amount">
-                <span class="currency">Rp</span>
-                <span class="amount tabular-nums" data-i18n="pricing.p1Price">450.000</span>
-                <span class="period" data-i18n="pricing.perDay">/ hari</span>
-              </div>
-              <p class="pricing-summary" data-i18n="pricing.p1Summary">
-                Ideal untuk perjalanan pribadi, kunjungan keluarga, atau mobilitas harian dalam kota.
-              </p>
-            </div>
-            <ul class="pricing-features">
-              <li data-i18n="pricing.p1F1">Durasi penuh 24 jam per hari sewa</li>
-              <li data-i18n="pricing.p1F2">Unit city car atau MPV standar terawat</li>
-              <li data-i18n="pricing.p1F3">Asuransi All-Risk standar kendaraan</li>
-              <li data-i18n="pricing.p1F4">Gratis antar-jemput radius 10 km dari kantor</li>
-              <li data-i18n="pricing.p1F5">Dukungan darurat teknis 24 jam</li>
-            </ul>
-            <button
-              type="button"
-              class="btn btn-outline btn-full select-package-btn"
-              data-package="Paket Lepas Kunci 24 Jam"
-              data-i18n="pricing.selectBtn"
-            >
-              Pilih Paket Ini
-            </button>
-          </article>
-
-          <article class="pricing-card pricing-featured">
-            <div class="pricing-head">
-              <p class="pricing-tier tier-accent" data-i18n="pricing.p2Tier">Paling Diminati · Bisnis &amp; VIP</p>
-              <h3 class="pricing-name" data-i18n="pricing.p2Name">Paket Eksekutif + Pengemudi</h3>
-              <div class="pricing-amount">
-                <span class="currency">Rp</span>
-                <span class="amount tabular-nums" data-i18n="pricing.p2Price">1.050.000</span>
-                <span class="period" data-i18n="pricing.per12h">/ 12 jam</span>
-              </div>
-              <p class="pricing-summary" data-i18n="pricing.p2Summary">
-                Solusi tanpa repot menyetir untuk rapat eksekutif, tamu penting, maupun acara keluarga.
-              </p>
-            </div>
-            <ul class="pricing-features">
-              <li data-i18n="pricing.p2F1">Durasi layanan 12 jam termasuk pengemudi profesional</li>
-              <li data-i18n="pricing.p2F2">Pilihan MPV Eksekutif atau SUV 7 penumpang</li>
-              <li data-i18n="pricing.p2F3">Air mineral, tisu kabin, dan pengisi daya USB-C</li>
-              <li data-i18n="pricing.p2F4">Pengemudi komunikatif menguasai rute Jabodetabek</li>
-              <li data-i18n="pricing.p2F5">Garansi unit pengganti maksimal 90 menit</li>
-            </ul>
-            <button
-              type="button"
-              class="btn btn-primary btn-full select-package-btn"
-              data-package="Paket Eksekutif + Pengemudi"
-              data-i18n="pricing.selectBtn"
-            >
-              Pilih Paket Ini
-            </button>
-          </article>
-
-          <article class="pricing-card">
-            <div class="pricing-head">
-              <p class="pricing-tier" data-i18n="pricing.p3Tier">Kontrak Perusahaan</p>
-              <h3 class="pricing-name" data-i18n="pricing.p3Name">Paket Korporat Bulanan</h3>
-              <div class="pricing-amount">
-                <span class="currency">Rp</span>
-                <span class="amount tabular-nums" data-i18n="pricing.p3Price">9.800.000</span>
-                <span class="period" data-i18n="pricing.perMonth">/ bulan</span>
-              </div>
-              <p class="pricing-summary" data-i18n="pricing.p3Summary">
-                Efisiensi operasional jangka panjang tanpa beban depresiasi aset, pajak, dan servis rutin.
-              </p>
-            </div>
-            <ul class="pricing-features">
-              <li data-i18n="pricing.p3F1">Perawatan berkala &amp; ganti suku cadang ditanggung penuh</li>
-              <li data-i18n="pricing.p3F2">Unit pengganti otomatis saat jadwal servis</li>
-              <li data-i18n="pricing.p3F3">Penagihan invoice resmi + faktur pajak PPN</li>
-              <li data-i18n="pricing.p3F4">Opsi dedikasi pengemudi tetap (dedicated driver)</li>
-              <li data-i18n="pricing.p3F5">Manajer akun khusus untuk perusahaan Anda</li>
-            </ul>
-            <button
-              type="button"
-              class="btn btn-outline btn-full select-package-btn"
-              data-package="Paket Korporat Bulanan"
-              data-i18n="pricing.selectBtn"
-            >
-              Pilih Paket Ini
-            </button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. TESTIMONI (INTERACTIVE SLIDER) -->
-    <section id="testimoni" class="section section-surface">
-      <div class="container">
-        <div class="section-header-row reveal-item">
           <div>
-            <p class="section-index" data-i18n="testi.kicker">06. Ulasan Pelanggan</p>
-            <h2 class="section-title" data-i18n="testi.title">
-              Dipercaya Eksekutif Perusahaan dan Keluarga
-            </h2>
+            <div class="hero-stat-num tabular" data-i18n="stat_3_num">2 Opsi</div>
+            <div class="hero-stat-label" data-i18n="stat_3_label">Lepas kunci atau dengan sopir</div>
+          </div>
+          <div>
+            <div class="hero-stat-num tabular" data-i18n="stat_4_num">100% Mobil</div>
+            <div class="hero-stat-label" data-i18n="stat_4_label">Fokus perawatan armada roda empat</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG RENTAL & KEUNGGULAN BISNIS (Diagonal Deep Teal) -->
+    <section class="diag-to-teal" id="tentang-rental">
+      <div class="container">
+        <div class="about-grid reveal">
+          <div class="about-visual">
+            <div class="arch-frame about-arch-tall">
+              <img src="assets/images/06_airport_handover.webp" alt="Sedan gelap di bawah kanopi lengkung beton area kedatangan bandara" loading="lazy" width="760" height="1013" />
+            </div>
+            <div class="about-overlap-img">
+              <img src="assets/images/04_suv_touring.webp" alt="SUV touring di jalur pesisir berbukit" loading="lazy" width="840" height="630" />
+            </div>
           </div>
 
+          <div>
+            <span class="kicker kicker--light" data-i18n="about_kicker">Tentang Velora Drive</span>
+            <h2 class="section-title section-title--light" data-i18n="about_title">MOBIL SIAP PAKAI, KOMUNIKASI JELAS SEJAK AWAL</h2>
+            <p class="section-lead section-lead--light" data-i18n="about_lead">Velora Drive hadir sebagai layanan rental mobil contoh yang mengutamakan kebersihan kabin, ketepatan waktu serah terima, serta transparansi aturan sewa tanpa biaya tersembunyi.</p>
+
+            <div class="values-grid">
+              <div class="value-item">
+                <div class="value-item-num tabular">01</div>
+                <h3 data-i18n="val_1_title">Armada Mobil Terawat</h3>
+                <p data-i18n="val_1_desc">Servis berkala tercatat dengan fokus pada keselamatan berkendara dan kenyamanan ruang kabin.</p>
+              </div>
+              <div class="value-item">
+                <div class="value-item-num tabular">02</div>
+                <h3 data-i18n="val_2_title">Transparansi Tarif &amp; Aturan</h3>
+                <p data-i18n="val_2_desc">Rincian biaya sewa, deposit, dan kebijakan overtime dijelaskan di awal sebelum konfirmasi.</p>
+              </div>
+              <div class="value-item">
+                <div class="value-item-num tabular">03</div>
+                <h3 data-i18n="val_3_title">Tepat Waktu di Titik Temu</h3>
+                <p data-i18n="val_3_desc">Penjadwalan antar-jemput di bandara, hotel, atau rumah disinkronkan melalui WhatsApp.</p>
+              </div>
+              <div class="value-item">
+                <div class="value-item-num tabular">04</div>
+                <h3 data-i18n="val_4_title">Pendampingan Responsif</h3>
+                <p data-i18n="val_4_desc">Tim admin dan kontak bantuan jalan siap membantu pertanyaan maupun kendala teknis selama masa sewa.</p>
+              </div>
+            </div>
+
+            <p class="about-note" data-i18n="about_note">Catatan: Profil pengalaman, legalitas usaha, angka armada, serta jam operasional pada halaman ini merupakan data contoh untuk demo template.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KATALOG KENDARAAN (Diagonal back to Cream) -->
+    <section class="diag-to-cream" id="katalog-kendaraan">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <span class="kicker" data-i18n="fleet_kicker">Katalog Kendaraan</span>
+            <h2 class="section-title" data-i18n="fleet_title">PILIHAN ARMADA MOBIL (CONTOH)</h2>
+            <p class="section-lead" data-i18n="fleet_lead">Klik salah satu unit untuk menampilkan rincian spesifikasi, kapasitas, fitur kabin, dan estimasi tarif di panel detail di bawah.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter kategori mobil">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="filter_all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="city" aria-pressed="false" data-i18n="filter_city">City Car</button>
+            <button type="button" class="filter-btn" data-filter="mpv" aria-pressed="false" data-i18n="filter_mpv">MPV Keluarga</button>
+            <button type="button" class="filter-btn" data-filter="suv" aria-pressed="false" data-i18n="filter_suv">SUV</button>
+            <button type="button" class="filter-btn" data-filter="executive" aria-pressed="false" data-i18n="filter_executive">Eksekutif</button>
+          </div>
+        </div>
+
+        <div class="fleet-grid" id="fleet-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. DETAIL KENDARAAN -->
+    <section class="detail-section" id="detail-kendaraan">
+      <div class="container">
+        <div class="detail-panel reveal" id="detail-panel"></div>
+      </div>
+    </section>
+
+    <!-- 5. PAKET & HARGA SEWA (Diagonal Clay Band) -->
+    <section class="diag-to-clay" id="paket-sewa">
+      <div class="container reveal">
+        <span class="kicker" data-i18n="pkg_kicker">Paket &amp; Harga Sewa</span>
+        <h2 class="section-title" data-i18n="pkg_title">PILIHAN DURASI FLEKSIBEL (HARGA CONTOH)</h2>
+        <p class="section-lead" data-i18n="pkg_lead">Seluruh harga bersifat ilustratif untuk memudahkan perbandingan durasi sewa harian, mingguan, dan bulanan. Tidak ada pembayaran otomatis di website.</p>
+
+        <div class="packages-grid">
+          <article class="pkg-card">
+            <span class="pkg-kicker" data-i18n="pkg_1_tag">Fleksibel</span>
+            <h3 data-i18n="pkg_1_title">Paket Harian</h3>
+            <div class="pkg-price tabular" data-i18n="pkg_1_price">Mulai Rp350.000</div>
+            <p class="pkg-price-sub" data-i18n="pkg_1_sub">Per 24 jam · Lepas kunci / opsi sopir (contoh)</p>
+            <ul class="pkg-list">
+              <li data-i18n="pkg_1_l1">Cocok untuk agenda kerja singkat &amp; wisata kota</li>
+              <li data-i18n="pkg_1_l2">Pemeriksaan fisik dan kebersihan pra-berangkat</li>
+              <li data-i18n="pkg_1_l3">Opsi perpanjangan durasi dengan konfirmasi awal</li>
+              <li data-i18n="pkg_1_l4">Tersedia layanan antar-jemput bandara &amp; hotel</li>
+            </ul>
+            <a href="https://wa.me/6281234567890" class="btn btn--outline" target="_blank" rel="noopener noreferrer" data-wa-general data-i18n="pkg_cta">Minta Penawaran WhatsApp</a>
+          </article>
+
+          <article class="pkg-card pkg-card--featured">
+            <span class="pkg-kicker" data-i18n="pkg_2_tag">Paling Populer</span>
+            <h3 data-i18n="pkg_2_title">Paket Mingguan</h3>
+            <div class="pkg-price tabular" data-i18n="pkg_2_price">Mulai Rp2.100.000</div>
+            <p class="pkg-price-sub" data-i18n="pkg_2_sub">Per 7 hari · Hemat dibanding tarif harian (contoh)</p>
+            <ul class="pkg-list">
+              <li data-i18n="pkg_2_l1">Ideal untuk liburan panjang atau proyek luar kota</li>
+              <li data-i18n="pkg_2_l2">Prioritas penjadwalan perawatan berkala unit</li>
+              <li data-i18n="pkg_2_l3">Bantuan konsultasi rute &amp; titik serah terima</li>
+              <li data-i18n="pkg_2_l4">Ringkasan biaya jelas tanpa komponen tersembunyi</li>
+            </ul>
+            <a href="https://wa.me/6281234567890" class="btn btn--outline-light" target="_blank" rel="noopener noreferrer" data-wa-general data-i18n="pkg_cta">Minta Penawaran WhatsApp</a>
+          </article>
+
+          <article class="pkg-card">
+            <span class="pkg-kicker" data-i18n="pkg_3_tag">Korporat &amp; Pribadi</span>
+            <h3 data-i18n="pkg_3_title">Paket Bulanan</h3>
+            <div class="pkg-price tabular" data-i18n="pkg_3_price">Mulai Rp6.800.000</div>
+            <p class="pkg-price-sub" data-i18n="pkg_3_sub">Per 30 hari · Kontrak jelas &amp; terjadwal (contoh)</p>
+            <ul class="pkg-list">
+              <li data-i18n="pkg_3_l1">Cocok untuk mobilitas operasional perusahaan</li>
+              <li data-i18n="pkg_3_l2">Servis rutin terjadwal ditangani pihak rental</li>
+              <li data-i18n="pkg_3_l3">Opsi unit pengganti sesuai syarat kebijakan</li>
+              <li data-i18n="pkg_3_l4">Tersedia invoice resmi sesuai kebutuhan (contoh)</li>
+            </ul>
+            <a href="https://wa.me/6281234567890" class="btn btn--outline" target="_blank" rel="noopener noreferrer" data-wa-general data-i18n="pkg_cta">Minta Penawaran WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SYARAT PENYEWAAN & 7. LAYANAN ANTAR-JEMPUT -->
+    <section class="editorial-section">
+      <div class="container">
+        <div class="editorial-split">
+          <div id="syarat-penyewaan" class="reveal">
+            <span class="kicker" data-i18n="terms_kicker">Syarat Penyewaan</span>
+            <h2 class="section-title" data-i18n="terms_title">KETENTUAN UMUM PENYEWA</h2>
+            <p class="section-lead" data-i18n="terms_lead">Dokumen sederhana untuk menjaga keamanan bersama dan kelancaran proses serah terima unit mobil.</p>
+            <div class="rules-list">
+              <div class="rules-item">
+                <span class="rules-num tabular">01</span>
+                <div>
+                  <h3 data-i18n="term_1_t">Identitas &amp; SIM A Aktif</h3>
+                  <p data-i18n="term_1_d">Penyewa lepas kunci wajib menunjukkan e-KTP/Paspor asli serta SIM A yang masih berlaku saat serah terima.</p>
+                </div>
+              </div>
+              <div class="rules-item">
+                <span class="rules-num tabular">02</span>
+                <div>
+                  <h3 data-i18n="term_2_t">Usia Minimum &amp; Verifikasi</h3>
+                  <p data-i18n="term_2_d">Usia minimum contoh 21 tahun dengan satu dokumen pendukung (ID kerja, kartu pelajar, atau bukti reservasi).</p>
+                </div>
+              </div>
+              <div class="rules-item">
+                <span class="rules-num tabular">03</span>
+                <div>
+                  <h3 data-i18n="term_3_t">Deposit Jaminan (Contoh)</h3>
+                  <p data-i18n="term_3_d">Deposit ringan disesuaikan kelas mobil dan dikembalikan penuh setelah unit diperiksa tanpa kendala.</p>
+                </div>
+              </div>
+              <div class="rules-item">
+                <span class="rules-num tabular">04</span>
+                <div>
+                  <h3 data-i18n="term_4_t">Aturan Penggunaan Mobil</h3>
+                  <p data-i18n="term_4_d">Dilarang merokok di kabin, membawa muatan berlebih, atau memindahtangankan unit kepada pihak ketiga.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="layanan-antar-jemput" class="delivery-box reveal">
+            <div class="delivery-media">
+              <img src="assets/images/06_airport_handover.webp" alt="Penjemputan mobil di area kedatangan bandara" loading="lazy" width="760" height="1013" />
+            </div>
+            <span class="kicker" data-i18n="deliv_kicker">Layanan Antar-Jemput</span>
+            <h2 class="section-title" style="font-size: clamp(1.75rem, 2.8vw, 2.4rem)" data-i18n="deliv_title">ANTAR KE BANDARA, HOTEL &amp; STASIUN</h2>
+            <p class="section-lead" style="font-size:14px" data-i18n="deliv_lead">Hemat waktu tanpa perlu datang ke garasi. Jadwal serah terima mengikuti jam kedatangan Anda (estimasi biaya contoh).</p>
+            <table class="delivery-table">
+              <thead>
+                <tr>
+                  <th data-i18n="deliv_th_zone">Titik Penjemputan</th>
+                  <th data-i18n="deliv_th_fee">Estimasi Biaya (Contoh)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="deliv_z1">Pool Velora Drive (Ambil Sendiri)</td>
+                  <td data-i18n="deliv_f1">Gratis</td>
+                </tr>
+                <tr>
+                  <td data-i18n="deliv_z2">Area Pusat Kota &amp; Hotel (&lt; 10 km)</td>
+                  <td data-i18n="deliv_f2">Rp75.000</td>
+                </tr>
+                <tr>
+                  <td data-i18n="deliv_z3">Stasiun Kereta Utama / Terminal</td>
+                  <td data-i18n="deliv_f3">Rp100.000</td>
+                </tr>
+                <tr>
+                  <td data-i18n="deliv_z4">Bandara Internasional / Luar Ring</td>
+                  <td data-i18n="deliv_f4">Rp150.000</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="https://wa.me/6281234567890" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer" data-wa-general data-i18n="deliv_cta">Atur Jadwal Antar-Jemput</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PANDUAN PENYEWAAN -->
+    <section class="steps-section" id="panduan-penyewaan">
+      <div class="container reveal">
+        <span class="kicker kicker--light" data-i18n="guide_kicker">Panduan Penyewaan</span>
+        <h2 class="section-title section-title--light" data-i18n="guide_title">5 LANGKAH MUDAH SEWA MOBIL</h2>
+        <p class="section-lead section-lead--light" data-i18n="guide_lead">Alur transparan dari pemilihan unit hingga pengembalian kendaraan.</p>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <div class="step-num tabular">01</div>
+            <h3 data-i18n="step_1_t">Pilih Unit &amp; Tanggal</h3>
+            <p data-i18n="step_1_d">Tentukan kategori mobil, tanggal mulai, dan durasi sewa dari katalog.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num tabular">02</div>
+            <h3 data-i18n="step_2_t">Konfirmasi WhatsApp</h3>
+            <p data-i18n="step_2_d">Admin mengecek jadwal aktual serta mengirimkan rincian tarif final.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num tabular">03</div>
+            <h3 data-i18n="step_3_t">Verifikasi &amp; DP</h3>
+            <p data-i18n="step_3_d">Kirim dokumen identitas yang diperlukan dan selesaikan tanda jadi sesuai kesepakatan.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num tabular">04</div>
+            <h3 data-i18n="step_4_t">Serah Terima &amp; Cek</h3>
+            <p data-i18n="step_4_d">Pemeriksaan bersama kondisi bodi, ban, BBM, dan kelengkapan kabin.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num tabular">05</div>
+            <h3 data-i18n="step_5_t">Pengembalian Unit</h3>
+            <p data-i18n="step_5_d">Kembalikan mobil di lokasi yang disepakati dengan pencatatan akhir transparan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. ASURANSI & KEAMANAN + 10. AREA LAYANAN -->
+    <section class="safety-area-section">
+      <div class="container">
+        <div class="info-grid-two">
+          <div id="asuransi-keamanan" class="reveal">
+            <span class="kicker" data-i18n="safety_kicker">Asuransi &amp; Keamanan</span>
+            <h2 class="section-title" data-i18n="safety_title">PERLINDUNGAN &amp; PEMERIKSAAN STANDAR</h2>
+            <p class="section-lead" data-i18n="safety_lead">Setiap mobil melewati pemeriksaan rutin dan dilengkapi panduan tanggung jawab yang adil (ketentuan contoh).</p>
+            <div class="safety-list">
+              <div class="safety-card">
+                <h3 data-i18n="saf_1_t">Perlindungan Asuransi (Contoh)</h3>
+                <p data-i18n="saf_1_d">Armada dilindungi skema asuransi kendaraan dasar dengan ketentuan risiko sendiri yang diinformasikan di kontrak.</p>
+              </div>
+              <div class="safety-card">
+                <h3 data-i18n="saf_2_t">Inspeksi Pra-Berangkat</h3>
+                <p data-i18n="saf_2_d">Pengecekan tekanan ban, rem, wiper, cairan mesin, lampu, dan kebersihan interior sebelum kunci diserahkan.</p>
+              </div>
+              <div class="safety-card">
+                <h3 data-i18n="saf_3_t">Tanggung Jawab Penyewa</h3>
+                <p data-i18n="saf_3_d">Penyewa menjaga kelengkapan STNK/kunci serta melapor segera bila terjadi insiden di perjalanan.</p>
+              </div>
+              <div class="safety-card">
+                <h3 data-i18n="saf_4_t">Bantuan Darurat (Contoh 24 Jam)</h3>
+                <p data-i18n="saf_4_d">Nomor kontak khusus disediakan untuk panduan teknis, layanan derek rekanan, atau koordinasi unit pengganti.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="area-layanan" class="area-panel reveal">
+            <span class="kicker kicker--light" data-i18n="area_kicker">Area Layanan</span>
+            <h2 class="section-title section-title--light" style="font-size: clamp(1.85rem, 3vw, 2.6rem)" data-i18n="area_title">JANGKAUAN OPERASIONAL (CONTOH)</h2>
+            <p class="section-lead section-lead--light" style="font-size:14px" data-i18n="area_lead">Wilayah layanan dapat disesuaikan sepenuhnya dengan kota operasional bisnis Anda.</p>
+            <div class="area-zones">
+              <div class="area-zone-row">
+                <strong data-i18n="area_1_l">Zona Inti (Dalam Kota)</strong>
+                <span data-i18n="area_1_v">Jakarta Pusat, Selatan &amp; sekitarnya</span>
+              </div>
+              <div class="area-zone-row">
+                <strong data-i18n="area_2_l">Zona Bandara &amp; Transit</strong>
+                <span data-i18n="area_2_v">Soekarno-Hatta, Halim &amp; Stasiun Gambir</span>
+              </div>
+              <div class="area-zone-row">
+                <strong data-i18n="area_3_l">Zona Penyangga</strong>
+                <span data-i18n="area_3_v">Tangerang, Bekasi &amp; Depok</span>
+              </div>
+              <div class="area-zone-row">
+                <strong data-i18n="area_4_l">Rute Luar Kota</strong>
+                <span data-i18n="area_4_v">Bandung, Bogor, Puncak (sesuai konfirmasi)</span>
+              </div>
+              <div class="area-zone-row">
+                <strong data-i18n="area_5_l">Batas Jangkauan</strong>
+                <span data-i18n="area_5_v">Jalur beraspal layak &amp; konfirmasi awal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. GALERI ARMADA (LIGHTBOX) + 1 VIDEO EMBED -->
+    <section class="gallery-section" id="galeri-armada">
+      <div class="container reveal">
+        <span class="kicker" data-i18n="gal_kicker">Galeri Armada</span>
+        <h2 class="section-title" data-i18n="gal_title">DOKUMENTASI MOBIL &amp; INTERIOR</h2>
+        <p class="section-lead" data-i18n="gal_lead">Klik foto untuk memperbesar tampilan dalam mode Lightbox interaktif.</p>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+
+        <div class="video-block">
+          <div>
+            <span class="kicker" data-i18n="vid_kicker">Video Profil (Maks. 1 Embed)</span>
+            <h3 class="section-title" style="font-size: clamp(1.75rem, 2.8vw, 2.4rem)" data-i18n="vid_title">KENALI STANDAR SERAH TERIMA KAMI</h3>
+            <p class="section-lead" style="font-size:15px" data-i18n="vid_desc">Area video dimuat secara ringan (lazy facade) agar halaman tetap cepat dibuka di hosting maupun jaringan seluler. Ganti ID video YouTube di file konfigurasi untuk menampilkan profil armada asli Anda.</p>
+          </div>
+          <div class="video-shell" id="video-shell">
+            <button type="button" class="video-facade" id="video-facade" data-i18n-aria="vid_play_label" aria-label="Putar video profil contoh">
+              <img src="assets/images/01_hero_sedan.webp" alt="Pratinjau video profil Velora Drive" loading="lazy" width="1280" height="720" />
+              <span class="video-play-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                  <polygon points="8 5 19 12 8 19 8 5"></polygon>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI SLIDER -->
+    <section class="testimonials-section" id="testimoni">
+      <div class="container reveal">
+        <span class="kicker" data-i18n="testi_kicker">Testimoni Pelanggan (Contoh)</span>
+        <h2 class="section-title" data-i18n="testi_title">CERITA DARI PENGGUNA LAYANAN</h2>
+        <p class="section-lead" data-i18n="testi_note">Seluruh ulasan di bawah ini adalah contoh teks untuk keperluan demonstrasi template.</p>
+
+        <div class="slider-shell" aria-live="polite">
+          <blockquote class="slider-quote" id="slider-quote"></blockquote>
+          <div class="slider-author">
+            <strong id="slider-author"></strong>
+            <span id="slider-role"></span>
+          </div>
           <div class="slider-controls">
-            <button
-              type="button"
-              class="slider-btn"
-              id="testi-prev"
-              aria-label="Testimoni sebelumnya"
-              data-i18n-aria="testi.prevAria"
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="15 18 9 12 15 6" />
-              </svg>
-            </button>
-            <button
-              type="button"
-              class="slider-btn"
-              id="testi-next"
-              aria-label="Testimoni berikutnya"
-              data-i18n-aria="testi.nextAria"
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="9 18 15 12 9 6" />
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <div class="testimonial-viewport reveal-item" id="testimonial-viewport" role="region" aria-roledescription="carousel" aria-label="Testimoni pelanggan">
-          <div class="testimonial-track" id="testimonial-track">
-            <article class="testimonial-slide">
-              <p class="testimonial-quote" data-i18n="testi.t1Quote">
-                “Sebelumnya tim operasional kami sering kesulitan mengatur penjemputan tamu direksi dari Bandara Soekarno-Hatta yang mendadak. Sejak berlangganan paket eksekutif Sentosa Drive selama 14 bulan terakhir, pengemudi selalu tiba 20 menit lebih awal dengan kabin bersih dan dokumentasi tagihan yang rapi untuk bagian keuangan.”
-              </p>
-              <div class="testimonial-author">
-                <strong data-i18n="testi.t1Name">Hendra Wijaya</strong>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="testi.t1Role">Kepala Operasional Umum, PT Graha Mandiri Logistik</span>
-              </div>
-            </article>
-
-            <article class="testimonial-slide">
-              <p class="testimonial-quote" data-i18n="testi.t2Quote">
-                “Kami menyewa Zenix Hybrid lepas kunci selama 5 hari untuk perjalanan keluarga dari Jakarta ke Bandung. Proses verifikasi berkas selesai kurang dari dua jam, unit yang diantar ke rumah benar-benar wangi dan baru diservis, serta deposit dikembalikan utuh di hari yang sama saat mobil kembali.”
-              </p>
-              <div class="testimonial-author">
-                <strong data-i18n="testi.t2Name">Nadia Kusuma</strong>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="testi.t2Role">Arsitek Prinsipal, Studio Ruang Loka</span>
-              </div>
-            </article>
-
-            <article class="testimonial-slide">
-              <p class="testimonial-quote" data-i18n="testi.t3Quote">
-                “Kunjungan proyek ke kawasan industri Cikarang dan Karawang menuntut kendaraan yang tangguh dan tepat jadwal. Sentosa Drive menyediakan Fortuner terawat beserta pengemudi berbahasa Inggris untuk mendampingi mitra investor kami selama sepekan tanpa satu pun kendala.”
-              </p>
-              <div class="testimonial-author">
-                <strong data-i18n="testi.t3Name">Daniel Tanoto</strong>
-                <span aria-hidden="true">·</span>
-                <span data-i18n="testi.t3Role">Direktur Pengembangan Bisnis, Nusantara Energi Partners</span>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="slider-dots" id="testi-dots" role="tablist" aria-label="Pilih ulasan">
-          <button type="button" class="slider-dot is-active" data-slide="0" role="tab" aria-selected="true" aria-label="Ulasan 1"></button>
-          <button type="button" class="slider-dot" data-slide="1" role="tab" aria-selected="false" aria-label="Ulasan 2"></button>
-          <button type="button" class="slider-dot" data-slide="2" role="tab" aria-selected="false" aria-label="Ulasan 3"></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. FAQ (ACCORDION) -->
-    <section id="faq" class="section section-light">
-      <div class="container">
-        <div class="faq-layout">
-          <div class="faq-intro reveal-item">
-            <p class="section-index" data-i18n="faq.kicker">07. Pertanyaan Umum</p>
-            <h2 class="section-title" data-i18n="faq.title">
-              Informasi Penting Sebelum Anda Memesan
-            </h2>
-            <p class="section-lead" data-i18n="faq.lead">
-              Ketentuan sewa, jaminan asuransi, dan mekanisme pengantaran kami jelaskan secara terbuka agar tidak ada keraguan saat serah terima unit.
-            </p>
-            <a href="#kontak" class="btn btn-outline" data-i18n="faq.cta">Tanyakan Jadwal Khusus</a>
-          </div>
-
-          <div class="faq-accordion reveal-item" id="faq-accordion">
-            <div class="faq-item is-open">
-              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
-                <span data-i18n="faq.q1">Apa saja persyaratan menyewa mobil lepas kunci?</span>
-                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
+            <div class="slider-dots" id="slider-dots"></div>
+            <div class="slider-arrows">
+              <button type="button" class="icon-square-btn" id="slider-prev" data-i18n-aria="lb_prev" aria-label="Sebelumnya">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
                 </svg>
               </button>
-              <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
-                <div class="faq-panel-inner">
-                  <p data-i18n="faq.a1">
-                    Penyewa cukup menyiapkan foto e-KTP asli, SIM A yang masih berlaku, kartu identitas pegawai atau NPWP/KK sebagai verifikasi domisili, serta deposit jaminan yang dikembalikan penuh maksimal 1x24 jam setelah unit dicek kembali.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
-                <span data-i18n="faq.q2">Apakah harga sewa dengan pengemudi sudah termasuk BBM, tol, dan parkir?</span>
-                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
+              <button type="button" class="icon-square-btn" id="slider-next" data-i18n-aria="lb_next" aria-label="Berikutnya">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
                 </svg>
               </button>
-              <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
-                <div class="faq-panel-inner">
-                  <p data-i18n="faq.a2">
-                    Tarif dasar paket sudah mencakup unit kendaraan dan jasa pengemudi selama 12 jam. Biaya BBM, tol, parkir, serta akomodasi pengemudi jika menginap di luar kota disesuaikan pemakaian aktual atau dapat dipilih sebagai paket All-In sesuai rute Anda.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
-                <span data-i18n="faq.q3">Bagaimana perlindungan asuransi jika terjadi insiden di jalan?</span>
-                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
-              </button>
-              <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
-                <div class="faq-panel-inner">
-                  <p data-i18n="faq.a3">
-                    Seluruh armada dilindungi asuransi All-Risk komprehensif. Jika terjadi kerusakan tidak disengaja, penyewa hanya menanggung biaya risiko sendiri (own risk) per kejadian sesuai polis resmi tanpa perlu mengganti biaya perbaikan penuh.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
-                <span data-i18n="faq.q4">Apakah unit bisa diantar ke Bandara Soekarno-Hatta atau hotel?</span>
-                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
-              </button>
-              <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
-                <div class="faq-panel-inner">
-                  <p data-i18n="faq.a4">
-                    Ya. Kami melayani pengantaran dan penjemputan langsung di Terminal 1, 2, dan 3 Bandara Soekarno-Hatta, Bandara Halim Perdanakusuma, stasiun kereta cepat Whoosh Halim, serta hotel maupun kantor di seluruh Jabodetabek.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
-                <span data-i18n="faq.q5">Apakah Sentosa Drive melayani faktur pajak dan kontrak perusahaan?</span>
-                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9" />
-                </svg>
-              </button>
-              <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
-                <div class="faq-panel-inner">
-                  <p data-i18n="faq.a5">
-                    Tentu. Sebagai badan hukum resmi PT Sentosa Mobilitas Nusantara, kami menerbitkan invoice resmi, bukti potong PPh 23, serta faktur pajak e-Faktur untuk kebutuhan administrasi perusahaan dan instansi.
-                  </p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 9. KONTAK, FORMULIR PEMESANAN & GOOGLE MAPS -->
-    <section id="kontak" class="section section-surface">
+    <!-- FAQ ACCORDION -->
+    <section class="faq-section" id="faq">
       <div class="container">
-        <div class="section-header-row reveal-item">
+        <div class="faq-layout reveal">
           <div>
-            <p class="section-index" data-i18n="contact.kicker">08. Kontak dan Reservasi</p>
-            <h2 class="section-title" data-i18n="contact.title">
-              Cek Ketersediaan Unit dan Konsultasi Jadwal
-            </h2>
+            <span class="kicker" data-i18n="faq_kicker">FAQ</span>
+            <h2 class="section-title" data-i18n="faq_title">PERTANYAAN YANG SERING DIAJUKAN</h2>
+            <p class="section-lead" data-i18n="faq_lead">Jawaban singkat mengenai syarat, durasi, layanan antar-jemput, dan konfirmasi jadwal.</p>
           </div>
+          <div class="faq-list" id="faq-list"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- 12. KONTAK & GOOGLE MAPS -->
+    <section class="contact-section" id="kontak">
+      <div class="container reveal">
+        <span class="kicker" data-i18n="contact_kicker">Kontak &amp; Lokasi</span>
+        <h2 class="section-title" data-i18n="contact_title">HUBUNGI VELORA DRIVE</h2>
+        <p class="section-lead" data-i18n="contact_lead">Tim kami membantu pengecekan unit, estimasi rute, dan pertanyaan sewa melalui WhatsApp. Tidak ada transaksi otomatis di halaman ini.</p>
 
         <div class="contact-grid">
-          <!-- Contact / Inquiry Form with Full Validation -->
-          <div class="contact-form-card reveal-item">
-            <h3 class="form-card-title" data-i18n="contact.formTitle">Formulir Permintaan Unit</h3>
-            <p class="form-card-desc" data-i18n="contact.formDesc">
-              Isi detail kebutuhan sewa Anda. Tim reservasi kami merespons dalam 15 menit pada jam operasional 24 jam.
-            </p>
-
-            <form id="booking-form" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="input-name" class="form-label" data-i18n="contact.lblName">Nama Lengkap</label>
-                  <input
-                    type="text"
-                    id="input-name"
-                    name="name"
-                    class="form-control"
-                    autocomplete="name"
-                    placeholder="Contoh: Budi Santoso"
-                    data-i18n-placeholder="contact.phName"
-                    required
-                  />
-                  <span class="field-error" id="err-name" aria-live="polite"></span>
-                </div>
-
-                <div class="form-group">
-                  <label for="input-phone" class="form-label" data-i18n="contact.lblPhone">Nomor WhatsApp / Telepon</label>
-                  <input
-                    type="tel"
-                    id="input-phone"
-                    name="phone"
-                    class="form-control"
-                    autocomplete="tel"
-                    placeholder="Contoh: 081234567890"
-                    data-i18n-placeholder="contact.phPhone"
-                    required
-                  />
-                  <span class="field-error" id="err-phone" aria-live="polite"></span>
-                </div>
+          <div>
+            <div class="contact-info-list">
+              <div class="contact-row">
+                <div class="contact-row-label" data-i18n="c_wa_label">WhatsApp Reservasi (Contoh)</div>
+                <div class="contact-row-val tabular"><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-general>+62 812-3456-7890</a></div>
               </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="input-email" class="form-label" data-i18n="contact.lblEmail">Alamat Email</label>
-                  <input
-                    type="email"
-                    id="input-email"
-                    name="email"
-                    class="form-control"
-                    autocomplete="email"
-                    placeholder="nama@perusahaan.co.id"
-                    data-i18n-placeholder="contact.phEmail"
-                    required
-                  />
-                  <span class="field-error" id="err-email" aria-live="polite"></span>
-                </div>
-
-                <div class="form-group">
-                  <label for="input-unit" class="form-label" data-i18n="contact.lblUnit">Pilihan Unit atau Paket</label>
-                  <select id="input-unit" name="unit" class="form-control" required>
-                    <option value="" data-i18n="contact.optEmpty">-- Pilih Armada / Paket --</option>
-                    <option value="Zenix Hybrid & Luxury MPV" data-i18n="contact.opt1">Zenix Hybrid &amp; Luxury MPV</option>
-                    <option value="Fortuner & Pajero Sport" data-i18n="contact.opt2">Fortuner &amp; Pajero Sport (SUV)</option>
-                    <option value="Sedan Kota & Mobil Listrik EV" data-i18n="contact.opt3">Sedan Kota &amp; Mobil Listrik EV</option>
-                    <option value="Paket Lepas Kunci 24 Jam" data-i18n="contact.opt4">Paket Lepas Kunci 24 Jam</option>
-                    <option value="Paket Eksekutif + Pengemudi" data-i18n="contact.opt5">Paket Eksekutif + Pengemudi</option>
-                    <option value="Paket Korporat Bulanan" data-i18n="contact.opt6">Paket Korporat Bulanan</option>
-                  </select>
-                  <span class="field-error" id="err-unit" aria-live="polite"></span>
-                </div>
+              <div class="contact-row">
+                <div class="contact-row-label" data-i18n="c_email_label">Email Bisnis (Contoh)</div>
+                <div class="contact-row-val"><a href="mailto:halo@veloradrive-contoh.com">halo@veloradrive-contoh.com</a></div>
               </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="input-date" class="form-label" data-i18n="contact.lblDate">Tanggal Mulai Sewa</label>
-                  <input
-                    type="date"
-                    id="input-date"
-                    name="date"
-                    class="form-control"
-                    required
-                  />
-                  <span class="field-error" id="err-date" aria-live="polite"></span>
-                </div>
-
-                <div class="form-group">
-                  <label for="input-duration" class="form-label" data-i18n="contact.lblDuration">Durasi Sewa (Hari)</label>
-                  <input
-                    type="number"
-                    id="input-duration"
-                    name="duration"
-                    class="form-control tabular-nums"
-                    min="1"
-                    max="365"
-                    value="1"
-                    required
-                  />
-                  <span class="field-error" id="err-duration" aria-live="polite"></span>
-                </div>
+              <div class="contact-row">
+                <div class="contact-row-label" data-i18n="c_addr_label">Alamat Pool / Garasi (Contoh)</div>
+                <div class="contact-row-val" data-i18n="c_addr_val">Jl. Senopati Raya No. 48, Kebayoran Baru, Jakarta Selatan 12190</div>
               </div>
-
-              <div class="form-group">
-                <label for="input-notes" class="form-label" data-i18n="contact.lblNotes">Lokasi Jemput &amp; Catatan Tambahan</label>
-                <textarea
-                  id="input-notes"
-                  name="notes"
-                  class="form-control"
-                  rows="3"
-                  placeholder="Tuliskan lokasi pengantaran (misal: Terminal 3 Soetta / SCBD) atau kebutuhan khusus..."
-                  data-i18n-placeholder="contact.phNotes"
-                  required
-                ></textarea>
-                <span class="field-error" id="err-notes" aria-live="polite"></span>
-              </div>
-
-              <div class="form-submit-row">
-                <button type="submit" class="btn btn-primary btn-lg btn-full" data-i18n="contact.submitBtn">
-                  Kirim Permintaan Reservasi
-                </button>
-              </div>
-
-              <!-- Validation / Submission Result Feedback -->
-              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
-            </form>
-          </div>
-
-          <!-- Contact Info, Social Links & Google Maps -->
-          <div class="contact-info-col reveal-item">
-            <div class="contact-details-card">
-              <h3 class="info-card-title" data-i18n="contact.officeTitle">Kantor &amp; Pool Armada</h3>
-
-              <dl class="contact-dl">
-                <div class="contact-dl-row">
-                  <dt data-i18n="contact.addrLabel">Alamat Kantor</dt>
-                  <dd>Jl. Kemang Timur Raya No. 48, Jakarta Selatan 12730, Indonesia</dd>
-                </div>
-                <div class="contact-dl-row">
-                  <dt data-i18n="contact.waLabel">Hotline &amp; WhatsApp 24 Jam</dt>
-                  <dd class="tabular-nums">
-                    <a href="tel:+622155508420" class="contact-link">+62 21 5550 8420</a>
-                    <span aria-hidden="true">·</span>
-                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="contact-link">+62 812-3456-7890</a>
-                  </dd>
-                </div>
-                <div class="contact-dl-row">
-                  <dt data-i18n="contact.emailLabel">Email Resmi</dt>
-                  <dd><a href="mailto:reservasi@sentosadrive.id" class="contact-link">reservasi@sentosadrive.id</a></dd>
-                </div>
-                <div class="contact-dl-row">
-                  <dt data-i18n="contact.hoursLabel">Jam Operasional</dt>
-                  <dd data-i18n="contact.hoursVal">Senin – Minggu · 24 Jam (Reservasi &amp; Dukungan Darurat)</dd>
-                </div>
-              </dl>
-
-              <div class="social-row">
-                <span class="social-heading" data-i18n="contact.socialLabel">Media Sosial</span>
-                <div class="social-links">
-                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram Sentosa Drive">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                    </svg>
-                    <span>Instagram</span>
-                  </a>
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Sentosa Drive">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                      <rect x="2" y="9" width="4" height="12" />
-                      <circle cx="4" cy="4" r="2" />
-                    </svg>
-                    <span>LinkedIn</span>
-                  </a>
-                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook Sentosa Drive">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-                    </svg>
-                    <span>Facebook</span>
-                  </a>
-                </div>
+              <div class="contact-row">
+                <div class="contact-row-label" data-i18n="c_hours_label">Jam Operasional (Contoh)</div>
+                <div class="contact-row-val" data-i18n="c_hours_val">Setiap Hari, 06.00 – 22.00 WIB</div>
               </div>
             </div>
 
-            <!-- Google Maps Embed -->
-            <div class="map-card">
+            <div class="social-links">
+              <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <a href="https://maps.google.com/?q=Kebayoran+Baru+Jakarta+Selatan" target="_blank" rel="noopener noreferrer">Google Maps</a>
+            </div>
+
+            <div class="map-frame">
               <iframe
-                src="https://maps.google.com/maps?q=Kemang%20Timur%20Jakarta%20Selatan&t=&z=14&ie=UTF8&iwloc=&output=embed"
-                title="Peta lokasi Sentosa Drive Kemang Timur Jakarta Selatan"
-                data-i18n-title="contact.mapTitle"
+                title="Lokasi Pool Velora Drive (Contoh)"
+                src="https://www.google.com/maps?q=Kebayoran+Baru,+Jakarta+Selatan&output=embed"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
-              ></iframe>
+                allowfullscreen>
+              </iframe>
             </div>
+          </div>
+
+          <div class="form-card">
+            <h3 data-i18n="form_title">Formulir Pertanyaan via WhatsApp</h3>
+            <p class="form-card-sub" data-i18n="form_sub">Data divalidasi di browser lalu disusun menjadi pesan WhatsApp yang siap Anda kirim.</p>
+
+            <form id="inquiry-form" novalidate>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="inq-name" data-i18n="f_name">Nama Lengkap</label>
+                  <input type="text" id="inq-name" name="name" data-i18n-placeholder="f_name_ph" placeholder="Contoh: Budi Santoso" required />
+                  <span class="field-error" id="err-inq-name" hidden></span>
+                </div>
+                <div class="field">
+                  <label for="inq-phone" data-i18n="f_phone">Nomor WhatsApp</label>
+                  <input type="tel" id="inq-phone" name="phone" data-i18n-placeholder="f_phone_ph" placeholder="Contoh: 081234567890" required />
+                  <span class="field-error" id="err-inq-phone" hidden></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-car" data-i18n="f_car">Pilihan Unit Mobil</label>
+                <select id="inq-car" name="car" required></select>
+                <span class="field-error" id="err-inq-car" hidden></span>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="inq-date" data-i18n="f_date">Tanggal Rencana Pakai</label>
+                  <input type="date" id="inq-date" name="date" required />
+                  <span class="field-error" id="err-inq-date" hidden></span>
+                </div>
+                <div class="field">
+                  <label for="inq-days" data-i18n="f_days">Durasi (Hari)</label>
+                  <input type="number" id="inq-days" name="days" min="1" max="90" value="1" required />
+                  <span class="field-error" id="err-inq-days" hidden></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-note" data-i18n="f_note">Catatan / Rute (Opsional)</label>
+                <textarea id="inq-note" name="note" rows="3" data-i18n-placeholder="f_note_ph" placeholder="Misal: Antar ke bandara, butuh sopir, atau rute luar kota."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width:100%" data-i18n="f_submit">Kirim Pertanyaan ke WhatsApp</button>
+              <div class="form-feedback" id="form-feedback" hidden role="status"></div>
+            </form>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 10. FOOTER -->
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand-col">
-          <a href="#beranda" class="footer-wordmark">Sentosa Drive</a>
-          <p class="footer-tagline" data-i18n="footer.desc">
-            PT Sentosa Mobilitas Nusantara — Penyedia layanan sewa mobil eksekutif, keluarga, dan korporat dengan standar perawatan bersertifikat sejak 2016.
-          </p>
+        <div>
+          <a href="#beranda-rental" class="brand footer-brand">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M6 34V18C6 10.268 12.268 4 20 4C27.732 4 34 10.268 34 18V34" stroke="currentColor" stroke-width="2.4"/>
+              <path d="M13 15L20 29L27 15" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter"/>
+              <line x1="6" y1="34" x2="34" y2="34" stroke="#B87B5E" stroke-width="2.4"/>
+            </svg>
+            <span>Velora Drive</span>
+          </a>
+          <p class="footer-desc" data-i18n="footer_desc">Layanan rental mobil pilihan dengan armada terawat, opsi lepas kunci maupun sopir, serta standar serah terima tepat waktu.</p>
         </div>
 
-        <div class="footer-links-col">
-          <h3 class="footer-heading" data-i18n="footer.navTitle">Navigasi</h3>
-          <ul class="footer-list">
-            <li><a href="#tentang" data-i18n="nav.about">Tentang</a></li>
-            <li><a href="#armada" data-i18n="nav.fleet">Armada</a></li>
-            <li><a href="#keunggulan" data-i18n="nav.advantages">Keunggulan</a></li>
-            <li><a href="#galeri" data-i18n="nav.gallery">Galeri</a></li>
-            <li><a href="#harga" data-i18n="nav.pricing">Harga</a></li>
-            <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
-            <li><a href="#kontak" data-i18n="nav.contact">Kontak</a></li>
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_title">Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#tentang-rental" data-i18n="nav_about">Tentang</a></li>
+            <li><a href="#katalog-kendaraan" data-i18n="nav_fleet">Armada</a></li>
+            <li><a href="#paket-sewa" data-i18n="nav_packages">Paket</a></li>
+            <li><a href="#panduan-penyewaan" data-i18n="nav_guide">Panduan</a></li>
+            <li><a href="#galeri-armada" data-i18n="nav_gallery">Galeri</a></li>
           </ul>
         </div>
 
-        <div class="footer-links-col">
-          <h3 class="footer-heading" data-i18n="footer.areaTitle">Area Layanan</h3>
-          <ul class="footer-list">
-            <li data-i18n="footer.area1">Jakarta Pusat, Selatan &amp; Barat</li>
-            <li data-i18n="footer.area2">Bandara Soekarno-Hatta &amp; Halim</li>
-            <li data-i18n="footer.area3">Tangerang, BSD &amp; Bekasi</li>
-            <li data-i18n="footer.area4">Perjalanan Dinas Bandung &amp; Luar Kota</li>
+        <div class="footer-col">
+          <h4 data-i18n="footer_info_title">Informasi</h4>
+          <ul class="footer-links">
+            <li><a href="#syarat-penyewaan" data-i18n="footer_terms">Syarat Penyewaan</a></li>
+            <li><a href="#layanan-antar-jemput" data-i18n="footer_delivery">Antar-Jemput</a></li>
+            <li><a href="#asuransi-keamanan" data-i18n="footer_safety">Asuransi &amp; Keamanan</a></li>
+            <li><a href="#area-layanan" data-i18n="footer_area">Area Layanan</a></li>
+            <li><a href="#faq" data-i18n="footer_faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact_title">Kontak (Contoh)</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-wa-general>+62 812-3456-7890</a></li>
+            <li><a href="mailto:halo@veloradrive-contoh.com">halo@veloradrive-contoh.com</a></li>
+            <li data-i18n="c_addr_val">Jl. Senopati Raya No. 48, Kebayoran Baru, Jakarta Selatan 12190</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p class="copyright" data-i18n="footer.copy">
-          &copy; 2026 Sentosa Drive · PT Sentosa Mobilitas Nusantara. Seluruh hak dilindungi.
-        </p>
-        <div class="footer-legal">
-          <a href="#faq" data-i18n="footer.terms">Ketentuan Sewa</a>
-          <span aria-hidden="true">·</span>
-          <a href="#kontak" data-i18n="footer.support">Bantuan 24 Jam</a>
-        </div>
+        <p data-i18n="footer_copy">© 2026 Velora Drive. Seluruh harga, testimoni, dan identitas kontak adalah contoh demo.</p>
+        <button type="button" class="back-to-top" id="back-to-top">
+          <span data-i18n="back_top">Ke Atas</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </button>
       </div>
     </div>
   </footer>
 
-  <!-- Interactive Lightbox Modal -->
-  <div
-    class="lightbox"
-    id="gallery-lightbox"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="lightbox-caption"
-    hidden
-  >
-    <div class="lightbox-backdrop" data-lightbox-close></div>
-    <div class="lightbox-dialog">
-      <div class="lightbox-topbar">
-        <span class="lightbox-counter tabular-nums" id="lightbox-counter">1 / 4</span>
-        <button
-          type="button"
-          class="lightbox-close"
-          id="lightbox-close"
-          aria-label="Tutup galeri"
-          data-i18n-aria="gallery.closeAria"
-        >
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/6281234567890" class="wa-float" target="_blank" rel="noopener noreferrer" data-wa-general aria-label="Chat WhatsApp Velora Drive">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="wa-float-label" data-i18n="wa_float">WhatsApp</span>
+  </a>
+
+  <!-- Interactive Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Galeri Foto">
+    <div class="lightbox-inner">
+      <div class="lightbox-top">
+        <span class="tabular" id="lb-counter">1 / 6</span>
+        <button type="button" class="lightbox-close" id="lb-close" data-i18n-aria="lb_close" aria-label="Tutup">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
         </button>
       </div>
-
       <div class="lightbox-stage">
-        <button
-          type="button"
-          class="lightbox-nav lightbox-prev"
-          id="lightbox-prev"
-          aria-label="Foto sebelumnya"
-          data-i18n-aria="gallery.prevAria"
-        >
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <polyline points="15 18 9 12 15 6" />
+        <button type="button" class="lightbox-arrow" id="lb-prev" data-i18n-aria="lb_prev" aria-label="Sebelumnya">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
           </svg>
         </button>
-
-        <div class="lightbox-image-wrap">
-          <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+        <div class="lightbox-img-wrap">
+          <img id="lb-img" src="assets/images/01_hero_sedan.webp" alt="Pratinjau armada" />
         </div>
-
-        <button
-          type="button"
-          class="lightbox-nav lightbox-next"
-          id="lightbox-next"
-          aria-label="Foto berikutnya"
-          data-i18n-aria="gallery.nextAria"
-        >
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <polyline points="9 18 15 12 9 6" />
+        <button type="button" class="lightbox-arrow" id="lb-next" data-i18n-aria="lb_next" aria-label="Berikutnya">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
           </svg>
         </button>
       </div>
-
-      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <p class="lightbox-caption" id="lb-caption"></p>
     </div>
   </div>
 
-  <!-- Floating Utilities: Back to Top + WhatsApp Floating Button -->
-  <div class="floating-controls">
-    <button
-      type="button"
-      class="back-to-top"
-      id="back-to-top"
-      aria-label="Kembali ke atas"
-      data-i18n-aria="a11y.backToTop"
-    >
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <polyline points="18 15 12 9 6 15" />
-      </svg>
-    </button>
-
-    <a
-      href="https://wa.me/6281234567890?text=Halo%20Sentosa%20Drive%2C%20saya%20ingin%20menanyakan%20ketersediaan%20mobil%20sewa."
-      target="_blank"
-      rel="noopener noreferrer"
-      class="whatsapp-float"
-      aria-label="Hubungi WhatsApp Sentosa Drive"
-      data-i18n-aria="a11y.waFloat"
-    >
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-      </svg>
-      <span class="wa-label" data-i18n="a11y.waLabel">WhatsApp</span>
-    </a>
-  </div>
-
-  <script src="./js/main.min.js" defer></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>

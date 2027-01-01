@@ -990,3 +990,26 @@ tr:last-child td { border-bottom: 0; }
 @media (prefers-reduced-motion: reduce) {
   .reveal-item, .reveal-item.visible { opacity: 1 !important; transform: none !important; }
 }
+
+
+/* Mobile header cleanup: keep the menu trigger visible and move utility actions into the drawer. */
+@media (max-width: 767px) {
+  .site-header .header-actions [data-open-search],
+  .site-header .header-actions [data-lang-toggle],
+  .site-header .header-actions [data-theme-toggle],
+  .site-header .header-actions .header-admin-btn,
+  .site-header .header-actions .header-cta {
+    display: none !important;
+  }
+  .site-header .header-actions .mobile-toggle {
+    display: inline-flex !important;
+    flex: 0 0 auto;
+  }
+  .site-header .header-inner {
+    min-width: 0;
+  }
+  .site-header .header-actions {
+    min-width: 0;
+    flex: 0 0 auto;
+  }
+}

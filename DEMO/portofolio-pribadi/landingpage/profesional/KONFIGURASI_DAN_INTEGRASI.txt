@@ -1,0 +1,19 @@
+KONFIGURASI DAN INTEGRASI — NARA WICAKSANA
+===========================================
+
+1. WHATSAPP & EMAIL
+   Cari `6281234567890` dan `halo@contoh-narawicaksana.id` pada `index.html`
+   serta `assets/js/script.js`, lalu ganti dengan kontak resmi Anda.
+   Tombol WhatsApp melayang di kanan bawah juga otomatis menggunakan nomor tersebut.
+
+2. PETA LOKASI
+   Perbarui parameter `bbox` dan `marker` pada iframe OpenStreetMap serta tautan
+   Google Maps di `index.html` sesuai alamat studio atau domisili Anda.
+
+3. VIDEO YOUTUBE
+   Ganti atribut `data-youtube-id` pada 2 kartu video di `index.html`.
+   Skrip YouTube baru dimuat setelah pengunjung menekan tombol putar.
+
+4. FORMULIR KONTAK
+   Formulir memvalidasi nama, nomor WhatsApp, dan ringkasan kebutuhan proyek di
+   sisi browser, lalu menyusun pesan siap kirim ke WhatsApp beserta tombol salin teks.

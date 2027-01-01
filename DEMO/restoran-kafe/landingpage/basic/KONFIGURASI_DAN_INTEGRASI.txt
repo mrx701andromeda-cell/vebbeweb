@@ -1,0 +1,36 @@
+KONFIGURASI & INTEGRASI — SAJI RONA
+====================================
+
+1. Integrasi WhatsApp
+---------------------
+- Buka `assets/js/script.js`, ubah konstanta di baris atas:
+    var WA_NUMBER = '6281234567890';
+  Format: kode negara + nomor tanpa tanda "+", spasi, atau strip (contoh: `6281298765432`).
+- Perbarui juga tautan `href="https://wa.me/6281234567890..."` pada `#direct-wa-link` dan `#dish-wa-link` di `index.html` sebagai nilai cadangan sebelum JavaScript aktif.
+
+2. Integrasi Google Maps
+------------------------
+- Demo saat ini menggunakan embed OpenStreetMap ringan agar dapat tampil langsung tanpa kunci API.
+- Untuk memasang Google Maps lokasi asli restoran:
+  1. Buka Google Maps -> cari lokasi restoran Anda.
+  2. Klik "Bagikan" -> tab "Sematkan peta" -> salin URL di dalam atribut `src="..."`.
+  3. Ganti nilai `src` pada tag `<iframe>` di dalam `.vault-map` pada `index.html`.
+  4. Perbarui teks `map_caption` di `index.html` dan kamus `i18n` (`script.js`).
+
+3. Konfigurasi Domain, Canonical, Open Graph & Sitemap
+------------------------------------------------------
+Ganti domain placeholder `https://contoh-sajirona.co.id/` pada file berikut:
+- `index.html` (`<link rel="canonical">`, `og:url`, dan ubah `og:image` ke URL lengkap domain Anda)
+- `robots.txt` (baris `Sitemap:`)
+- `sitemap.xml` (tag `<loc>` dan `<lastmod>`)
+
+4. Tautan Media Sosial
+----------------------
+Ganti tautan placeholder berikut di `index.html`:
+- `https://instagram.com/sajirona.contoh`
+- `https://tiktok.com/@sajirona.contoh`
+
+5. Hosting & SSL/HTTPS
+----------------------
+- Website ini 100% statis sehingga dapat diunggah ke cPanel/Apache/Nginx, Netlify, Vercel, atau Cloudflare Pages tanpa pengaturan database atau server Node.js.
+- Aktifkan SSL/HTTPS dari penyedia hosting Anda agar tautan kanonik dan formulir WhatsApp berjalan aman.

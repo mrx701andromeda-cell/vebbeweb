@@ -1,0 +1,13 @@
+CHECKLIST SEBELUM PUBLIKASI — CERAH LAUNDRY
+===========================================
+
+[ ] Ganti semua teks contoh "(Contoh)" / "Demo" dengan data usaha asli
+[ ] Perbarui nomor WhatsApp di index.html & assets/js/script.js
+[ ] Verifikasi tarif kiloan, satuan, sepatu, minimal order, dan ongkir zona
+[ ] Hapus pita pemberitahuan demo (`.demo-ribbon`) bila sudah memakai data asli
+[ ] Ganti kode promo `CERAHBARU15` dan `SEPATU2PASANG` sesuai program aktif
+[ ] Pastikan ulasan pelanggan sudah memakai testimoni asli atas izin pelanggan
+[ ] Ganti tautan Google Maps dan alamat lengkap gerai
+[ ] Perbarui robots.txt & sitemap.xml ke domain asli Anda
+[ ] Uji tampilan di HP, tablet, dan desktop setelah unggah ke hosting
+[ ] Pastikan gambar WebP termuat dengan cepat dan tombol WhatsApp menuju nomor benar

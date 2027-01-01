@@ -1,0 +1,6 @@
+KONFIGURASI & INTEGRASI
+=======================
+- WhatsApp: tautan resmi `https://wa.me/<NOMOR>?text=<PESAN>`.
+- Video Eksternal (maks. 2 slot): ganti `href` pada kartu Video 01 & Video 02 di `index.html` dengan URL YouTube/Vimeo pemilik kos.
+- Peta: memakai embed OpenStreetMap tanpa API key; dapat diganti Google Maps embed resmi klien.
+- SEO: meta title/description, Open Graph, canonical placeholder, `robots.txt`, `sitemap.xml`, `favicon.svg`, dan Schema.org `LodgingBusiness`.

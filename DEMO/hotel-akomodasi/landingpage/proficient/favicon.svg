@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="12" fill="#14201B"/>
-  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="#B68D55" stroke-width="1.5"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="600" fill="#F8F9F8" letter-spacing="1">PA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="18" fill="#3B1217"/>
+  <path d="M16 46C16 32.5 23.2 19 32 14C40.8 19 48 32.5 48 46" stroke="#D0B27A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22.5 46C22.5 36.2 26.8 26.4 32 22.5C37.2 26.4 41.5 36.2 41.5 46" stroke="#F6F0E4" stroke-width="1.6" stroke-linecap="round" opacity="0.88"/>
+  <path d="M32 22.5V48" stroke="#D0B27A" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="32" cy="14" r="2.2" fill="#D0B27A"/>
+  <path d="M12 46H52" stroke="#D0B27A" stroke-width="1.8" stroke-linecap="round"/>
 </svg>

@@ -1,0 +1,34 @@
+================================================================================
+KONFIGURASI DAN INTEGRASI — NAVA HABITAT (PROPERTI)
+================================================================================
+
+1. NOMOR WHATSAPP PEMASARAN
+--------------------------------------------------------------------------------
+Buka assets/js/script.js, ubah nilai pada bagian paling atas:
+  const CONFIG = {
+    whatsappNumber: '6281234567890', // Gunakan format kode negara tanpa "+"
+    ...
+  };
+Perbarui juga atribut href="https://wa.me/6281234567890..." pada:
+- Bagian #kontak di index.html
+- Tombol mengambang (.nh-wa-btn) di index.html
+
+2. VIDEO YOUTUBE (MAKSIMAL 1 EMBED)
+--------------------------------------------------------------------------------
+Buka assets/js/script.js, ubah:
+  youtubeVideoId: 'M7lc1UVf-VE'
+dengan 11 karakter ID video YouTube Anda (misal dari URL
+https://www.youtube.com/watch?v=ABC123xyz45 -> ambil ABC123xyz45).
+
+3. GOOGLE MAPS
+--------------------------------------------------------------------------------
+Buka index.html pada bagian #lokasi-akses, cari tag <iframe> di dalam
+.nh-map-frame, lalu ganti nilai src dengan link Embed Google Maps lokasi
+marketing gallery / proyek Anda:
+- Buka Google Maps -> pilih lokasi -> Bagikan -> Sematkan peta -> Salin URL src.
+
+4. SEO, CANONICAL, SITEMAP & ROBOTS
+--------------------------------------------------------------------------------
+Ganti seluruh kemunculan "https://domain-properti-anda.com/" dengan domain resmi
+Anda yang sudah aktif SSL/HTTPS pada index.html, sitemap.xml, dan robots.txt.
+Setelah online, daftarkan sitemap.xml di Google Search Console.

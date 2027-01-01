@@ -1,228 +1,834 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Segara Residence – Hotel & Penginapan di Kuta, Bali</title>
-<meta name="description" content="Segara Residence: hotel nyaman dekat pantai Kuta, Bali. Kamar bersih, kolam renang, sarapan, dan layanan ramah. Pesan langsung via WhatsApp.">
-<meta name="theme-color" content="#0E3B3F">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Segara Residence – Hotel & Penginapan di Kuta, Bali">
-<meta property="og:description" content="Kamar nyaman, kolam renang, dan sarapan dekat pantai Kuta. Pesan langsung via WhatsApp.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80">
-<meta property="og:locale" content="id_ID">
-<meta property="og:locale:alternate" content="en_US">
-<link rel="canonical" href="https://www.contoh-domain.com/">
-<meta name="robots" content="index, follow">
-<meta property="og:url" content="https://www.contoh-domain.com/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Hotel",
-  "name": "Segara Residence",
-  "description": "Hotel nyaman dekat pantai Kuta, Bali dengan kolam renang, sarapan, dan layanan ramah.",
-  "url": "https://www.contoh-domain.com/",
-  "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
-  "telephone": "+6281200000000",
-  "email": "reservasi@segararesidence.example",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Pantai Kuta No. 88",
-    "addressLocality": "Kuta",
-    "addressRegion": "Bali",
-    "postalCode": "80361",
-    "addressCountry": "ID"
-  },
-  "checkinTime": "14:00",
-  "checkoutTime": "12:00",
-  "amenityFeature": [
-    {"@type": "LocationFeatureSpecification", "name": "Swimming pool", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Breakfast", "value": true}
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niskala House — Hotel Butik &amp; Akomodasi Tenang</title>
+  <meta name="description" content="Niskala House adalah hotel butik dan akomodasi bergaya monokrom kontemporer dengan kolam refleksi, kamar suite tenang, restoran Niskala Kitchen, dan ruang relaksasi (data demo contoh)." />
+  <link rel="canonical" href="https://contoh-domain-hotel.com/" />
+  <meta property="og:title" content="Niskala House — Hotel Butik &amp; Akomodasi Tenang" />
+  <meta property="og:description" content="Pengalaman menginap tenang dalam arsitektur kontemporer. Cek kamar, fasilitas, dan reservasi langsung melalui WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
+  <a href="#beranda-hotel" class="skip-link" data-i18n="skip">Langsung ke konten utama</a>
 
-<header class="site-header" id="top">
-  <div class="wrap bar">
-    <a href="#beranda" class="brand" aria-label="Segara Residence">
-      <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><path d="M12 40c7-8 13-8 20 0s13 8 20 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M12 27c7-8 13-8 20 0s13 8 20 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity=".6"/></svg>
-      <span>Segara Residence</span>
-    </a>
-    <nav id="nav" class="nav" aria-label="Navigasi utama" data-i18n-attr="aria-label:nav_label">
-      <a href="#tentang" data-i18n="nav_about">Tentang</a>
-      <a href="#kamar" data-i18n="nav_rooms">Kamar</a>
-      <a href="#keunggulan" data-i18n="nav_why">Keunggulan</a>
-      <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
-      <a href="#kontak" data-i18n="nav_contact">Kontak</a>
-      <div class="lang" role="group" aria-label="Bahasa / Language">
-        <button type="button" data-lang="id" class="is-on" aria-pressed="true">ID</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-    </nav>
-    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-attr="aria-label:menu_btn"><span></span><span></span><span></span></button>
-  </div>
-</header>
+  <!-- HEADER: 3 Zona Bersih · Maks. 5 Menu + Pengalih Bahasa ID/EN -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="#beranda-hotel" class="brand" aria-label="Niskala House — kembali ke atas">
+        <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+          <polygon points="2,2 30,2 38,10 38,38 10,38 2,30" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 29V11L28 29V11" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+          <circle cx="29" cy="29" r="1.6" fill="#8ec2ee"/>
+        </svg>
+        <span>Niskala House</span>
+      </a>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="beranda">
-  <img class="hero-img" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80" alt="Kolam renang hotel dengan kursi santai di bawah langit cerah" data-i18n-alt="alt_hero" fetchpriority="high" decoding="async">
-  <div class="hero-shade"></div>
-  <div class="wrap hero-body">
-    <p class="hero-kicker" data-i18n="hero_kicker">Kuta, Bali · 5 menit dari pantai</p>
-    <h1 data-i18n="hero_title">Menginap tenang, sepelemparan batu dari ombak Kuta</h1>
-    <p class="hero-sub" data-i18n="hero_desc">Kamar bersih, kolam renang, dan sarapan hangat dengan pelayanan khas Bali. Pesan langsung tanpa perantara.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="https://wa.me/6281200000000?text=Halo%20Segara%20Residence%2C%20saya%20ingin%20memesan%20kamar." target="_blank" rel="noopener" data-wa data-i18n="cta_book">Pesan via WhatsApp</a>
-      <a class="btn btn-ghost" href="#kamar" data-i18n="cta_rooms">Lihat kamar</a>
-    </div>
-  </div>
-</section>
+      <nav class="main-nav" aria-label="Navigasi utama" data-i18n-aria="nav.aria">
+        <a href="#tentang-hotel" class="nav-link" data-i18n="nav.properti">Properti</a>
+        <a href="#tipe-kamar" class="nav-link" data-i18n="nav.kamar">Kamar</a>
+        <a href="#fasilitas-hotel" class="nav-link" data-i18n="nav.fasilitas">Fasilitas</a>
+        <a href="#galeri" class="nav-link" data-i18n="nav.galeri">Galeri</a>
+        <a href="#kontak" class="nav-link" data-i18n="nav.kontak">Kontak</a>
+      </nav>
 
-<!-- TENTANG -->
-<section class="section" id="tentang">
-  <div class="wrap split">
-    <figure class="photo reveal">
-      <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1100&q=80" alt="Bangunan hotel dengan balkon dan taman tropis" data-i18n-alt="alt_about" loading="lazy" decoding="async">
-    </figure>
-    <div class="reveal">
-      <h2 data-i18n="about_title">Penginapan keluarga yang dikelola dengan hati</h2>
-      <p data-i18n="about_p1">Segara Residence berdiri sejak 2012 sebagai penginapan kecil milik keluarga di Kuta. Kami menjaga jumlah kamar tetap terbatas agar setiap tamu dilayani dengan perhatian.</p>
-      <p data-i18n="about_p2">Dari tamu yang datang untuk berselancar hingga keluarga yang berlibur panjang, kami ingin Anda pulang dengan tidur yang cukup dan cerita yang baik.</p>
-      <dl class="facts">
-        <div><dt>24</dt><dd data-i18n="fact_rooms">kamar</dd></div>
-        <div><dt>5 min</dt><dd data-i18n="fact_beach">ke pantai</dd></div>
-        <div><dt>14 th</dt><dd data-i18n="fact_years">melayani tamu</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<!-- KAMAR / LAYANAN -->
-<section class="section tint" id="kamar">
-  <div class="wrap">
-    <div class="head reveal">
-      <h2 data-i18n="rooms_title">Kamar dan fasilitas</h2>
-      <p data-i18n="rooms_lead">Pilih tipe kamar yang sesuai dengan rombongan Anda. Hubungi kami untuk tarif terbaru dan ketersediaan.</p>
-    </div>
-    <div class="split rooms">
-      <figure class="photo reveal">
-        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1100&q=80" alt="Kamar hotel dengan tempat tidur besar dan linen putih" data-i18n-alt="alt_rooms" loading="lazy" decoding="async">
-      </figure>
-      <div class="room-list">
-        <article class="room reveal">
-          <h3 data-i18n="room1_t">Deluxe Room</h3>
-          <p data-i18n="room1_d">Kamar 28 m² untuk 2 tamu dengan AC, TV, dan balkon menghadap taman.</p>
-        </article>
-        <article class="room reveal">
-          <h3 data-i18n="room2_t">Family Suite</h3>
-          <p data-i18n="room2_d">Dua tempat tidur dan ruang duduk untuk hingga 4 tamu. Cocok untuk keluarga.</p>
-        </article>
-        <article class="room reveal">
-          <h3 data-i18n="room3_t">Pool Villa</h3>
-          <p data-i18n="room3_d">Akses langsung ke kolam renang pribadi, dapur kecil, dan area makan terbuka.</p>
-        </article>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#kontak" class="btn btn-accent header-cta" data-i18n="nav.cta">Reservasi</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="15" y2="17"/>
+          </svg>
+        </button>
       </div>
     </div>
-    <ul class="amenities reveal">
-      <li data-i18n="am1">Kolam renang</li>
-      <li data-i18n="am2">Sarapan harian</li>
-      <li data-i18n="am3">Wi-Fi cepat</li>
-      <li data-i18n="am4">Antar-jemput bandara</li>
-      <li data-i18n="am5">Resepsionis 24 jam</li>
-      <li data-i18n="am6">Sewa motor &amp; tur</li>
+  </header>
+
+  <nav id="mobile-menu" class="mobile-menu" data-mobile-menu aria-hidden="true" aria-label="Navigasi seluler">
+    <ul>
+      <li><a href="#tentang-hotel" class="mobile-link"><span data-i18n="nav.properti">Properti</span><span>01</span></a></li>
+      <li><a href="#tipe-kamar" class="mobile-link"><span data-i18n="nav.kamar">Kamar</span><span>02</span></a></li>
+      <li><a href="#fasilitas-hotel" class="mobile-link"><span data-i18n="nav.fasilitas">Fasilitas</span><span>03</span></a></li>
+      <li><a href="#galeri" class="mobile-link"><span data-i18n="nav.galeri">Galeri</span><span>04</span></a></li>
+      <li><a href="#kontak" class="mobile-link"><span data-i18n="nav.kontak">Kontak</span><span>05</span></a></li>
     </ul>
-  </div>
-</section>
+    <a href="#kontak" class="btn btn-accent" style="width:100%" data-close-menu data-i18n="nav.cta">Reservasi</a>
+  </nav>
 
-<!-- KEUNGGULAN -->
-<section class="section" id="keunggulan">
-  <div class="wrap split flip">
-    <div class="reveal">
-      <h2 data-i18n="why_title">Alasan tamu kembali menginap</h2>
-      <ul class="why">
-        <li><h3 data-i18n="why1_t">Lokasi strategis</h3><p data-i18n="why1_d">Jalan kaki ke pantai, kafe, dan pusat oleh-oleh Kuta.</p></li>
-        <li><h3 data-i18n="why2_t">Harga langsung, jelas</h3><p data-i18n="why2_d">Tanpa biaya tersembunyi. Pesan lewat WhatsApp dan dapatkan konfirmasi cepat.</p></li>
-        <li><h3 data-i18n="why3_t">Bersih dan tenang</h3><p data-i18n="why3_d">Kamar dibersihkan setiap hari, dengan jam tenang mulai pukul 22.00.</p></li>
-        <li><h3 data-i18n="why4_t">Staf ramah, dua bahasa</h3><p data-i18n="why4_d">Tim kami melayani dalam bahasa Indonesia dan Inggris.</p></li>
-      </ul>
-    </div>
-    <figure class="photo reveal">
-      <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1100&q=80" alt="Kolam renang resort dikelilingi pepohonan tropis" data-i18n-alt="alt_why" loading="lazy" decoding="async">
-    </figure>
-  </div>
-</section>
+  <main>
+    <!-- 01. BERANDA HOTEL -->
+    <section id="beranda-hotel" class="hero">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span data-i18n="hero.loc">Ubud, Bali (contoh lokasi)</span>
+          <span data-i18n="hero.sheet">CHECK-IN 14:00 · CHECK-OUT 12:00 WITA</span>
+        </div>
 
-<!-- GALERI -->
-<section class="section tint" id="galeri">
-  <div class="wrap">
-    <div class="head reveal">
-      <h2 data-i18n="gal_title">Galeri</h2>
-      <p data-i18n="gal_lead">Sekilas suasana kamar, kolam, dan area bersantai kami.</p>
-    </div>
-    <div class="gallery reveal">
-      <figure class="g1"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Kolam renang dan kursi santai" data-i18n-alt="alt_g1" loading="lazy" decoding="async"></figure>
-      <figure><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=700&q=80" alt="Kolam renang dengan pohon kelapa" data-i18n-alt="alt_g2" loading="lazy" decoding="async"></figure>
-      <figure><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=80" alt="Kamar hotel dengan pencahayaan hangat" data-i18n-alt="alt_g3" loading="lazy" decoding="async"></figure>
-      <figure><img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=700&q=80" alt="Tempat tidur dengan linen putih" data-i18n-alt="alt_g4" loading="lazy" decoding="async"></figure>
-      <figure><img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=700&q=80" alt="Tampak depan hotel" data-i18n-alt="alt_g5" loading="lazy" decoding="async"></figure>
-      <figure class="g6"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80" alt="Area kolam renang resort" data-i18n-alt="alt_g6" loading="lazy" decoding="async"></figure>
-    </div>
-  </div>
-</section>
+        <div class="hero-layout">
+          <div>
+            <p class="kicker kicker--dark" data-i18n="hero.kicker">Hotel Butik &amp; Akomodasi</p>
+            <h1 class="hero-title" data-i18n-html="hero.title">
+              Ketenangan malam,
+              <em>presisi ruang menginap.</em>
+            </h1>
+            <p class="hero-desc" data-i18n="hero.desc">
+              Niskala House memadukan garis arsitektur batu basalt, air tenang, dan layanan hangat yang ringkas. Dua belas kamar dan suite dirancang untuk jeda istirahat tanpa keramaian berlebih.
+            </p>
+            <a href="#tipe-kamar" class="btn btn-ghost-light" data-i18n="hero.secondaryCta">Jelajahi Tipe Kamar</a>
+          </div>
 
-<!-- KONTAK -->
-<section class="section" id="kontak">
-  <div class="wrap split contact">
-    <div class="reveal">
-      <h2 data-i18n="ct_title">Rencanakan menginap Anda</h2>
-      <p data-i18n="ct_lead">Kirim tanggal check-in dan jumlah tamu. Kami balas dalam beberapa menit pada jam kerja.</p>
-      <ul class="info">
-        <li><strong data-i18n="ct_addr_l">Alamat</strong><span data-i18n="ct_addr">Jl. Pantai Kuta No. 88, Kuta, Badung, Bali 80361</span></li>
-        <li><strong>WhatsApp</strong><a href="https://wa.me/6281200000000" target="_blank" rel="noopener" data-wa>+62 812-0000-0000</a></li>
-        <li><strong>Email</strong><a href="mailto:reservasi@segararesidence.example">reservasi@segararesidence.example</a></li>
-        <li><strong data-i18n="ct_time_l">Check-in / Check-out</strong><span>14.00 / 12.00 WITA</span></li>
-      </ul>
-      <div class="socials">
-        <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
-        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
-        <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+          <div class="hero-visual-col">
+            <figure class="sheet-figure sheet-stage sheet-stage--dark">
+              <div class="sheet-frame">
+                <img
+                  src="assets/images/01-hero-kolam.webp"
+                  alt="Kolam refleksi dan paviliun kaca Niskala House saat senja biru"
+                  data-i18n-alt="alt.pool"
+                  width="1280"
+                  height="714"
+                  fetchpriority="high"
+                />
+              </div>
+              <figcaption class="sheet-strip sheet-strip--dark">
+                <strong data-i18n="cap.f1">Halaman Kolam Refleksi</strong>
+                <span>01 / 06</span>
+              </figcaption>
+            </figure>
+
+            <!-- Offset CTA Panel overlapping image bottom edge -->
+            <div class="hero-offset-cta">
+              <div>
+                <p class="hero-offset-cta__meta" data-i18n="hero.ctaMeta">Mulai dari / malam (contoh)</p>
+                <p class="hero-offset-cta__price">Rp1.650.000</p>
+              </div>
+              <a href="#kontak" class="btn btn-solid-dark" data-i18n="hero.primaryCta">Cek Ketersediaan</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-proof-strip" aria-label="Ringkasan properti">
+          <div>
+            <p class="hero-proof-label" data-i18n="hero.p1.label">Akomodasi</p>
+            <p class="hero-proof-val" data-i18n="hero.p1.val">3 Kategori Kamar</p>
+            <p class="hero-proof-sub" data-i18n="hero.p1.sub">Superior, Deluxe Terrace, dan Niskala Suite.</p>
+          </div>
+          <div>
+            <p class="hero-proof-label" data-i18n="hero.p2.label">Fasilitas Utama</p>
+            <p class="hero-proof-val" data-i18n="hero.p2.val">Kolam, Dining &amp; Spa</p>
+            <p class="hero-proof-sub" data-i18n="hero.p2.sub">Kolam refleksi, Niskala Kitchen, dan ruang rendam batu.</p>
+          </div>
+          <div>
+            <p class="hero-proof-label" data-i18n="hero.p3.label">Penawaran Contoh</p>
+            <p class="hero-proof-val" data-i18n="hero.p3.val">Paket 3 Malam Tenang</p>
+            <p class="hero-proof-sub" data-i18n="hero.p3.sub">Termasuk sarapan pagi &amp; minuman selamat datang.</p>
+          </div>
+          <div>
+            <p class="hero-proof-label" data-i18n="hero.p4.label">Ulasan Tamu (Contoh)</p>
+            <p class="hero-proof-val" data-i18n="hero.p4.val">4,9 / 5,0 Kepuasan</p>
+            <p class="hero-proof-sub" data-i18n="hero.p4.sub">Rata-rata contoh dari tamu menginap langsung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagonal transition: Navy -> Monochrome Light -->
+    <div class="diag-cut" style="background:#08111e" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+        <polygon points="0,64 1440,0 1440,64" fill="#f6f8fb"/>
+      </svg>
+    </div>
+
+    <!-- 02. TENTANG HOTEL -->
+    <section id="tentang-hotel" class="section-about">
+      <div class="container about-overlap-grid">
+        <div class="about-photos">
+          <figure class="sheet-figure about-photos__main">
+            <div class="sheet-frame">
+              <img
+                src="assets/images/02-lobi-niskala.webp"
+                alt="Lobi dan lounge galeri Niskala House dengan meja batu gelap dan cahaya pagi diagonal"
+                data-i18n-alt="alt.lobby"
+                width="1040"
+                height="777"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="sheet-strip">
+              <strong data-i18n="cap.f2">Lobi &amp; Lounge Galeri</strong>
+              <span>02 / 06</span>
+            </figcaption>
+          </figure>
+
+          <figure class="sheet-figure about-photos__inset">
+            <div class="sheet-frame">
+              <img
+                src="assets/images/06-spa-paviliun.webp"
+                alt="Bak rendam batu sungai alami di sudut paviliun spa terbuka Niskala House"
+                data-i18n-alt="alt.spa"
+                width="780"
+                height="1040"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="sheet-strip">
+              <strong data-i18n="cap.f6">Bak Rendam Spa</strong>
+              <span>06 / 06</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div>
+          <p class="kicker" data-i18n="about.kicker">01 · Tentang Hotel</p>
+          <h2 class="section-title" data-i18n="about.title">Konsep hospitality yang ringkas, tenang, dan berkarakter</h2>
+          <p class="section-lead" data-i18n="about.desc">
+            Berawal dari keinginan menghadirkan ruang singgah yang tidak ramai dan jauh dari kesan berlebihan, Niskala House dirancang sebagai rumah peristirahatan modern dengan material batu lokal, kayu gelap, dan pencahayaan terkendali (cerita contoh properti).
+          </p>
+
+          <ul class="about-values">
+            <li>
+              <span class="val-code">01</span>
+              <div>
+                <h3 data-i18n="about.v1.title">Skala intim 12 kamar</h3>
+                <p data-i18n="about.v1.text">Jumlah kamar dibatasi agar kolam refleksi, restoran, dan halaman selalu terasa lengang bagi setiap tamu.</p>
+              </div>
+            </li>
+            <li>
+              <span class="val-code">02</span>
+              <div>
+                <h3 data-i18n="about.v2.title">Layanan personal 24 jam</h3>
+                <p data-i18n="about.v2.text">Tim penerima tamu membantu kebutuhan perjalanan, pengaturan sarapan, hingga rekomendasi destinasi sekitar melalui WhatsApp.</p>
+              </div>
+            </li>
+            <li>
+              <span class="val-code">03</span>
+              <div>
+                <h3 data-i18n="about.v3.title">Akses alam &amp; pusat budaya</h3>
+                <p data-i18n="about.v3.text">Berada di lereng hijau tenang namun sekitar 12 menit berkendara menuju galeri seni, pasar lokal, dan kafe (contoh jarak).</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagonal transition: Light -> Platinum Surface -->
+    <div class="diag-cut" style="background:#f6f8fb" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <polygon points="0,0 1440,56 0,56" fill="#eceff4"/>
+      </svg>
+    </div>
+
+    <!-- 03. TIPE KAMAR & 04. DETAIL KAMAR -->
+    <section id="tipe-kamar" class="section-rooms">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <p class="kicker" data-i18n="rooms.kicker">02 · Tipe Kamar</p>
+            <h2 class="section-title" data-i18n="rooms.title">Pilihan ruang menginap</h2>
+          </div>
+          <p class="sample-note" data-i18n="rooms.note">Tarif, luas, &amp; kebijakan adalah contoh — konfirmasi langsung via WhatsApp.</p>
+        </div>
+
+        <div class="rooms-grid">
+          <article class="room-tile">
+            <p class="room-tile__code" data-i18n="rooms.r1.code">01 · Lantai Dasar · Taman Dalam</p>
+            <h3 class="room-tile__name" data-i18n="rooms.r1.name">Superior Courtyard</h3>
+            <p class="room-tile__rate">
+              <strong>Rp1.650.000</strong>
+              <span data-i18n="rooms.perNight">per malam · contoh termasuk sarapan</span>
+            </p>
+            <ul class="room-meta-list">
+              <li><span data-i18n="rooms.lbl.area">Luas ruang</span><strong>32 m²</strong></li>
+              <li><span data-i18n="rooms.lbl.cap">Kapasitas</span><strong data-i18n="rooms.cap2">2 tamu</strong></li>
+              <li><span data-i18n="rooms.lbl.bed">Tempat tidur</span><strong data-i18n="rooms.r1.bed">King / Twin</strong></li>
+              <li><span data-i18n="rooms.lbl.view">Pemandangan</span><strong data-i18n="rooms.r1.view">Taman dalam</strong></li>
+            </ul>
+            <a href="#kontak" class="btn btn-ghost-dark" data-select-room="Superior Courtyard" data-i18n="rooms.cta">Tanyakan Ketersediaan</a>
+          </article>
+
+          <article class="room-tile room-tile--dark">
+            <p class="room-tile__code" data-i18n="rooms.r2.code">02 · Lantai Atas · Pilihan Favorit</p>
+            <h3 class="room-tile__name">Deluxe Terrace</h3>
+            <p class="room-tile__rate">
+              <strong>Rp2.150.000</strong>
+              <span data-i18n="rooms.perNight">per malam · contoh termasuk sarapan</span>
+            </p>
+            <ul class="room-meta-list">
+              <li><span data-i18n="rooms.lbl.area">Luas ruang</span><strong>40 m²</strong></li>
+              <li><span data-i18n="rooms.lbl.cap">Kapasitas</span><strong data-i18n="rooms.cap2">2 tamu</strong></li>
+              <li><span data-i18n="rooms.lbl.bed">Tempat tidur</span><strong>King 180 × 200 cm</strong></li>
+              <li><span data-i18n="rooms.lbl.view">Pemandangan</span><strong data-i18n="rooms.r2.view">Teras &amp; kanopi pohon</strong></li>
+            </ul>
+            <a href="#kontak" class="btn btn-accent" data-select-room="Deluxe Terrace" data-i18n="rooms.cta">Tanyakan Ketersediaan</a>
+          </article>
+
+          <article class="room-tile">
+            <p class="room-tile__code" data-i18n="rooms.r3.code">03 · Sudut Privat · Akses Kolam</p>
+            <h3 class="room-tile__name">Niskala Suite</h3>
+            <p class="room-tile__rate">
+              <strong>Rp3.200.000</strong>
+              <span data-i18n="rooms.perNight">per malam · contoh termasuk sarapan</span>
+            </p>
+            <ul class="room-meta-list">
+              <li><span data-i18n="rooms.lbl.area">Luas ruang</span><strong>58 m²</strong></li>
+              <li><span data-i18n="rooms.lbl.cap">Kapasitas</span><strong data-i18n="rooms.cap3">2–3 tamu</strong></li>
+              <li><span data-i18n="rooms.lbl.bed">Tempat tidur</span><strong data-i18n="rooms.r3.bed">King + Sofa lounge</strong></li>
+              <li><span data-i18n="rooms.lbl.view">Pemandangan</span><strong data-i18n="rooms.r3.view">Lembah &amp; kolam refleksi</strong></li>
+            </ul>
+            <a href="#kontak" class="btn btn-ghost-dark" data-select-room="Niskala Suite" data-i18n="rooms.cta">Tanyakan Ketersediaan</a>
+          </article>
+        </div>
+
+        <!-- 04. DETAIL KAMAR -->
+        <div id="detail-kamar" class="detail-section">
+          <p class="kicker" data-i18n="detail.kicker">03 · Detail Kamar</p>
+          <h2 class="section-title" data-i18n="detail.title">Spesifikasi &amp; suasana ruang tidur</h2>
+
+          <div class="detail-pair">
+            <figure class="sheet-figure sheet-stage">
+              <div class="sheet-frame">
+                <img
+                  src="assets/images/03-suite-utama.webp"
+                  alt="Kamar Niskala Suite dengan ranjang king linen biru batu, sandaran kayu gelap, dan jendela besar menghadap pepohonan berkabut"
+                  data-i18n-alt="alt.suite"
+                  width="1080"
+                  height="806"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="sheet-strip">
+                <strong data-i18n="cap.f3">Niskala Suite · Jendela Lembah</strong>
+                <span>03 / 06</span>
+              </figcaption>
+            </figure>
+
+            <div>
+              <h3 class="section-title" style="font-size:clamp(1.75rem,3vw,2.45rem)">Niskala Suite</h3>
+              <p class="section-lead" data-i18n="detail.d1.desc">
+                Dinding kaca tinggi menghadap pepohonan hijau membuat pagi terasa sejuk dan lapang. Dilengkapi ruang duduk kecil, bak rendam batu, pengatur suhu hening, serta amenitas mandi alami.
+              </p>
+              <div class="detail-spec-grid">
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.cap">Kapasitas &amp; Luas</span>
+                  <span class="detail-spec-val" data-i18n="detail.d1.cap">2–3 tamu · 58 m²</span>
+                </div>
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.bed">Konfigurasi Tidur</span>
+                  <span class="detail-spec-val" data-i18n="detail.d1.bed">1 King + daybed</span>
+                </div>
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.policy">Kebijakan Singkat</span>
+                  <span class="detail-spec-val" data-i18n="detail.d1.policy">Bebas rokok · Check-out 12:00</span>
+                </div>
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.rate">Tarif Contoh</span>
+                  <span class="detail-spec-val" data-i18n="detail.d1.rate">Rp3.200.000 / malam</span>
+                </div>
+              </div>
+              <a href="#kontak" class="btn btn-solid-dark" data-select-room="Niskala Suite" data-i18n="detail.d1.cta">Reservasi Niskala Suite</a>
+            </div>
+          </div>
+
+          <div class="detail-pair detail-pair--flip">
+            <div>
+              <h3 class="section-title" style="font-size:clamp(1.75rem,3vw,2.45rem)">Deluxe Terrace</h3>
+              <p class="section-lead" data-i18n="detail.d2.desc">
+                Pilihan serbaguna bagi pasangan maupun pelancong kerja. Meja tulis kayu solid menghadap tirai linen tipis, sementara kamar mandi batu dilengkapi pancuran hujan bersekat kaca ramping.
+              </p>
+              <div class="detail-spec-grid">
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.cap">Kapasitas &amp; Luas</span>
+                  <span class="detail-spec-val" data-i18n="detail.d2.cap">2 tamu · 40 m²</span>
+                </div>
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.bed">Konfigurasi Tidur</span>
+                  <span class="detail-spec-val" data-i18n="detail.d2.bed">1 King / 2 Single</span>
+                </div>
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.policy">Kebijakan Singkat</span>
+                  <span class="detail-spec-val" data-i18n="detail.d2.policy">Deposit contoh · Ubah jadwal H-3</span>
+                </div>
+                <div>
+                  <span class="detail-spec-label" data-i18n="detail.lbl.rate">Tarif Contoh</span>
+                  <span class="detail-spec-val" data-i18n="detail.d2.rate">Rp2.150.000 / malam</span>
+                </div>
+              </div>
+              <a href="#kontak" class="btn btn-ghost-dark" data-select-room="Deluxe Terrace" data-i18n="detail.d2.cta">Reservasi Deluxe Terrace</a>
+            </div>
+
+            <figure class="sheet-figure sheet-stage">
+              <div class="sheet-frame">
+                <img
+                  src="assets/images/04-kamar-deluxe.webp"
+                  alt="Kamar Deluxe Terrace bernuansa putih dan biru navy dengan meja tulis kayu dan kamar mandi kaca"
+                  data-i18n-alt="alt.deluxe"
+                  width="1040"
+                  height="777"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="sheet-strip">
+                <strong data-i18n="cap.f4">Deluxe Terrace · Meja Tulis</strong>
+                <span>04 / 06</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagonal transition: Platinum -> Midnight Navy -->
+    <div class="diag-cut" style="background:#eceff4" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <polygon points="0,60 1440,0 1440,60" fill="#08111e"/>
+      </svg>
+    </div>
+
+    <!-- 05. FASILITAS HOTEL & 06. RESTORAN & DINING -->
+    <section id="fasilitas-hotel" class="section-facilities">
+      <div class="container">
+        <div class="section-head-row" style="margin-bottom:0">
+          <div>
+            <p class="kicker kicker--dark" data-i18n="fac.kicker">04 · Fasilitas Hotel</p>
+            <h2 class="section-title section-title--dark" data-i18n="fac.title">Ruang istirahat lengkap tanpa terasa penuh</h2>
+          </div>
+          <p class="section-lead section-lead--dark" style="margin-top:0" data-i18n="fac.lead">Fasilitas aktual disesuaikan dengan ketersediaan dan konfirmasi saat reservasi.</p>
+        </div>
+
+        <div class="facility-matrix">
+          <div class="fac-cell">
+            <p class="fac-cell__idx">01 · AQUATICS</p>
+            <h3 data-i18n="fac.f1.title">Kolam Refleksi</h3>
+            <p data-i18n="fac.f1.text">Kolam air tenang sepanjang 18 meter dengan dek batu basalt gelap dan kursi santai menghadap pepohonan.</p>
+          </div>
+          <div class="fac-cell">
+            <p class="fac-cell__idx">02 · DINING</p>
+            <h3 data-i18n="fac.f2.title">Restoran &amp; Kafe Pagi</h3>
+            <p data-i18n="fac.f2.text">Niskala Kitchen menyajikan sarapan Nusantara, kopi sangrai lokal, dan makan malam musiman.</p>
+          </div>
+          <div class="fac-cell">
+            <p class="fac-cell__idx">03 · WELLNESS</p>
+            <h3 data-i18n="fac.f3.title">Paviliun Spa &amp; Rendam</h3>
+            <p data-i18n="fac.f3.text">Sesi pijat relaksasi privat serta bak rendam air hangat batu sungai dengan reservasi sebelumnya.</p>
+          </div>
+          <div class="fac-cell">
+            <p class="fac-cell__idx">04 · MOVEMENT</p>
+            <h3 data-i18n="fac.f4.title">Ruang Kebugaran Ringkas</h3>
+            <p data-i18n="fac.f4.text">Area latihan inti, matras yoga, dan alat kardio dasar di paviliun terbuka berangin sejuk.</p>
+          </div>
+          <div class="fac-cell">
+            <p class="fac-cell__idx">05 · GATHERING</p>
+            <h3 data-i18n="fac.f5.title">Ruang Pertemuan Intim</h3>
+            <p data-i18n="fac.f5.text">Lounge galeri dapat diatur untuk diskusi kelompok kecil hingga 16 orang atau sesi kerja kreatif.</p>
+          </div>
+          <div class="fac-cell">
+            <p class="fac-cell__idx">06 · ARRIVAL</p>
+            <h3 data-i18n="fac.f6.title">Parkir &amp; Antar Jemput</h3>
+            <p data-i18n="fac.f6.text">Area parkir privat dalam properti serta layanan jemput bandara berdasarkan konfirmasi tambahan.</p>
+          </div>
+        </div>
+
+        <!-- 06. RESTORAN & DINING -->
+        <div id="restoran-dining" class="dining-band">
+          <figure class="sheet-figure sheet-stage sheet-stage--dark">
+            <div class="sheet-frame">
+              <img
+                src="assets/images/05-restoran-dining.webp"
+                alt="Restoran Niskala Kitchen dengan meja batu pucat, kursi biru gelap, dan pintu lipat terbuka ke taman"
+                data-i18n-alt="alt.dining"
+                width="1140"
+                height="640"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="sheet-strip sheet-strip--dark">
+              <strong data-i18n="cap.f5">Niskala Kitchen · Teras Taman</strong>
+              <span>05 / 06</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <p class="kicker kicker--dark" data-i18n="dining.kicker">05 · Restoran &amp; Dining</p>
+            <h2 class="section-title section-title--dark" style="font-size:clamp(1.85rem,3.4vw,2.75rem)">Niskala Kitchen</h2>
+            <p class="section-lead section-lead--dark" data-i18n="dining.desc">
+              Dapur terbuka menghadap taman dengan menu harian musiman, kopi seduh manual, serta layanan antar ke kamar. Bahan segar diambil dari kebun sekitar (deskripsi contoh).
+            </p>
+            <div class="dining-hours">
+              <div>
+                <span data-i18n="dining.h1.lbl">Sarapan Pagi</span>
+                07:00 — 10:30 WITA
+              </div>
+              <div>
+                <span data-i18n="dining.h2.lbl">Makan Siang &amp; Malam</span>
+                12:00 — 21:30 WITA
+              </div>
+              <div>
+                <span data-i18n="dining.h3.lbl">Layanan Kamar</span>
+                07:30 — 21:00 WITA
+              </div>
+              <div>
+                <span data-i18n="dining.h4.lbl">Menu Ringkas (Contoh)</span>
+                <span style="font-family:var(--font-sans);font-size:13.5px;color:#fff;margin:0" data-i18n="dining.menu">Bubur Rempah · Ikan Bakar · Matcha</span>
+              </div>
+            </div>
+            <a href="#kontak" class="btn btn-ghost-light" data-i18n="dining.cta">Tanyakan Menu &amp; Meja</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagonal transition: Navy -> Monochrome Light -->
+    <div class="diag-cut" style="background:#08111e" aria-hidden="true">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <polygon points="0,0 1440,56 0,56" fill="#f6f8fb"/>
+      </svg>
+    </div>
+
+    <!-- 07. PAKET MENGINAP & 08. PENGALAMAN & AKTIVITAS -->
+    <section id="paket-menginap" class="section-packages">
+      <div class="container">
+        <div class="section-head-row" style="margin-bottom:0">
+          <div>
+            <p class="kicker" data-i18n="pkg.kicker">06 · Paket Menginap</p>
+            <h2 class="section-title" data-i18n="pkg.title">Penawaran singgah terkurasi</h2>
+          </div>
+          <p class="sample-note" data-i18n="pkg.note">Seluruh paket, benefit &amp; periode merupakan contoh demo.</p>
+        </div>
+
+        <div class="package-rows">
+          <div class="package-row">
+            <span class="pkg-code">PKG · 01</span>
+            <div>
+              <h3 class="pkg-title" data-i18n="pkg.p1.title">Weekend Calm Escape</h3>
+              <p class="pkg-period" data-i18n="pkg.p1.period">2 Malam · Jumat — Minggu (contoh)</p>
+            </div>
+            <p class="pkg-desc" data-i18n="pkg.p1.desc">Termasuk sarapan untuk 2 tamu, late check-out pukul 14:00 sesuai ketersediaan, serta satu sesi teh sore di lounge galeri.</p>
+            <div class="pkg-price">
+              <strong>Rp3.850.000</strong>
+              <span data-i18n="pkg.unit">per paket · contoh</span>
+            </div>
+          </div>
+
+          <div class="package-row">
+            <span class="pkg-code">PKG · 02</span>
+            <div>
+              <h3 class="pkg-title" data-i18n="pkg.p2.title">Work &amp; Quiet Stay</h3>
+              <p class="pkg-period" data-i18n="pkg.p2.period">3 Malam · Senin — Kamis (contoh)</p>
+            </div>
+            <p class="pkg-desc" data-i18n="pkg.p2.desc">Kamar Deluxe Terrace dengan meja tulis nyaman, Wi-Fi prioritas, kopi pagi harian, dan diskon contoh 10% untuk dining.</p>
+            <div class="pkg-price">
+              <strong>Rp5.400.000</strong>
+              <span data-i18n="pkg.unit">per paket · contoh</span>
+            </div>
+          </div>
+
+          <div class="package-row">
+            <span class="pkg-code">PKG · 03</span>
+            <div>
+              <h3 class="pkg-title" data-i18n="pkg.p3.title">Extended Suite Retreat</h3>
+              <p class="pkg-period" data-i18n="pkg.p3.period">4 Malam · Berlaku Sepanjang Bulan (contoh)</p>
+            </div>
+            <p class="pkg-desc" data-i18n="pkg.p3.desc">Menginap di Niskala Suite lengkap dengan sarapan harian, satu kali sesi spa 60 menit untuk 2 tamu, dan antar jemput area lokal.</p>
+            <div class="pkg-price">
+              <strong>Rp11.200.000</strong>
+              <span data-i18n="pkg.unit">per paket · contoh</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 08. PENGALAMAN & AKTIVITAS -->
+        <div id="pengalaman-aktivitas" class="experiences-wrap">
+          <div>
+            <p class="kicker" data-i18n="exp.kicker">07 · Pengalaman &amp; Aktivitas</p>
+            <h2 class="section-title" style="font-size:clamp(1.85rem,3.3vw,2.65rem)" data-i18n="exp.title">Agenda ringan di sekitar properti</h2>
+            <p class="section-lead" data-i18n="exp.desc">
+              Tim kami dapat membantu mengatur pengalaman pilihan sesuai cuaca dan ketersediaan mitra lokal.
+            </p>
+          </div>
+
+          <ul class="exp-list">
+            <li>
+              <div>
+                <h3 data-i18n="exp.e1.title">Peregangan pagi di tepi kolam</h3>
+                <p data-i18n="exp.e1.text">Sesi gerak lembut kelompok kecil menghadap cahaya timur setiap Selasa dan Sabtu (contoh jadwal).</p>
+              </div>
+              <span class="exp-time">07:00 — 08:00</span>
+            </li>
+            <li>
+              <div>
+                <h3 data-i18n="exp.e2.title">Jalan pagi jalur persawahan</h3>
+                <p data-i18n="exp.e2.text">Rute santai 45 menit dipandu peta cetak ringkas dari resepsionis.</p>
+              </div>
+              <span class="exp-time" data-i18n="exp.e2.time">Setiap pagi</span>
+            </li>
+            <li>
+              <div>
+                <h3 data-i18n="exp.e3.title">Seduh kopi &amp; cerita sangrai lokal</h3>
+                <p data-i18n="exp.e3.text">Mencicipi biji kopi Nusantara bersama barista Niskala Kitchen.</p>
+              </div>
+              <span class="exp-time">15:30 — 16:30</span>
+            </li>
+            <li>
+              <div>
+                <h3 data-i18n="exp.e4.title">Kunjungan galeri seni &amp; keramik</h3>
+                <p data-i18n="exp.e4.text">Layanan antar terjadwal menuju studio seniman lokal sekitar properti (biaya tambahan opsional).</p>
+              </div>
+              <span class="exp-time" data-i18n="exp.e4.time">Konfirmasi H-1</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. GALERI — Contact-Sheet Grid (1 Unified Chamfered Frame for ALL 6 Unique Photos) -->
+    <section id="galeri" class="section-gallery">
+      <div class="container">
+        <div class="section-head-row" style="margin-bottom:0">
+          <div>
+            <p class="kicker" data-i18n="gal.kicker">08 · Galeri Contact-Sheet</p>
+            <h2 class="section-title" data-i18n="gal.title">Enam bingkai dokumentasi properti</h2>
+          </div>
+          <p class="sample-note" data-i18n="gal.note">6 foto unik format WebP HD · tanpa lightbox lanjutan</p>
+        </div>
+
+        <div class="contact-sheet-grid">
+          <figure class="sheet-figure">
+            <div class="sheet-frame">
+              <img src="assets/images/01-hero-kolam.webp" alt="Kolam refleksi dan paviliun kaca Niskala House saat senja biru" data-i18n-alt="alt.pool" width="1280" height="714" loading="lazy" />
+            </div>
+            <figcaption class="sheet-strip"><strong data-i18n="cap.f1">Halaman Kolam Refleksi</strong><span>01 / 06</span></figcaption>
+          </figure>
+
+          <figure class="sheet-figure">
+            <div class="sheet-frame">
+              <img src="assets/images/02-lobi-niskala.webp" alt="Lobi dan lounge galeri Niskala House dengan meja batu gelap" data-i18n-alt="alt.lobby" width="1040" height="777" loading="lazy" />
+            </div>
+            <figcaption class="sheet-strip"><strong data-i18n="cap.f2">Lobi &amp; Lounge Galeri</strong><span>02 / 06</span></figcaption>
+          </figure>
+
+          <figure class="sheet-figure">
+            <div class="sheet-frame">
+              <img src="assets/images/03-suite-utama.webp" alt="Kamar Niskala Suite dengan jendela besar menghadap pepohonan" data-i18n-alt="alt.suite" width="1080" height="806" loading="lazy" />
+            </div>
+            <figcaption class="sheet-strip"><strong data-i18n="cap.f3">Niskala Suite · Jendela Lembah</strong><span>03 / 06</span></figcaption>
+          </figure>
+
+          <figure class="sheet-figure">
+            <div class="sheet-frame">
+              <img src="assets/images/04-kamar-deluxe.webp" alt="Kamar Deluxe Terrace bernuansa putih dan biru navy" data-i18n-alt="alt.deluxe" width="1040" height="777" loading="lazy" />
+            </div>
+            <figcaption class="sheet-strip"><strong data-i18n="cap.f4">Deluxe Terrace · Meja Tulis</strong><span>04 / 06</span></figcaption>
+          </figure>
+
+          <figure class="sheet-figure">
+            <div class="sheet-frame">
+              <img src="assets/images/05-restoran-dining.webp" alt="Restoran Niskala Kitchen terbuka ke taman" data-i18n-alt="alt.dining" width="1140" height="640" loading="lazy" />
+            </div>
+            <figcaption class="sheet-strip"><strong data-i18n="cap.f5">Niskala Kitchen · Teras Taman</strong><span>05 / 06</span></figcaption>
+          </figure>
+
+          <figure class="sheet-figure">
+            <div class="sheet-frame">
+              <img src="assets/images/06-spa-paviliun.webp" alt="Bak rendam batu sungai alami di paviliun spa terbuka" data-i18n-alt="alt.spa" width="780" height="1040" loading="lazy" />
+            </div>
+            <figcaption class="sheet-strip"><strong data-i18n="cap.f6">Bak Rendam Spa</strong><span>06 / 06</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="review-strip">
+          <blockquote data-i18n="gal.quote">
+            “Arsitekturnya tenang dan sangat terawat. Pagi di tepi kolam sebelum sarapan terasa seperti berhenti sejenak dari ritme kota yang sibuk.”
+          </blockquote>
+          <cite>
+            <strong data-i18n="gal.quoteBy">Arif &amp; Laras Wijaya (contoh ulasan)</strong>
+            <span data-i18n="gal.quoteMeta">Menginap di Niskala Suite · Jakarta</span>
+          </cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagonal transition: Platinum -> Midnight Navy Closing -->
+    <div class="diag-cut" style="background:#eceff4" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <polygon points="0,60 1440,0 1440,60" fill="#08111e"/>
+      </svg>
+    </div>
+
+    <!-- 10. KONTAK -->
+    <section id="kontak" class="section-contact">
+      <div class="container">
+        <p class="kicker kicker--dark" data-i18n="contact.kicker">09 · Kontak &amp; Reservasi</p>
+        <h2 class="section-title section-title--dark" data-i18n="contact.title">Hubungi tim reservasi langsung</h2>
+
+        <div class="contact-layout">
+          <div>
+            <div class="contact-item">
+              <p class="contact-item__label" data-i18n="contact.addrLabel">Alamat properti (contoh)</p>
+              <p class="contact-item__value">Jl. Sayan Lembah No. 27, Ubud, Gianyar, Bali 80571</p>
+              <div class="contact-actions">
+                <button type="button" class="btn btn-ghost-light" data-copy-address style="min-height:40px;padding:8px 18px" data-i18n="contact.copyBtn">Salin Alamat</button>
+                <a href="https://maps.google.com/?q=-8.5069,115.2425" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light" style="min-height:40px;padding:8px 18px" data-i18n="contact.dirBtn">Buka Google Maps</a>
+              </div>
+              <p class="copy-status" data-copy-status aria-live="polite"></p>
+            </div>
+
+            <div class="contact-item">
+              <p class="contact-item__label" data-i18n="contact.waLabel">WhatsApp reservasi (contoh nomor)</p>
+              <p class="contact-item__value mono">+62 812-3456-7890</p>
+              <p style="margin:6px 0 14px;font-size:13.5px;color:var(--text-light-muted)" data-i18n="contact.hours">Layanan reservasi setiap hari 08:00 — 21:00 WITA.</p>
+              <a
+                href="https://wa.me/6281234567890?text=Halo%20Niskala%20House%2C%20saya%20ingin%20menanyakan%20ketersediaan%20kamar."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-accent"
+                data-wa-direct
+                data-i18n="contact.waBtn"
+              >Chat WhatsApp Langsung</a>
+            </div>
+
+            <div class="contact-item" style="border-bottom:0;margin-bottom:0;padding-bottom:0">
+              <p class="contact-item__label" data-i18n="contact.socialLabel">Media sosial &amp; kanal resmi (contoh)</p>
+              <div class="social-row">
+                <a href="https://instagram.com/niskalahouse.contoh" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://tiktok.com/@niskalahouse.contoh" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="mailto:stay@niskalahouse-contoh.com">Email</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="res-form" data-res-form novalidate>
+            <h3 data-i18n="form.title">Permintaan Ketersediaan Kamar</h3>
+            <p class="res-form__sub" data-i18n="form.sub">Formulir ini memvalidasi input di browser lalu menyiapkan pesan langsung ke WhatsApp reservasi (tidak disimpan di server).</p>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="guestName" data-i18n="form.nameLabel">Nama lengkap *</label>
+                <input type="text" id="guestName" placeholder="Contoh: Bima Santoso" data-i18n-placeholder="form.namePh" required />
+                <span class="field-error" data-error-for="guestName"></span>
+              </div>
+
+              <div class="field">
+                <label for="guestWa" data-i18n="form.waLabel">Nomor WhatsApp *</label>
+                <input type="tel" id="guestWa" placeholder="Contoh: 081234567890" data-i18n-placeholder="form.waPh" required />
+                <span class="field-error" data-error-for="guestWa"></span>
+              </div>
+
+              <div class="field">
+                <label for="roomChoice" data-i18n="form.roomLabel">Tipe kamar *</label>
+                <select id="roomChoice" required>
+                  <option value="" data-i18n="form.roomPh">Pilih kategori kamar</option>
+                  <option value="Superior Courtyard">Superior Courtyard</option>
+                  <option value="Deluxe Terrace">Deluxe Terrace</option>
+                  <option value="Niskala Suite">Niskala Suite</option>
+                </select>
+                <span class="field-error" data-error-for="roomChoice"></span>
+              </div>
+
+              <div class="field">
+                <label for="guestCount" data-i18n="form.guestsLabel">Jumlah tamu</label>
+                <select id="guestCount">
+                  <option value="1">1</option>
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                </select>
+                <span class="field-error" aria-hidden="true"></span>
+              </div>
+
+              <div class="field">
+                <label for="checkIn" data-i18n="form.inLabel">Rencana check-in *</label>
+                <input type="date" id="checkIn" required />
+                <span class="field-error" data-error-for="checkIn"></span>
+              </div>
+
+              <div class="field">
+                <label for="checkOut" data-i18n="form.outLabel">Rencana check-out *</label>
+                <input type="date" id="checkOut" required />
+                <span class="field-error" data-error-for="checkOut"></span>
+              </div>
+
+              <div class="field field--full">
+                <label for="guestNote" data-i18n="form.notesLabel">Catatan / paket pilihan</label>
+                <textarea id="guestNote" rows="3" placeholder="Contoh: Tertarik paket Weekend Calm Escape, butuh penjemputan bandara." data-i18n-placeholder="form.notesPh"></textarea>
+              </div>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-accent" data-i18n="form.submit">Siapkan Pesan WhatsApp</button>
+              <span class="sample-note sample-note--dark" data-i18n="form.note">Nomor demo contoh</span>
+            </div>
+
+            <div class="form-feedback" data-form-feedback hidden role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            title="Peta lokasi contoh Niskala House di Ubud, Bali"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=115.2280%2C-8.5180%2C115.2580%2C-8.4960&amp;layer=mapnik&amp;marker=-8.5069%2C115.2425"
+          ></iframe>
+          <div class="map-caption">
+            <span data-i18n="contact.mapCap">TITIK LOKASI CONTOH · JL. SAYAN LEMBAH NO. 27, UBUD</span>
+            <a href="https://maps.google.com/?q=-8.5069,115.2425" target="_blank" rel="noopener noreferrer" style="color:var(--accent-blue)" data-i18n="contact.dirBtn">Buka Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#beranda-hotel" class="brand" style="font-size:0.95rem">
+          <svg viewBox="0 0 40 40" width="24" height="24" fill="none" aria-hidden="true">
+            <polygon points="2,2 30,2 38,10 38,38 10,38 2,30" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 29V11L28 29V11" stroke="currentColor" stroke-width="2.2"/>
+          </svg>
+          <span>Niskala House</span>
+        </a>
+        <div class="footer-nav">
+          <a href="#tentang-hotel" data-i18n="nav.properti">Properti</a>
+          <a href="#tipe-kamar" data-i18n="nav.kamar">Kamar</a>
+          <a href="#fasilitas-hotel" data-i18n="nav.fasilitas">Fasilitas</a>
+          <a href="#galeri" data-i18n="nav.galeri">Galeri</a>
+          <a href="#kontak" data-i18n="nav.kontak">Kontak</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">© 2026 Niskala House. Seluruh harga, ulasan, alamat, &amp; kontak adalah data contoh demo.</span>
+        <span>UBUD, BALI · 08:00–21:00 WITA</span>
       </div>
     </div>
-    <div class="map reveal">
-      <iframe title="Google Maps – Segara Residence" src="https://www.google.com/maps?q=Pantai+Kuta,+Bali&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-    </div>
-  </div>
-</section>
-</main>
+  </footer>
 
-<footer class="footer">
-  <div class="wrap foot">
-    <p class="brandline">Segara Residence</p>
-    <p data-i18n="foot_tag">Hotel & penginapan di Kuta, Bali.</p>
-    <nav class="foot-nav" aria-label="Footer">
-      <a href="#tentang" data-i18n="nav_about">Tentang</a>
-      <a href="#kamar" data-i18n="nav_rooms">Kamar</a>
-      <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
-      <a href="#kontak" data-i18n="nav_contact">Kontak</a>
-      <a href="#beranda" data-i18n="foot_top">Ke atas</a>
-    </nav>
-    <p class="copy">© <span id="year">2026</span> Segara Residence. <span data-i18n="foot_rights">Hak cipta dilindungi.</span></p>
-  </div>
-</footer>
+  <a
+    href="https://wa.me/6281234567890?text=Halo%20Niskala%20House%2C%20saya%20ingin%20bertanya%20tentang%20reservasi."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    data-wa-float
+    aria-label="Hubungi Niskala House via WhatsApp"
+  >
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
 
-<a class="wa-float" href="https://wa.me/6281200000000?text=Halo%20Segara%20Residence%2C%20saya%20ingin%20memesan%20kamar." target="_blank" rel="noopener" data-wa aria-label="WhatsApp" data-i18n-attr="aria-label:wa_label">
-  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M5 27l1.700-5.900A11.500 11.500 0 1 1 11 25.400z" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round"/><path d="M12 10.500c-.8.800-1 2.300.2 4.300 1.300 2.100 3 3.500 5 4.200 1.400.5 2.500-.1 3-1l-2.400-1.600-1 .8c-1-.4-2.600-1.800-3.300-3l.7-1-1.400-2.600z" fill="currentColor"/></svg>
-</a>
-
-<script src="js/main.js"></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>

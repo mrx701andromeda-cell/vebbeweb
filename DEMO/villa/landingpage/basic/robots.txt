@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contoh-terassenja.com/sitemap.xml

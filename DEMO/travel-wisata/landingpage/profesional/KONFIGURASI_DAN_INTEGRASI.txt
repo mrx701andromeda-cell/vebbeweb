@@ -1,0 +1,38 @@
+KONFIGURASI DAN INTEGRASI — CAKRAWALA TRIP
+==========================================
+
+1. INTEGRASI WHATSAPP
+   - Formulir konsultasi memvalidasi input secara lokal di browser:
+     * Nama lengkap minimal 2 karakter
+     * Nomor WhatsApp 8–15 digit angka
+     * Email opsional (divalidasi format bila diisi)
+     * Jumlah peserta minimal 1 orang
+   - Setelah valid, sistem menyusun pesan terstruktur (sesuai bahasa aktif ID/EN)
+     dan membuka tautan `https://wa.me/{whatsappNumber}?text=...`.
+   - Tidak ada data pengunjung yang disimpan di server/database.
+
+2. GOOGLE MAPS EMBED
+   - Buka Google Maps -> cari alamat bisnis Anda -> klik "Bagikan" (Share) ->
+     pilih tab "Sematkan peta" (Embed a map) -> salin URL `src="..."` pada kode
+     iframe -> ganti nilai `src` pada `<iframe id="gmaps-embed">` di `index.html`.
+
+3. VIDEO EMBED YOUTUBE (MAKSIMAL 2 VIDEO)
+   - Di file `assets/js/script.js`, cari array `VIDEO_EMBEDS`.
+   - Ganti `youtubeId` dengan ID 11 karakter dari URL video YouTube Anda
+     (contoh: dari `https://www.youtube.com/watch?v=ABC123xyz00`, ambil `ABC123xyz00`).
+   - Pastikan thumbnail memakai salah satu dari 6 foto lokal yang sudah ada agar
+     tetap mematuhi batas maksimal 10 foto unik.
+
+4. SEO, OPEN GRAPH, & SCHEMA.ORG
+   - Perbarui `<link rel="canonical">`, `og:url`, dan `og:image` di `index.html`
+     agar mengarah ke domain resmi Anda (menggunakan HTTPS).
+   - Perbarui JSON-LD `TravelAgency` dan `FAQPage` di dalam `<head>` `index.html`
+     agar sesuai dengan nama bisnis, telepon, alamat, dan FAQ Anda.
+   - Daftarkan `https://domainanda.com/sitemap.xml` ke Google Search Console
+     setelah website tayang.
+
+5. UNGGAH KE HOSTING
+   - Ekstrak isi folder `landing-page-professional-travel-wisata/` langsung ke
+     direktori root web (`public_html/` pada cPanel) sehingga `index.html` berada
+     di root.
+   - Aktifkan SSL/HTTPS (misal Let's Encrypt) pada panel hosting Anda.

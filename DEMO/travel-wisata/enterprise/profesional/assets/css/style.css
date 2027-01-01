@@ -751,3 +751,216 @@ a {
   }
   body { background: #fff !important; color: #000 !important; }
 }
+
+
+/* Mobile header cleanup: keep the navigation trigger visible and move utility actions into the drawer.
+   Tablet and desktop header layouts are intentionally unchanged. */
+@media (max-width: 767px) {
+  #nl-header [data-search-open],
+  #nl-header [data-lang-toggle],
+  #nl-header [data-theme-toggle],
+  #nl-header a[href$="admin/login.html"],
+  #nl-header a[data-i18n="nav_book"] {
+    display: none !important;
+  }
+  #nl-header > .nl-container {
+    gap: 0.5rem !important;
+  }
+  #nl-header [data-mobile-open] {
+    display: inline-flex !important;
+    flex: 0 0 auto;
+  }
+}
+
+
+/* Responsive header correction: compact layout below desktop breakpoint.
+   Keep the full navigation and all header actions unchanged on desktop. */
+@media (max-width: 1023px) {
+  #nl-header > .nl-container {
+    min-height: 64px;
+    height: 64px;
+    gap: 0.75rem;
+  }
+
+  #nl-header > .nl-container > div:last-child {
+    flex: 0 0 auto;
+    gap: 0 !important;
+    margin-left: auto;
+  }
+
+  #nl-header > .nl-container [data-search-open],
+  #nl-header > .nl-container [data-lang-toggle],
+  #nl-header > .nl-container [data-theme-toggle],
+  #nl-header > .nl-container a[href*="admin/login.html"],
+  #nl-header > .nl-container a[data-i18n="nav_book"] {
+    display: none !important;
+  }
+
+  #nl-header > .nl-container [data-mobile-open] {
+    display: inline-flex !important;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important;
+  }
+}
+
+@media (max-width: 420px) {
+  #nl-header > .nl-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  #nl-header > .nl-container > a:first-child {
+    gap: 0.5rem;
+    min-width: 0;
+  }
+  #nl-header > .nl-container > a:first-child span {
+    font-size: 1.35rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Drawer stays within the viewport on short phones and tablets. */
+#nl-mobile-drawer > div:last-child {
+  max-height: 100dvh;
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* Final mobile/tablet navigation layout correction */
+@media (max-width: 1023px) {
+  /* Keep the primary site header at a clear, usable height. */
+  #nl-header.site-header > .nl-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  #nl-header > .nl-container > a:first-child {
+    display: inline-flex !important;
+    align-items: center !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  #nl-header > .nl-container > a:first-child svg {
+    width: 34px !important;
+    height: 34px !important;
+    flex: 0 0 34px !important;
+  }
+  #nl-header > .nl-container > a:first-child span {
+    font-size: clamp(1.35rem, 4.5vw, 1.65rem) !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+  }
+
+  /* The mobile drawer must show its actual link list, not only its title row. */
+  #nl-mobile-drawer:not(.hidden) {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    z-index: 150 !important;
+  }
+  #nl-mobile-drawer > div:first-child {
+    position: absolute !important;
+    inset: 0 !important;
+  }
+  #nl-mobile-drawer > div:last-child {
+    position: absolute !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: auto !important;
+    width: min(88vw, 390px) !important;
+    max-width: 390px !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    padding: 1.25rem !important;
+    padding-bottom: max(1.25rem, env(safe-area-inset-bottom)) !important;
+    box-sizing: border-box !important;
+    background: var(--bg-surface) !important;
+    border-left: 1px solid var(--border-hairline) !important;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  #nl-mobile-drawer > div:last-child > div:nth-child(2) {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.25rem !important;
+    flex: 0 0 auto !important;
+    font-size: 0.9rem !important;
+  }
+  #nl-mobile-drawer > div:last-child > div:nth-child(2) a {
+    display: block !important;
+    padding: 0.55rem 0.25rem !important;
+    line-height: 1.4 !important;
+    text-decoration: none !important;
+  }
+  #nl-mobile-drawer > div:last-child > div:last-child {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.65rem !important;
+    margin-top: 1.25rem !important;
+    padding-top: 1rem !important;
+  }
+}
+
+@media (max-width: 420px) {
+  #nl-header > .nl-container {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  #nl-mobile-drawer > div:last-child {
+    width: min(92vw, 390px) !important;
+  }
+}
+
+/* Keep announcement copy readable without letting it dominate the mobile header. */
+@media (max-width: 767px) {
+  #nl-announcement .announcement-strip {
+    padding-top: 0.45rem !important;
+    padding-bottom: 0.45rem !important;
+    font-size: 0.72rem !important;
+    line-height: 1.35 !important;
+  }
+  #nl-announcement .announcement-strip .nl-container {
+    gap: 0.35rem 0.65rem !important;
+  }
+}
+
+
+/* Lock the document while the mobile drawer is open; scroll only the drawer panel. */
+html.nl-drawer-open,
+body.nl-drawer-open {
+  overflow: hidden !important;
+  overscroll-behavior: none;
+}
+@media (max-width: 1023px) {
+  #nl-mobile-drawer:not(.hidden) {
+    overflow: hidden !important;
+    touch-action: pan-y;
+  }
+  #nl-mobile-drawer > div:last-child {
+    height: 100vh !important;
+    height: 100dvh !important;
+    overflow-y: scroll !important;
+    overflow-x: hidden !important;
+    overscroll-behavior-y: contain !important;
+    -webkit-overflow-scrolling: touch !important;
+    touch-action: pan-y !important;
+    scrollbar-width: thin;
+  }
+}

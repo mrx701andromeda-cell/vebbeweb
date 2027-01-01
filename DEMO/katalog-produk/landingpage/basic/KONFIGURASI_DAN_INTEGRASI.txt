@@ -1,0 +1,35 @@
+=================================================================
+KONFIGURASI & INTEGRASI — KARSA ATELIER
+=================================================================
+
+1. NOMOR WHATSAPP
+   Format wajib: kode negara tanpa tanda + atau spasi (contoh: 6281234567890).
+   Ubah di DUA tempat berikut:
+   a) assets/js/script.js -> baris:
+      whatsappNumber: "6281234567890",
+   b) index.html -> cari seluruh tautan `https://wa.me/6281234567890`
+      (header desktop, menu mobile, hero, produk unggulan, promo, kontak,
+      dan fallback panel detail/form).
+
+2. GOOGLE MAPS
+   Di index.html pada bagian `<div class="map-wrap">`:
+   - Ganti atribut `src` iframe:
+     https://maps.google.com/maps?q=NAMA+TEMPAT+ATAU+ALAMAT&z=15&output=embed
+   - Ganti juga tautan "Buka lokasi contoh di Google Maps" di bawah peta
+     ke link Google Maps lokasi asli bisnis Anda (misal link Share dari Maps).
+
+3. MEDIA SOSIAL
+   Di index.html bagian #kontak, ganti URL `https://instagram.com/karsa.atelier.contoh`
+   dan teks `@karsa.atelier.contoh` dengan akun resmi Anda.
+
+4. DOMAIN, SITEMAP & ROBOTS.TXT
+   Saat sudah memiliki domain aktif (misal https://karsaatelier.com):
+   - index.html  : ganti `https://domain-anda.com/` pada canonical dan og:url
+   - sitemap.xml : ganti `https://domain-anda.com/` pada tag <loc> dan perbarui <lastmod>
+   - robots.txt  : ganti `https://domain-anda.com/sitemap.xml`
+
+5. HOSTING & SSL
+   - Pastikan seluruh isi folder landing-page-basic-katalog-produk/ berada
+     di dalam root direktori web (contoh: public_html/index.html).
+   - Aktifkan HTTPS/SSL dari panel hosting agar link Google Maps, font,
+     dan WhatsApp berjalan lancar tanpa peringatan browser.

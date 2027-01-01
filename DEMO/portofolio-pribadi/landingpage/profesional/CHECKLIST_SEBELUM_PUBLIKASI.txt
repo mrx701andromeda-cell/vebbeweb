@@ -1,0 +1,12 @@
+CHECKLIST SEBELUM PUBLIKASI — NARA WICAKSANA
+=============================================
+
+[ ] Ganti seluruh label "(Contoh)" pada angka pencapaian, proyek, klien, testimoni, dan alamat.
+[ ] Ganti nomor WhatsApp, email, tautan LinkedIn/Dribbble/Instagram, serta pin Google Maps.
+[ ] Ganti 6 foto WebP dengan potret & karya asli (jaga ukuran total tetap ringan).
+[ ] Ganti 2 `data-youtube-id` atau hapus blok video jika belum diperlukan.
+[ ] Perbarui URL domain asli pada canonical, og:image, JSON-LD, robots.txt, dan sitemap.xml.
+[ ] Tambahkan file PDF CV resmi jika ingin tautan unduhan langsung.
+[ ] Uji menu navigasi, tombol bahasa ID/EN, tab keahlian, filter karya, modal studi kasus,
+    modal artikel, lightbox galeri, slider testimoni, FAQ, dan formulir WhatsApp.
+[ ] Uji langsung di HP nyata (360px), tablet (768px), dan layar desktop (1440px).

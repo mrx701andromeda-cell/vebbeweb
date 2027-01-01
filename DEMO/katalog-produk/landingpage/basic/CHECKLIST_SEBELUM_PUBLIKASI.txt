@@ -1,0 +1,31 @@
+=================================================================
+CHECKLIST SEBELUM PUBLIKASI — KARSA ATELIER
+=================================================================
+
+KONTEN & IDENTITAS
+[ ] Nama brand, deskripsi singkat, dan logo monogram sudah diganti.
+[ ] Tidak ada lagi label "(contoh)" atau angka demo yang belum disesuaikan.
+[ ] Tidak ada lorem ipsum atau teks placeholder tersisa.
+[ ] Harga, stok, deskripsi, ukuran, bahan, dan perawatan tiap produk akurat.
+[ ] Periode & syarat promo sudah diverifikasi (atau disembunyikan bila tidak aktif).
+
+FOTO & BATAS PAKET
+[ ] Total foto unik di assets/images/ <= 6 file.
+[ ] Semua foto tampil tajam, proporsional, dan terkompresi (WebP < 120 KB/foto).
+[ ] Semua tag <img> memiliki atribut alt yang deskriptif.
+[ ] Jumlah halaman tetap 1 (index.html) dan menu navigasi tetap <= 5 item.
+[ ] Tidak ada fitur di luar paket (lightbox, checkout, login, CMS).
+
+INTEGRASI & TAUTAN
+[ ] Seluruh tombol WhatsApp mengarah ke nomor aktif (tes buka di HP & desktop).
+[ ] Formulir kontak diuji: muncul pesan error jika kosong, lalu membuka WA jika valid.
+[ ] Peta Google Maps dan tautan arah lokasi sudah menunjuk titik yang benar.
+[ ] Tautan Instagram/media sosial berfungsi dan terbuka di tab baru.
+
+SEO & TEKNIS
+[ ] <title>, meta description, og:title, og:description, canonical terisi benar.
+[ ] robots.txt dan sitemap.xml sudah memakai domain asli (bukan domain-anda.com).
+[ ] favicon.svg tampil pada tab browser.
+[ ] Tidak ada error di Console browser dan tidak ada file gambar 404.
+[ ] Sudah diuji tanpa scroll horizontal di HP (~390px), tablet (~768px), dan desktop (>=1280px).
+[ ] SSL/HTTPS aktif pada domain tujuan.

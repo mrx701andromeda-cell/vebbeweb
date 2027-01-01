@@ -1,0 +1,26 @@
+====================================================================
+CHECKLIST SEBELUM PUBLIKASI — NISKALA HOUSE
+====================================================================
+
+[ ] KONTEN 2 BAHASA (ID & EN)
+    [ ] Nama brand "Niskala House" diganti dengan nama hotel asli.
+    [ ] Seluruh data "(contoh)" diganti data resmi di versi ID & EN.
+    [ ] Tarif kamar, kebijakan check-in/out, menu dining, & paket akurat.
+    [ ] Ulasan tamu diganti ulasan asli atau dihapus bila belum ada.
+
+[ ] KONTAK & INTERAKSI
+    [ ] Nomor WhatsApp di script.js dan index.html sudah diuji klik.
+    [ ] Validasi tanggal check-in/out & tombol kirim WhatsApp berfungsi.
+    [ ] Tombol Salin Alamat & tautan media sosial sudah benar.
+    [ ] Embed peta & tombol Google Maps mengarah ke lokasi tepat.
+
+[ ] FOTO & PERFORMA
+    [ ] Maksimal 6 foto unik di assets/images/ (format WebP HD ringan).
+    [ ] Seluruh foto memakai bingkai chamfered contact-sheet konsisten.
+    [ ] Atribut alt ID & EN sudah sesuai dengan isi foto asli.
+
+[ ] SEO, RESPONSIVITAS & RILIS
+    [ ] Title, meta description, Open Graph, robots.txt & sitemap.xml
+        sudah memakai domain resmi.
+    [ ] Diuji di desktop, tablet, dan HP tanpa scroll horizontal.
+    [ ] SSL/HTTPS aktif di hosting.

@@ -153,6 +153,9 @@
   }
 
   function initChrome() {
+    // Cari, bahasa, dan tema di dalam menu (disembunyikan dari header di layar HP)
+    const head = document.querySelector('#mobile-drawer .mobile-drawer-panel > div');
+    if (head) head.insertAdjacentHTML('afterend', '<div class="drawer-tools"><button type="button" class="icon-btn" data-open-search data-close-drawer aria-label="Cari">⌕</button><button type="button" class="icon-btn" data-lang-toggle></button><button type="button" class="icon-btn" data-theme-toggle></button></div>');
     applyTheme(getTheme());
     // Active nav marker
     const curFile = location.pathname.split('/').pop() || 'index.html';

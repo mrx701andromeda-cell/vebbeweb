@@ -1,0 +1,14 @@
+============================================================
+CHECKLIST SEBELUM PUBLIKASI — KOPI TUMBUH
+============================================================
+
+[ ] Ganti nama brand demo, alamat, jam buka, WhatsApp, & email.
+[ ] Hapus label "(Contoh)" / "(Sample)" pada harga, rating, & testimoni.
+[ ] Pastikan jumlah foto unik di assets/images/ <= 10 dan sudah WebP ringan.
+[ ] Verifikasi seluruh informasi alergen dan pilihan susu nabati.
+[ ] Uji saklar bahasa ID/EN di seluruh bagian halaman.
+[ ] Uji formulir reservasi meja & kontak cepat menuju WhatsApp.
+[ ] Uji Lightbox, modal detail menu, filter makanan, tab minuman, & FAQ.
+[ ] Ganti placeholder domain di canonical, JSON-LD, robots.txt, sitemap.xml.
+[ ] Cek tampilan di HP (360px), tablet (768px), & desktop (1440px).
+[ ] Pastikan SSL/HTTPS aktif pada domain tujuan.

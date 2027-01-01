@@ -1,0 +1,19 @@
+============================================================
+KONFIGURASI & INTEGRASI — KOPI TUMBUH
+============================================================
+
+1. WHATSAPP
+   - Format nomor internasional tanpa tanda + (contoh: 6281234567890).
+   - Ubah `CONFIG.whatsappNumber` di assets/js/script.js.
+
+2. PETA LOKASI
+   - Demo memakai embed OpenStreetMap agar langsung tampil tanpa API key.
+   - Untuk Google Maps resmi: buka lokasi di Google Maps -> Share ->
+     Embed a map -> tempel URL src ke iframe di bagian #kontak.
+
+3. VIDEO EMBED (MAKS. 2)
+   - Ganti nilai atribut `data-load-video` dengan ID video YouTube Anda.
+
+4. SEO & DOMAIN
+   - Ganti placeholder `https://contoh-kopitumbuh.id/` pada index.html
+     (canonical & JSON-LD), robots.txt, dan sitemap.xml.

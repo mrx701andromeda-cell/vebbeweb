@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://puriaksararesort.com/sitemap.xml
+# Ganti domain placeholder berikut dengan domain asli Anda setelah publikasi
+Sitemap: https://DOMAIN-ANDA.COM/sitemap.xml

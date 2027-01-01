@@ -909,3 +909,38 @@ h1, h2, h3, .font-display {
   .admin-sidebar { display: flex; }
   #admin-mobile-tab { display: none; }
 }
+
+/* Perbaikan tampilan HP & tablet */
+html:has(.mobile-drawer.is-open),
+html:has(.mobile-drawer.is-open) body { overflow: hidden; }
+.mobile-drawer-panel { overscroll-behavior: contain; }
+
+.grid-2.seo-grid { grid-template-columns: minmax(0, 1fr); }
+.seo-grid > * { min-width: 0; }
+@media (min-width: 768px) {
+  .grid-2.seo-grid { grid-template-columns: minmax(220px, 280px) minmax(0, 1fr); }
+}
+@media (max-width: 767px) {
+  .seo-grid > :first-child > div:last-child { max-height: 240px !important; }
+}
+@media (max-width: 1023px) {
+  .admin-topbar { height: auto; min-height: 60px; flex-wrap: wrap; padding: 10px 16px; }
+}
+@media (max-width: 767px) {
+  .admin-topbar { position: static; }
+}
+@media (min-width: 1024px) {
+  .admin-mobile-only { display: none !important; }
+}
+@media (max-width: 479px) {
+  .admin-topbar .btn-row { gap: 4px; }
+  .admin-topbar .btn-sm { padding-left: 8px; padding-right: 8px; }
+}
+
+/* Header HP: sisakan logo dan tombol menu agar tidak terpotong */
+.drawer-tools { display: none; gap: 8px; margin-bottom: 8px; }
+@media (max-width: 479px) {
+  .header-actions > :not(.mobile-toggle) { display: none !important; }
+  .header-actions { margin-left: auto; }
+  .drawer-tools { display: flex; }
+}

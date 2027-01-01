@@ -1,0 +1,32 @@
+================================================================
+KONFIGURASI & INTEGRASI — BERSIHARA
+================================================================
+
+1. INTEGRASI WHATSAPP
+   Formulir permintaan jemput divalidasi 100% di sisi browser (nama,
+   nomor WhatsApp 9–15 digit, jenis layanan, sesi kurir, alamat).
+   Setelah valid, tautan otomatis dibuat menuju:
+   https://wa.me/{WHATSAPP_NUMBER}?text={pesan_terenkripsi}
+   Tidak ada data pelanggan yang disimpan ke server atau database.
+
+2. INTEGRASI PETA (OPENSTREETMAP DEFAULT)
+   Bagian #kontak memakai embed OpenStreetMap agar langsung tampil tanpa
+   API key berbayar. Untuk mengganti ke Google Maps Embed, cukup ganti
+   atribut src iframe dengan tautan resmi dari Google Maps -> Share ->
+   Embed a map.
+
+3. MEDIA SOSIAL & EMAIL
+   Perbarui URL Instagram, TikTok, dan mailto: di bagian #kontak agar
+   mengarah ke akun bisnis Anda.
+
+4. HOSTING & DEPLOYMENT
+   Unggah isi folder landing-page-basic-laundry-perawatan-pakaian/ ke root
+   public_html / hosting statis (cPanel, Netlify, Cloudflare Pages,
+   Vercel Static, atau GitHub Pages). Pastikan folder assets/ tetap utuh
+   dan gunakan protokol HTTPS.
+
+5. KEAMANAN
+   - Tanpa API key, kredensial tersembunyi, atau skrip pelacak.
+   - Tautan eksternal memakai rel="noopener noreferrer".
+   - Umpan balik formulir dirender menggunakan DOM textContent yang aman
+     dari injeksi HTML.

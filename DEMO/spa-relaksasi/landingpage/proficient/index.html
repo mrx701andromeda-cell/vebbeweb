@@ -1,54 +1,827 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Serene Spa & Wellness — pengalaman relaksasi dan perawatan tubuh yang menenangkan.">
-<meta name="theme-color" content="#203d38">
-<title>Serene Spa & Wellness | Relaksasi untuk Diri Anda</title>
+<title>Atma Wellness — Spa & Relaksasi di Kemang, Jakarta</title>
+<meta name="description" content="Spa dan relaksasi di Kemang: pijat, lulur, facial, dan mandi bunga. Enam ruang kedap suara, satu terapis untuk satu tamu, konsultasi sepuluh menit sebelum perawatan.">
+<meta name="theme-color" content="#5b2348">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://atmawellness.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atma Wellness">
+<meta property="og:title" content="Atma Wellness — Spa & Relaksasi di Kemang, Jakarta">
+<meta property="og:description" content="Spa dan relaksasi di Kemang: pijat, lulur, facial, dan mandi bunga. Enam ruang kedap suara, satu terapis untuk satu tamu, konsultasi sepuluh menit sebelum perawatan.">
+<meta property="og:image" content="https://atmawellness.com/assets/images/spa-hero.webp">
+<meta property="og:url" content="https://atmawellness.com/">
+<meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atma Wellness — Spa & Relaksasi di Kemang, Jakarta">
+<meta name="twitter:description" content="Spa dan relaksasi di Kemang: pijat, lulur, facial, dan mandi bunga. Enam ruang kedap suara, satu terapis untuk satu tamu, konsultasi sepuluh menit sebelum perawatan.">
+<meta name="twitter:image" content="https://atmawellness.com/assets/images/spa-hero.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--green:#203d38;--deep:#142b27;--sage:#a8b8a4;--cream:#f7f4ed;--sand:#e7ddcc;--gold:#bd9b68;--ink:#26332e;--muted:#6c7770}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-.top{background:var(--deep);color:#e9e4d8;font-size:12px;padding:9px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{position:sticky;top:0;z-index:20;background:rgba(247,244,237,.94);backdrop-filter:blur(14px);border-bottom:1px solid #e6dfd2}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{font-family:"Playfair Display",serif;font-size:22px;font-weight:700;letter-spacing:.4px;color:var(--green)}.brand small{display:block;font:600 9px "DM Sans";letter-spacing:3px;color:var(--gold);margin-top:2px}.links{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:600;color:#4e5b54}.links a:hover{color:#a17c48}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:3px;background:var(--green);color:#fff;padding:13px 20px;font:700 12px "DM Sans";letter-spacing:.4px;cursor:pointer;transition:.25s}.navbtn:hover,.btn:hover{background:#31564e;transform:translateY(-2px);box-shadow:0 9px 22px #203d3828}.menu{display:none;background:none;border:0;font-size:25px;color:var(--green)}
-.hero{min-height:620px;display:grid;grid-template-columns:1fr 1fr;background:var(--green);color:white}.hero-copy{padding:100px max(40px,calc((100vw - 1160px)/2)) 90px max(40px,calc((100vw - 1160px)/2));padding-right:50px;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:10px;letter-spacing:3px;font-weight:700;color:var(--gold);text-transform:uppercase}.hero h1{font:600 clamp(42px,5vw,68px)/1.08 "Playfair Display",serif;margin:22px 0}.hero p{color:#d8e0d9;line-height:1.9;max-width:500px;font-size:14px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn.light{background:var(--sand);color:var(--deep)}.hero-image{min-height:520px;background:linear-gradient(0deg,#142b2740,#142b2710),url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1400&q=85') center/cover}
-section{padding:88px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font:600 clamp(32px,4vw,46px)/1.15 "Playfair Display",serif;color:var(--green);margin:14px 0}.section-head p{color:var(--muted);font-size:14px;line-height:1.8}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service{background:#fff;border:1px solid #ebe4d8}.service img{width:100%;height:220px;object-fit:cover;display:block}.service-body{padding:23px}.service h3{font:600 23px "Playfair Display";color:var(--green);margin:0 0 9px}.service p{font-size:13px;color:var(--muted);line-height:1.7;min-height:66px}.price{color:#9a7847;font-weight:700;font-size:13px}.split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.split-img{height:480px;object-fit:cover;width:100%}.split h2{font:600 clamp(34px,4vw,48px)/1.12 "Playfair Display";color:var(--green);margin:15px 0}.split p{font-size:14px;color:var(--muted);line-height:1.9}.ticks{padding:0;list-style:none;line-height:2.4;font-size:13px}.ticks li:before{content:"✦";color:var(--gold);margin-right:10px}.facilities{background:#eae8df}.facility-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.facility{padding:25px 18px;background:#f8f6f0;text-align:center}.facility b{display:block;font:600 19px "Playfair Display";color:var(--green);margin:12px 0 6px}.facility span{font-size:12px;color:var(--muted);line-height:1.6}.therapists{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.person img{width:100%;height:300px;object-fit:cover}.person h3{font:600 22px "Playfair Display";margin:14px 0 3px;color:var(--green)}.person p{font-size:12px;color:var(--muted);margin:0}.booking{background:var(--deep);color:#fff}.booking .section-head h2{color:#fff}.booking .section-head p{color:#cbd5ce}.booking-form{max-width:760px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:15px}.booking-form input,.booking-form select,.booking-form textarea{width:100%;padding:15px;border:1px solid #65776f;background:#203a34;color:#fff;font:13px "DM Sans";border-radius:2px}.booking-form textarea{grid-column:1/-1;min-height:100px}.booking-form button{grid-column:1/-1}.booking-form input::placeholder,.booking-form textarea::placeholder{color:#c4cec7}
-footer{background:#10231f;color:#d8dfd9;padding:38px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.foot strong{font:600 22px "Playfair Display"}.foot p{font-size:12px;color:#aab8b0}
-@media(max-width:850px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--sand)}.links.open{display:flex}.menu{display:block}.navbtn{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:75px 25px}.hero-image{min-height:350px;order:-1}.services,.therapists{grid-template-columns:repeat(2,1fr)}.facility-grid{grid-template-columns:repeat(2,1fr)}.split{gap:30px}}
-@media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}section{padding:65px 0}.services,.therapists,.split{grid-template-columns:1fr}.hero{min-height:0}.hero-copy{padding:55px 20px}.hero-image{min-height:280px}.split-img{height:330px}.facility-grid{grid-template-columns:1fr 1fr}.booking-form{grid-template-columns:1fr}.booking-form textarea,.booking-form button{grid-column:auto}.top .wrap{justify-content:center;text-align:center}.foot{display:block;text-align:center}}
-</style>
-<style id="vbw-return-missing-style">.vbw-return-examples{position:fixed!important;left:14px!important;bottom:16px!important;z-index:2147483000!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:42px!important;padding:0 16px!important;border:1px solid #d8bd82!important;border-radius:999px!important;background:#171717!important;color:#f2dda8!important;font:700 12px Arial,sans-serif!important;box-shadow:0 7px 22px #0003!important;text-decoration:none!important}@media(max-width:600px){.vbw-return-examples{left:9px!important;bottom:10px!important;min-height:38px!important;font-size:11px!important}}</style><style id="vbw-preview-tools-style">
-.vbw-preview-launch{position:fixed;right:16px;bottom:18px;z-index:2147483000;border:1px solid #d8bd82;border-radius:999px;background:#171717;color:#f2dda8;padding:12px 17px;font:700 12px Arial,sans-serif;box-shadow:0 7px 22px #0003;cursor:pointer}
-.vbw-preview-modal{position:fixed;inset:0;z-index:2147483001;background:#08110fee;display:none;align-items:center;justify-content:center;padding:14px}.vbw-preview-modal.open{display:flex}
-.vbw-preview-window{width:min(1200px,100%);height:min(92vh,900px);display:flex;flex-direction:column;background:#e6e8e6;border-radius:12px;overflow:hidden}
-.vbw-preview-toolbar{min-height:54px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;color:#18221f}
-.vbw-preview-controls{display:flex;gap:6px;align-items:center}.vbw-preview-controls button{border:1px solid #d7ddd9;background:#fff;color:#26352e;padding:8px 11px;border-radius:6px;font-size:11px;cursor:pointer}.vbw-preview-controls button.active{background:#1c3029;color:#fff}
-.vbw-preview-stage{flex:1;min-height:0;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:14px}.vbw-preview-frame{height:100%;min-height:500px;width:100%;flex:0 0 100%;background:#fff;box-shadow:0 5px 24px #0002;transition:width .2s}.vbw-preview-frame.tablet{width:768px;flex-basis:768px}.vbw-preview-frame.mobile{width:390px;flex-basis:390px}.vbw-preview-frame iframe{width:100%;height:100%;min-height:100%;border:0;display:block;background:#fff}
-body.vbw-preview-embedded .vbw-preview-launch,body.vbw-preview-embedded .vbw-return-examples{display:none!important}
-@media(max-width:600px){.vbw-preview-toolbar{align-items:flex-start;flex-direction:column;padding:9px}.vbw-preview-controls{width:100%;justify-content:space-between}.vbw-preview-controls button{padding:7px 9px;font-size:10px}.vbw-preview-stage{padding:6px}.vbw-preview-frame{min-height:450px}.vbw-preview-frame.tablet{width:768px;flex-basis:768px}.vbw-preview-frame.mobile{width:360px;flex-basis:360px}.vbw-preview-launch{right:9px;bottom:10px;padding:11px 12px;font-size:11px}}
-</style></head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DaySpa","name":"Atma Wellness","description":"Spa dan relaksasi di Kemang, Jakarta Selatan. Pijat, lulur, facial, mandi bunga, dan paket perawatan.","url":"https://atmawellness.com/","image":"https://atmawellness.com/assets/images/spa-hero.webp","telephone":"+6281234567890","priceRange":"Rp320.000 - Rp1.480.000","address":{"@type":"PostalAddress","streetAddress":"Jl. Kemang Raya No. 24","addressLocality":"Jakarta Selatan","addressRegion":"DKI Jakarta","postalCode":"12730","addressCountry":"ID"},"openingHours":"Mo-Su 10:00-21:00","sameAs":["https://www.instagram.com/","https://www.facebook.com/","https://www.tiktok.com/"]}</script>
+</head>
 <body>
-<div class="top"><div class="wrap"><span>Jl. Kenanga No. 18, Ubud, Bali</span><span>Setiap hari · 09.00–21.00 WITA · +62 812 3456 7890</span></div></div>
-<header><div class="wrap nav"><a class="brand" href="#">SERENE <span style="color:var(--gold)">SPA</span><small>WELLNESS & BEAUTY</small></a><button class="menu" aria-label="Buka menu">☰</button><nav class="links"><a href="#home">Beranda</a><a href="#treatments">Perawatan</a><a href="#about">Tentang</a><a href="#facilities">Fasilitas</a><a href="#contact">Reservasi</a></nav><a class="navbtn" href="#contact">BUAT RESERVASI</a></div></header>
-<main>
-<div class="hero" id="home"><div class="hero-copy"><span class="eyebrow">A MOMENT JUST FOR YOU</span><h1>Temukan kembali ketenangan diri.</h1><p>Luangkan waktu untuk beristirahat, memulihkan energi, dan merawat diri melalui pengalaman spa yang dirancang dengan penuh perhatian.</p><div class="hero-actions"><a class="btn light" href="#treatments">JELAJAHI PERAWATAN</a><a class="btn" href="#contact" style="border:1px solid #ffffff66">RESERVASI SEKARANG</a></div></div><div class="hero-image" role="img" aria-label="Suasana ruang spa yang menenangkan"></div></div>
-<section id="treatments"><div class="wrap"><div class="section-head"><span class="eyebrow">OUR SIGNATURE TREATMENTS</span><h2>Perawatan untuk tubuh dan pikiran</h2><p>Pilih pengalaman perawatan yang sesuai dengan kebutuhan Anda. Setiap sesi dilakukan oleh terapis profesional dengan suasana yang nyaman.</p></div><div class="services">
-<article class="service"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=80" alt="Pijat relaksasi"><div class="service-body"><h3>Relaxing Massage</h3><p>Pijatan lembut untuk membantu tubuh terasa lebih rileks setelah aktivitas yang padat.</p><span class="price">Mulai Rp250.000 · 60 menit</span></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80" alt="Perawatan wajah"><div class="service-body"><h3>Natural Facial</h3><p>Perawatan wajah dengan rangkaian produk pilihan untuk menyegarkan dan merawat kulit.</p><span class="price">Mulai Rp300.000 · 75 menit</span></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80" alt="Perawatan tubuh"><div class="service-body"><h3>Body Ritual</h3><p>Rangkaian scrub dan masker tubuh untuk pengalaman perawatan yang menyeluruh.</p><span class="price">Mulai Rp350.000 · 90 menit</span></div></article>
-</div></div></section>
-<section id="about" style="background:#efede5"><div class="wrap split"><img class="split-img" src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1100&q=85" alt="Interior spa yang hangat"><div><span class="eyebrow">ABOUT SERENE</span><h2>Ruang nyaman untuk kembali seimbang.</h2><p>Serene Spa & Wellness menghadirkan tempat beristirahat dari rutinitas. Kami memadukan suasana yang tenang, sentuhan terapis berpengalaman, dan pilihan perawatan yang disesuaikan dengan kebutuhan setiap tamu.</p><ul class="ticks"><li>Terapis terlatih dan ramah</li><li>Produk perawatan pilihan</li><li>Ruang privat dan nyaman</li><li>Reservasi mudah sesuai jadwal</li></ul><a class="btn" href="#contact">KENALI LAYANAN KAMI</a></div></div></section>
-<section class="facilities" id="facilities"><div class="wrap"><div class="section-head"><span class="eyebrow">SPA FACILITIES</span><h2>Detail kecil, pengalaman istimewa</h2><p>Kenyamanan Anda menjadi bagian penting dari setiap kunjungan.</p></div><div class="facility-grid"><div class="facility"><div>♨</div><b>Ruang Terapi</b><span>Ruang perawatan privat dan nyaman</span></div><div class="facility"><div>🌿</div><b>Herbal Corner</b><span>Aroma dan bahan pilihan untuk relaksasi</span></div><div class="facility"><div>🛁</div><b>Bath Ritual</b><span>Area khusus untuk rangkaian body ritual</span></div><div class="facility"><div>☕</div><b>Relax Lounge</b><span>Area santai sebelum dan sesudah perawatan</span></div></div></div></section>
-<section><div class="wrap"><div class="section-head"><span class="eyebrow">OUR THERAPISTS</span><h2>Ditangani dengan penuh perhatian</h2><p>Tim kami siap membantu Anda memilih perawatan yang tepat.</p></div><div class="therapists"><article class="person"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Terapis spa"><h3>Made Ayu</h3><p>Senior Spa Therapist</p></article><article class="person"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80" alt="Terapis spa"><h3>Sarah Putri</h3><p>Beauty & Facial Specialist</p></article><article class="person"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" alt="Terapis spa"><h3>Komang Dewa</h3><p>Body Treatment Therapist</p></article></div></div></section>
-<section class="booking" id="contact"><div class="wrap"><div class="section-head"><span class="eyebrow">MAKE AN APPOINTMENT</span><h2>Waktunya merawat diri.</h2><p>Kirim permintaan reservasi. Tim kami akan menghubungi Anda untuk mengonfirmasi jadwal.</p></div><form class="booking-form" id="bookingForm"><input name="name" placeholder="Nama lengkap" required><input name="phone" placeholder="Nomor WhatsApp" required><select name="treatment" required><option value="">Pilih perawatan</option><option>Relaxing Massage</option><option>Natural Facial</option><option>Body Ritual</option></select><input name="date" type="date" required><textarea name="note" placeholder="Catatan tambahan (opsional)"></textarea><button class="btn light" type="submit">KIRIM PERMINTAAN RESERVASI</button></form></div></section>
-</main>
-<footer><div class="wrap foot"><div><strong>SERENE SPA & WELLNESS</strong><p>Ruang relaksasi untuk tubuh dan pikiran.</p></div><p>© 2026 Serene Spa & Wellness. Demo konsep website oleh VEBBEWEB.</p></div></footer>
-<script>
-const menu=document.querySelector('.menu'),links=document.querySelector('.links');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
-document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const msg=`Halo Serene Spa, saya ingin reservasi.%0A nama: ${encodeURIComponent(d.get('name'))}%0AWhatsApp: ${encodeURIComponent(d.get('phone'))}%0APerawatan: ${encodeURIComponent(d.get('treatment'))}%0ATanggal: ${encodeURIComponent(d.get('date'))}%0ACatatan: ${encodeURIComponent(d.get('note')||'-')}`;window.open('https://wa.me/6281234567890?text='+msg,'_blank','noopener')});
-</script>
-<a class="vbw-return-examples" target="_top" href="../../../paket.html?show=examples&amp;family=landing&amp;level=proficient" aria-label="Kembali ke contoh website"><span data-id>Kembali ke Contoh</span><span data-en hidden>Back to Examples</span></a><button class="vbw-preview-launch" id="vbwPreviewOpen" type="button">Pratinjau Website ↗</button>
-<div class="vbw-preview-modal" id="vbwPreviewModal" aria-hidden="true"><div class="vbw-preview-window"><div class="vbw-preview-toolbar"><strong>Pratinjau Website</strong><div class="vbw-preview-controls"><button type="button" data-vbw-device="desktop" class="active">Desktop</button><button type="button" data-vbw-device="tablet">Tablet</button><button type="button" data-vbw-device="mobile">HP</button><button type="button" id="vbwPreviewClose">×</button></div></div><div class="vbw-preview-stage"><div class="vbw-preview-frame" id="vbwPreviewFrame"><iframe id="vbwPreviewIframe" title="Preview website"></iframe></div></div></div></div><script id="vbw-preview-tools-script">(()=>{if(new URLSearchParams(location.search).has('vbw-preview-frame'))document.body.classList.add('vbw-preview-embedded');const m=document.getElementById('vbwPreviewModal'),f=document.getElementById('vbwPreviewFrame'),i=document.getElementById('vbwPreviewIframe');const open=()=>{m.classList.add('open');m.setAttribute('aria-hidden','false');if(!i.src)i.src=location.pathname+'?vbw-preview-frame=1'};const close=()=>{m.classList.remove('open');m.setAttribute('aria-hidden','true')};document.getElementById('vbwPreviewOpen').addEventListener('click',open);document.getElementById('vbwPreviewClose').addEventListener('click',close);m.addEventListener('click',e=>{if(e.target===m)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});m.querySelectorAll('[data-vbw-device]').forEach(b=>b.addEventListener('click',()=>{m.querySelectorAll('[data-vbw-device]').forEach(x=>x.classList.remove('active'));b.classList.add('active');f.classList.remove('tablet','mobile');if(b.dataset.vbwDevice!=='desktop')f.classList.add(b.dataset.vbwDevice)}));})();</script></body></html>
+<div class="aw" id="aw-root">
+  <a class="aw-skip" href="#beranda-spa" data-en="Skip to content">Lewati ke konten</a>
+
+  <header class="aw-header" id="aw-header">
+    <div class="aw-wrap aw-header__in">
+      <a class="aw-brand" href="#beranda-spa" aria-label="Atma Wellness">
+        <span class="aw-brand__mark">
+          <span>AW</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 92V44" stroke="currentColor" stroke-width="3" fill="none"/><path d="M50 58C34 54 26 42 26 30c16 2 24 14 24 28Z" fill="currentColor"/><path d="M50 46c16-4 24-16 24-28-16 2-24 14-24 28Z" fill="currentColor" opacity=".65"/></svg>
+        </span>
+        <span class="aw-brand__txt">
+          <span class="aw-brand__name">Atma Wellness</span>
+          <span class="aw-brand__tag" data-en="Spa &amp; relaxation · Kemang">Spa &amp; relaksasi · Kemang</span>
+        </span>
+      </a>
+
+      <nav class="aw-nav" id="aw-nav" aria-label="Navigasi utama">
+        <span class="aw-nav__label" data-en="Menu">Menu</span>
+        <a href="#beranda-spa" data-en="Home">Beranda</a>
+        <a href="#tentang-spa" data-en="About">Tentang</a>
+        <a href="#daftar-treatment" data-en="Treatments">Treatment</a>
+        <a href="#paket-perawatan" data-en="Packages">Paket</a>
+        <a href="#fasilitas-spa" data-en="Facilities">Fasilitas</a>
+        <a href="#galeri-spa" data-en="Gallery">Galeri</a>
+        <a href="#kontak" data-en="Contact">Kontak</a>
+        <a class="aw-nav__wa" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20bertanya%20soal%20treatment." target="_blank" rel="noopener" data-en="Chat on WhatsApp">Chat WhatsApp</a>
+      </nav>
+
+      <div class="aw-head-actions">
+        <div class="aw-lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" class="aw-lang__btn is-active" data-lang="id" aria-pressed="true">ID</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="aw-lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="aw-btn aw-btn--sm aw-btn--rose aw-head-cta" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20reservasi." target="_blank" rel="noopener"><span data-en="Book now">Reservasi</span></a>
+        <button type="button" class="aw-burger" id="aw-burger" aria-expanded="false" aria-controls="aw-nav" aria-label="Buka menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="aw-main">
+
+    <!-- 01 BERANDA SPA -->
+    <section id="beranda-spa" class="aw-hero-sec">
+      <div class="aw-hero">
+        <div class="aw-hero__panel">
+          <p class="aw-tag" data-en="Since 2019 · Kemang, Jakarta">Sejak 2019 · Kemang, Jakarta</p>
+          <h1 class="aw-hero__title">
+            <span data-en="Pause.">Berhenti</span>
+            <span><span data-en="Your body knows">sebentar. Tubuh tahu</span> <em data-en="how.">caranya.</em></span>
+          </h1>
+          <p class="aw-hero__lead" data-en="Atma Wellness designs massage, facial and flower-bath rituals in Kemang. Ninety minutes without interruption, one therapist for one guest, six soundproofed rooms.">
+            Atma Wellness merancang pijat, perawatan wajah, dan mandi bunga di Kemang. Sembilan puluh menit tanpa gangguan, satu terapis untuk satu tamu, enam ruang kedap suara.
+          </p>
+          <div class="aw-hero__cta">
+            <a class="aw-btn aw-btn--rose" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20reservasi." target="_blank" rel="noopener"><span data-en="Book on WhatsApp">Reservasi via WhatsApp</span></a>
+            <a class="aw-btn aw-btn--ghost" href="#daftar-treatment"><span data-en="See treatments">Lihat treatment</span></a>
+          </div>
+          <ul class="aw-chips">
+            <li data-en="Deep massage">Pijat dalam</li>
+            <li data-en="Facial">Facial</li>
+            <li data-en="Flower bath">Mandi bunga</li>
+            <li data-en="For two">Paket berdua</li>
+          </ul>
+          <p class="aw-note aw-note--light" data-en="*Prices and figures on this page are samples for the demo.">*Harga dan angka di halaman ini adalah contoh untuk demo.</p>
+        </div>
+        <div class="aw-hero__media">
+          <img src="assets/images/spa-hero.webp" width="900" height="1117" fetchpriority="high" decoding="async"
+               alt="Ruang treatment spa dengan seprai putih dan handuk rose" data-en-alt="A spa treatment room with white linen and a rose towel">
+          <span class="aw-sticker aw-sticker--1"><span data-en="90 minutes">90 menit</span></span>
+          <span class="aw-sticker aw-sticker--2"><span data-en="1 therapist">1 terapis</span></span>
+          <svg class="aw-botanical" viewBox="0 0 140 200" aria-hidden="true" focusable="false">
+            <path d="M70 200V60" stroke="currentColor" stroke-width="2.4" fill="none"/>
+            <path d="M70 96C46 90 34 72 34 54c24 4 34 22 36 42Z" fill="currentColor"/>
+            <path d="M70 76c24-6 36-24 36-42-24 4-34 22-36 42Z" fill="currentColor" opacity=".62"/>
+            <path d="M70 140c-20-4-30-18-30-32 20 2 28 16 30 32Z" fill="currentColor" opacity=".42"/>
+            <path d="M70 30c0-14 8-24 20-28-2 14-8 24-20 28Z" fill="currentColor" opacity=".8"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="aw-ticker" aria-hidden="true">
+        <div class="aw-ticker__track">
+          <span>Pijat Atma <i>✳</i> Batu Hangat <i>✳</i> Lulur Cendana <i>✳</i> Facial Rose Clay <i>✳</i> Mandi Bunga <i>✳</i> Ritual Tidur Nyenyak <i>✳</i></span>
+          <span>Pijat Atma <i>✳</i> Batu Hangat <i>✳</i> Lulur Cendana <i>✳</i> Facial Rose Clay <i>✳</i> Mandi Bunga <i>✳</i> Ritual Tidur Nyenyak <i>✳</i></span>
+        </div>
+      </div>
+
+      <div class="aw-block aw-block--bone">
+        <div class="aw-wrap">
+          <div class="aw-head aw-reveal">
+            <span class="aw-head__n">01</span>
+            <div>
+              <p class="aw-kicker" data-en="Why people come back">Keunggulan</p>
+              <h2 class="aw-h2" data-en="Four reasons guests return">Empat alasan orang kembali</h2>
+            </div>
+          </div>
+          <div class="aw-grid aw-grid--4">
+            <article class="aw-card aw-reveal">
+              <span class="aw-card__n">01</span>
+              <h3 class="aw-card__t" data-en="One therapist, one guest">Satu terapis, satu tamu</h3>
+              <p class="aw-card__p" data-en="No handover mid-session. The therapist you meet at the consultation is the one who finishes the treatment.">Tidak ada pergantian tangan di tengah sesi. Terapis yang Anda temui saat konsultasi adalah yang menyelesaikan perawatan.</p>
+            </article>
+            <article class="aw-card aw-reveal">
+              <span class="aw-card__n">02</span>
+              <h3 class="aw-card__t" data-en="A ten-minute consultation">Konsultasi sepuluh menit</h3>
+              <p class="aw-card__p" data-en="Pressure, focus areas and oil are decided before you lie down, not guessed halfway through.">Tekanan, area fokus, dan pilihan minyak ditentukan sebelum Anda berbaring, bukan ditebak di tengah sesi.</p>
+            </article>
+            <article class="aw-card aw-reveal">
+              <span class="aw-card__n">03</span>
+              <h3 class="aw-card__t" data-en="Blended in small batches">Racikan batch kecil</h3>
+              <p class="aw-card__p" data-en="Coconut, sandalwood and rose oils are blended in our kitchen every two weeks.">Minyak kelapa, cendana, dan rose dicampur di dapur kami setiap dua minggu.</p>
+            </article>
+            <article class="aw-card aw-reveal">
+              <span class="aw-card__n">04</span>
+              <h3 class="aw-card__t" data-en="Soundproofed rooms">Ruang kedap suara</h3>
+              <p class="aw-card__p" data-en="Six treatment rooms, each with its own warm shower and a dimmer that actually goes low.">Enam ruang treatment, masing-masing dengan shower air hangat dan lampu yang bisa diredupkan.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="aw-block aw-block--plum">
+        <div class="aw-wrap">
+          <div class="aw-head aw-head--light aw-reveal">
+            <span class="aw-head__n aw-head__n--rose">01</span>
+            <div>
+              <p class="aw-kicker aw-kicker--rose" data-en="Signature treatments">Treatment unggulan</p>
+              <h2 class="aw-h2" data-en="Start with one of these">Mulai dari tiga ini</h2>
+            </div>
+          </div>
+          <div class="aw-grid aw-grid--3">
+            <a class="aw-feature aw-reveal" href="#daftar-treatment">
+              <span class="aw-feature__k" data-en="Massage">Pijat</span>
+              <span class="aw-feature__t">Pijat Atma</span>
+              <span class="aw-feature__d" data-en="90 minutes · medium to firm">90 menit · sedang sampai kuat</span>
+              <span class="aw-feature__p">Rp 480.000</span>
+              <span class="aw-feature__go" data-en="See all treatments">Lihat semua treatment</span>
+            </a>
+            <a class="aw-feature aw-reveal" href="#daftar-treatment">
+              <span class="aw-feature__k" data-en="Facial">Facial</span>
+              <span class="aw-feature__t">Facial Rose Clay</span>
+              <span class="aw-feature__d" data-en="60 minutes · cleansing and clay">60 menit · pembersihan dan masker</span>
+              <span class="aw-feature__p">Rp 450.000</span>
+              <span class="aw-feature__go" data-en="See all treatments">Lihat semua treatment</span>
+            </a>
+            <a class="aw-feature aw-reveal" href="#daftar-treatment">
+              <span class="aw-feature__k" data-en="Ritual">Ritual</span>
+              <span class="aw-feature__t" data-en="Deep Sleep Ritual">Ritual Tidur Nyenyak</span>
+              <span class="aw-feature__d" data-en="120 minutes · slow and warm">120 menit · lambat dan hangat</span>
+              <span class="aw-feature__p">Rp 690.000</span>
+              <span class="aw-feature__go" data-en="See all treatments">Lihat semua treatment</span>
+            </a>
+          </div>
+          <p class="aw-note aw-note--light" data-en="Sample prices, including tax.">Harga contoh, sudah termasuk pajak.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 TENTANG SPA -->
+    <section class="aw-block" id="tentang-spa">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">02</span>
+          <div>
+            <p class="aw-kicker" data-en="About Atma">Tentang Atma</p>
+            <h2 class="aw-h2" data-en="Rituals made slowly, in a city that does not">Ritual yang dibuat pelan, di kota yang tidak</h2>
+          </div>
+        </div>
+        <div class="aw-split">
+          <figure class="aw-split__media aw-reveal">
+            <img src="assets/images/spa-about.webp" width="896" height="1200" loading="lazy" decoding="async"
+                 alt="Resepsionis spa dengan meja teraso dan bangku beludru plum" data-en-alt="A spa reception with a terrazzo counter and a plum velvet bench">
+            <figcaption class="aw-cap" data-en="Reception, Kemang — since 2019">Resepsionis, Kemang — sejak 2019</figcaption>
+          </figure>
+          <div class="aw-split__body aw-reveal">
+            <p class="aw-body" data-en="Atma Wellness opened in 2019 in a two-storey house in Kemang. We started with two treatment rooms and one therapist; today there are six rooms and nine people on the team.">Atma Wellness dibuka pada 2019 di sebuah rumah dua lantai di Kemang. Kami memulai dengan dua ruang treatment dan satu terapis; sekarang enam ruang dan sembilan orang di tim.</p>
+            <p class="aw-body" data-en="Our philosophy is simple: good care starts at the consultation, not at the menu. Every guest is asked about sleep, work and the part of the body that feels most tired before any oil is chosen.">Filosofi kami sederhana: perawatan yang baik dimulai dari konsultasi, bukan dari menu. Setiap tamu ditanya soal tidur, pekerjaan, dan bagian tubuh yang paling terasa lelah sebelum minyak dipilih.</p>
+            <p class="aw-body" data-en="No loud music, no heavy perfume. The rooms are soundproofed, the lights go low, and the rest time after a treatment is never counted.">Kami tidak memakai musik keras atau parfum kuat. Ruang dibuat kedap suara, lampu diredupkan, dan waktu istirahat setelah perawatan tidak dihitung.</p>
+            <ul class="aw-chips aw-chips--dark">
+              <li data-en="Massage">Pijat</li>
+              <li data-en="Body treatments">Perawatan tubuh</li>
+              <li data-en="Facial">Facial</li>
+              <li data-en="Rituals">Ritual</li>
+              <li data-en="Gift vouchers">Gift voucher</li>
+            </ul>
+            <p class="aw-sign" data-en="Kemang, South Jakarta">Kemang, Jakarta Selatan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 DAFTAR TREATMENT -->
+    <section class="aw-block aw-block--bone" id="daftar-treatment">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">03</span>
+          <div>
+            <p class="aw-kicker" data-en="Treatment menu">Daftar treatment</p>
+            <h2 class="aw-h2" data-en="Six treatments, six durations">Enam treatment, enam durasi</h2>
+            <p class="aw-lead" data-en="Massage, body treatments, facial and rituals. Every price below includes tax and a ten-minute consultation.">Pijat, perawatan tubuh, facial, dan ritual. Semua harga di bawah sudah termasuk pajak dan konsultasi sepuluh menit.</p>
+          </div>
+        </div>
+        <div class="aw-grid aw-grid--3">
+          <article class="aw-treat aw-reveal">
+            <span class="aw-treat__k" data-en="Massage">Pijat</span>
+            <h3 class="aw-treat__t">Pijat Atma</h3>
+            <p class="aw-treat__d" data-en="Medium to firm pressure on the back, neck and legs. The house standard.">Tekanan sedang sampai kuat pada punggung, leher, dan kaki. Standar rumah.</p>
+            <p class="aw-treat__m"><span>90 <i data-en="min">mnt</i></span><span>Rp 480.000</span></p>
+          </article>
+          <article class="aw-treat aw-reveal">
+            <span class="aw-treat__k" data-en="Massage">Pijat</span>
+            <h3 class="aw-treat__t" data-en="Hot Stone Massage">Pijat Batu Hangat</h3>
+            <p class="aw-treat__d" data-en="Warm basalt stones along the spine, then slow massage to follow.">Batu basalt hangat di sepanjang tulang belakang, lalu pijat lambat mengikuti.</p>
+            <p class="aw-treat__m"><span>90 <i data-en="min">mnt</i></span><span>Rp 560.000</span></p>
+          </article>
+          <article class="aw-treat aw-reveal">
+            <span class="aw-treat__k" data-en="Body">Perawatan tubuh</span>
+            <h3 class="aw-treat__t" data-en="Sandalwood Scrub">Lulur Cendana</h3>
+            <p class="aw-treat__d" data-en="Fine scrub, warm rinse, then a sandalwood body mask while you rest.">Scrub halus, bilas hangat, lalu body mask cendana sambil beristirahat.</p>
+            <p class="aw-treat__m"><span>75 <i data-en="min">mnt</i></span><span>Rp 420.000</span></p>
+          </article>
+          <article class="aw-treat aw-reveal">
+            <span class="aw-treat__k" data-en="Facial">Facial</span>
+            <h3 class="aw-treat__t">Facial Rose Clay</h3>
+            <p class="aw-treat__d" data-en="Cleansing, enzyme exfoliation and a rose clay mask with a scalp massage.">Pembersihan, eksfoliasi enzim, dan masker lempung rose dengan pijat kepala.</p>
+            <p class="aw-treat__m"><span>60 <i data-en="min">mnt</i></span><span>Rp 450.000</span></p>
+          </article>
+          <article class="aw-treat aw-reveal">
+            <span class="aw-treat__k" data-en="Ritual">Ritual</span>
+            <h3 class="aw-treat__t" data-en="Afternoon Flower Bath">Mandi Bunga Sore</h3>
+            <p class="aw-treat__d" data-en="A warm soak with rose petals and sea salt, finished with a cool towel.">Rendam air hangat dengan kelopak rose dan garam laut, ditutup handuk dingin.</p>
+            <p class="aw-treat__m"><span>45 <i data-en="min">mnt</i></span><span>Rp 320.000</span></p>
+          </article>
+          <article class="aw-treat aw-reveal">
+            <span class="aw-treat__k" data-en="Ritual">Ritual</span>
+            <h3 class="aw-treat__t" data-en="Deep Sleep Ritual">Ritual Tidur Nyenyak</h3>
+            <p class="aw-treat__d" data-en="Slow massage, warm compress on the back, and tea before you leave.">Pijat lambat, kompres hangat di punggung, dan teh sebelum pulang.</p>
+            <p class="aw-treat__m"><span>120 <i data-en="min">mnt</i></span><span>Rp 690.000</span></p>
+          </article>
+        </div>
+        <div class="aw-cta-line aw-reveal">
+          <p data-en="Not sure which one fits? Tell us how your week felt and we will suggest two options.">Belum yakin mana yang cocok? Ceritakan bagaimana minggu Anda, kami sarankan dua pilihan.</p>
+          <a class="aw-btn aw-btn--char" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20bertanya%20treatment%20yang%20cocok." target="_blank" rel="noopener"><span data-en="Ask on WhatsApp">Tanya via WhatsApp</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 DETAIL TREATMENT -->
+    <section class="aw-block aw-block--char" id="detail-treatment">
+      <div class="aw-wrap">
+        <div class="aw-head aw-head--light aw-reveal">
+          <span class="aw-head__n aw-head__n--rose">04</span>
+          <div>
+            <p class="aw-kicker aw-kicker--rose" data-en="Treatment detail">Detail treatment</p>
+            <h2 class="aw-h2" data-en="What actually happens in the room">Apa yang terjadi di dalam ruang</h2>
+          </div>
+        </div>
+        <div class="aw-tabs" role="tablist" aria-label="Detail treatment" id="aw-tabs">
+          <button type="button" class="aw-tab is-active" data-treat="0" role="tab" aria-selected="true">Pijat Atma</button>
+          <button type="button" class="aw-tab" data-treat="1" role="tab" aria-selected="false">Facial Rose Clay</button>
+          <button type="button" class="aw-tab" data-treat="2" role="tab" aria-selected="false" data-en="Flower Bath">Mandi Bunga Sore</button>
+          <button type="button" class="aw-tab" data-treat="3" role="tab" aria-selected="false" data-en="Deep Sleep Ritual">Ritual Tidur Nyenyak</button>
+        </div>
+        <div class="aw-detail">
+          <figure class="aw-detail__media aw-reveal">
+            <img id="aw-d-img" src="assets/images/spa-massage.webp" width="1100" height="738" loading="lazy" decoding="async" alt="Tangan terapis memijat punggung dengan minyak hangat">
+            <figcaption class="aw-cap aw-cap--light" id="aw-d-cap">Pijat Atma, ruang 3</figcaption>
+          </figure>
+          <div class="aw-detail__body aw-reveal">
+            <p class="aw-detail__k" id="aw-d-cat">Pijat</p>
+            <h3 class="aw-detail__t" id="aw-d-title">Pijat Atma</h3>
+            <p class="aw-body aw-body--light" id="aw-d-desc">Pijat dalam dengan tekanan sedang sampai kuat pada punggung, leher, dan kaki. Dimulai dari punggung, lalu berlanjut ke kaki dan kepala.</p>
+            <dl class="aw-meta">
+              <div><dt data-en="Duration">Durasi</dt><dd id="aw-d-dur">90 menit</dd></div>
+              <div><dt data-en="Price">Harga</dt><dd id="aw-d-price">Rp 480.000</dd></div>
+              <div><dt data-en="Body area">Area tubuh</dt><dd id="aw-d-area">Punggung, leher, kaki, kepala</dd></div>
+              <div><dt data-en="Pressure">Tekanan</dt><dd id="aw-d-pressure">Sedang–kuat</dd></div>
+            </dl>
+            <p class="aw-sub aw-sub--light" data-en="Benefits">Manfaat</p>
+            <ul class="aw-ticks" id="aw-d-benefits">
+              <li>Meredakan ketegangan punggung dan leher</li>
+              <li>Membantu tidur lebih dalam</li>
+              <li>Melancarkan peredaran darah di kaki</li>
+            </ul>
+            <p class="aw-sub aw-sub--light" data-en="Steps">Langkah perawatan</p>
+            <ol class="aw-steps" id="aw-d-steps">
+              <li><span>01</span><p>Konsultasi dan pemilihan minyak</p></li>
+              <li><span>02</span><p>Pijat punggung dan leher, 40 menit</p></li>
+              <li><span>03</span><p>Pijat kaki dan kepala, 35 menit</p></li>
+              <li><span>04</span><p>Istirahat, teh, dan saran peregangan</p></li>
+            </ol>
+            <p class="aw-note aw-note--light" id="aw-d-note" data-en="Not recommended within the first trimester of pregnancy.">Tidak disarankan pada trimester pertama kehamilan.</p>
+            <a class="aw-btn aw-btn--rose" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20reservasi%20treatment." target="_blank" rel="noopener"><span data-en="Book this treatment">Reservasi treatment ini</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 PAKET PERAWATAN -->
+    <section class="aw-block" id="paket-perawatan">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">05</span>
+          <div>
+            <p class="aw-kicker" data-en="Care packages">Paket perawatan</p>
+            <h2 class="aw-h2" data-en="Three ways to spend the afternoon">Tiga cara menghabiskan sore</h2>
+          </div>
+        </div>
+        <div class="aw-grid aw-grid--3">
+          <article class="aw-pack aw-reveal">
+            <p class="aw-pack__k" data-en="For one">Untuk sendiri</p>
+            <h3 class="aw-pack__t" data-en="Solo Package">Paket Sendiri</h3>
+            <p class="aw-pack__d" data-en="90 minutes: 60-minute massage and a 30-minute flower bath.">90 menit: pijat 60 menit dan mandi bunga 30 menit.</p>
+            <p class="aw-pack__p">Rp 720.000</p>
+            <ul class="aw-pack__l">
+              <li data-en="60-minute Pijat Atma">Pijat Atma 60 menit</li>
+              <li data-en="30-minute flower bath">Mandi bunga 30 menit</li>
+              <li data-en="Ginger tea and rest time">Teh jahe dan waktu istirahat</li>
+            </ul>
+            <a class="aw-btn aw-btn--char aw-btn--full" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20reservasi%20Paket%20Sendiri." target="_blank" rel="noopener"><span data-en="Book this package">Reservasi paket ini</span></a>
+          </article>
+          <article class="aw-pack aw-pack--hi aw-reveal">
+            <p class="aw-pack__k" data-en="Most booked">Paling sering dipesan</p>
+            <h3 class="aw-pack__t" data-en="Package for Two">Paket Berdua</h3>
+            <p class="aw-pack__d" data-en="2 × 90 minutes in the couples room, two therapists, tea served after.">2 × 90 menit di ruang couple, dua terapis, teh setelahnya.</p>
+            <p class="aw-pack__p">Rp 1.480.000</p>
+            <ul class="aw-pack__l">
+              <li data-en="Two 90-minute massages">Dua pijat 90 menit</li>
+              <li data-en="Private couples room">Ruang couple privat</li>
+              <li data-en="Tea and fruit after">Teh dan buah setelahnya</li>
+            </ul>
+            <a class="aw-btn aw-btn--rose aw-btn--full" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20reservasi%20Paket%20Berdua." target="_blank" rel="noopener"><span data-en="Book this package">Reservasi paket ini</span></a>
+          </article>
+          <article class="aw-pack aw-reveal">
+            <p class="aw-pack__k" data-en="The full ritual">Ritual lengkap</p>
+            <h3 class="aw-pack__t" data-en="Atma Signature">Signature Atma</h3>
+            <p class="aw-pack__d" data-en="150 minutes: massage, sandalwood scrub and rose clay facial.">150 menit: pijat, lulur cendana, dan facial rose clay.</p>
+            <p class="aw-pack__p">Rp 1.150.000</p>
+            <ul class="aw-pack__l">
+              <li data-en="60-minute massage">Pijat 60 menit</li>
+              <li data-en="45-minute scrub">Lulur 45 menit</li>
+              <li data-en="45-minute facial">Facial 45 menit</li>
+            </ul>
+            <a class="aw-btn aw-btn--char aw-btn--full" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20reservasi%20Signature%20Atma." target="_blank" rel="noopener"><span data-en="Book this package">Reservasi paket ini</span></a>
+          </article>
+        </div>
+        <p class="aw-note" data-en="Sample prices, including tax, excluding gratuity. Booking at least 24 hours ahead is recommended.">Harga contoh, sudah termasuk pajak, belum termasuk tip. Disarankan memesan minimal 24 jam sebelumnya.</p>
+      </div>
+    </section>
+
+    <!-- 06 TERAPIS & KEAHLIAN -->
+    <section class="aw-block aw-block--bone" id="terapis-keahlian">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">06</span>
+          <div>
+            <p class="aw-kicker" data-en="Therapists &amp; skills">Terapis &amp; keahlian</p>
+            <h2 class="aw-h2" data-en="Nine people, six pairs of hands">Sembilan orang, enam pasang tangan</h2>
+          </div>
+        </div>
+        <div class="aw-split aw-split--rev">
+          <figure class="aw-split__media aw-reveal">
+            <img src="assets/images/spa-therapist.webp" width="896" height="1200" loading="lazy" decoding="async"
+                 alt="Terapis spa berdiri di koridor dengan seragam linen charcoal" data-en-alt="A spa therapist standing in a corridor in a charcoal linen uniform">
+            <figcaption class="aw-cap" data-en="Rendra, therapist since 2019">Rendra, terapis sejak 2019</figcaption>
+          </figure>
+          <div class="aw-split__body aw-reveal">
+            <div class="aw-person">
+              <p class="aw-person__n">Ayu Prameswari</p>
+              <p class="aw-person__s" data-en="9 years · deep tissue &amp; prenatal">9 tahun · pijat dalam &amp; prenatal</p>
+              <p class="aw-person__d" data-en="Trained in Ubud, prenatal massage certified in 2021. Ayu takes the guests who ask for firm pressure.">Pelatihan di Ubud, sertifikat pijat prenatal 2021. Ayu memegang tamu yang meminta tekanan kuat.</p>
+            </div>
+            <div class="aw-person">
+              <p class="aw-person__n">Rendra Wibowo</p>
+              <p class="aw-person__s" data-en="7 years · hot stone &amp; foot reflexology">7 tahun · batu hangat &amp; refleksi kaki</p>
+              <p class="aw-person__d" data-en="Rendra built our hot stone sequence and trains new therapists on it every quarter.">Rendra menyusun urutan batu hangat kami dan melatih terapis baru setiap kuartal.</p>
+            </div>
+            <div class="aw-person">
+              <p class="aw-person__n">Sari Kusuma</p>
+              <p class="aw-person__s" data-en="6 years · facial &amp; body scrub">6 tahun · facial &amp; lulur</p>
+              <p class="aw-person__d" data-en="Sari handles facials and scrubs, and writes the aftercare notes guests take home.">Sari memegang facial dan lulur, serta menulis catatan aftercare yang dibawa tamu pulang.</p>
+            </div>
+            <ul class="aw-rows">
+              <li data-en="200 hours of training before meeting a guest">Pelatihan 200 jam sebelum menerima tamu</li>
+              <li data-en="Technique briefing every Tuesday">Briefing teknik setiap Selasa</li>
+              <li data-en="Guest feedback reviewed weekly">Umpan balik tamu dicek setiap minggu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 FASILITAS SPA -->
+    <section class="aw-block" id="fasilitas-spa">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">07</span>
+          <div>
+            <p class="aw-kicker" data-en="Facilities">Fasilitas spa</p>
+            <h2 class="aw-h2" data-en="Six rooms and the space between them">Enam ruang dan ruang di antaranya</h2>
+          </div>
+        </div>
+        <div class="aw-split">
+          <figure class="aw-split__media aw-reveal">
+            <img src="assets/images/spa-sauna.webp" width="1100" height="738" loading="lazy" decoding="async"
+                 alt="Sauna kayu cedar dengan handuk terlipat dan cahaya hangat" data-en-alt="A cedar sauna with folded towels and warm light">
+            <figcaption class="aw-cap" data-en="Dry sauna, second floor">Sauna kering, lantai dua</figcaption>
+          </figure>
+          <div class="aw-split__body aw-reveal">
+            <ul class="aw-facil">
+              <li><span>01</span><p data-en="Six soundproofed treatment rooms">Enam ruang treatment kedap suara</p></li>
+              <li><span>02</span><p data-en="Warm shower in every room">Shower air hangat di setiap ruang</p></li>
+              <li><span>03</span><p data-en="Changing room with lockers">Ruang ganti dengan loker</p></li>
+              <li><span>04</span><p data-en="Tea lounge with day beds">Lounge teh dengan day bed</p></li>
+              <li><span>05</span><p data-en="Dry sauna for two">Sauna kering untuk dua orang</p></li>
+              <li><span>06</span><p data-en="Parking in the front yard">Parkir di halaman depan</p></li>
+            </ul>
+            <p class="aw-note" data-en="Amenities: towels, disposable underwear, hair dryer, sandals and a shower kit are provided.">Amenities: handuk, pakaian sekali pakai, hair dryer, sandal, dan perlengkapan mandi tersedia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 PENGALAMAN & RITUAL -->
+    <section class="aw-block aw-block--plum" id="pengalaman-ritual">
+      <div class="aw-wrap">
+        <div class="aw-head aw-head--light aw-reveal">
+          <span class="aw-head__n aw-head__n--rose">08</span>
+          <div>
+            <p class="aw-kicker aw-kicker--rose" data-en="Experience &amp; ritual">Pengalaman &amp; ritual</p>
+            <h2 class="aw-h2" data-en="Four steps, in this order">Empat langkah, berurutan</h2>
+          </div>
+        </div>
+        <ol class="aw-ritual">
+          <li class="aw-ritual__i aw-reveal">
+            <span class="aw-ritual__n">01</span>
+            <h3 data-en="Arrival">Kedatangan</h3>
+            <p data-en="Ginger tea, a short form, and a place to leave your phone.">Teh jahe, formulir singkat, dan tempat menaruh ponsel.</p>
+          </li>
+          <li class="aw-ritual__i aw-reveal">
+            <span class="aw-ritual__n">02</span>
+            <h3 data-en="Consultation">Konsultasi</h3>
+            <p data-en="Ten minutes with the therapist: pressure, focus area, oil, anything to avoid.">Sepuluh menit bersama terapis: tekanan, area fokus, minyak, hal yang perlu dihindari.</p>
+          </li>
+          <li class="aw-ritual__i aw-reveal">
+            <span class="aw-ritual__n">03</span>
+            <h3 data-en="Treatment">Perawatan</h3>
+            <p data-en="The session runs to its full duration. Nobody knocks, nobody hurries.">Sesi berjalan sesuai durasi penuh. Tidak ada yang mengetuk, tidak ada yang mengejar waktu.</p>
+          </li>
+          <li class="aw-ritual__i aw-reveal">
+            <span class="aw-ritual__n">04</span>
+            <h3 data-en="Aftercare">Aftercare</h3>
+            <p data-en="Tea, stretching notes, and a suggestion for when to come back.">Teh, catatan peregangan, dan saran kapan sebaiknya kembali.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 09 HARGA & ADD-ON -->
+    <section class="aw-block" id="harga-add-on">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">09</span>
+          <div>
+            <p class="aw-kicker" data-en="Prices &amp; add-ons">Harga &amp; add-on</p>
+            <h2 class="aw-h2" data-en="The whole list, no surprises">Daftar lengkap, tanpa kejutan</h2>
+          </div>
+        </div>
+        <div class="aw-price">
+          <table class="aw-table">
+            <caption class="aw-sr" data-en="Treatment price list">Daftar harga treatment</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-en="Treatment">Treatment</th>
+                <th scope="col" data-en="Duration">Durasi</th>
+                <th scope="col" data-en="Price">Harga</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Pijat Atma</td><td>90 <i data-en="min">mnt</i></td><td>Rp 480.000</td></tr>
+              <tr><td data-en="Hot Stone Massage">Pijat Batu Hangat</td><td>90 <i data-en="min">mnt</i></td><td>Rp 560.000</td></tr>
+              <tr><td data-en="Sandalwood Scrub">Lulur Cendana</td><td>75 <i data-en="min">mnt</i></td><td>Rp 420.000</td></tr>
+              <tr><td>Facial Rose Clay</td><td>60 <i data-en="min">mnt</i></td><td>Rp 450.000</td></tr>
+              <tr><td data-en="Afternoon Flower Bath">Mandi Bunga Sore</td><td>45 <i data-en="min">mnt</i></td><td>Rp 320.000</td></tr>
+              <tr><td data-en="Deep Sleep Ritual">Ritual Tidur Nyenyak</td><td>120 <i data-en="min">mnt</i></td><td>Rp 690.000</td></tr>
+            </tbody>
+          </table>
+          <div class="aw-addon">
+            <p class="aw-sub" data-en="Add-ons">Tambahan layanan</p>
+            <ul>
+              <li><span data-en="Extra 30 minutes">Tambahan 30 menit</span><span>Rp 180.000</span></li>
+              <li><span data-en="Hot stone set">Hot stone set</span><span>Rp 90.000</span></li>
+              <li><span data-en="Aromatherapy choice">Pilihan aromaterapi</span><span>Rp 60.000</span></li>
+              <li><span data-en="Extra body scrub">Lulur tambahan</span><span>Rp 150.000</span></li>
+            </ul>
+            <p class="aw-note" data-en="Sample prices including tax. Gratuity is optional and goes directly to the therapist.">Harga contoh sudah termasuk pajak. Tip bersifat opsional dan langsung diberikan ke terapis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 GALERI SPA -->
+    <section class="aw-block aw-block--bone" id="galeri-spa">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">10</span>
+          <div>
+            <p class="aw-kicker" data-en="Gallery">Galeri spa</p>
+            <h2 class="aw-h2" data-en="Eight views of the house">Delapan sudut rumah ini</h2>
+            <p class="aw-lead" data-en="Tap a photograph to open it. Arrow keys move between frames.">Klik foto untuk membukanya. Tombol panah untuk berpindah bingkai.</p>
+          </div>
+        </div>
+        <div class="aw-gal" id="aw-gal">
+          <button type="button" class="aw-gal__i aw-reveal" data-i="0">
+            <img src="assets/images/spa-hero.webp" width="900" height="1117" loading="lazy" decoding="async" alt="Ruang treatment dengan seprai putih" data-en-alt="A treatment room with white linen">
+            <span class="aw-gal__cap" data-en="Treatment room 3">Ruang treatment 3</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="1">
+            <img src="assets/images/spa-about.webp" width="896" height="1200" loading="lazy" decoding="async" alt="Resepsionis dengan meja teraso" data-en-alt="Reception with a terrazzo counter">
+            <span class="aw-gal__cap" data-en="Reception">Resepsionis</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="2">
+            <img src="assets/images/spa-massage.webp" width="1100" height="738" loading="lazy" decoding="async" alt="Pijat punggung dengan minyak hangat" data-en-alt="Back massage with warm oil">
+            <span class="aw-gal__cap" data-en="Pijat Atma">Pijat Atma</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="3">
+            <img src="assets/images/spa-facial.webp" width="1100" height="738" loading="lazy" decoding="async" alt="Masker lempung rose diaplikasikan dengan kuas" data-en-alt="Rose clay mask applied with a brush">
+            <span class="aw-gal__cap" data-en="Rose clay facial">Facial rose clay</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="4">
+            <img src="assets/images/spa-bath.webp" width="1100" height="738" loading="lazy" decoding="async" alt="Bak batu dengan kelopak rose mengapung" data-en-alt="A stone tub with floating rose petals">
+            <span class="aw-gal__cap" data-en="Flower bath">Mandi bunga</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="5">
+            <img src="assets/images/spa-therapist.webp" width="896" height="1200" loading="lazy" decoding="async" alt="Terapis dengan seragam charcoal" data-en-alt="A therapist in a charcoal uniform">
+            <span class="aw-gal__cap" data-en="Our therapist">Terapis kami</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="6">
+            <img src="assets/images/spa-sauna.webp" width="1100" height="738" loading="lazy" decoding="async" alt="Sauna kayu cedar" data-en-alt="A cedar sauna">
+            <span class="aw-gal__cap" data-en="Dry sauna">Sauna kering</span>
+          </button>
+          <button type="button" class="aw-gal__i aw-reveal" data-i="7">
+            <img src="assets/images/spa-detail.webp" width="800" height="800" loading="lazy" decoding="async" alt="Botol minyak dan handuk rose" data-en-alt="An oil bottle and rose towels">
+            <span class="aw-gal__cap" data-en="House oils">Minyak racikan</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 PROMO & GIFT VOUCHER -->
+    <section class="aw-block" id="promo-gift-voucher">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">11</span>
+          <div>
+            <p class="aw-kicker" data-en="Promo &amp; gift vouchers">Promo &amp; gift voucher</p>
+            <h2 class="aw-h2" data-en="Three offers this season">Tiga penawaran musim ini</h2>
+          </div>
+        </div>
+        <div class="aw-grid aw-grid--3">
+          <article class="aw-promo aw-reveal">
+            <span class="aw-promo__badge" data-en="15% off">Diskon 15%</span>
+            <h3 data-en="Quiet Afternoon">Sore Tenang</h3>
+            <p data-en="Monday to Thursday, 14.00–17.00. Fifteen percent off every massage.">Senin sampai Kamis, 14.00–17.00. Potongan 15% untuk semua pijat.</p>
+            <p class="aw-promo__v" data-en="Until 31 March">Sampai 31 Maret</p>
+          </article>
+          <article class="aw-promo aw-reveal">
+            <span class="aw-promo__badge" data-en="Voucher">Voucher</span>
+            <h3 data-en="Gift Voucher">Gift Voucher</h3>
+            <p data-en="Rp 500.000 or Rp 1.000.000, valid twelve months, usable for any treatment.">Rp 500.000 atau Rp 1.000.000, berlaku dua belas bulan, bisa untuk semua treatment.</p>
+            <p class="aw-promo__v" data-en="Valid 12 months">Berlaku 12 bulan</p>
+          </article>
+          <article class="aw-promo aw-reveal">
+            <span class="aw-promo__badge" data-en="Save 200k">Hemat 200rb</span>
+            <h3 data-en="Package for Two">Paket Berdua</h3>
+            <p data-en="Friday to Sunday. Two 90-minute massages in the couples room for Rp 1.480.000.">Jumat sampai Minggu. Dua pijat 90 menit di ruang couple seharga Rp 1.480.000.</p>
+            <p class="aw-promo__v" data-en="Weekends only">Hanya akhir pekan</p>
+          </article>
+        </div>
+        <p class="aw-note" data-en="One promotion per visit, cannot be combined with a voucher. Booking is required.">Satu promo per kunjungan, tidak dapat digabung dengan voucher. Reservasi wajib.</p>
+      </div>
+    </section>
+
+    <!-- 12 TESTIMONI -->
+    <section class="aw-block aw-block--char" id="testimoni">
+      <div class="aw-wrap">
+        <div class="aw-head aw-head--light aw-reveal">
+          <span class="aw-head__n aw-head__n--rose">12</span>
+          <div>
+            <p class="aw-kicker aw-kicker--rose" data-en="Testimonials · samples">Testimoni · contoh</p>
+            <h2 class="aw-h2" data-en="What guests say afterwards">Apa kata tamu setelah pulang</h2>
+          </div>
+        </div>
+        <div class="aw-slider" id="aw-slider">
+          <div class="aw-slider__track" id="aw-track">
+            <figure class="aw-slide">
+              <blockquote data-en="I asked for firm pressure and actually got it. Most places agree and then go soft after five minutes.">Saya minta tekanan kuat dan benar-benar dapat. Kebanyakan tempat setuju lalu pelan-pelan melembut setelah lima menit.</blockquote>
+              <figcaption><strong>Dinda R.</strong><span data-en="Jakarta · Pijat Atma, October 2025">Jakarta · Pijat Atma, Oktober 2025</span></figcaption>
+            </figure>
+            <figure class="aw-slide">
+              <blockquote data-en="The room was silent. No music, no chatter in the corridor. I fell asleep and nobody rushed me out.">Ruangan benar-benar sunyi. Tidak ada musik, tidak ada suara di koridor. Saya tertidur dan tidak ada yang buru-buru menyuruh pulang.</blockquote>
+              <figcaption><strong>Michael T.</strong><span data-en="Singapore · Deep Sleep Ritual, August 2025">Singapura · Ritual Tidur Nyenyak, Agustus 2025</span></figcaption>
+            </figure>
+            <figure class="aw-slide">
+              <blockquote data-en="We booked the couples room for our anniversary. The tea afterwards was a small thing that made it feel considered.">Kami memesan ruang couple untuk anniversary. Teh setelahnya hal kecil yang membuat semuanya terasa dipikirkan.</blockquote>
+              <figcaption><strong>Rani &amp; Yusuf</strong><span data-en="Jakarta · Package for Two, June 2025">Jakarta · Paket Berdua, Juni 2025</span></figcaption>
+            </figure>
+            <figure class="aw-slide">
+              <blockquote data-en="My shoulders were locked from desk work. Ayu spent ten minutes just checking where it hurt before starting.">Bahu saya kaku karena kerja di depan layar. Ayu menghabiskan sepuluh menit memeriksa bagian yang sakit sebelum mulai.</blockquote>
+              <figcaption><strong>Grace L.</strong><span data-en="Jakarta · Pijat Atma, December 2025">Jakarta · Pijat Atma, Desember 2025</span></figcaption>
+            </figure>
+          </div>
+          <div class="aw-slider__ctl">
+            <button type="button" class="aw-arrow" id="aw-prev" aria-label="Testimoni sebelumnya">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H5M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="aw-dots" id="aw-dots" role="tablist" aria-label="Testimoni"></div>
+            <button type="button" class="aw-arrow" id="aw-next" aria-label="Testimoni berikutnya">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <p class="aw-note aw-note--light" data-en="Sample testimonials for this demo.">Testimoni contoh untuk demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13 FAQ -->
+    <section class="aw-block" id="faq">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">13</span>
+          <div>
+            <p class="aw-kicker" data-en="FAQ">Pertanyaan umum</p>
+            <h2 class="aw-h2" data-en="Before you book">Sebelum Anda memesan</h2>
+          </div>
+        </div>
+        <div class="aw-faq" id="aw-faq">
+          <div class="aw-faq__item">
+            <button type="button" class="aw-faq__q" aria-expanded="false"><span data-en="Do I need to book ahead?">Apakah harus memesan lebih dulu?</span><span class="aw-faq__ic" aria-hidden="true"></span></button>
+            <div class="aw-faq__a"><p data-en="Yes, at least 24 hours ahead. Weekend slots are usually taken three to four days in advance.">Ya, minimal 24 jam sebelumnya. Slot akhir pekan biasanya penuh tiga sampai empat hari lebih awal.</p></div>
+          </div>
+          <div class="aw-faq__item">
+            <button type="button" class="aw-faq__q" aria-expanded="false"><span data-en="Can I choose my therapist?">Bisakah memilih terapis?</span><span class="aw-faq__ic" aria-hidden="true"></span></button>
+            <div class="aw-faq__a"><p data-en="Yes, mention the name when you book. If they are unavailable we will offer the closest match and say so.">Bisa, sebutkan namanya saat memesan. Jika tidak tersedia, kami tawarkan yang paling sesuai dan mengatakannya.</p></div>
+          </div>
+          <div class="aw-faq__item">
+            <button type="button" class="aw-faq__q" aria-expanded="false"><span data-en="Is the spa suitable during pregnancy?">Apakah aman untuk ibu hamil?</span><span class="aw-faq__ic" aria-hidden="true"></span></button>
+            <div class="aw-faq__a"><p data-en="From the second trimester, with a prenatal-trained therapist. Tell us at booking so we assign Ayu or another prenatal-certified therapist.">Mulai trimester kedua, dengan terapis terlatih prenatal. Beri tahu saat memesan agar kami menugaskan Ayu atau terapis bersertifikat prenatal lain.</p></div>
+          </div>
+          <div class="aw-faq__item">
+            <button type="button" class="aw-faq__q" aria-expanded="false"><span data-en="What is the cancellation policy?">Bagaimana kebijakan pembatalan?</span><span class="aw-faq__ic" aria-hidden="true"></span></button>
+            <div class="aw-faq__a"><p data-en="Cancel at least six hours before your slot at no charge. Later cancellations are charged 50 percent of the treatment.">Batalkan minimal enam jam sebelum jadwal tanpa biaya. Pembatalan lebih lambat dikenakan 50 persen dari harga treatment.</p></div>
+          </div>
+          <div class="aw-faq__item">
+            <button type="button" class="aw-faq__q" aria-expanded="false"><span data-en="Do you accept cards?">Apakah menerima kartu?</span><span class="aw-faq__ic" aria-hidden="true"></span></button>
+            <div class="aw-faq__a"><p data-en="Cash, debit and credit cards, and bank transfer for vouchers. This demo site has no payment gateway.">Tunai, kartu debit dan kredit, serta transfer bank untuk voucher. Situs demo ini tidak memakai payment gateway.</p></div>
+          </div>
+          <div class="aw-faq__item">
+            <button type="button" class="aw-faq__q" aria-expanded="false"><span data-en="Can vouchers be used for packages?">Bisakah voucher dipakai untuk paket?</span><span class="aw-faq__ic" aria-hidden="true"></span></button>
+            <div class="aw-faq__a"><p data-en="Yes, for any treatment or package. Vouchers cannot be combined with seasonal promotions.">Bisa, untuk semua treatment atau paket. Voucher tidak dapat digabung dengan promo musiman.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 KONTAK -->
+    <section class="aw-block aw-block--bone" id="kontak">
+      <div class="aw-wrap">
+        <div class="aw-head aw-reveal">
+          <span class="aw-head__n">14</span>
+          <div>
+            <p class="aw-kicker" data-en="Contact">Kontak</p>
+            <h2 class="aw-h2" data-en="Tell us when you can come">Beri tahu kapan Anda bisa datang</h2>
+            <p class="aw-lead" data-en="The form opens WhatsApp with your message ready to send. We reply within one working day.">Formulir akan membuka WhatsApp dengan pesan Anda siap dikirim. Kami menjawab dalam satu hari kerja.</p>
+          </div>
+        </div>
+        <div class="aw-contact">
+          <form class="aw-form" id="aw-form" novalidate>
+            <div class="aw-field">
+              <label for="aw-name" data-en="Name">Nama</label>
+              <input id="aw-name" name="name" type="text" autocomplete="name" placeholder="Nama lengkap" data-en-placeholder="Full name">
+              <p class="aw-err" data-err="name" data-en="Please write your name.">Mohon tulis nama Anda.</p>
+            </div>
+            <div class="aw-field">
+              <label for="aw-contact" data-en="WhatsApp or email">WhatsApp atau email</label>
+              <input id="aw-contact" name="contact" type="text" autocomplete="email" placeholder="62812xxxxxxx atau nama@email.com" data-en-placeholder="62812xxxxxxx or name@email.com">
+              <p class="aw-err" data-err="contact" data-en="Enter a valid phone number or email.">Masukkan nomor telepon atau email yang valid.</p>
+            </div>
+            <div class="aw-field">
+              <label for="aw-pick" data-en="Treatment or package">Treatment atau paket</label>
+              <select id="aw-pick" name="pick">
+                <option value="Pijat Atma (90 menit)">Pijat Atma (90 menit)</option>
+                <option value="Facial Rose Clay (60 menit)">Facial Rose Clay (60 menit)</option>
+                <option value="Mandi Bunga Sore (45 menit)">Mandi Bunga Sore (45 menit)</option>
+                <option value="Ritual Tidur Nyenyak (120 menit)">Ritual Tidur Nyenyak (120 menit)</option>
+                <option value="Paket Sendiri">Paket Sendiri</option>
+                <option value="Paket Berdua">Paket Berdua</option>
+                <option value="Signature Atma">Signature Atma</option>
+                <option value="Belum tahu, ingin konsultasi" data-en="Not sure yet, need advice">Belum tahu, ingin konsultasi</option>
+              </select>
+            </div>
+            <div class="aw-field">
+              <label for="aw-msg" data-en="Preferred time &amp; notes">Waktu yang diinginkan &amp; catatan</label>
+              <textarea id="aw-msg" name="msg" rows="4" placeholder="Contoh: Sabtu sore, dua orang, tekanan kuat" data-en-placeholder="Example: Saturday afternoon, two guests, firm pressure"></textarea>
+              <p class="aw-err" data-err="msg" data-en="Write at least ten characters.">Tulis minimal sepuluh karakter.</p>
+            </div>
+            <button type="submit" class="aw-btn aw-btn--plum aw-btn--full"><span data-en="Send via WhatsApp">Kirim via WhatsApp</span></button>
+            <p class="aw-form__note" data-en="This demo form validates in the browser and forwards your message to WhatsApp; nothing is stored on a server.">Formulir demo ini memvalidasi di browser lalu meneruskan pesan ke WhatsApp; tidak ada data yang disimpan di server.</p>
+          </form>
+
+          <div class="aw-contact__side">
+            <div class="aw-info">
+              <p class="aw-kicker" data-en="Studio">Studio</p>
+              <p data-en="Jl. Kemang Raya No. 24, South Jakarta 12730 — sample address.">Jl. Kemang Raya No. 24, Jakarta Selatan 12730 — alamat contoh.</p>
+              <p class="aw-info__row"><span data-en="WhatsApp">WhatsApp</span><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a></p>
+              <p class="aw-info__row"><span data-en="Email">Email</span><a href="mailto:halo@atmawellness.com">halo@atmawellness.com</a></p>
+              <p class="aw-info__row"><span data-en="Hours">Jam</span><span data-en="Daily, 10.00–21.00 WIB">Setiap hari, 10.00–21.00 WIB</span></p>
+            </div>
+            <div class="aw-social">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+            </div>
+            <div class="aw-map">
+              <iframe title="Lokasi Atma Wellness di Kemang, Jakarta" src="https://maps.google.com/maps?q=Kemang%20Raya%2C%20Jakarta&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="aw-footer">
+    <div class="aw-wrap">
+      <div class="aw-footer__top">
+        <div class="aw-footer__brand">
+          <span class="aw-footer__word">Atma<br>Wellness</span>
+          <p data-en="A spa and relaxation house in Kemang, South Jakarta. Open daily.">Rumah spa dan relaksasi di Kemang, Jakarta Selatan. Buka setiap hari.</p>
+        </div>
+        <nav class="aw-footer__col" aria-label="Navigasi footer">
+          <p class="aw-footer__h" data-en="Navigate">Navigasi</p>
+          <a href="#beranda-spa" data-en="Home">Beranda</a>
+          <a href="#tentang-spa" data-en="About">Tentang</a>
+          <a href="#daftar-treatment" data-en="Treatments">Treatment</a>
+          <a href="#paket-perawatan" data-en="Packages">Paket</a>
+        </nav>
+        <nav class="aw-footer__col" aria-label="Informasi footer">
+          <p class="aw-footer__h" data-en="Information">Informasi</p>
+          <a href="#harga-add-on" data-en="Prices">Harga</a>
+          <a href="#promo-gift-voucher" data-en="Promo &amp; vouchers">Promo &amp; voucher</a>
+          <a href="#galeri-spa" data-en="Gallery">Galeri</a>
+          <a href="#faq" data-en="FAQ">FAQ</a>
+        </nav>
+        <div class="aw-footer__col">
+          <p class="aw-footer__h" data-en="Contact">Kontak</p>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a>
+          <a href="mailto:halo@atmawellness.com">halo@atmawellness.com</a>
+          <a href="#kontak" data-en="Studio &amp; map">Studio &amp; peta</a>
+        </div>
+      </div>
+      <div class="aw-footer__bot">
+        <p>© <span id="aw-year">2026</span> Atma Wellness. <span data-en="Demo landing page.">Demo landing page.</span></p>
+        <a href="#beranda-spa" data-en="Back to top">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="aw-fab" href="https://wa.me/6281234567890?text=Halo%20Atma%20Wellness%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener" aria-label="WhatsApp Atma Wellness">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.02c-1.5 0-2.97-.4-4.26-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.53 3.69-8.22 8.22-8.22 4.53 0 8.22 3.69 8.22 8.22 0 4.53-3.69 8.22-8.22 8.22Zm4.51-6.15c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.96-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+  </a>
+  <button type="button" class="aw-top" id="aw-top" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="aw-lb" id="aw-lb" role="dialog" aria-modal="true" aria-label="Galeri foto" hidden>
+    <div class="aw-lb__bar">
+      <span class="aw-lb__count" id="aw-lb-count">1 / 8</span>
+      <button type="button" class="aw-lb__x" id="aw-lb-close" aria-label="Tutup galeri">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <button type="button" class="aw-lb__nav aw-lb__nav--prev" id="aw-lb-prev" aria-label="Foto sebelumnya">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H5M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="aw-lb__fig">
+      <img id="aw-lb-img" src="assets/images/spa-hero.webp" alt="">
+      <figcaption id="aw-lb-cap"></figcaption>
+    </figure>
+    <button type="button" class="aw-lb__nav aw-lb__nav--next" id="aw-lb-next" aria-label="Foto berikutnya">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</div>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>

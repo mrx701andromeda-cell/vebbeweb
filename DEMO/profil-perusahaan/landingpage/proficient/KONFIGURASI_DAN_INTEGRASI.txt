@@ -1,0 +1,31 @@
+KONFIGURASI DAN INTEGRASI — VANTARA CORP
+=========================================
+
+1. INTEGRASI WHATSAPP
+   - Formulir kontak memvalidasi Nama, Nomor Telepon/WhatsApp (8–15 digit), dan Ringkasan
+     secara langsung di browser.
+   - Setelah lolos validasi, pesan disusun otomatis dan dibuka melalui URL:
+     https://wa.me/<nomor>?text=<pesan_terenkode>
+   - Tombol WhatsApp mengambang (kanan bawah) dan CTA paket layanan otomatis mengambil
+     nomor dari `SITE_CONFIG.whatsappNumber` di assets/js/script.js.
+   - Tidak ada pengiriman data ke database atau server pihak ketiga.
+
+2. VIDEO EMBED (MAKSIMAL 1)
+   - URL diatur di `SITE_CONFIG.videoEmbedUrl`.
+   - Secara default menggunakan `https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ?rel=0&autoplay=1`
+     sebagai tautan contoh. Ganti dengan ID video YouTube resmi perusahaan pelanggan.
+
+3. GOOGLE MAPS
+   - Peta di bagian #kontak menggunakan iframe embed standar Google Maps tanpa memerlukan API key.
+   - Pastikan URL lokasi pada iframe dan tautan "Buka di Google Maps" mengarah ke titik
+     kantor pelanggan yang tepat.
+
+4. PENYIMPANAN PREFERENSI BAHASA
+   - Pilihan bahasa (ID / EN) disimpan secara lokal di browser menggunakan `localStorage`
+     dengan pembungkus try/catch agar tetap aman saat dibuka langsung dari file lokal.
+
+5. DEPLOYMENT KE HOSTING STATIS
+   - Unggah seluruh isi folder `landing-page-proficient-profil-perusahaan/` ke direktori
+     public_html (cPanel) atau root hosting statis (Netlify, Vercel, Cloudflare Pages, GitHub Pages).
+   - Pastikan SSL/HTTPS aktif pada domain agar seluruh fitur embed (Maps & YouTube) dan
+     SEO berjalan optimal.

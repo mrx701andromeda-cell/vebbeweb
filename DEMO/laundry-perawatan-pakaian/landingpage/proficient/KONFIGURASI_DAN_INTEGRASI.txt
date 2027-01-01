@@ -1,0 +1,54 @@
+KONFIGURASI DAN INTEGRASI
+Linenova (Demo) — Landing Page Proficient
+=====================================================
+
+Yang perlu diganti sebelum situs dipublikasikan, dikelompokkan sesuai
+tempat pengaturannya.
+
+A. NOMOR WHATSAPP (WAJIB)
+   Lokasi: index.html (semua tautan wa.me) dan assets/js/script.js
+   (variabel WA_NUMBER paling atas file).
+   Ganti 6281234567890 dengan nomor bisnis Anda, format 62xxx tanpa +.
+
+B. ALAMAT & PETA GOOGLE (WAJIB)
+   1. Teks alamat di section #kontak dan schema.org di index.html.
+   2. Iframe peta di section #pickup-delivery: ganti nilai q= dengan
+      koordinat bisnis (contoh q=-6.2000,106.8160).
+      Cara mendapat koordinat: buka Google Maps, klik kanan lokasi,
+      salin angka lintang,bujur.
+
+C. DOMAIN (SAAT DOMAIN AKTIF)
+   Ganti semua "https://www.linenoventoh.demo/" di:
+   - index.html (canonical, og:url, og:image, twitter, schema.org url)
+   - sitemap.xml (<loc>)
+   - robots.txt (baris Sitemap:)
+
+D. MEDIA SOSIAL
+   Tautan Instagram & Facebook di section #kontak dan footer
+   (cari "linenova.demo"). Ganti dengan username asli.
+
+E. EMAIL KONTAK (OPSIONAL)
+   Saat ini halaman hanya memakai WhatsApp sesuai fitur paket. Bila
+   ingin menambah email, cukup tambah baris pada daftar .kontak-list
+   dengan <a href="mailto:anda@domain.com">.
+
+F. FORMULIR KONTAK
+   Formulir bekerja dengan membuka WhatsApp pengunjung berisi pesan
+   terformat (tidak butuh server). Tidak ada konfigurasi tambahan.
+   Bila nanti butuh pengiriman ke email/database, itu masuk pekerjaan
+   tambahan di luar paket.
+
+G. FOTO MILIK SENDIRI
+   Simpan foto di assets/images/ (format WebP disarankan, lebar
+   maksimal 1400 px), lalu ganti URL Pexels di index.html dengan
+   "assets/images/nama-file.webp". Maksimal 8 foto unik sesuai paket.
+
+H. HOSTING
+   Unggah seluruh isi folder ini (bukan foldernya) ke folder publik
+   hosting (biasanya public_html). Pastikan index.html berada di root.
+   Aktifkan SSL/HTTPS dari panel hosting agar situs berjalan di https.
+
+I. GOOGLE SEARCH CONSOLE (OPSIONAL, DISARANKAN)
+   1. Daftarkan properti domain Anda di search.google.com/search-console.
+   2. Verifikasi lewat DNS atau upload file HTML.
+   3. Ajukan sitemap.xml setelah domain diganti.

@@ -1,0 +1,49 @@
+CHECKLIST SEBELUM PUBLIKASI
+Linenova (Demo) — Landing Page Proficient
+=====================================================
+
+IDENTITAS
+[ ] Nomor WhatsApp sudah diganti di index.html DAN script.js (WA_NUMBER)
+[ ] Nama brand & monogram "LN" sudah diganti (header, footer, favicon, title)
+[ ] Alamat & koordinat Google Maps sudah diganti
+[ ] Tautan Instagram/Facebook sudah diganti
+[ ] Tanda "(contoh)" pada harga/testimoni dihapus SETELAH data asli dimasukkan
+[ ] Placeholder #AREA# sudah diganti dengan daerah layanan
+
+KONTEN
+[ ] Semua harga layanan, tabel harga, dan paket langganan sudah final
+[ ] Testimoni asli sudah dipasang (atau section disesuaikan)
+[ ] Teks bahasa Inggris di objek I18N (script.js) sudah diubah paralel
+[ ] Tidak ada teks lorem ipsum atau placeholder tersisa
+
+FOTO
+[x] 8 foto unik sesuai batas paket (2 foto baru ditambahkan)
+[x] Semua foto punya alt text deskriptif Indonesia & Inggris
+[x] Foto memakai Pexels CDN auto-compress dengan ukuran responsif agar hosting tetap ringan
+[ ] Jika foto dipindah ke hosting sendiri: konversi ke WebP dan target < 300 KB per foto
+[ ] Video embed (bila dipakai) maksimal 1
+
+SEO & DOMAIN
+[ ] Canonical, Open Graph, schema.org memakai domain final
+[ ] sitemap.xml & robots.txt memakai domain final
+[ ] Favicon tampil di tab browser
+[ ] Meta title & description sudah final
+
+FUNGSIONAL (UJI DI BROWSER)
+[ ] Semua menu navigasi & footer melompat ke section yang tepat
+[ ] Menu mobile terbuka dan menutup di layar HP
+[ ] Tombol bahasa EN/ID mengganti seluruh teks, termasuk form & error
+[ ] Galeri: lightbox terbuka, panah, ESC, klik luar menutup
+[ ] FAQ terbuka/tutup, hanya satu terbuka
+[ ] Slider testimoni jalan otomatis + tombol + dots
+[ ] Form: validasi muncul saat kosong/salah; sukses membuka WhatsApp
+    dengan isi pesan benar
+[ ] Tombol WhatsApp floating membuka chat ke nomor yang benar
+[ ] Google Maps tampil
+[ ] Back to top muncul setelah scroll dan berfungsi
+[ ] Tidak ada scroll horizontal di HP, tablet, dan desktop
+
+HOSTING
+[ ] Seluruh isi folder terunggah, index.html di root
+[ ] HTTPS aktif (http otomatis dialihkan)
+[ ] Sitemap diajukan ke Google Search Console

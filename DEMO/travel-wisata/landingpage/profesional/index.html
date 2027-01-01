@@ -1,930 +1,532 @@
-<!DOCTYPE html>
-<html lang="id" data-lang="id">
+<!doctype html>
+<html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cakrawala.id — Open Trip &amp; Private Journey Indonesia</title>
-<meta name="description" content="Cakrawala.id merancang open trip, private journey, dan ekspedisi korporat ke gunung, laut, dan hutan Indonesia. Pemandu lokal, grup maksimal 12 orang, logistik lengkap.">
-<meta name="theme-color" content="#07070a">
-<link rel="canonical" href="https://cakrawala.id/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Cakrawala.id">
-<meta property="og:title" content="Cakrawala.id — Open Trip &amp; Private Journey Indonesia">
-<meta property="og:description" content="Perjalanan alam Indonesia dengan pemandu lokal, grup kecil, dan logistik lengkap.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&amp;fit=crop&amp;w=1200&amp;q=75">
-<meta property="og:locale" content="id_ID">
-<meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="assets/css/main.css">
-<link rel="stylesheet" href="assets/css/animations.css">
-<link rel="stylesheet" href="assets/css/responsive.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TravelAgency",
-  "name": "Cakrawala.id",
-  "description": "Operator perjalanan alam Indonesia: open trip, private journey, dan ekspedisi korporat ke gunung, laut, dan hutan.",
-  "url": "https://cakrawala.id/",
-  "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=75",
-  "telephone": "+6281290005050",
-  "email": "halo@cakrawala.id",
-  "priceRange": "Rp1.450.000 - Rp3.900.000",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Jl. Kaliurang Km. 9 No. 21",
-    "addressLocality": "Sleman",
-    "addressRegion": "DI Yogyakarta",
-    "postalCode": "55581",
-    "addressCountry": "ID"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-    "opens": "08:00",
-    "closes": "20:00"
-  },
-  "sameAs": ["https://instagram.com", "https://tiktok.com", "https://youtube.com"]
-}
-</script>
-<script>
-  (function () {
-    var l = null; try { l = localStorage.getItem("cakrawala-lang"); } catch (e) {}
-    var lang = l === "en" ? "en" : "id";
-    document.documentElement.setAttribute("data-lang", lang);
-    document.documentElement.setAttribute("lang", lang);
-    document.documentElement.classList.add("veil-in");
-  })();
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cakrawala Trip — Kurasi Perjalanan &amp; Wisata Nusantara</title>
+  <meta name="description" content="Cakrawala Trip merancang perjalanan laut, pegunungan, dan budaya Indonesia secara terkurasi untuk open trip, private trip, maupun grup. Konsultasi langsung via WhatsApp." />
+  <link rel="canonical" href="https://CONTOH-DOMAIN-ANDA.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://CONTOH-DOMAIN-ANDA.com/" />
+  <meta property="og:title" content="Cakrawala Trip — Kurasi Perjalanan &amp; Wisata Nusantara" />
+  <meta property="og:description" content="Perjalanan terkurasi ke Labuan Bajo, Raja Ampat, Bromo, Ubud, dan kepulauan Nusantara dengan pemandu berpengalaman dan alur transparan." />
+  <meta property="og:image" content="https://CONTOH-DOMAIN-ANDA.com/assets/images/hero-komodo-voyage.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TravelAgency",
+        "name": "Cakrawala Trip",
+        "url": "https://CONTOH-DOMAIN-ANDA.com/",
+        "image": "https://CONTOH-DOMAIN-ANDA.com/assets/images/hero-komodo-voyage.webp",
+        "telephone": "+6281234567890",
+        "email": "halo@cakrawalatrip.contoh",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Pantai Pede No. 18 (Alamat Contoh)",
+          "addressLocality": "Labuan Bajo",
+          "addressRegion": "Nusa Tenggara Timur",
+          "addressCountry": "ID"
+        },
+        "areaServed": ["Labuan Bajo", "Raja Ampat", "Bromo", "Bali"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Bagaimana ketentuan pembayaran dan uang muka?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Reservasi umumnya dikunci dengan uang muka sesuai kesepakatan jadwal (contoh: 50% saat pemesanan) dan pelunasan sebelum hari keberangkatan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah jadwal bisa diubah jika cuaca buruk?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keselamatan menjadi prioritas utama. Rute akan dialihkan ke lokasi alternatif yang aman atau dijadwalkan ulang sesuai kebijakan operator."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body data-title-id="Cakrawala.id — Open Trip &amp; Private Journey Indonesia"
-      data-title-en="Cakrawala.id — Open Trips &amp; Private Journeys in Indonesia"
-      data-desc-id="Cakrawala.id merancang open trip, private journey, dan ekspedisi korporat ke gunung, laut, dan hutan Indonesia. Pemandu lokal, grup maksimal 12 orang, logistik lengkap."
-      data-desc-en="Cakrawala.id designs open trips, private journeys and corporate expeditions across Indonesia's mountains, seas and forests. Local guides, small groups, complete logistics.">
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Loncat ke konten utama</a>
 
-<div class="page-veil" aria-hidden="true"></div>
-
-<!-- ============================================================ HEADER -->
-<header class="hdr" id="siteHeader">
-  <div class="hdr-in">
-    <a class="brand" href="#hero" aria-label="Cakrawala.id">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18"/><path d="M5.5 19 12 6l6.5 13"/><path d="m9 12 3 3 3-3"/></svg>
-      </span>
-      <span class="brand-txt">Cakrawala<span>.id</span>
-        <span class="brand-sub"><span class="t-id">Travel &amp; Wisata Alam</span><span class="t-en">Outdoor Travel</span></span>
-      </span>
-    </a>
-
-    <nav class="nav" aria-label="Navigasi utama">
-      <a class="nav-link is-active" href="#hero"><span class="t-id">Beranda</span><span class="t-en">Home</span></a>
-      <a class="nav-link" href="#tentang"><span class="t-id">Tentang</span><span class="t-en">About</span></a>
-      <a class="nav-link" href="#layanan"><span class="t-id">Layanan</span><span class="t-en">Services</span></a>
-      <a class="nav-link" href="#keunggulan"><span class="t-id">Keunggulan</span><span class="t-en">Why Us</span></a>
-      <a class="nav-link" href="#galeri"><span class="t-id">Galeri</span><span class="t-en">Gallery</span></a>
-      <a class="nav-link" href="#harga"><span class="t-id">Harga</span><span class="t-en">Pricing</span></a>
-      <a class="nav-link" href="#proses"><span class="t-id">Proses</span><span class="t-en">Process</span></a>
-      <a class="nav-link" href="#kontak"><span class="t-id">Kontak</span><span class="t-en">Contact</span></a>
-    </nav>
-
-    <div class="hdr-tools">
-      <div class="lang" role="group" aria-label="Pilih bahasa / Language">
-        <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
-        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
-      </div>
-      <a class="btn btn-primary btn-sm" href="#kontak">
-        <span class="t-id">Pesan Trip</span><span class="t-en">Book a Trip</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  <!-- STICKY HEADER (Max 8 anchor items: 7 links + Contact CTA) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#beranda-travel" class="brand-lockup" aria-label="Cakrawala Trip">
+        <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 3C9.716 3 3 9.716 3 18C3 26.284 9.716 33 18 33" stroke="#0B1320" stroke-width="1.75" stroke-linecap="round"/>
+          <path d="M8 21.5C13 16 19 15 24 18C27.5 20 30.5 18.5 33 15" stroke="#2C6799" stroke-width="2" stroke-linecap="round"/>
+          <path d="M11 26H31" stroke="#0B1320" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.65"/>
+          <circle cx="24" cy="10.5" r="2" fill="#2C6799"/>
+        </svg>
+        <span class="brand-text">Cakrawala Trip</span>
       </a>
-      <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
-        <span></span><span></span><span></span>
+
+      <nav class="desktop-nav" aria-label="Navigasi Utama">
+        <a href="#beranda-travel" class="nav-link active" data-nav="beranda-travel" data-i18n="navHome">Beranda</a>
+        <a href="#tentang-operator" class="nav-link" data-nav="tentang-operator" data-i18n="navAbout">Tentang</a>
+        <a href="#destinasi-wisata" class="nav-link" data-nav="destinasi-wisata" data-i18n="navDest">Destinasi</a>
+        <a href="#paket-perjalanan" class="nav-link" data-nav="paket-perjalanan" data-i18n="navPack">Paket</a>
+        <a href="#aktivitas-pengalaman" class="nav-link" data-nav="aktivitas-pengalaman" data-i18n="navExp">Aktivitas</a>
+        <a href="#galeri-perjalanan" class="nav-link" data-nav="galeri-perjalanan" data-i18n="navGal">Galeri</a>
+        <a href="#faq-kebijakan" class="nav-link" data-nav="faq-kebijakan" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilih Bahasa">
+          <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="#kontak" class="btn-header-cta" data-i18n="navContact">
+          Kontak <span aria-hidden="true">↗</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SCROLLABLE MOBILE & TABLET DRAWER (Hidden strictly on >= 1024px) -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menu Navigasi Mobile" hidden>
+    <div class="drawer-top">
+      <a href="#beranda-travel" class="brand-lockup brand-light" data-close-drawer>
+        <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 3C9.716 3 3 9.716 3 18C3 26.284 9.716 33 18 33" stroke="#F5F7FA" stroke-width="1.75" stroke-linecap="round"/>
+          <path d="M8 21.5C13 16 19 15 24 18C27.5 20 30.5 18.5 33 15" stroke="#7CB4E3" stroke-width="2" stroke-linecap="round"/>
+          <path d="M11 26H31" stroke="#F5F7FA" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.65"/>
+          <circle cx="24" cy="10.5" r="2" fill="#7CB4E3"/>
+        </svg>
+        <span class="brand-text">Cakrawala Trip</span>
+      </a>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Tutup menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
       </button>
     </div>
-  </div>
-</header>
 
-<div class="mmenu" id="mobileMenu" aria-hidden="true">
-  <a class="mmenu-link" href="#hero"><span class="t-id">Beranda</span><span class="t-en">Home</span><span>01</span></a>
-  <a class="mmenu-link" href="#tentang"><span class="t-id">Tentang</span><span class="t-en">About</span><span>02</span></a>
-  <a class="mmenu-link" href="#layanan"><span class="t-id">Layanan</span><span class="t-en">Services</span><span>03</span></a>
-  <a class="mmenu-link" href="#keunggulan"><span class="t-id">Keunggulan</span><span class="t-en">Why Us</span><span>04</span></a>
-  <a class="mmenu-link" href="#galeri"><span class="t-id">Galeri</span><span class="t-en">Gallery</span><span>05</span></a>
-  <a class="mmenu-link" href="#harga"><span class="t-id">Harga</span><span class="t-en">Pricing</span><span>06</span></a>
-  <a class="mmenu-link" href="#proses"><span class="t-id">Proses</span><span class="t-en">Process</span><span>07</span></a>
-  <a class="mmenu-link" href="#kontak"><span class="t-id">Kontak</span><span class="t-en">Contact</span><span>08</span></a>
-  <div class="mmenu-foot">
-    <a class="btn btn-primary btn-block" href="https://wa.me/6281290005050?text=Halo%20Cakrawala.id%2C%20saya%20ingin%20merencanakan%20trip." target="_blank" rel="noopener">
-      <span class="t-id">Chat WhatsApp</span><span class="t-en">Chat on WhatsApp</span>
+    <div class="drawer-scroll">
+      <nav class="drawer-nav" aria-label="Navigasi Mobile">
+        <a href="#beranda-travel" data-close-drawer><span class="idx">01</span><span class="label" data-i18n="navHome">Beranda</span><span aria-hidden="true">↗</span></a>
+        <a href="#tentang-operator" data-close-drawer><span class="idx">02</span><span class="label" data-i18n="navAbout">Tentang</span><span aria-hidden="true">↗</span></a>
+        <a href="#destinasi-wisata" data-close-drawer><span class="idx">03</span><span class="label" data-i18n="navDest">Destinasi</span><span aria-hidden="true">↗</span></a>
+        <a href="#paket-perjalanan" data-close-drawer><span class="idx">04</span><span class="label" data-i18n="navPack">Paket</span><span aria-hidden="true">↗</span></a>
+        <a href="#aktivitas-pengalaman" data-close-drawer><span class="idx">05</span><span class="label" data-i18n="navExp">Aktivitas</span><span aria-hidden="true">↗</span></a>
+        <a href="#galeri-perjalanan" data-close-drawer><span class="idx">06</span><span class="label" data-i18n="navGal">Galeri</span><span aria-hidden="true">↗</span></a>
+        <a href="#faq-kebijakan" data-close-drawer><span class="idx">07</span><span class="label" data-i18n="navFaq">FAQ</span><span aria-hidden="true">↗</span></a>
+        <a href="#kontak" class="drawer-accent" data-close-drawer><span class="idx">08</span><span class="label" data-i18n="navContact">Kontak</span><span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <div class="drawer-footer">
+        <div class="drawer-lang-row">
+          <span data-i18n="displayLang">Bahasa Tampilan</span>
+          <div class="lang-switch lang-switch-dark">
+            <button type="button" class="lang-btn is-active" data-lang-btn="id">Indonesia</button>
+            <button type="button" class="lang-btn" data-lang-btn="en">English</button>
+          </div>
+        </div>
+        <a class="btn btn-accent btn-block" data-wa-link target="_blank" rel="noopener noreferrer" href="https://wa.me/6281234567890" data-i18n="heroPrimaryBtn">Konsultasi Rute via WhatsApp ↗</a>
+        <p class="drawer-meta">+62 812-3456-7890 · halo@cakrawalatrip.contoh</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section id="beranda-travel" class="hero diag-bottom">
+      <img src="assets/icons/botanical-motif.svg" alt="" aria-hidden="true" class="botanical-deco botanical-hero" />
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="kicker kicker-light" data-i18n="heroEyebrow">Kurasi Perjalanan Nusantara · Sejak 2019 (Contoh)</p>
+            <h1 class="hero-title" data-i18n="heroTitle">Menyusuri cakrawala dengan ritme yang tenang.</h1>
+            <p class="hero-desc" data-i18n="heroDesc">Cakrawala Trip merancang perjalanan laut, pegunungan, dan budaya di Labuan Bajo, Raja Ampat, Bromo, serta Ubud—rute jernih, kapasitas terbatas, dan koordinasi langsung bersama pemandu lokal.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-accent" data-wa-link target="_blank" rel="noopener noreferrer" href="https://wa.me/6281234567890" data-i18n="heroPrimaryBtn">Konsultasi Rute via WhatsApp ↗</a>
+              <a class="btn btn-outline-light" href="#paket-perjalanan" data-i18n="heroSecondaryBtn">Lihat Paket Pilihan ↓</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-main-frame">
+              <img src="assets/images/hero-komodo-voyage.webp" alt="Pemandangan bukit Pulau Padar dan kapal phinisi di teluk biru saat fajar" fetchpriority="high" />
+              <div class="hero-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="hero-overlap-frame">
+              <img src="assets/images/culture-ubud-terrace.webp" alt="Terasering sawah berkabut pagi di Ubud Bali" />
+            </div>
+            <div class="hero-caption-box">
+              <strong>Labuan Bajo · Padar Island</strong>
+              <span class="tabular" data-i18n="heroCoord">08°39′S 119°35′E · Musim Ideal Apr–Okt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stats-grid">
+            <div><strong class="tabular">12+</strong><span data-i18n="stat1">Rute Terkurasi (Contoh)</span></div>
+            <div><strong class="tabular">4.9/5</strong><span data-i18n="stat2">Ulasan Wisatawan (Contoh)</span></div>
+            <div><strong class="tabular">14</strong><span data-i18n="stat3">Maks. Peserta Open Trip</span></div>
+            <div><strong class="tabular">24 Jam</strong><span data-i18n="stat4">Dukungan Lapangan Aktif</span></div>
+          </div>
+          <p class="stats-note" data-i18n="statsNote">Angka pada ringkasan di bawah merupakan data contoh untuk demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG OPERATOR & KEUNGGULAN -->
+    <section id="tentang-operator" class="section bg-canvas">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="arch-frame">
+              <img src="assets/images/culture-ubud-terrace.webp" alt="Pemandangan terasering sawah dan siluet pohon palem berkabut pagi di Ubud Bali" loading="lazy" />
+            </div>
+            <p class="media-credit" data-i18n="aboutCredit">Ubud Highlands, Bali · Kurasi rute darat &amp; budaya</p>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="kicker" data-i18n="aboutKicker">Tentang Operator</p>
+            <h2 class="section-title" data-i18n="aboutTitle">Perjalanan yang dipikirkan matang, dari fajar pertama hingga kepulangan.</h2>
+            <p class="body-text" data-i18n="aboutP1">Berawal dari ketertarikan pada rute laut dan pegunungan Indonesia Timur, Cakrawala Trip hadir membantu wisatawan menikmati lanskap ikonik tanpa kepadatan rombongan besar. Setiap jadwal kami disusun realistis agar Anda punya ruang menikmati tempat yang disinggahi.</p>
+
+            <div class="vision-mission">
+              <div>
+                <h3 data-i18n="visionTitle">Visi</h3>
+                <p data-i18n="visionText">Menjadi mitra perjalanan pilihan untuk menjelajahi Indonesia secara bertanggung jawab, tenang, dan berkesan.</p>
+              </div>
+              <div>
+                <h3 data-i18n="missionTitle">Misi</h3>
+                <ul id="mission-list" class="bullet-list"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="advantages-grid reveal" id="advantages-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3 & 4. DESTINASI WISATA & DETAIL DESTINASI -->
+    <section id="destinasi-wisata" class="section bg-pale diag-top">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="kicker" data-i18n="destKicker">Destinasi Wisata</p>
+            <h2 class="section-title" data-i18n="destTitle">Pilih lanskap yang ingin Anda jelajahi.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter destinasi" id="dest-filters"></div>
+        </div>
+
+        <div class="dest-grid" id="dest-grid"></div>
+        <div id="detail-destinasi" class="dest-detail-panel"></div>
+      </div>
+    </section>
+
+    <!-- 5, 6, 9 & PROSES KERJA -->
+    <section id="paket-perjalanan" class="section bg-canvas">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="kicker" data-i18n="packKicker">Paket &amp; Itinerary</p>
+            <h2 class="section-title" data-i18n="packTitle">Pilihan perjalanan jelas, harga indikatif transparan.</h2>
+            <p class="sub-note" data-i18n="packDisclaimer">Seluruh harga di bawah merupakan tarif contoh (indikatif) dan dapat berubah sesuai tanggal serta jumlah peserta.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter paket" id="pack-filters"></div>
+        </div>
+
+        <div class="pack-grid" id="pack-grid"></div>
+        <div id="detail-paket-itinerary" class="itinerary-panel"></div>
+
+        <div id="paket-privat-grup" class="private-band">
+          <div>
+            <p class="kicker" data-i18n="privateKicker">Perjalanan Privat &amp; Grup</p>
+            <h3 data-i18n="privateTitle">Jadwal fleksibel untuk keluarga, bulan madu, hingga retret kantor (2–60 peserta).</h3>
+            <p data-i18n="privateDesc">Atur tanggal keberangkatan sendiri, pilih kelas kapal phinisi atau vila, serta sesuaikan menu makanan maupun aktivitas ramah anak.</p>
+          </div>
+          <button type="button" class="btn btn-navy" id="btn-private-quote" data-i18n="privateBtn">Minta Penawaran Privat ↗</button>
+        </div>
+
+        <div class="process-wrap reveal">
+          <p class="kicker" data-i18n="processKicker">Proses Kerja</p>
+          <h2 class="section-title" data-i18n="processTitle">Empat langkah sederhana menuju keberangkatan.</h2>
+          <div class="process-grid" id="process-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7, 8 & 10. AKTIVITAS, TRANSPORTASI, PANDUAN & 2 VIDEO EMBEDS -->
+    <section id="aktivitas-pengalaman" class="section bg-navy text-light diag-top">
+      <div class="container">
+        <div class="exp-grid">
+          <div>
+            <p class="kicker kicker-light" data-i18n="expKicker">Aktivitas &amp; Akomodasi</p>
+            <h2 class="section-title text-light" data-i18n="expTitle">Ritme perjalanan, armada terawat, dan panduan lengkap.</h2>
+            <div id="activities-list" class="activities-list"></div>
+          </div>
+          <div class="exp-media">
+            <div class="leaf-frame">
+              <img src="assets/images/exp-snorkeling-reef.webp" alt="Pemandangan bawah laut taman terumbu karang" loading="lazy" />
+            </div>
+            <div class="plain-frame exp-offset">
+              <img src="assets/images/stay-boutique-villa.webp" alt="Vila butik pesisir menghadap laut biru saat senja" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div id="transportasi-akomodasi" class="transport-wrap">
+          <div class="section-head-split">
+            <h3 class="sub-title text-light" data-i18n="transportLabel">Transportasi &amp; Akomodasi</h3>
+            <div class="filter-bar filter-bar-dark" role="tablist" id="transport-tabs"></div>
+          </div>
+          <div id="transport-panel" class="transport-panel"></div>
+        </div>
+
+        <div id="panduan-perjalanan" class="guide-wrap">
+          <h3 class="sub-title text-light" data-i18n="guideLabel">Panduan Perjalanan</h3>
+          <div class="guide-grid" id="guide-grid"></div>
+
+          <div class="video-wrap">
+            <p class="kicker kicker-light" data-i18n="videoLabel">Cuplikan Video (Maks. 2 Embed Ringan)</p>
+            <div class="video-grid" id="video-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 & 12. GALERI LIGHTBOX & TESTIMONI SLIDER -->
+    <section id="galeri-perjalanan" class="section bg-canvas">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="kicker" data-i18n="galKicker">Galeri Perjalanan</p>
+            <h2 class="section-title" data-i18n="galTitle">Dokumentasi visual dari laut, kaldera, dan pesisir.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" id="gal-filters"></div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+
+        <div id="testimoni-wisatawan" class="testi-wrap">
+          <div class="testi-head">
+            <div>
+              <p class="kicker" data-i18n="testiKicker">Testimoni Wisatawan</p>
+              <p class="sub-note" data-i18n="testiNote">Seluruh ulasan dan nama di bawah adalah contoh konten untuk demo.</p>
+            </div>
+            <div class="slider-controls">
+              <button type="button" id="testi-prev" class="icon-btn" aria-label="Ulasan sebelumnya">‹</button>
+              <button type="button" id="testi-next" class="icon-btn" aria-label="Ulasan berikutnya">›</button>
+            </div>
+          </div>
+          <blockquote id="testi-box" class="testi-quote"></blockquote>
+          <div id="testi-dots" class="slider-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. FAQ & KEBIJAKAN -->
+    <section id="faq-kebijakan" class="section bg-pale">
+      <div class="container container-narrow">
+        <p class="kicker" data-i18n="faqKicker">FAQ &amp; Kebijakan</p>
+        <h2 class="section-title" data-i18n="faqTitle">Pertanyaan yang paling sering diajukan.</h2>
+        <div id="faq-list" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band diag-top">
+      <img src="assets/icons/botanical-motif.svg" alt="" aria-hidden="true" class="botanical-deco botanical-cta" />
+      <div class="container cta-band-inner">
+        <div>
+          <h2 data-i18n="ctaBandTitle">Siap menyusun rute perjalanan Anda berikutnya?</h2>
+          <p data-i18n="ctaBandDesc">Ceritakan destinasi impian dan kisaran tanggal Anda. Tim kami membalas langsung dengan saran rute serta estimasi biaya yang realistis.</p>
+        </div>
+        <a class="btn btn-accent" data-wa-link target="_blank" rel="noopener noreferrer" href="https://wa.me/6281234567890" data-i18n="ctaBandBtn">Mulai Konsultasi WhatsApp ↗</a>
+      </div>
+    </section>
+
+    <!-- 14 & 15. AREA PENJEMPUTAN & KONTAK -->
+    <section id="kontak" class="section bg-canvas">
+      <div class="container">
+        <div id="area-titik-penjemputan" class="pickup-wrap">
+          <p class="kicker" data-i18n="pickupTitle">Area &amp; Titik Penjemputan</p>
+          <div class="pickup-grid" id="pickup-grid"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="kicker" data-i18n="contactKicker">Kontak &amp; Konsultasi</p>
+            <h2 class="section-title" data-i18n="contactTitle">Hubungi tim Cakrawala Trip.</h2>
+            <div class="info-list">
+              <p id="contact-address">Jl. Pantai Pede No. 18, Labuan Bajo, Nusa Tenggara Timur (Alamat Contoh)</p>
+              <p><a data-wa-link target="_blank" rel="noopener noreferrer" href="https://wa.me/6281234567890">+62 812-3456-7890 (WhatsApp)</a></p>
+              <p><a href="mailto:halo@cakrawalatrip.contoh">halo@cakrawalatrip.contoh</a></p>
+            </div>
+            <div class="social-links">
+              <a href="https://instagram.com/cakrawalatrip.contoh" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              <a href="https://youtube.com/@cakrawalatrip.contoh" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+              <a href="https://tiktok.com/@cakrawalatrip.contoh" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+            </div>
+            <div class="map-frame">
+              <iframe id="gmaps-embed" title="Peta lokasi Cakrawala Trip" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63129.93691394635!2d119.8453!3d-8.4964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2db46816f53d1c15%3A0x4030bfbcaf77110!2sLabuan%20Bajo%2C%20Komodo%2C%20West%20Manggarai%20Regency%2C%20East%20Nusa%20Tenggara!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-name" data-i18n="lblName">Nama Lengkap *</label>
+                  <input id="cf-name" type="text" required placeholder="Contoh: Dimas Pratama" />
+                  <span class="field-error" id="err-name"></span>
+                </div>
+                <div class="field">
+                  <label for="cf-phone" data-i18n="lblPhone">Nomor WhatsApp *</label>
+                  <input id="cf-phone" type="tel" required placeholder="0812xxxxxxxx" />
+                  <span class="field-error" id="err-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-email" data-i18n="lblEmail">Email (Opsional)</label>
+                  <input id="cf-email" type="email" placeholder="nama@email.com" />
+                  <span class="field-error" id="err-email"></span>
+                </div>
+                <div class="field">
+                  <label for="cf-pkg" data-i18n="lblPkg">Pilihan Paket</label>
+                  <select id="cf-pkg"></select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-date" data-i18n="lblDate">Perkiraan Tanggal</label>
+                  <input id="cf-date" type="date" />
+                </div>
+                <div class="field">
+                  <label for="cf-guests" data-i18n="lblGuests">Jumlah Peserta *</label>
+                  <input id="cf-guests" type="number" min="1" max="100" value="2" required />
+                  <span class="field-error" id="err-guests"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cf-notes" data-i18n="lblNotes">Catatan / Permintaan Khusus</label>
+                <textarea id="cf-notes" rows="4" placeholder="Preferensi kamar, kebutuhan diet, atau permintaan jadwal khusus..."></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-navy" data-i18n="lblSubmit">Kirim Konsultasi via WhatsApp ↗</button>
+                <span class="form-hint" data-i18n="formHint">Validasi otomatis di browser · diteruskan ke WhatsApp.</span>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-lockup brand-light">
+            <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 3C9.716 3 3 9.716 3 18C3 26.284 9.716 33 18 33" stroke="#F5F7FA" stroke-width="1.75" stroke-linecap="round"/>
+              <path d="M8 21.5C13 16 19 15 24 18C27.5 20 30.5 18.5 33 15" stroke="#7CB4E3" stroke-width="2" stroke-linecap="round"/>
+              <path d="M11 26H31" stroke="#F5F7FA" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.65"/>
+              <circle cx="24" cy="10.5" r="2" fill="#7CB4E3"/>
+            </svg>
+            <span class="brand-text">Cakrawala Trip</span>
+          </div>
+          <p data-i18n="footerTagline">Perjalanan laut, gunung, dan budaya Nusantara yang dirancang dengan ritme tenang serta koordinasi transparan.</p>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4 data-i18n="footerNavTitle">Navigasi</h4>
+            <a href="#beranda-travel" data-i18n="navHome">Beranda</a>
+            <a href="#tentang-operator" data-i18n="navAbout">Tentang</a>
+            <a href="#destinasi-wisata" data-i18n="navDest">Destinasi</a>
+            <a href="#paket-perjalanan" data-i18n="navPack">Paket</a>
+          </div>
+          <div>
+            <h4 data-i18n="footerExploreTitle">Jelajahi</h4>
+            <a href="#aktivitas-pengalaman" data-i18n="navExp">Aktivitas</a>
+            <a href="#galeri-perjalanan" data-i18n="navGal">Galeri</a>
+            <a href="#faq-kebijakan" data-i18n="navFaq">FAQ</a>
+            <a href="#kontak" data-i18n="navContact">Kontak</a>
+          </div>
+          <div>
+            <h4 data-i18n="footerContactTitle">Kontak Contoh</h4>
+            <span class="tabular">+62 812-3456-7890</span>
+            <span>halo@cakrawalatrip.contoh</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footerRights">© 2026 Cakrawala Trip. Seluruh harga, testimoni, legalitas, dan alamat merupakan contoh demo.</p>
+        <button type="button" id="footer-top-btn" class="text-link-light" data-i18n="backToTop">Kembali ke atas ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden>
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <div>
+          <h3 id="lb-title"></h3>
+          <p id="lb-meta"></p>
+        </div>
+        <button type="button" id="lb-close" class="drawer-close" aria-label="Tutup galeri">×</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lb-img" src="" alt="" />
+        <button type="button" id="lb-prev" class="lb-arrow lb-prev" aria-label="Foto sebelumnya">‹</button>
+        <button type="button" id="lb-next" class="lb-arrow lb-next" aria-label="Foto berikutnya">›</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <button type="button" id="back-to-top" class="float-top" aria-label="Kembali ke atas" hidden>↑</button>
+    <a class="float-wa" data-wa-link target="_blank" rel="noopener noreferrer" href="https://wa.me/6281234567890" aria-label="Chat WhatsApp Cakrawala Trip">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
     </a>
-    <div class="lang" role="group" aria-label="Pilih bahasa / Language">
-      <button type="button" class="lang-btn is-active" data-lang-btn="id" aria-pressed="true">ID</button>
-      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
-    </div>
   </div>
-</div>
 
-<main>
-
-  <!-- ========================================================== HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-media" aria-hidden="true">
-      <video class="hero-video" autoplay muted loop playsinline preload="auto"
-             poster="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1920&q=75">
-        <source src="https://videos.pexels.com/video-files/2098988/2098988-hd_1920_1080_30fps.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="hero-scrim" aria-hidden="true"></div>
-
-    <div class="parallax" aria-hidden="true">
-      <div class="cloud cloud-1"></div>
-      <div class="cloud cloud-2"></div>
-      <div class="cloud cloud-3"></div>
-      <svg class="layer-far" data-speed="0.12" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 320V214l96-38 92 44 104-58 96 50 112-66 96 56 104-40 96 58 108-48 96 52 120-38 120 46V320Z" fill="#1b1e26"/>
-      </svg>
-      <svg class="layer-mid" data-speed="0.26" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 320V246l112-52 104 44 120-62 96 48 118-56 104 52 120-44 108 46 122-52 116 50 120-36V320Z" fill="#111319"/>
-      </svg>
-      <svg class="layer-near" data-speed="0.42" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 320V282l128-34 116 30 124-38 118 34 124-30 118 32 122-26 120 30 120-22 130 24V320Z" fill="#07070a"/>
-      </svg>
-    </div>
-
-    <div class="hero-in">
-      <span class="eyebrow"><span class="t-id">Sejak 2016 · Open Trip &amp; Private Journey</span><span class="t-en">Since 2016 · Open Trips &amp; Private Journeys</span></span>
-      <h1 class="hero-title">
-        <span class="t-id">Lihat Nusantara dari <em>ketinggian.</em></span>
-        <span class="t-en">See the archipelago <em>from above.</em></span>
-      </h1>
-      <p class="hero-lead">
-        <span class="t-id">Open trip, private journey, dan ekspedisi korporat ke gunung, laut, serta hutan Indonesia. Pemandu lokal, grup kecil, logistik lengkap, dan jejak yang bertanggung jawab.</span>
-        <span class="t-en">Open trips, private journeys and corporate expeditions across Indonesia's mountains, seas and forests. Local guides, small groups, complete logistics, responsible footprints.</span>
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#kontak">
-          <span class="t-id">Pesan Trip</span><span class="t-en">Book a Trip</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-outline" href="#harga"><span class="t-id">Jelajahi Paket</span><span class="t-en">Explore Packages</span></a>
-      </div>
-      <div class="hero-meta">
-        <div class="hero-stat"><b>48</b><span><span class="t-id">Destinasi</span><span class="t-en">Destinations</span></span></div>
-        <div class="hero-stat"><b>3.200+</b><span><span class="t-id">Pelanggan</span><span class="t-en">Travellers</span></span></div>
-        <div class="hero-stat"><b>4,9/5</b><span><span class="t-id">Rating</span><span class="t-en">Rating</span></span></div>
-        <div class="hero-stat"><b>9</b><span><span class="t-id">Tahun</span><span class="t-en">Years</span></span></div>
-      </div>
-    </div>
-
-    <div class="scroll-cue" aria-hidden="true"><span class="t-id">Gulir</span><span class="t-en">Scroll</span></div>
-  </section>
-
-  <!-- ==================================================== TENTANG -->
-  <section class="section" id="tentang">
-    <div class="wrap about-grid">
-      <div class="about-media" data-reveal>
-        <div class="about-shot-1">
-          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=72"
-               alt="Danau di antara pegunungan saat pagi cerah" width="900" height="1125" loading="lazy">
-        </div>
-        <div class="about-shot-2">
-          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70"
-               alt="Hutan pinus berkabut di jalur pendakian" width="600" height="600" loading="lazy">
-        </div>
-        <span class="about-badge"><span class="t-id">9 tahun di jalur</span><span class="t-en">9 years on trail</span></span>
-      </div>
-
-      <div class="about-body" data-reveal data-delay="1">
-        <span class="eyebrow"><span class="t-id">Tentang Cakrawala</span><span class="t-en">About Cakrawala</span></span>
-        <h2 class="sec-title">
-          <span class="t-id">Kami membawa orang ke tempat yang membuat mereka berhenti bicara.</span>
-          <span class="t-en">We take people to places that make them stop talking.</span>
-        </h2>
-        <p>
-          <span class="t-id">Cakrawala.id lahir pada 2016 dari kebiasaan sederhana: naik gunung setiap akhir pekan lalu mengajak teman-teman ikut. Hari ini kami merancang perjalanan alam untuk lebih dari 3.200 orang, dari pendaki pertama kali sampai tim perusahaan yang butuh ruang untuk berpikir ulang.</span>
-          <span class="t-en">Cakrawala.id started in 2016 from a simple habit: hiking every weekend and inviting friends along. Today we design outdoor journeys for more than 3,200 people, from first-time hikers to company teams that need room to think again.</span>
-        </p>
-        <p>
-          <span class="t-id">Kami bekerja dengan pemandu lokal di setiap destinasi, membatasi rombongan maksimal 12 orang, dan memastikan setiap perjalanan meninggalkan lebih sedikit jejak daripada yang kami temukan.</span>
-          <span class="t-en">We work with local guides in every destination, cap groups at 12 people, and make sure each journey leaves a lighter footprint than we found.</span>
-        </p>
-
-        <div class="vismis">
-          <div class="vismis-item">
-            <span class="vismis-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/></svg></span>
-            <div>
-              <b><span class="t-id">Visi</span><span class="t-en">Vision</span></b>
-              <p><span class="t-id">Menjadikan perjalanan alam Indonesia mudah diakses, aman, dan berdampak baik bagi warga setempat.</span><span class="t-en">Make Indonesia's outdoor travel accessible, safe, and genuinely good for the people who live there.</span></p>
-            </div>
-          </div>
-          <div class="vismis-item">
-            <span class="vismis-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-4 3 3 5-6"/></svg></span>
-            <div>
-              <b><span class="t-id">Misi</span><span class="t-en">Mission</span></b>
-              <p><span class="t-id">Itinerary transparan, pemandu lokal yang dibayar layak, dan logistik yang tidak menimbulkan drama di lapangan.</span><span class="t-en">Transparent itineraries, fairly paid local guides, and logistics that cause no drama in the field.</span></p>
-            </div>
-          </div>
-        </div>
-
-        <a class="link-arrow" href="#proses">
-          <span class="t-id">Kenali cara kami bekerja</span><span class="t-en">See how we work</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================================================== LAYANAN -->
-  <section class="section section--alt" id="layanan">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">Layanan</span><span class="t-en">Services</span></span>
-        <h2 class="sec-title"><span class="t-id">Tiga cara bepergian bersama kami.</span><span class="t-en">Three ways to travel with us.</span></h2>
-        <p class="sec-lead"><span class="t-id">Pilih sesuai ritme Anda: ikut rombongan, menyusun rute sendiri, atau membawa seluruh tim kantor.</span><span class="t-en">Pick your rhythm: join a group, build your own route, or bring the whole office.</span></p>
-      </div>
-
-      <div class="tabs" data-reveal data-delay="1">
-        <div class="tab-list" role="tablist" aria-label="Jenis layanan">
-          <button class="tab-btn" type="button" role="tab" id="tab-open" aria-controls="panel-open" aria-selected="true">
-            <span class="t-id">Open Trip</span><span class="t-en">Open Trip</span>
-          </button>
-          <button class="tab-btn" type="button" role="tab" id="tab-private" aria-controls="panel-private" aria-selected="false" tabindex="-1">
-            <span class="t-id">Private Trip</span><span class="t-en">Private Trip</span>
-          </button>
-          <button class="tab-btn" type="button" role="tab" id="tab-corporate" aria-controls="panel-corporate" aria-selected="false" tabindex="-1">
-            <span class="t-id">Ekspedisi Korporat</span><span class="t-en">Corporate Expedition</span>
-          </button>
-        </div>
-
-        <div class="tab-panel is-active" id="panel-open" role="tabpanel" aria-labelledby="tab-open">
-          <div class="panel-grid">
-            <div class="panel-media">
-              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=72"
-                   alt="Danau pegunungan dikelilingi hutan" width="900" height="675" loading="lazy">
-            </div>
-            <div class="panel-body">
-              <h3><span class="t-id">Open Trip</span><span class="t-en">Open Trip</span></h3>
-              <p><span class="t-id">Rombongan kecil dengan jadwal tetap setiap bulan. Pilihan paling hemat untuk pendaki pertama kali maupun yang ingin kembali ke jalur yang sama.</span><span class="t-en">Small groups on a fixed monthly schedule. The most affordable way in, whether it is your first summit or a return to a route you love.</span></p>
-              <ul class="check-list">
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Maksimal 12 peserta per keberangkatan</span><span class="t-en">Maximum 12 travellers per departure</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Pemandu lokal bersertifikat</span><span class="t-en">Certified local guides</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Penginapan dan makan 3x sehari</span><span class="t-en">Lodging and three meals a day</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Dokumentasi foto bersama</span><span class="t-en">Shared photo documentation</span></li>
-              </ul>
-              <a class="link-arrow" href="#harga"><span class="t-id">Lihat jadwal &amp; harga</span><span class="t-en">See dates &amp; pricing</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="tab-panel" id="panel-private" role="tabpanel" aria-labelledby="tab-private">
-          <div class="panel-grid">
-            <div class="panel-media">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=72"
-                   alt="Garis pantai tropis dengan air biru jernih" width="900" height="675" loading="eager">
-            </div>
-            <div class="panel-body">
-              <h3><span class="t-id">Private Trip</span><span class="t-en">Private Trip</span></h3>
-              <p><span class="t-id">Rombongan sendiri dengan rute yang bisa disesuaikan. Cocok untuk keluarga, pasangan, atau kelompok kecil yang ingin menentukan ritme sendiri.</span><span class="t-en">Your own group with a route you can shape. Ideal for families, couples, or small groups who want to set their own pace.</span></p>
-              <ul class="check-list">
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Tanggal bebas sesuai kebutuhan</span><span class="t-en">Any departure date you need</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Itinerary bisa disesuaikan</span><span class="t-en">Adjustable itinerary</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Kendaraan privat dan kamar sendiri</span><span class="t-en">Private vehicle and your own rooms</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Dokumentasi foto dan video drone</span><span class="t-en">Photo and drone video coverage</span></li>
-              </ul>
-              <a class="link-arrow" href="#kontak"><span class="t-id">Rancang trip privat</span><span class="t-en">Design a private trip</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="tab-panel" id="panel-corporate" role="tabpanel" aria-labelledby="tab-corporate">
-          <div class="panel-grid">
-            <div class="panel-media">
-              <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=72"
-                   alt="Pegunungan berkabut dilihat dari ketinggian" width="900" height="675" loading="eager">
-            </div>
-            <div class="panel-body">
-              <h3><span class="t-id">Ekspedisi Korporat</span><span class="t-en">Corporate Expedition</span></h3>
-              <p><span class="t-id">Company outing, team building, dan perjalanan insentif yang dirancang bersama tim HR Anda, dari rundown sampai faktur.</span><span class="t-en">Company outings, team building and incentive trips designed with your HR team, from rundown to invoice.</span></p>
-              <ul class="check-list">
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Rundown dan aktivitas team building</span><span class="t-en">Rundown and team-building activities</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Faktur resmi dengan PPN</span><span class="t-en">Official invoice with VAT</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">PIC khusus selama perjalanan</span><span class="t-en">A dedicated PIC throughout the trip</span></li>
-                <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="t-id">Kapasitas 10–60 peserta</span><span class="t-en">Capacity for 10–60 participants</span></li>
-              </ul>
-              <a class="link-arrow" href="#kontak"><span class="t-id">Minta proposal</span><span class="t-en">Request a proposal</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================================================== KEUNGGULAN -->
-  <section class="section" id="keunggulan">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">Keunggulan</span><span class="t-en">Why Cakrawala</span></span>
-        <h2 class="sec-title"><span class="t-id">Enam alasan orang kembali bersama kami.</span><span class="t-en">Six reasons people come back.</span></h2>
-      </div>
-
-      <div class="adv-grid">
-        <article class="adv-card" data-reveal>
-          <span class="adv-num">01</span>
-          <h3><span class="t-id">Pemandu lokal bersertifikat</span><span class="t-en">Certified local guides</span></h3>
-          <p><span class="t-id">Setiap trip dipimpin pemandu yang lahir dan besar di kawasan itu.</span><span class="t-en">Every trip is led by a guide born and raised in that landscape.</span></p>
-        </article>
-        <article class="adv-card" data-reveal data-delay="1">
-          <span class="adv-num">02</span>
-          <h3><span class="t-id">Itinerary transparan</span><span class="t-en">Transparent itinerary</span></h3>
-          <p><span class="t-id">Rundown, biaya, dan apa yang tidak termasuk kami tulis jelas sebelum Anda membayar.</span><span class="t-en">Rundown, costs and exclusions are written clearly before you pay.</span></p>
-        </article>
-        <article class="adv-card" data-reveal data-delay="2">
-          <span class="adv-num">03</span>
-          <h3><span class="t-id">Logistik lengkap</span><span class="t-en">Complete logistics</span></h3>
-          <p><span class="t-id">Tenda, sleeping bag, transportasi, dan tiket masuk sudah diurus.</span><span class="t-en">Tents, sleeping bags, transport and entry permits are handled.</span></p>
-        </article>
-        <article class="adv-card" data-reveal>
-          <span class="adv-num">04</span>
-          <h3><span class="t-id">Grup kecil</span><span class="t-en">Small groups</span></h3>
-          <p><span class="t-id">Maksimal 12 peserta agar setiap orang tetap terlihat dan terlayani.</span><span class="t-en">Twelve travellers maximum so no one disappears in the crowd.</span></p>
-        </article>
-        <article class="adv-card" data-reveal data-delay="1">
-          <span class="adv-num">05</span>
-          <h3><span class="t-id">Asuransi perjalanan</span><span class="t-en">Travel insurance</span></h3>
-          <p><span class="t-id">Setiap peserta terdaftar dalam asuransi perjalanan domestik.</span><span class="t-en">Every traveller is registered under domestic travel insurance.</span></p>
-        </article>
-        <article class="adv-card" data-reveal data-delay="2">
-          <span class="adv-num">06</span>
-          <h3><span class="t-id">Bertanggung jawab</span><span class="t-en">Responsible by design</span></h3>
-          <p><span class="t-id">Sampah kami bawa pulang, jasa warga kami pakai, aturan taman nasional kami patuhi.</span><span class="t-en">We carry our waste out, hire local, and follow national park rules.</span></p>
-        </article>
-      </div>
-
-      <div class="adv-wide" data-reveal>
-        <div class="adv-wide-media">
-          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=72"
-               alt="Puncak gunung menembus lautan awan saat matahari terbit" width="1000" height="667" loading="lazy">
-        </div>
-        <div class="adv-wide-body">
-          <span class="eyebrow"><span class="t-id">Filosofi Kami</span><span class="t-en">Our Philosophy</span></span>
-          <h3><span class="t-id">Bukan sekadar sampai di puncak.</span><span class="t-en">It is not only about reaching the summit.</span></h3>
-          <p><span class="t-id">Kami mengukur trip yang baik dari hal yang lebih sulit: apakah Anda pulang dengan tenang, apakah pemandu lokal dibayar layak, dan apakah jalur yang kami lewati masih sebaik saat kami datang.</span><span class="t-en">We measure a good trip by harder things: whether you come home calmer, whether local guides are paid fairly, and whether the trail is as good as when we arrived.</span></p>
-          <a class="link-arrow" href="#proses"><span class="t-id">Lihat proses kerja kami</span><span class="t-en">See our process</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================== GALERI -->
-  <section class="section section--alt" id="galeri">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">Galeri</span><span class="t-en">Gallery</span></span>
-        <h2 class="sec-title"><span class="t-id">Yang kami lihat di jalur.</span><span class="t-en">What we see on the trail.</span></h2>
-        <p class="sec-lead"><span class="t-id">Delapan bingkai dari perjalanan terakhir. Klik untuk memperbesar.</span><span class="t-en">Eight frames from recent journeys. Click any photo to enlarge.</span></p>
-      </div>
-
-      <div class="filters" role="group" aria-label="Filter galeri" data-reveal>
-        <button class="filter-btn is-active" type="button" data-filter="all"><span class="t-id">Semua</span><span class="t-en">All</span></button>
-        <button class="filter-btn" type="button" data-filter="gunung"><span class="t-id">Gunung</span><span class="t-en">Mountains</span></button>
-        <button class="filter-btn" type="button" data-filter="pantai"><span class="t-id">Pantai</span><span class="t-en">Coast</span></button>
-        <button class="filter-btn" type="button" data-filter="hutan"><span class="t-id">Hutan</span><span class="t-en">Forest</span></button>
-      </div>
-
-      <div class="gallery" id="gallery" data-reveal data-delay="1">
-        <button class="g-item" type="button" data-group="gunung"
-                data-full="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="Puncak gunung di atas lautan awan" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Puncak sebelum fajar" data-cap-en="Summit before dawn"><span class="t-id">Puncak sebelum fajar</span><span class="t-en">Summit before dawn</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="gunung"
-                data-full="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=700&q=70" alt="Danau tenang di antara pegunungan" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Danau di ketinggian" data-cap-en="Highland lake"><span class="t-id">Danau di ketinggian</span><span class="t-en">Highland lake</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="pantai"
-                data-full="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=700&q=70" alt="Garis pantai dengan ombak dan pasir terang" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Garis pantai selatan" data-cap-en="Southern coastline"><span class="t-id">Garis pantai selatan</span><span class="t-en">Southern coastline</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="hutan"
-                data-full="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="Jalur setapak di antara pohon tinggi" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Jalur setapak" data-cap-en="Forest trail"><span class="t-id">Jalur setapak</span><span class="t-en">Forest trail</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="hutan"
-                data-full="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="Rimba tropis dengan cahaya menembus dedaunan" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Rimba tropis" data-cap-en="Tropical canopy"><span class="t-id">Rimba tropis</span><span class="t-en">Tropical canopy</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="gunung"
-                data-full="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=700&q=70" alt="Kabut pagi menyelimuti lembah gunung" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Kabut pagi" data-cap-en="Morning mist"><span class="t-id">Kabut pagi</span><span class="t-en">Morning mist</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="gunung"
-                data-full="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=700&q=70" alt="Punggungan gunung dengan langit terbuka" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Punggungan" data-cap-en="The ridge"><span class="t-id">Punggungan</span><span class="t-en">The ridge</span></span>
-        </button>
-
-        <button class="g-item" type="button" data-group="pantai"
-                data-full="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&q=80">
-          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=700&q=70" alt="Tepi air dengan bebatuan dan langit cerah" width="700" height="500" loading="lazy">
-          <span class="g-cap" data-cap-id="Tepi air" data-cap-en="Water's edge"><span class="t-id">Tepi air</span><span class="t-en">Water's edge</span></span>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====================================================== HARGA -->
-  <section class="section" id="harga">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">Paket &amp; Harga</span><span class="t-en">Packages &amp; Pricing</span></span>
-        <h2 class="sec-title"><span class="t-id">Harga jelas sejak awal.</span><span class="t-en">Clear prices from the start.</span></h2>
-        <p class="sec-lead"><span class="t-id">Semua paket sudah termasuk pemandu, logistik, dan asuransi perjalanan domestik.</span><span class="t-en">Every package includes guides, logistics and domestic travel insurance.</span></p>
-      </div>
-
-      <div class="price-grid">
-        <article class="price-card" data-reveal>
-          <div>
-            <div class="price-name"><span class="t-id">Open Trip</span><span class="t-en">Open Trip</span></div>
-            <div class="price-dur"><span class="t-id">3 hari 2 malam</span><span class="t-en">3 days 2 nights</span></div>
-          </div>
-          <div class="price-tag">Rp 1.450.000 <small>/ <span class="t-id">orang</span><span class="t-en">person</span></small></div>
-          <ul class="price-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Penginapan 2 malam</span><span class="t-en">Two nights of lodging</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Transportasi PP dari titik kumpul</span><span class="t-en">Return transport from the meeting point</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Pemandu lokal &amp; tiket masuk</span><span class="t-en">Local guide and entry permits</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Makan 6 kali</span><span class="t-en">Six meals</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Dokumentasi foto</span><span class="t-en">Photo documentation</span></li>
-          </ul>
-          <a class="btn btn-outline btn-block" href="#kontak"><span class="t-id">Pesan Open Trip</span><span class="t-en">Book Open Trip</span></a>
-        </article>
-
-        <article class="price-card price-card--featured" data-reveal data-delay="1">
-          <span class="price-flag"><span class="t-id">Paling dipilih</span><span class="t-en">Most chosen</span></span>
-          <div>
-            <div class="price-name"><span class="t-id">Private Trip</span><span class="t-en">Private Trip</span></div>
-            <div class="price-dur"><span class="t-id">4 hari 3 malam</span><span class="t-en">4 days 3 nights</span></div>
-          </div>
-          <div class="price-tag">Rp 3.900.000 <small>/ <span class="t-id">orang</span><span class="t-en">person</span></small></div>
-          <ul class="price-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Semua fasilitas open trip</span><span class="t-en">Everything in the open trip</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Tanggal &amp; rute fleksibel</span><span class="t-en">Flexible dates and route</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Kendaraan privat &amp; kamar sendiri</span><span class="t-en">Private vehicle and rooms</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Jemput bandara</span><span class="t-en">Airport pickup</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Foto &amp; video drone</span><span class="t-en">Photos and drone video</span></li>
-          </ul>
-          <a class="btn btn-primary btn-block" href="#kontak"><span class="t-id">Rancang Private Trip</span><span class="t-en">Plan a Private Trip</span></a>
-        </article>
-
-        <article class="price-card" data-reveal data-delay="2">
-          <div>
-            <div class="price-name"><span class="t-id">Ekspedisi Korporat</span><span class="t-en">Corporate Expedition</span></div>
-            <div class="price-dur"><span class="t-id">Kapasitas 10–60 peserta</span><span class="t-en">Capacity 10–60 participants</span></div>
-          </div>
-          <div class="price-tag"><span class="t-id">Mulai</span><span class="t-en">From</span> Rp 2.500.000 <small>/ <span class="t-id">orang</span><span class="t-en">person</span></small></div>
-          <ul class="price-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Itinerary custom sesuai tujuan tim</span><span class="t-en">Custom itinerary for your team</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Aktivitas team building</span><span class="t-en">Team-building activities</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Faktur resmi dengan PPN</span><span class="t-en">Official invoice with VAT</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">PIC khusus &amp; laporan akhir</span><span class="t-en">Dedicated PIC and final report</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="t-id">Kapasitas 10–60 peserta</span><span class="t-en">Capacity for 10–60 participants</span></li>
-          </ul>
-          <a class="btn btn-outline btn-block" href="#kontak"><span class="t-id">Minta Proposal</span><span class="t-en">Request a Proposal</span></a>
-        </article>
-      </div>
-
-      <p class="price-note" data-reveal>
-        <span class="t-id">Harga belum termasuk tiket pesawat, pengeluaran pribadi, dan tipping. DP 30% untuk mengunci tanggal, pelunasan 7 hari sebelum keberangkatan.</span>
-        <span class="t-en">Rates exclude flights, personal expenses and tips. A 30% deposit locks your dates, with the balance due 7 days before departure.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ====================================================== PROSES -->
-  <section class="section section--alt" id="proses">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">Proses Kerja</span><span class="t-en">How It Works</span></span>
-        <h2 class="sec-title"><span class="t-id">Empat langkah sampai Anda berdiri di titik awal.</span><span class="t-en">Four steps until you stand at the trailhead.</span></h2>
-      </div>
-
-      <div class="steps">
-        <div class="step" data-reveal>
-          <span class="step-num">01</span>
-          <h3><span class="t-id">Pilih paket &amp; tanggal</span><span class="t-en">Choose a package and date</span></h3>
-          <p><span class="t-id">Kirim destinasi dan tanggal lewat WhatsApp atau formulir. Kami balas ketersediaan dalam 1×24 jam.</span><span class="t-en">Send your destination and dates by WhatsApp or the form. We reply with availability within 24 hours.</span></p>
-        </div>
-        <div class="step" data-reveal data-delay="1">
-          <span class="step-num">02</span>
-          <h3><span class="t-id">Konfirmasi &amp; DP 30%</span><span class="t-en">Confirm and pay 30%</span></h3>
-          <p><span class="t-id">Setelah itinerary disetujui, DP 30% mengunci kursi. Rincian biaya dikirim tertulis.</span><span class="t-en">Once the itinerary is approved, a 30% deposit locks your seat. Costs are confirmed in writing.</span></p>
-        </div>
-        <div class="step" data-reveal data-delay="2">
-          <span class="step-num">03</span>
-          <h3><span class="t-id">Briefing &amp; persiapan</span><span class="t-en">Briefing and preparation</span></h3>
-          <p><span class="t-id">Tujuh hari sebelum berangkat kami kirim daftar bawaan, info cuaca, dan kontak pemandu.</span><span class="t-en">Seven days out we send your packing list, weather notes and your guide's contact.</span></p>
-        </div>
-        <div class="step" data-reveal data-delay="3">
-          <span class="step-num">04</span>
-          <h3><span class="t-id">Berangkat &amp; pendampingan</span><span class="t-en">Depart and stay supported</span></h3>
-          <p><span class="t-id">Pemandu mendampingi penuh, dengan nomor darurat aktif 24 jam.</span><span class="t-en">Your guide stays with you throughout, with a 24-hour emergency line.</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================================================== TESTIMONI -->
-  <section class="section" id="testimoni">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">Testimoni</span><span class="t-en">Testimonials</span></span>
-        <h2 class="sec-title"><span class="t-id">Kata mereka yang sudah berangkat.</span><span class="t-en">Words from people who came along.</span></h2>
-      </div>
-
-      <div class="slider" data-reveal data-delay="1">
-        <div class="slider-view">
-          <div class="slide-track" id="slideTrack">
-            <div class="slide">
-              <span class="quote-mark" aria-hidden="true">“</span>
-              <blockquote>
-                <span class="t-id">Pertama kali naik gunung dan tidak pernah merasa ditinggal. Pemandunya sabar, logistiknya rapi, dan jadwalnya realistis.</span>
-                <span class="t-en">My first mountain, and I never felt left behind. The guide was patient, the logistics were tidy, and the schedule was realistic.</span>
-              </blockquote>
-              <div class="who">
-                <span class="who-ava" aria-hidden="true">DP</span>
-                <div><b>Dinda Prameswari</b><span><span class="t-id">Open Trip Bromo · 3D2N</span><span class="t-en">Bromo Open Trip · 3D2N</span></span></div>
-              </div>
-            </div>
-            <div class="slide">
-              <span class="quote-mark" aria-hidden="true">“</span>
-              <blockquote>
-                <span class="t-id">Kami membawa 34 orang untuk company outing. Rundown-nya jelas, PIC-nya responsif, dan tidak ada drama di lapangan.</span>
-                <span class="t-en">We brought 34 people for a company outing. The rundown was clear, the PIC responsive, and there was no drama in the field.</span>
-              </blockquote>
-              <div class="who">
-                <span class="who-ava" aria-hidden="true">RW</span>
-                <div><b>Rangga Wibisono</b><span><span class="t-id">People Ops Lead · Ekspedisi Korporat</span><span class="t-en">People Ops Lead · Corporate Expedition</span></span></div>
-              </div>
-            </div>
-            <div class="slide">
-              <span class="quote-mark" aria-hidden="true">“</span>
-              <blockquote>
-                <span class="t-id">Itinerary Rinjani-nya jujur soal beratnya medan. Itu yang membuat saya percaya, dan saya kembali dua kali.</span>
-                <span class="t-en">The Rinjani itinerary was honest about how hard the terrain is. That earned my trust, and I came back twice.</span>
-              </blockquote>
-              <div class="who">
-                <span class="who-ava" aria-hidden="true">SL</span>
-                <div><b>Sarah Lim</b><span><span class="t-id">Private Trip Rinjani · 4D3N</span><span class="t-en">Rinjani Private Trip · 4D3N</span></span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="slider-nav">
-          <button class="snav" id="slidePrev" type="button" data-lb-id="Testimoni sebelumnya" data-lb-en="Previous testimonial" aria-label="Testimoni sebelumnya">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-          </button>
-          <button class="snav" id="slideNext" type="button" data-lb-id="Testimoni berikutnya" data-lb-en="Next testimonial" aria-label="Testimoni berikutnya">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-          </button>
-          <div class="dots" id="sliderDots" role="group" aria-label="Pilih testimoni"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================= FAQ -->
-  <section class="section section--alt" id="faq">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <span class="eyebrow"><span class="t-id">FAQ</span><span class="t-en">FAQ</span></span>
-        <h2 class="sec-title"><span class="t-id">Hal yang biasanya ditanyakan.</span><span class="t-en">What people usually ask.</span></h2>
-      </div>
-
-      <div class="faq-list" data-reveal data-delay="1">
-        <div class="faq-item">
-          <button class="faq-q" type="button" aria-expanded="false">
-            <span><span class="t-id">Apa yang membedakan Cakrawala dari agen lain?</span><span class="t-en">What sets Cakrawala apart?</span></span>
-            <span class="faq-ico" aria-hidden="true"></span>
-          </button>
-          <div class="faq-a"><p><span class="t-id">Kami membatasi grup maksimal 12 orang, memakai pemandu lokal di setiap destinasi, dan menuliskan seluruh biaya di awal tanpa tambahan tersembunyi.</span><span class="t-en">We cap groups at 12 people, use local guides in every destination, and publish every cost upfront with no hidden extras.</span></p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button" aria-expanded="false">
-            <span><span class="t-id">Apakah pemula bisa ikut?</span><span class="t-en">Can beginners join?</span></span>
-            <span class="faq-ico" aria-hidden="true"></span>
-          </button>
-          <div class="faq-a"><p><span class="t-id">Bisa. Sebutkan pengalaman Anda saat memesan, kami menyesuaikan rute, ritme, dan beban bawaan.</span><span class="t-en">Yes. Tell us your experience when booking and we adjust the route, pace and carrying load.</span></p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button" aria-expanded="false">
-            <span><span class="t-id">Bagaimana cara pembayarannya?</span><span class="t-en">How does payment work?</span></span>
-            <span class="faq-ico" aria-hidden="true"></span>
-          </button>
-          <div class="faq-a"><p><span class="t-id">DP 30% saat konfirmasi dan pelunasan 7 hari sebelum keberangkatan, melalui transfer bank ke rekening perusahaan.</span><span class="t-en">A 30% deposit at confirmation and the balance 7 days before departure, by bank transfer to the company account.</span></p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button" aria-expanded="false">
-            <span><span class="t-id">Apa yang perlu saya bawa?</span><span class="t-en">What should I bring?</span></span>
-            <span class="faq-ico" aria-hidden="true"></span>
-          </button>
-          <div class="faq-a"><p><span class="t-id">Daftar bawaan dikirim H-7 dan berbeda per destinasi. Peralatan camping seperti tenda dan sleeping bag kami sediakan.</span><span class="t-en">The packing list arrives 7 days ahead and differs per destination. Camping gear such as tents and sleeping bags is provided.</span></p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button" aria-expanded="false">
-            <span><span class="t-id">Bagaimana jika cuaca buruk?</span><span class="t-en">What if the weather turns?</span></span>
-            <span class="faq-ico" aria-hidden="true"></span>
-          </button>
-          <div class="faq-a"><p><span class="t-id">Keselamatan lebih dulu. Bila rute dinilai tidak aman, kami mengubah jalur atau menjadwalkan ulang tanpa biaya tambahan.</span><span class="t-en">Safety comes first. If a route is unsafe, we change it or reschedule at no extra cost.</span></p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" type="button" aria-expanded="false">
-            <span><span class="t-id">Apakah cocok untuk anak dan keluarga?</span><span class="t-en">Is it suitable for children and families?</span></span>
-            <span class="faq-ico" aria-hidden="true"></span>
-          </button>
-          <div class="faq-a"><p><span class="t-id">Cocok untuk anak di atas 7 tahun pada trip tertentu. Sebutkan usia anak saat memesan agar kami memilih rute yang tepat.</span><span class="t-en">Suitable for children over 7 on selected trips. Tell us their ages when booking so we choose the right route.</span></p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================================================== CTA BAND -->
-  <section class="cta-band">
-    <div class="wrap cta-inner">
-      <div data-reveal>
-        <span class="eyebrow"><span class="t-id">Langkah Berikutnya</span><span class="t-en">Next Step</span></span>
-        <h2><span class="t-id">Siap melihat cakrawala berikutnya?</span><span class="t-en">Ready for your next horizon?</span></h2>
-        <p><span class="t-id">Ceritakan tanggal dan tujuan Anda. Kami balas dengan rute, biaya, dan sisa kursi.</span><span class="t-en">Tell us your dates and destination. We reply with a route, a cost and the seats left.</span></p>
-      </div>
-      <div class="cta-actions" data-reveal data-delay="1">
-        <a class="btn btn-primary" href="https://wa.me/6281290005050?text=Halo%20Cakrawala.id%2C%20saya%20ingin%20merencanakan%20trip." target="_blank" rel="noopener">
-          <span class="t-id">Chat WhatsApp</span><span class="t-en">Chat on WhatsApp</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="btn btn-outline" href="#harga"><span class="t-id">Lihat Paket</span><span class="t-en">See Packages</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================== KONTAK -->
-  <section class="section" id="kontak">
-    <div class="wrap contact-grid">
-      <div data-reveal>
-        <span class="eyebrow"><span class="t-id">Kontak</span><span class="t-en">Contact</span></span>
-        <h2 class="sec-title"><span class="t-id">Mari bicara soal rencana Anda.</span><span class="t-en">Let us talk about your plan.</span></h2>
-
-        <div class="info-list">
-          <div class="info-item">
-            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h4l2 5-2.5 1.5a12 12 0 0 0 5 5L14 14l5 2v4a1 1 0 0 1-1.1 1A16 16 0 0 1 3 6.1 1 1 0 0 1 4 5z"/></svg></span>
-            <div>
-              <small>WhatsApp</small>
-              <a href="https://wa.me/6281290005050" target="_blank" rel="noopener">+62 812-9000-5050</a>
-            </div>
-          </div>
-          <div class="info-item">
-            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg></span>
-            <div>
-              <small>Email</small>
-              <a href="mailto:halo@cakrawala.id">halo@cakrawala.id</a>
-            </div>
-          </div>
-          <div class="info-item">
-            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
-            <div>
-              <small><span class="t-id">Basecamp</span><span class="t-en">Basecamp</span></small>
-              <b>Jl. Kaliurang Km. 9 No. 21,<br>Sleman, Yogyakarta 55581</b>
-            </div>
-          </div>
-          <div class="info-item">
-            <span class="info-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
-            <div>
-              <small><span class="t-id">Jam operasional</span><span class="t-en">Opening hours</span></small>
-              <b><span class="t-id">Senin–Sabtu, 08.00–20.00 WIB</span><span class="t-en">Monday–Saturday, 08.00–20.00 (GMT+7)</span></b>
-            </div>
-          </div>
-        </div>
-
-        <h4 style="font-family:var(--font-body);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:12px">
-          <span class="t-id">Media sosial</span><span class="t-en">Social media</span>
-        </h4>
-        <div class="socials">
-          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.7v11.4a2.4 2.4 0 1 1-2-2.36V9.3a5.1 5.1 0 1 0 4.7 5.08V8.7a5.4 5.4 0 0 0 3.2 1.04V7.05A3.2 3.2 0 0 1 16.5 3z"/></svg></a>
-          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.76C18.25 5 12 5 12 5s-6.25 0-7.84.44A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.76 1.76C5.75 19 12 19 12 19s6.25 0 7.84-.44a2.5 2.5 0 0 0 1.76-1.76C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
-          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
-        </div>
-      </div>
-
-      <div class="form-card" data-reveal data-delay="1">
-        <h3><span class="t-id">Rencanakan trip Anda</span><span class="t-en">Plan your trip</span></h3>
-        <p><span class="t-id">Isi formulir ini. Setelah valid, pesan diteruskan ke WhatsApp kami dalam format siap kirim.</span><span class="t-en">Fill in the form. Once validated, it is forwarded to our WhatsApp in a ready-to-send format.</span></p>
-
-        <form id="contactForm" novalidate>
-          <div class="field-row">
-            <div class="field">
-              <label for="cfName"><span class="t-id">Nama</span><span class="t-en">Name</span></label>
-              <input id="cfName" name="name" type="text" required data-ph-id="Nama lengkap" data-ph-en="Full name" placeholder="Nama lengkap">
-              <span class="field-error" role="alert"></span>
-            </div>
-            <div class="field">
-              <label for="cfPhone">WhatsApp</label>
-              <input id="cfPhone" name="phone" type="tel" required data-ph-id="08xx xxxx xxxx" data-ph-en="08xx xxxx xxxx" placeholder="08xx xxxx xxxx">
-              <span class="field-error" role="alert"></span>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="cfEmail">Email</label>
-            <input id="cfEmail" name="email" type="email" data-ph-id="nama@email.com" data-ph-en="name@email.com" placeholder="nama@email.com">
-            <span class="field-error" role="alert"></span>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="cfDate"><span class="t-id">Tanggal berangkat</span><span class="t-en">Departure date</span></label>
-              <input id="cfDate" name="date" type="date" required>
-              <span class="field-error" role="alert"></span>
-            </div>
-            <div class="field">
-              <label for="cfPax"><span class="t-id">Jumlah peserta</span><span class="t-en">Participants</span></label>
-              <input id="cfPax" name="pax" type="number" min="1" max="60" value="2">
-              <span class="field-error" role="alert"></span>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="cfTopic"><span class="t-id">Jenis trip</span><span class="t-en">Trip type</span></label>
-            <select id="cfTopic" name="topic">
-              <option value="open" data-id="Open Trip" data-en="Open Trip">Open Trip</option>
-              <option value="private" data-id="Private Trip" data-en="Private Trip">Private Trip</option>
-              <option value="corporate" data-id="Ekspedisi Korporat" data-en="Corporate Expedition">Ekspedisi Korporat</option>
-              <option value="custom" data-id="Belum tahu / konsultasi" data-en="Not sure / consultation">Belum tahu / konsultasi</option>
-            </select>
-            <span class="field-error" role="alert"></span>
-          </div>
-
-          <div class="field">
-            <label for="cfMessage"><span class="t-id">Pesan</span><span class="t-en">Message</span></label>
-            <textarea id="cfMessage" name="message" rows="4" required
-                      data-ph-id="Contoh: Rinjani 4D3N, 2 orang, ingin jalur Sembalun." data-ph-en="Example: Rinjani 4D3N, 2 people, Sembalun route please." placeholder="Contoh: Rinjani 4D3N, 2 orang, ingin jalur Sembalun."></textarea>
-            <span class="field-error" role="alert"></span>
-          </div>
-
-          <button class="btn btn-primary btn-block" type="submit">
-            <span class="t-id">Kirim via WhatsApp</span><span class="t-en">Send via WhatsApp</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
-          <p class="form-note">
-            <span class="t-id">Formulir ini tidak menyimpan data di server. Pesan dibuka di WhatsApp Anda dan baru terkirim setelah Anda menekan kirim di sana.</span>
-            <span class="t-en">This form stores nothing on a server. It opens your WhatsApp and the message is sent only when you press send there.</span>
-          </p>
-          <div class="form-ok" id="formOk">
-            <span class="t-id">Terima kasih. Jendela WhatsApp sudah dibuka — tekan kirim di sana agar pesan sampai ke kami.</span>
-            <span class="t-en">Thank you. WhatsApp is now open — press send there so your message reaches us.</span>
-          </div>
-        </form>
-      </div>
-    </div>
-
-    <div class="wrap">
-      <div class="map-frame" data-reveal>
-        <iframe title="Lokasi basecamp Cakrawala.id di Kaliurang, Sleman"
-                src="https://maps.google.com/maps?q=Jl.%20Kaliurang%20Km%209%20Sleman%20Yogyakarta&z=14&output=embed"
-                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- ========================================================== FOOTER -->
-<footer class="ftr">
-  <div class="wrap">
-    <div class="ftr-top">
-      <div class="ftr-brand">
-        <a class="brand" href="#hero" aria-label="Cakrawala.id">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19h18"/><path d="M5.5 19 12 6l6.5 13"/><path d="m9 12 3 3 3-3"/></svg>
-          </span>
-          <span class="brand-txt">Cakrawala<span>.id</span></span>
-        </a>
-        <p>
-          <span class="t-id">Operator perjalanan alam Indonesia: open trip, private journey, dan ekspedisi korporat ke gunung, laut, serta hutan.</span>
-          <span class="t-en">Indonesian outdoor travel operator: open trips, private journeys and corporate expeditions to mountains, seas and forests.</span>
-        </p>
-        <div class="socials">
-          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
-          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3h-2.7v11.4a2.4 2.4 0 1 1-2-2.36V9.3a5.1 5.1 0 1 0 4.7 5.08V8.7a5.4 5.4 0 0 0 3.2 1.04V7.05A3.2 3.2 0 0 1 16.5 3z"/></svg></a>
-          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.76C18.25 5 12 5 12 5s-6.25 0-7.84.44A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.76 1.76C5.75 19 12 19 12 19s6.25 0 7.84-.44a2.5 2.5 0 0 0 1.76-1.76C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a>
-        </div>
-      </div>
-
-      <div class="ftr-col">
-        <h4><span class="t-id">Jelajahi</span><span class="t-en">Explore</span></h4>
-        <ul>
-          <li><a href="#hero"><span class="t-id">Beranda</span><span class="t-en">Home</span></a></li>
-          <li><a href="#tentang"><span class="t-id">Tentang Kami</span><span class="t-en">About Us</span></a></li>
-          <li><a href="#layanan"><span class="t-id">Layanan</span><span class="t-en">Services</span></a></li>
-          <li><a href="#galeri"><span class="t-id">Galeri</span><span class="t-en">Gallery</span></a></li>
-        </ul>
-      </div>
-
-      <div class="ftr-col">
-        <h4><span class="t-id">Informasi</span><span class="t-en">Information</span></h4>
-        <ul>
-          <li><a href="#harga"><span class="t-id">Paket &amp; Harga</span><span class="t-en">Packages &amp; Pricing</span></a></li>
-          <li><a href="#proses"><span class="t-id">Proses Kerja</span><span class="t-en">How It Works</span></a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#kontak"><span class="t-id">Kontak</span><span class="t-en">Contact</span></a></li>
-        </ul>
-      </div>
-
-      <div class="ftr-col">
-        <h4><span class="t-id">Hubungi Kami</span><span class="t-en">Get in Touch</span></h4>
-        <ul class="ftr-contact">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Jl. Kaliurang Km. 9 No. 21,<br>Sleman, Yogyakarta 55581</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h4l2 5-2.5 1.5a12 12 0 0 0 5 5L14 14l5 2v4a1 1 0 0 1-1.1 1A16 16 0 0 1 3 6.1 1 1 0 0 1 4 5z"/></svg><a href="https://wa.me/6281290005050" target="_blank" rel="noopener">+62 812-9000-5050</a></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg><a href="mailto:halo@cakrawala.id">halo@cakrawala.id</a></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span><span class="t-id">Senin–Sabtu, 08.00–20.00 WIB</span><span class="t-en">Monday–Saturday, 08.00–20.00 (GMT+7)</span></span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="ftr-bottom">
-      <p style="margin:0">© <span data-year>2026</span> Cakrawala.id. <span class="t-id">Seluruh hak cipta dilindungi.</span><span class="t-en">All rights reserved.</span></p>
-      <p style="margin:0"><span class="t-id">Open trip &amp; private journey · Yogyakarta, Indonesia</span><span class="t-en">Open trips &amp; private journeys · Yogyakarta, Indonesia</span></p>
-    </div>
-  </div>
-</footer>
-
-<!-- ============================================ FLOATING BOOKING BAR -->
-<div class="booking" id="booking">
-  <button class="booking-toggle" type="button" aria-expanded="false" aria-controls="bookingForm">
-    <b><span class="t-id">Rencanakan trip Anda</span><span class="t-en">Plan your trip</span></b>
-    <span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
-  </button>
-  <form class="booking-form" id="bookingForm" novalidate>
-    <div class="booking-field">
-      <label class="booking-label" for="bkDest"><span class="t-id">Destinasi</span><span class="t-en">Destination</span></label>
-      <select id="bkDest">
-        <option data-id="Bromo–Semeru" data-en="Bromo–Semeru">Bromo–Semeru</option>
-        <option data-id="Rinjani" data-en="Rinjani">Rinjani</option>
-        <option data-id="Raja Ampat" data-en="Raja Ampat">Raja Ampat</option>
-        <option data-id="Sumba" data-en="Sumba">Sumba</option>
-        <option data-id="Bali Utara" data-en="North Bali">Bali Utara</option>
-        <option data-id="Lainnya / custom" data-en="Other / custom">Lainnya / custom</option>
-      </select>
-    </div>
-    <div class="booking-field">
-      <label class="booking-label" for="bkDate"><span class="t-id">Tanggal</span><span class="t-en">Date</span></label>
-      <input id="bkDate" type="date">
-    </div>
-    <div class="booking-field">
-      <label class="booking-label" for="bkPax"><span class="t-id">Peserta</span><span class="t-en">Travellers</span></label>
-      <input id="bkPax" type="number" min="1" max="60" value="2">
-    </div>
-    <button class="btn btn-primary" type="submit">
-      <span class="t-id">Cek Ketersediaan</span><span class="t-en">Check Availability</span>
-    </button>
-  </form>
-</div>
-
-<!-- ==================================================== LIGHTBOX -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" aria-hidden="true">
-  <button class="lb-btn lb-close" type="button" data-lb-id="Tutup" data-lb-en="Close" aria-label="Tutup">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-  </button>
-  <button class="lb-btn lb-prev" type="button" data-lb-id="Foto sebelumnya" data-lb-en="Previous photo" aria-label="Foto sebelumnya">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-  </button>
-  <button class="lb-btn lb-next" type="button" data-lb-id="Foto berikutnya" data-lb-en="Next photo" aria-label="Foto berikutnya">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-  </button>
-  <div class="lightbox-inner">
-    <img class="lb-img" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80" alt="" width="1200" height="800">
-    <p class="lb-cap"></p>
-  </div>
-</div>
-
-<a class="fab fab-wa" href="https://wa.me/6281290005050?text=Halo%20Cakrawala.id%2C%20saya%20ingin%20merencanakan%20trip." target="_blank" rel="noopener"
-   data-lb-id="Hubungi kami via WhatsApp" data-lb-en="Contact us on WhatsApp" aria-label="Hubungi kami via WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.94.53 3.75 1.46 5.3L2 22l4.98-1.62a9.8 9.8 0 0 0 5.06 1.4h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2zm5.75 13.98c-.24.68-1.4 1.3-1.93 1.35-.5.05-.96.23-3.28-.7-2.77-1.1-4.53-3.96-4.67-4.15-.14-.19-1.12-1.5-1.12-2.86s.72-2.02.98-2.3c.25-.28.55-.35.73-.35l.53.01c.17 0 .4-.06.62.48l.85 2.06c.07.16.12.34.02.54-.1.2-.15.32-.3.5l-.44.5c-.15.15-.3.32-.13.63.17.3.75 1.24 1.61 2.01 1.1.98 2.03 1.29 2.33 1.44.3.15.47.13.65-.08l.93-1.08c.18-.24.35-.18.58-.1l1.95.92c.24.11.4.17.46.27.06.1.06.6-.18 1.28z"/></svg>
-</a>
-<button class="fab fab-top" id="backTop" type="button" data-lb-id="Kembali ke atas" data-lb-en="Back to top" aria-label="Kembali ke atas">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
-</button>
-
-<script src="assets/js/app.js" defer></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>

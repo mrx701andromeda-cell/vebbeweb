@@ -1,0 +1,19 @@
+CHECKLIST SEBELUM PUBLIKASI — RUANG ARUNIKA
+===========================================
+
+[ ] Nama brand, deskripsi, dan logo sudah diganti dengan identitas resmi.
+[ ] Seluruh label "(contoh)" dan data dummy (harga, luas, legalitas,
+    testimoni, jadwal serah terima) sudah diganti dengan data valid.
+[ ] Nomor WhatsApp di index.html dan assets/js/script.js sudah aktif
+    dan sudah dites membuka chat WhatsApp dengan benar.
+[ ] Alamat kantor, email, media sosial, dan embed Google Maps sudah akurat.
+[ ] Keenam foto di assets/images/ sudah diganti (jika memakai foto klien),
+    format WebP, ringan, dan atribut alt sudah sesuai.
+[ ] Domain placeholder "https://domain-anda.com" di index.html,
+    robots.txt, dan sitemap.xml sudah diubah ke domain asli HTTPS.
+[ ] Sudah diuji di layar HP, tablet, dan desktop tanpa scroll horizontal.
+[ ] Seluruh menu navigasi (5 tautan), pengalih bahasa (ID | EN), filter katalog,
+    tab denah, dan validasi formulir WhatsApp sudah berfungsi normal.
+[ ] SSL/HTTPS aktif dan favicon.svg tampil pada tab browser.
+[ ] Tidak ada fitur di luar paket (multipage, login, CMS, payment gateway,
+    lightbox galeri) yang tertinggal di halaman publik.

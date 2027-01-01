@@ -190,6 +190,13 @@
             <span class="font-display text-2xl font-semibold text-primary">Tumbuh Estate</span>
             <button type="button" class="btn-ghost-icon" data-mobile-close aria-label="Tutup">✕</button>
           </div>
+          <div class="flex items-center gap-2">
+            <button type="button" class="btn-ghost-icon" data-search-open aria-label="Cari properti">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </button>
+            <button type="button" class="btn-ghost-icon font-mono-tabular text-xs font-semibold" data-lang-toggle aria-label="Ganti bahasa">${getLang().toUpperCase()}</button>
+            <button type="button" class="btn-ghost-icon" data-theme-toggle aria-label="Ganti mode terang gelap"></button>
+          </div>
           <div class="flex flex-col gap-1 text-sm">
             <a href="${base}index.html" class="py-1.5 font-semibold text-primary no-underline">${ui("nav_home")}</a>
             <a href="${base}pages/katalog-properti.html" class="py-1.5 text-secondary no-underline">${ui("nav_catalog")}</a>
@@ -213,6 +220,11 @@
         </div>
       </div>`;
 
+    // Drawer dipindah ke <body>: backdrop-filter pada header mengurung elemen "fixed".
+    document.querySelectorAll("body > #te-mobile-drawer").forEach((old) => old.remove());
+    document.body.appendChild(host.querySelector("#te-mobile-drawer"));
+    document.documentElement.classList.remove("te-drawer-open");
+
     setTheme(getTheme());
     document.querySelectorAll("[data-lang-toggle]").forEach((b) => b.addEventListener("click", () => {
       const next = getLang() === "id" ? "en" : "id";
@@ -223,8 +235,14 @@
     document.querySelectorAll("[data-theme-toggle]").forEach((b) => b.addEventListener("click", () => setTheme(getTheme() === "dark" ? "light" : "dark")));
     document.querySelectorAll("[data-search-open]").forEach((b) => b.addEventListener("click", openSearchOverlay));
     const drawer = document.getElementById("te-mobile-drawer");
-    document.querySelectorAll("[data-mobile-open]").forEach((b) => b.addEventListener("click", () => drawer.classList.remove("hidden")));
-    document.querySelectorAll("[data-mobile-close]").forEach((b) => b.addEventListener("click", () => drawer.classList.add("hidden")));
+    const setDrawerOpen = (open) => {
+      drawer.classList.toggle("hidden", !open);
+      document.documentElement.classList.toggle("te-drawer-open", open);
+    };
+    document.querySelectorAll("[data-mobile-open]").forEach((b) => b.addEventListener("click", () => setDrawerOpen(true)));
+    drawer.querySelectorAll("[data-mobile-close], [data-search-open]").forEach((b) => b.addEventListener("click", () => setDrawerOpen(false)));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setDrawerOpen(false); });
+    window.matchMedia("(min-width: 1024px)").addEventListener("change", (e) => { if (e.matches) setDrawerOpen(false); });
   }
 
   function renderFooter() {

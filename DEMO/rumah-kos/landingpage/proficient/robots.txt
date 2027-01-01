@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti domain placeholder berikut dengan domain aktif Anda setelah publikasi
+Sitemap: https://DOMAIN-ANDA.COM/sitemap.xml

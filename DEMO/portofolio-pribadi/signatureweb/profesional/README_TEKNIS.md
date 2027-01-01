@@ -1,4 +1,4 @@
-# Dokumentasi Teknis — Keira Putri (D106)
+# Dokumentasi Teknis — Naya Larasati (D106)
 
 ## Arsitektur & Teknologi
 - **Model:** Website statis multipage murni (12 file HTML, tanpa framework JS/CSS dan tanpa langkah build).
@@ -13,7 +13,7 @@
 ## Komponen JavaScript (`assets/js/main.js`)
 | Fungsi | Halaman / Selector | Keterangan |
 |---|---|---|
-| Sistem Dwi-Bahasa ID/EN | `[data-lang-btn]`, `[data-i18n*]` | Menyimpan pilihan di `localStorage` kunci `keira_putri_lang` |
+| Sistem Dwi-Bahasa ID/EN | `[data-lang-btn]`, `[data-i18n*]` | Menyimpan pilihan di `localStorage` kunci `naya_larasati_lang` |
 | Dropdown Header & Scroll Chrome | `.site-header`, `.nav-group` | Transisi pil header saat scroll + dropdown aksesibel keyboard |
 | Mobile Drawer | `[data-drawer-open]`, `.mobile-drawer` | Navigasi sisi kanan dengan backdrop gelap & kunci scroll |
 | Scroll Reveal | `.reveal` | `IntersectionObserver` ringan (menghormati `prefers-reduced-motion`) |

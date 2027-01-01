@@ -1,0 +1,30 @@
+================================================================
+CHECKLIST SEBELUM PUBLIKASI — DAPUR KALANDRA
+================================================================
+
+IDENTITAS & KONTEN
+[ ] Nama brand, deskripsi, jam buka, dan alamat sudah diganti data asli.
+[ ] Seluruh label "(contoh)" / "(sample)" pada harga, promo, alamat,
+    dan ulasan telah diperbarui dengan informasi final.
+[ ] Kedua bahasa (Indonesia & Inggris) telah diperiksa agar selaras.
+[ ] Tidak ada tautan rusak atau placeholder "domain-bisnis-anda.com".
+
+FOTO & MEDIA
+[ ] Semua foto di assets/images/ sudah final dan jumlahnya <= 8 file.
+[ ] Ukuran setiap foto WebP sudah ringan untuk mempercepat loading.
+[ ] Teks alt pada seluruh foto sesuai isi gambar terbaru.
+[ ] ID video YouTube di CONFIG.youtubeVideoId sudah diganti (bila dipakai).
+
+INTEGRASI & INTERAKSI
+[ ] Nomor WhatsApp di CONFIG dan seluruh tautan wa.me sudah benar.
+[ ] Peta Google Maps menunjuk titik lokasi bisnis yang akurat.
+[ ] Tautan Instagram, TikTok, Facebook, dan email sudah aktif.
+[ ] Pengujian filter menu, panel detail menu, galeri Lightbox,
+    slider testimoni, FAQ accordion, dan formulir reservasi berhasil.
+
+SEO & TEKNIS
+[ ] <title>, meta description, og:image, dan canonical URL sudah final.
+[ ] JSON-LD Schema Restaurant (alamat, telepon, jam buka) sudah sesuai.
+[ ] robots.txt dan sitemap.xml memakai domain HTTPS aktif.
+[ ] SSL/HTTPS aktif pada hosting Anda.
+[ ] Diuji pada layar HP, tablet, dan desktop tanpa scroll horizontal.

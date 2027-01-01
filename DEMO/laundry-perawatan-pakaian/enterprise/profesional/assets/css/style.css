@@ -657,3 +657,44 @@ h1 em, h2 em, h3 em { font-style: italic; font-weight: 400; color: var(--accent)
   .admin-sidebar { display: flex; }
   #admin-mobile-tab { display: none; }
 }
+
+/* ===== Perbaikan tampilan HP & tablet ===== */
+.drawer-tools { display: none; gap: 8px; margin-bottom: 8px; }
+.drawer-tools .icon-btn { position: relative; }
+@media (max-width: 479px) {
+  .header-actions > :not(.mobile-toggle) { display: none !important; }
+  .drawer-tools { display: flex; }
+}
+html:has(.mobile-drawer.is-open) { overflow: hidden; }
+.mobile-drawer-panel { overscroll-behavior: contain; }
+
+/* Isi grid boleh menyusut agar tidak melebar ke samping */
+.grid-2 > *, .grid-3 > *, .grid-4 > *, .calc-ledger > *, .atelier-cell { min-width: 0; }
+@media (max-width: 899px) {
+  .calc-ledger { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 639px) {
+  .calc-inputs, .calc-slip { padding: 20px; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  #plans-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-main .grid-2 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1023px) {
+  .admin-topbar { height: auto; min-height: 64px; flex-wrap: wrap; padding: 10px 16px; }
+}
+@media (max-width: 767px) {
+  .admin-topbar { position: static; }
+  .admin-main { padding-left: 16px; padding-right: 16px; }
+}
+/* Kolom yang dibuat lewat style inline juga tidak boleh melebihi layar */
+main .container[style*="display:grid"] { grid-template-columns: minmax(0, 1fr); }
+.form-grid { grid-template-columns: minmax(0, 1fr); }
+.form-grid-2 > *, .field, .field input, .field select, .field textarea, .admin-main > * { min-width: 0; max-width: 100%; }
+.admin-main .btn { white-space: normal; max-width: 100%; text-align: center; }
+/* Banner promo: beri jarak kiri-kanan agar "Lihat Promo" tidak terpotong */
+@media (max-width: 767px) {
+  .promo-bar .promo-bar-inner { padding-left: 16px; padding-right: 16px; gap: 12px; flex-wrap: wrap; justify-content: center; text-align: center; }
+  .promo-bar-inner > * { min-width: 0; max-width: 100%; }
+  .promo-bar-inner a { flex-shrink: 0; }
+}

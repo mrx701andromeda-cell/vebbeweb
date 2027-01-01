@@ -1,0 +1,11 @@
+CHECKLIST SEBELUM PUBLIKASI — LINTAS RODA
+=========================================
+
+[ ] Ganti seluruh label "(Contoh)" / "(Sample)" dengan data resmi perusahaan.
+[ ] Perbarui nomor WhatsApp bisnis di assets/js/script.js dan index.html.
+[ ] Perbarui tarif harian, mingguan, bulanan, dan biaya sopir/antar-jemput.
+[ ] Ganti alamat garasi, jam operasional, akun Instagram, dan embed Google Maps.
+[ ] Verifikasi dokumen syarat penyewaan & jumlah deposit sesuai kebijakan usaha.
+[ ] Perbarui domain di robots.txt dan sitemap.xml.
+[ ] Uji tampilan di desktop (1440px), tablet (768px), dan ponsel (360px).
+[ ] Uji perpindahan bahasa ID | EN, filter kategori mobil, toggle Lepas Kunci / Dengan Sopir, dan form WA.

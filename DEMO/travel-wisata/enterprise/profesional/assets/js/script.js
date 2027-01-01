@@ -267,6 +267,15 @@
         </div>
       </div>`;
 
+    // Pindahkan drawer ke <body>. Header memakai backdrop-filter, sehingga elemen
+    // "fixed" di dalamnya terkurung di header dan tertutup bar bawah / tombol WA.
+    document.querySelectorAll("body > #nl-mobile-drawer").forEach((old) => old.remove());
+    document.body.appendChild(host.querySelector("#nl-mobile-drawer"));
+    document.body.classList.remove("nl-drawer-open");
+    document.documentElement.classList.remove("nl-drawer-open");
+    document.body.style.overflow = "";
+    document.documentElement.style.overflow = "";
+
     setTheme(getTheme());
     bindHeaderEvents();
   }
@@ -296,11 +305,36 @@
     });
 
     const drawer = document.getElementById("nl-mobile-drawer");
+    const setDrawerOpen = (open) => {
+      if (!drawer) return;
+      drawer.classList.toggle("hidden", !open);
+      document.documentElement.classList.toggle("nl-drawer-open", open);
+      document.body.classList.toggle("nl-drawer-open", open);
+      document.body.style.overflow = open ? "hidden" : "";
+      document.documentElement.style.overflow = open ? "hidden" : "";
+      const panel = drawer.querySelector(":scope > div:last-child");
+      if (panel) {
+        panel.style.overflowY = "auto";
+        panel.style.overflowX = "hidden";
+        panel.style.webkitOverflowScrolling = "touch";
+        panel.style.overscrollBehaviorY = "contain";
+      }
+    };
+
     document.querySelectorAll("[data-mobile-open]").forEach((b) => {
-      b.addEventListener("click", () => drawer && drawer.classList.remove("hidden"));
+      b.addEventListener("click", () => setDrawerOpen(true));
     });
     document.querySelectorAll("[data-mobile-close]").forEach((b) => {
-      b.addEventListener("click", () => drawer && drawer.classList.add("hidden"));
+      b.addEventListener("click", () => setDrawerOpen(false));
+    });
+    // Tutup menu bila layar melebar ke ukuran desktop (mis. tablet diputar).
+    window.matchMedia("(min-width: 1024px)").addEventListener("change", (event) => {
+      if (event.matches && drawer && !drawer.classList.contains("hidden")) setDrawerOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && drawer && !drawer.classList.contains("hidden")) {
+        setDrawerOpen(false);
+      }
     });
   }
 

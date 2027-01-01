@@ -1,0 +1,13 @@
+CHECKLIST SEBELUM PUBLIKASI
+===========================
+
+[ ] Ganti seluruh data contoh (angka, riwayat kerja, sertifikasi, nama klien demo) dengan data asli.
+[ ] Perbarui nomor WhatsApp di index.html dan assets/js/script.js.
+[ ] Perbarui alamat email, alamat studio, tautan Instagram/LinkedIn/Behance.
+[ ] Pastikan 6 foto WebP di assets/images/ sudah final, tajam, dan ringan.
+[ ] Perbarui koordinat/embed peta lokasi asli.
+[ ] Ganti domain placeholder di index.html, robots.txt, dan sitemap.xml.
+[ ] Uji tombol ganti bahasa ID / EN dan menu mobile.
+[ ] Uji pengiriman formulir kontak menuju WhatsApp.
+[ ] Periksa tampilan di HP, tablet, dan desktop tanpa scroll horizontal.
+[ ] Aktifkan HTTPS/SSL pada hosting setelah domain terhubung.

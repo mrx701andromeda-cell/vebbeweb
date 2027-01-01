@@ -574,3 +574,22 @@ a { color: inherit; }
   body::after { display: none !important; }
   body { background: #ffffff !important; color: #111111 !important; }
 }
+
+/* Menu HP & tablet: tampil penuh sampai bawah */
+@media (max-width: 1023px) {
+  #ra-mobile-drawer {
+    max-height: calc(100vh - var(--ra-drawer-top, 120px));
+    max-height: calc(100dvh - var(--ra-drawer-top, 120px));
+    overscroll-behavior: contain;
+  }
+  #ra-mobile-drawer > .ra-container { padding-bottom: calc(3rem + env(safe-area-inset-bottom)); }
+  /* Selama menu terbuka: halaman dikunci, tombol melayang dan bar bawah disembunyikan */
+  html:has(#ra-mobile-drawer:not(.hidden)) { overflow: hidden; }
+  html:has(#ra-mobile-drawer:not(.hidden)) .ra-wa-float,
+  html:has(#ra-mobile-drawer:not(.hidden)) .ra-mobile-bar { display: none; }
+}
+@media (max-width: 479px) {
+  /* Tombol Admin sudah ada di dalam menu; sembunyikan dari header agar MENU tidak terpotong */
+  #ra-mobile-open { flex-shrink: 0; }
+  div:has(> #ra-mobile-open) > .btn-admin-header { display: none !important; }
+}

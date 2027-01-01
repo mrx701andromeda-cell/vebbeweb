@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 260" fill="none">
+  <path d="M18 250C40 198 72 130 132 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M52 178C26 168 10 142 18 118C40 124 58 148 52 178Z" fill="currentColor" fill-opacity="0.14"/>
+  <path d="M74 142C96 156 128 150 144 128C124 114 94 118 74 142Z" fill="currentColor" fill-opacity="0.18"/>
+  <path d="M90 102C68 88 58 62 72 40C92 52 104 76 90 102Z" fill="currentColor" fill-opacity="0.14"/>
+  <path d="M108 72C132 82 158 70 170 46C148 36 122 48 108 72Z" fill="currentColor" fill-opacity="0.22"/>
+</svg>

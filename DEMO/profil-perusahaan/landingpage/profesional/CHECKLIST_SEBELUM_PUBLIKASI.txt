@@ -1,0 +1,31 @@
+============================================================
+CHECKLIST SEBELUM PUBLIKASI — ORIENTA WORKS
+============================================================
+
+IDENTITAS & KONTEN
+[ ] Ganti nama brand demo "Orienta Works" dengan identitas resmi klien.
+[ ] Hapus seluruh kata "(Contoh)" / "(Sample)" setelah data asli masuk.
+[ ] Verifikasi teks bahasa Indonesia dan bahasa Inggris seluruh bagian.
+[ ] Periksa ejaan nama tim, jabatan, legalitas, dan angka pencapaian.
+[ ] Ganti harga contoh paket layanan dengan ketentuan resmi klien (atau
+    hapus blok nominal jika penawaran bersifat kustom).
+
+ASET VISUAL & MEDIA
+[ ] Pastikan jumlah foto unik di assets/images/ tidak melebihi 10 file.
+[ ] Kompres gambar ke format WebP dan isi atribut alt text yang deskriptif.
+[ ] Ganti 2 ID video YouTube contoh atau sembunyikan jika belum tersedia.
+[ ] Periksa tampilan logo monogram & favicon di tab browser dan share card.
+
+KONTAK & INTEGRASI
+[ ] Perbarui nomor WhatsApp dan uji pesan otomatis dari formulir kontak.
+[ ] Perbarui alamat email, alamat lengkap, jam operasional, & media sosial.
+[ ] Pasang koordinat/iframe Google Maps alamat resmi klien.
+
+SEO & TEKNIS
+[ ] Ganti domain placeholder pada canonical URL, JSON-LD, robots.txt, &
+    sitemap.xml menjadi domain HTTPS asli.
+[ ] Uji seluruh menu navigasi (<= 8 menu), tab, filter, lightbox, drawer
+    studi kasus, slider testimoni, dan accordion FAQ.
+[ ] Uji responsivitas di HP (360–430px), tablet (768px), & desktop (1440px)
+    tanpa scroll horizontal.
+[ ] Pastikan SSL/HTTPS aktif pada hosting tujuan sebelum dibagikan.

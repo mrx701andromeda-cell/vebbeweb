@@ -1,0 +1,16 @@
+KONFIGURASI DAN INTEGRASI
+=========================
+1. WhatsApp:
+   - Menggunakan tautan resmi `https://wa.me/<NOMOR>?text=<PESAN>`.
+   - Seluruh tombol pemesanan produk otomatis menyertakan SKU, varian warna, dan estimasi harga.
+
+2. Slot Video Eksternal (maks. 2 slot):
+   - Saat ini berupa kartu tautan ringan agar loading halaman tetap cepat.
+   - Ganti `href` pada kartu `VID-01` dan `VID-02` di `index.html` dengan URL YouTube atau Vimeo klien.
+
+3. Peta Lokasi:
+   - Memakai OpenStreetMap embed tanpa API key berbayar.
+   - Dapat diganti iframe Google Maps resmi klien apabila diinginkan.
+
+4. SEO & Indexing:
+   - File `robots.txt`, `sitemap.xml`, `favicon.svg`, Open Graph, Canonical, dan Schema.org `Store` sudah tersedia.

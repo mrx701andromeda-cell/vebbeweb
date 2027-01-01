@@ -1,0 +1,38 @@
+========================================================================
+CHECKLIST SEBELUM PUBLIKASI — TIRTA SENJA (SPA & RELAKSASI)
+========================================================================
+
+STRUKTUR & INTEGRASI
+[ ] Folder ZIP sesuai struktur `landing-page-professional-spa-relaksasi/`
+    dengan `index.html`, `assets/css/style.css`, `assets/js/script.js`,
+    `assets/images/`, `assets/icons/`, SEO files, dan 5 dokumen .txt.
+[ ] Dapat dibuka langsung dari `index.html` tanpa build step.
+[ ] Nama "Tirta Senja" diganti sesuai nama resmi spa Anda.
+[ ] Nomor WhatsApp & telepon aktif diuji menerima pesan reservasi.
+[ ] Alamat, jam operasional, dan titik peta sesuai lokasi asli.
+[ ] Tarif perawatan, paket, tambahan layanan, & promo sudah akurat.
+[ ] Label "(Contoh)" / "(Sample)" sudah dibersihkan setelah diisi data asli.
+[ ] Testimoni yang tampil sudah mendapat izin pemilik ulasan.
+
+FOTO, VIDEO & SEO
+[ ] Foto di `assets/images/` memakai foto resmi spa (disarankan WebP
+    ringan sekitar 15–50 KB per foto).
+[ ] Bila menampilkan video tur, tautan embed YouTube/Vimeo aktif.
+[ ] Domain placeholder `contoh-domain-spa.com` pada `index.html`,
+    `robots.txt`, dan `sitemap.xml` sudah diganti ke domain asli.
+[ ] SSL (HTTPS) aktif di hosting.
+
+PENGUJIAN TAMPILAN & FUNGSI
+[ ] Uji di HP (~375px), tablet potret (768px), dan desktop (>=1024px):
+    tidak ada teks terpotong atau scroll horizontal.
+[ ] Drawer garis tiga HP/tablet berisi seluruh 8 menu, toggle ID/EN,
+    dan tombol Reservasi Sesi.
+[ ] Filter perawatan, tab detail layanan, filter galeri, lightbox
+    (panah & Escape), slider ulasan, dan FAQ berfungsi baik.
+[ ] Form reservasi memvalidasi input kosong & membuka pesan WhatsApp.
+
+CATATAN VERIFIKASI
+Sintaks `assets/js/script.js` dan kelengkapan referensi seluruh path
+aset lokal telah diverifikasi otomatis saat paket ZIP dibuat. Lakukan
+uji visual langsung di browser HP, tablet, dan desktop Anda sebelum
+dipublikasikan ke domain resmi.

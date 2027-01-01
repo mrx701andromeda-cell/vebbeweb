@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0E3B3F"/><path d="M12 40c7-8 13-8 20 0s13 8 20 0" fill="none" stroke="#D9B26A" stroke-width="5" stroke-linecap="round"/><path d="M12 27c7-8 13-8 20 0s13 8 20 0" fill="none" stroke="#EAF2F0" stroke-width="5" stroke-linecap="round" opacity=".85"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Niskala House">
+  <polygon points="0,0 50,0 64,14 64,64 14,64 0,50" fill="#091321"/>
+  <path d="M18 48V16L46 48V16" fill="none" stroke="#f4f7fb" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="12" y1="53" x2="26" y2="53" stroke="#8ec2ee" stroke-width="2.5"/>
+  <line x1="38" y1="11" x2="52" y2="11" stroke="#8ec2ee" stroke-width="2.5"/>
+</svg>

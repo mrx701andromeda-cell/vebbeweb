@@ -1,0 +1,35 @@
+============================================================
+KONFIGURASI & INTEGRASI — ORIENTA WORKS
+============================================================
+
+1. WHATSAPP
+   - Format tautan: https://wa.me/6281234567890?text=<pesan>
+   - Ubah variabel `whatsappNumber` pada CONFIG di assets/js/script.js.
+   - Formulir kontak memvalidasi nama, email, nomor WhatsApp, dan ringkasan
+     kebutuhan di sisi browser lalu menyusun pesan otomatis menuju WhatsApp.
+
+2. PETA LOKASI (GOOGLE MAPS / OPENSTREETMAP)
+   - Demo memakai iframe OpenStreetMap bebas kunci API agar langsung tampil.
+   - Untuk memakai Google Maps Embed milik klien:
+     a. Buka Google Maps -> cari alamat bisnis -> klik Share -> Embed a map.
+     b. Salin URL src dari kode <iframe> lalu tempel ke atribut `src` iframe
+        di bagian #kontak pada index.html.
+     c. Perbarui tautan tombol "Buka di Google Maps".
+
+3. VIDEO EMBED (MAKSIMAL 2)
+   - Ubah properti `youtubeId` pada array `VIDEOS` di assets/js/script.js.
+   - Video tidak memuat skrip pihak ketiga sebelum pengunjung mengklik tombol
+     Muat Video sehingga beban awal halaman tetap ringan.
+
+4. SEO, CANONICAL, SITEMAP & ROBOTS
+   - Ganti domain placeholder `https://contoh-orientaworks.id/` pada:
+     * index.html (<link rel="canonical"> dan Schema.org JSON-LD)
+     * robots.txt (baris Sitemap)
+     * sitemap.xml (tag <loc> dan <lastmod>)
+   - Pastikan URL gambar og:image menggunakan domain penuh (HTTPS) setelah
+     website aktif di hosting.
+
+5. PENGIRIMAN FORMULIR KE EMAIL (OPSIONAL)
+   - Paket statis ini meneruskan formulir ke WhatsApp (tanpa backend).
+   - Bila nanti klien membutuhkan penyimpanan database atau pengiriman SMTP
+     otomatis, diperlukan layanan backend tambahan di luar paket statis.

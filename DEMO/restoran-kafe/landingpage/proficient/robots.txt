@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soraicipete.id/sitemap.xml
+Sitemap: https://domain-bisnis-anda.com/sitemap.xml

@@ -1,0 +1,16 @@
+CHECKLIST SEBELUM PUBLIKASI
+===========================
+
+[ ] Nama brand "Nawasena Realty" sudah diganti nama bisnis klien.
+[ ] Monogram assets/icons/nawasena-mark.svg & favicon.svg sudah diganti.
+[ ] Nomor WhatsApp 6281234567890 sudah diganti nomor aktif klien.
+[ ] Alamat, email, jam operasional, dan tautan Google Maps sudah diperbarui.
+[ ] Seluruh harga, luas, status sertifikat, dan testimoni contoh sudah diganti
+    dengan data terverifikasi.
+[ ] Jumlah file foto unik di assets/images/ tetap <= 10 dan sudah WebP ringan.
+[ ] Teks bahasa Indonesia (ID) dan Inggris (EN) sudah sesuai data baru.
+[ ] Canonical URL, robots.txt, dan sitemap.xml sudah memakai domain final.
+[ ] Slot video (jika digunakan) sudah mengarah ke URL video resmi klien.
+[ ] Pengujian di HP, tablet, dan desktop: menu, filter katalog, detail unit,
+    denah, simulasi KPR, galeri Lightbox, FAQ, dan kirim form ke WhatsApp.
+[ ] SSL/HTTPS aktif pada hosting tujuan.

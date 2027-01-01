@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Uma Lazuardi">
+  <rect width="64" height="64" rx="18" fill="#13343E"/>
+  <path d="M18 46V30a14 14 0 0 1 28 0v16" fill="none" stroke="#F6F3EC" stroke-width="2.4"/>
+  <circle cx="32" cy="27" r="4.5" fill="#C98A52"/>
+  <path d="M14 48c6-3 12 3 18 0s12 3 18 0" fill="none" stroke="#C98A52" stroke-width="2" stroke-linecap="round"/>
+</svg>

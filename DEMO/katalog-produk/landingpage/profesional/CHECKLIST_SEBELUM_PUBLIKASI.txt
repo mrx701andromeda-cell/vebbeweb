@@ -1,0 +1,10 @@
+CHECKLIST SEBELUM PUBLIKASI
+===========================
+[ ] Ganti nomor WhatsApp contoh `6281234567890` di `index.html` dan `assets/js/script.js`.
+[ ] Ganti alamat, email, akun Instagram, dan koordinat peta.
+[ ] Ganti seluruh data produk, stok, harga, promo, dan ulasan contoh.
+[ ] Pastikan foto klien sudah dikompres ke format `.webp` dengan teks `alt` yang akurat.
+[ ] Ganti placeholder `https://contoh-domain-klien.com/` pada canonical, OG URL, `robots.txt`, dan `sitemap.xml`.
+[ ] Ganti 2 tautan video eksternal (`VID-01`, `VID-02`) atau hapus jika belum tersedia.
+[ ] Uji tampilan langsung di browser desktop, tablet, dan HP sebelum domain dipublikasikan.
+[ ] Aktifkan SSL/HTTPS di panel hosting.

@@ -1,0 +1,33 @@
+CHECKLIST SEBELUM PUBLIKASI
+================================================================
+
+Gunakan daftar ini untuk memastikan seluruh detail sudah siap sebelum website online.
+
+[ ] Identitas & Teks
+    [ ] Nama brand "Teras Senja" sudah diganti dengan nama villa asli.
+    [ ] Semua kata "(contoh)", "(ilustrasi)", dan "(placeholder)" telah diganti data valid.
+    [ ] Tidak ada kesalahan ketik (typo) pada nama unit, tarif, dan deskripsi fasilitas.
+    [ ] Struktur 1 halaman tetap utuh dengan maksimal 5 menu navigasi utama.
+
+[ ] Foto & Media
+    [ ] Total foto unik di folder assets/images/ tetap maksimal 6 file.
+    [ ] Seluruh foto sudah terkompresi ringan (disarankan WebP <= 150 KB per file).
+    [ ] Atribut alt="..." pada setiap <img> sudah mendeskripsikan foto asli.
+    [ ] Tidak ada gambar pecah atau terpotong aneh di HP maupun desktop.
+
+[ ] Kontak, WhatsApp & Peta
+    [ ] Nomor WhatsApp di script.js dan index.html sudah nomor pengelola asli.
+    [ ] Formulir ketersediaan diuji: pesan yang muncul di WhatsApp rapi dan benar.
+    [ ] Alamat, email, dan tautan Instagram sudah aktif dan valid.
+    [ ] Sematan Google Maps menampilkan pin lokasi villa yang tepat.
+
+[ ] SEO & File Pendukung
+    [ ] Meta title, meta description, dan Open Graph image sudah diperbarui.
+    [ ] Domain placeholder di canonical, og:url, robots.txt, dan sitemap.xml sudah diganti.
+    [ ] favicon.svg tampil tajam di tab browser.
+
+[ ] Pengujian Responsif & Performa
+    [ ] Diuji di layar HP (±360px–414px), tidak ada scroll horizontal.
+    [ ] Menu mobile dapat dibuka, diklik, dan ditutup dengan lancar.
+    [ ] Diuji di tablet (±768px) dan desktop (±1280px–1440px).
+    [ ] SSL (HTTPS) aktif setelah file diunggah ke hosting.

@@ -1,0 +1,42 @@
+KONFIGURASI & INTEGRASI — Atma Wellness
+============================================================
+
+1. WHATSAPP
+   Nomor: 6281234567890 (+62 812-3456-7890)
+   Pola tautan: https://wa.me/6281234567890?text=PESAN
+   Pesan diisi otomatis oleh formulir kontak: nama, pilihan, dan catatan tamu.
+   Formulir TIDAK mengirim email dan TIDAK menyimpan data ke server;
+   ia hanya membuka WhatsApp dengan pesan yang sudah terisi.
+
+2. GOOGLE MAPS
+   iframe di bagian #kontak memakai alamat pencarian, tanpa API key:
+   https://maps.google.com/maps?q=ALAMAT&z=14&output=embed
+   Ganti ALAMAT dengan alamat bisnis (spasi ditulis %20).
+   Untuk peta resmi: Google Maps > Share > Embed a map > salin src iframe.
+
+3. FORMULIR
+   Validasi: nama minimal 2 karakter, email atau telepon valid, pesan minimal
+   10 karakter. Bila valid, wa.me dibuka di tab baru.
+   Bila ingin pesan juga masuk email, pasang layanan seperti Formspree atau
+   endpoint milik sendiri, lalu ubah fungsi submit di assets/js/script.js.
+   (Layanan pengiriman pesan tidak termasuk paket ini.)
+
+4. DOMAIN & HOSTING
+   Domain pada canonical, og:url, sitemap.xml, dan robots.txt masih placeholder:
+   https://atmawellness.com/
+   Ganti dengan domain sebenarnya setelah domain aktif.
+   SSL/HTTPS mengikuti penyedia hosting.
+
+5. FONT
+   Space Grotesk (judul) + Work Sans (teks), dimuat dari Google Fonts.
+   Untuk privasi/kecepatan, font bisa diunduh dan disimpan di assets/fonts/,
+   lalu @font-face ditambahkan di bagian atas style.css.
+
+6. BAHASA
+   Indonesia adalah bahasa default di dalam HTML. Versi Inggris ada pada
+   atribut data-en. Pilihan bahasa disimpan di localStorage (kunci "aw-lang"
+   atau "rr-lang"), jadi tidak perlu server.
+
+7. YANG TIDAK TERMASUK (sesuai paket)
+   Database, CMS, login, sistem booking real-time, payment gateway,
+   dashboard admin, dan integrasi API kompleks.

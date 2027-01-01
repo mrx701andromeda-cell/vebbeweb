@@ -1,0 +1,41 @@
+================================================================
+KONFIGURASI & INTEGRASI — DAPUR KALANDRA
+================================================================
+
+1. NOMOR WHATSAPP
+   - Buka assets/js/script.js, ubah nilai CONFIG.whatsappNumber:
+     whatsappNumber: '6281234567890' (kode negara tanpa tanda +).
+   - Ganti juga nomor contoh pada href wa.me di index.html bagian
+     Kontak, Footer, dan tombol WhatsApp mengambang.
+
+2. EMBED VIDEO YOUTUBE (MAKS. 1 VIDEO)
+   - Buka assets/js/script.js, ubah nilai CONFIG.youtubeVideoId
+     menjadi ID video YouTube Anda (bagian setelah ?v= pada tautan).
+   - Gambar pratinjau video memakai assets/images/catering-meja-rasa.webp
+     yang dapat diganti dengan salah satu dari 6 foto di assets/images/.
+
+3. GOOGLE MAPS
+   - Di index.html pada section #kontak, cari <iframe ... src="...">.
+   - Buka Google Maps -> cari lokasi bisnis -> Bagikan -> Sematkan peta
+     -> salin URL di dalam atribut src lalu tempelkan menggantikan src
+     yang ada.
+   - Perbarui pula tautan tombol "Buka Petunjuk Arah" di daftar sosial.
+
+4. MEDIA SOSIAL & EMAIL
+   - Perbarui tautan Instagram, TikTok, Facebook, dan mailto: pada
+     section #kontak di index.html.
+
+5. DOMAIN, CANONICAL, ROBOTS, & SITEMAP
+   - Ganti "https://domain-bisnis-anda.com/" dengan domain asli Anda
+     di file berikut:
+     a. index.html (<link rel="canonical">, og:url, og:image,
+        twitter:image, dan JSON-LD Schema url/image)
+     b. robots.txt
+     c. sitemap.xml
+
+6. FORMULIR RESERVASI (TANPA BACKEND)
+   - Formulir memvalidasi nama, nomor WhatsApp (9–15 digit), tanggal,
+     jumlah tamu (1–50), dan pilihan area di browser.
+   - Setelah valid, pesan dirangkum rapi dan pengunjung cukup menekan
+     "Buka WhatsApp" untuk mengirim permintaan secara manual.
+   - Website ini tidak terhubung ke database atau booking real-time.

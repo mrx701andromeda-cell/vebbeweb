@@ -1,0 +1,29 @@
+CHECKLIST SEBELUM PUBLIKASI — VANTARA CORP
+============================================
+
+IDENTITAS & KONTEN
+[ ] Ganti seluruh label "(Contoh)" / "(Example)" dengan data resmi perusahaan.
+[ ] Perbarui nama tim, jabatan, legalitas, sertifikasi, dan klien/mitra.
+[ ] Perbarui angka pencapaian di Hero dan Studi Kasus dengan data terverifikasi.
+[ ] Perbarui harga dan cakupan paket layanan Vantara Corp (atau sesuaikan menjadi "Hubungi Kami").
+[ ] Periksa kesesuaian seluruh teks pada versi Bahasa Indonesia (ID) dan Inggris (EN).
+
+KONTAK & INTEGRASI
+[ ] Ganti `whatsappNumber` di assets/js/script.js dengan nomor WA aktif (format 628...).
+[ ] Uji tombol WhatsApp Hero, CTA Paket, Floating Button, dan pengiriman Formulir.
+[ ] Ganti alamat email, nomor telepon, dan jam operasional.
+[ ] Ganti kode embed Google Maps dan tautan "Buka di Google Maps".
+[ ] Ganti URL video embed contoh pada `SITE_CONFIG.videoEmbedUrl`.
+[ ] Perbarui tautan media sosial (LinkedIn, Instagram, YouTube, X).
+
+MEDIA & PERFORMA
+[ ] Pastikan jumlah file foto unik di assets/images/ tidak melebihi 8 file.
+[ ] Pastikan foto baru sudah dikompresi ke WebP dan memiliki alt text deskriptif.
+[ ] Uji tampilan Lightbox galeri (klik, tombol panah, Escape, dan swipe/tap di HP).
+
+SEO & PUBLIKASI
+[ ] Ganti `DOMAIN_ANDA.com` di index.html (canonical, OG, Twitter, JSON-LD).
+[ ] Ganti `DOMAIN_ANDA.com` di robots.txt dan sitemap.xml.
+[ ] Perbarui logo SVG dan favicon.svg.
+[ ] Pastikan SSL/HTTPS aktif di domain tujuan.
+[ ] Uji tampilan akhir di HP (~390px), tablet (~768px), dan desktop (>=1280px).

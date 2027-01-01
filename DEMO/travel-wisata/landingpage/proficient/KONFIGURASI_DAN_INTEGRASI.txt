@@ -1,0 +1,78 @@
+================================================================
+KONFIGURASI DAN INTEGRASI
+Rantau Raya — Travel & Wisata · Landing Page Proficient
+================================================================
+Semua titik integrasi eksternal ada di daftar ini. Lakukan
+sebelum website dipublikasikan.
+
+1. WHATSAPP (WAJIB DIGANTI)
+---------------------------
+File: assets/js/script.js, bagian paling atas:
+  var WA_NUMBER = "6281234567890";
+- Format: kode negara 62 + nomor, tanpa "0" depan, tanpa spasi.
+  Contoh benar: 6281234567890
+  Contoh salah: 081234567890
+Sekali diganti, seluruh tombol WhatsApp mengikuti:
+tombol mengapung, tombol header, 5 tombol di kartu paket,
+tombol "ngobrol dengan founder", dan hasil formulir kontak.
+- Pesan pembuka dapat diubah di WA_GREETING (dua bahasa).
+
+2. GOOGLE MAPS
+--------------
+File: index.html, cari "maps?q=".
+- Cara cepat: ganti nilai q dengan nama/alamat usaha Anda,
+  contoh: https://www.google.com/maps?q=Jl.+Cendana+Raya+No.+12+Palangka+Raya&output=embed
+- Cara pin presisi: buka Google Maps > cari lokasi usaha >
+  Bagikan > Sematkan peta > salin nilai src iframe, lalu
+  tempel menggantikan iframe yang ada (pertahankan atribut
+  title dan loading="lazy").
+
+3. MEDIA SOSIAL
+---------------
+File: index.html, section Kontak dan footer:
+- Instagram: ganti https://instagram.com/rantauraya.travel
+- Facebook : ganti https://facebook.com/rantauraya.travel
+Email kontak: ganti halo@rantauraya.example.com (muncul 1x
+sebagai tautan mailto dan 1x sebagai teks).
+
+4. VIDEO YOUTUBE (1 EMBED)
+--------------------------
+File: index.html, section Galeri, iframe youtube-nocookie.
+Ganti ID video: pada URL
+https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ
+bagian "aqz-KE-bpKQ" diganti ID video Anda (teks setelah
+"watch?v=" atau "youtu.be/"). Gunakan domain youtube-nocookie.com
+agar tanpa pelacak tambahan.
+
+5. DOMAIN & SEO
+---------------
+Ganti semua placeholder www.rantauraya.example.com dengan
+domain final Anda di:
+- index.html  (canonical, Open Graph og:url & og:image, schema JSON-LD "url")
+- robots.txt  (baris Sitemap)
+- sitemap.xml (tag <loc>)
+Setelah online, daftarkan sitemap di Google Search Console:
+https://search.google.com/search-console
+
+6. FORMULIR KONTAK
+------------------
+Tidak butuh layanan apa pun: validasi jalan di browser, lalu
+pesan dibuka di WhatsApp pelanggan dengan format rapi:
+Nama / Destinasi / Tanggal / Jumlah tamu / Pesan.
+Jika nanti ingin penyimpanan database atau email otomatis,
+itu termasuk pekerjaan terpisah di luar paket ini.
+
+7. JAM OPERASIONAL & ALAMAT
+---------------------------
+- Teks alamat & jam: index.html, section Kontak (versi EN di
+  kunci kcAddrValue pada script.js).
+- Schema JSON-LD di <head> juga memuat alamat, telepon, dan
+  openingHours — sinkronkan ketiganya.
+
+8. HAL YANG TIDAK TERSEDIA (SESUAI SPESIFIKASI PAKET)
+-----------------------------------------------------
+Tidak ada booking real-time, payment gateway, akun pengguna,
+CMS, blog, atau database. Penambahan fitur tersebut dikerjakan
+sebagai proyek terpisah.
+
+VEBBEWEB — Landing Page Proficient

@@ -1,10 +1,10 @@
 /* ==========================================================================
-   KEIRA PUTRI — D106 Interactive Engine (Vanilla JS)
+   NAYA LARASATI — D106 Interactive Engine (Vanilla JS)
    ========================================================================== */
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "keira_putri_lang";
+  const STORAGE_KEY = "naya_larasati_lang";
   const WA_NUMBER = "6281201062026"; // DEMO NUMBER — ganti di KONFIGURASI_DAN_INTEGRASI.md
 
   function getLang() {
@@ -22,7 +22,7 @@
   }
 
   function t(key, lang) {
-    const dict = (window.KEIRA_TRANSLATIONS && window.KEIRA_TRANSLATIONS[lang || getLang()]) || {};
+    const dict = (window.NAYA_TRANSLATIONS && window.NAYA_TRANSLATIONS[lang || getLang()]) || {};
     return dict[key] !== undefined ? dict[key] : null;
   }
 
@@ -319,7 +319,7 @@
         return;
       }
       const txt =
-        (lang === "en" ? "Hi Keira Putri, project brief summary:\n" : "Halo Keira Putri, ringkasan brief proyek:\n") +
+        (lang === "en" ? "Hi Naya Larasati, project brief summary:\n" : "Halo Naya Larasati, ringkasan brief proyek:\n") +
         "- " + (lang === "en" ? "Name" : "Nama") + ": " + name + "\n" +
         "- " + (lang === "en" ? "Contact" : "Kontak") + ": " + contact + "\n" +
         "- " + (lang === "en" ? "Scope" : "Kebutuhan") + ": " + scope + "\n" +

@@ -1355,3 +1355,12 @@ textarea {
   border-color: var(--plum);
   color: var(--surface);
 }
+
+/* Perbaikan: menu HP/tablet bisa digeser saat isinya lebih tinggi dari layar */
+.nav-mobile {
+  max-height: calc(100vh - 90px);
+  max-height: calc(100dvh - 90px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}

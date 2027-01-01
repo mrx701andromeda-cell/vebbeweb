@@ -1,0 +1,31 @@
+================================================================
+KONFIGURASI & INTEGRASI — JELAJAH KALA
+================================================================
+
+1. INTEGRASI WHATSAPP
+   Seluruh formulir konsultasi diproses 100% di sisi browser (client-side).
+   Saat formulir lolos validasi, script.js merangkai URL:
+   https://wa.me/{WHATSAPP_NUMBER}?text={pesan_terenkripsi}
+   Tidak ada data pengunjung yang dikirim atau disimpan ke database mana pun.
+
+2. INTEGRASI PETA (OPENSTREETMAP DEFAULT)
+   Bagian #kontak menyematkan iframe OpenStreetMap yang tidak membutuhkan
+   API key maupun tagihan kartu kredit. Jika ingin beralih ke Google Maps
+   Embed, ganti src iframe dengan embed URL dari Google Maps -> Share ->
+   Embed a map, lalu sesuaikan atribut title dan referrerpolicy.
+
+3. INTEGRASI MEDIA SOSIAL & EMAIL
+   Perbarui URL Instagram, TikTok, dan mailto: pada bagian #kontak agar
+   mengarah ke akun resmi operator perjalanan Anda.
+
+4. HOSTING & DEPLOYMENT
+   Unggah seluruh isi folder landing-page-basic-travel-wisata/ ke root
+   public_html / dist hosting statis Anda (cPanel, Netlify, Cloudflare
+   Pages, Vercel Static, atau GitHub Pages). Pastikan folder assets/ ikut
+   terunggah tanpa mengubah huruf besar/kecil nama file.
+
+5. KEAMANAN & PRIVASI
+   - Tidak ada kredensial, API key, maupun skrip pelacak pihak ketiga.
+   - Tautan eksternal memakai rel="noopener noreferrer".
+   - Umpan balik formulir dirender menggunakan DOM textContent (aman dari
+     injeksi HTML).

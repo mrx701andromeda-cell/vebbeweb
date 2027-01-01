@@ -1,9 +1,0 @@
-DirectoryIndex index.html
-Options -Indexes
-
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  # Hapus /index.html dari URL halaman agar URL tetap sederhana
-  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
-  RewriteRule ^index\.html$ / [R=301,L]
-</IfModule>

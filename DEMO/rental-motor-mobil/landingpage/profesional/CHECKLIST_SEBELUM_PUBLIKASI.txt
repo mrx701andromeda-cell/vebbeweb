@@ -1,0 +1,9 @@
+CHECKLIST SEBELUM PUBLIKASI
+===========================
+
+[ ] Ganti seluruh tarif, ulasan, angka armada, dan alamat contoh.
+[ ] Perbarui nomor WhatsApp di index.html dan assets/js/script.js.
+[ ] Ganti domain placeholder pada canonical, schema JSON-LD, robots.txt, dan sitemap.xml.
+[ ] Ganti tautan video YouTube placeholder pada bagian galeri jika tersedia.
+[ ] Uji filter armada, detail unit, tab paket, lightbox galeri, slider testimoni, FAQ, dan form WhatsApp.
+[ ] Pastikan tidak ada teks atau foto motor yang tercantum.

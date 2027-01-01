@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Ganti https://DOMAIN-ANDA.COM dengan domain asli Anda sebelum submit ke Google Search Console -->
   <url>
-    <loc>https://puriaksararesort.com/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://DOMAIN-ANDA.COM/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 </urlset>

@@ -1446,3 +1446,13 @@ textarea.form-control { min-height: 100px; resize: vertical; }
   .floating-wa { width: 46px; padding: 0; justify-content: center; right: 16px; bottom: 16px; }
   .back-to-top { right: 16px; bottom: 70px; }
 }
+
+/* Perbaikan: menu HP/tablet bisa digeser saat isinya lebih tinggi dari layar */
+.mobile-drawer {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  justify-content: flex-start;
+}
+.mobile-drawer > * { flex-shrink: 0; }
+.mobile-drawer-foot { margin-top: auto; }

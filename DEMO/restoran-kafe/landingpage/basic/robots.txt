@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bumisenja.id/sitemap.xml
+Sitemap: https://contoh-sajirona.co.id/sitemap.xml

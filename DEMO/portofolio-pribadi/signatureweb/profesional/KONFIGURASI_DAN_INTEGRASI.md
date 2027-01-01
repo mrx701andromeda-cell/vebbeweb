@@ -1,4 +1,4 @@
-# Konfigurasi & Integrasi — Keira Putri (D106)
+# Konfigurasi & Integrasi — Naya Larasati (D106)
 
 ## 1. Status Formulir Brief (`pages/testimoni.html`)
 Formulir brief proyek di halaman `pages/testimoni.html` adalah **simulasi frontend murni**. Saat pengguna menekan **Buat Ringkasan Brief**:
@@ -20,9 +20,9 @@ Ganti nomor demo `6281201062026` di:
 Cari tag `<iframe class="map-frame"` di `pages/testimoni.html`. Ganti parameter `q=Kemang,%20Jakarta%20Selatan` dengan nama jalan/koordinat studio Anda atau salin langsung URL embed dari Google Maps (*Bagikan → Sematkan peta*).
 
 ## 4. Publikasi ke Hosting Statis
-Folder `Keira_Putri_WEBSITE/` dapat langsung diunggah tanpa proses build ke:
-- **Netlify / Cloudflare Pages / Vercel:** unggah folder `Keira_Putri_WEBSITE/` sebagai root output.
-- **cPanel / Shared Hosting:** unggah isi folder `Keira_Putri_WEBSITE/` ke dalam `public_html/`.
+Folder `Naya_Larasati_WEBSITE/` dapat langsung diunggah tanpa proses build ke:
+- **Netlify / Cloudflare Pages / Vercel:** unggah folder `Naya_Larasati_WEBSITE/` sebagai root output.
+- **cPanel / Shared Hosting:** unggah isi folder `Naya_Larasati_WEBSITE/` ke dalam `public_html/`.
 - **GitHub Pages:** dorong isi folder ke branch utama / `docs/`.
 
 ## 5. Analitik & Search Console (Opsional)

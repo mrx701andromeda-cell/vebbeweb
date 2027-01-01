@@ -1,0 +1,35 @@
+====================================================================
+CHECKLIST SEBELUM PUBLIKASI — PAVILIUN PAGI
+====================================================================
+
+[ ] KONTEN & IDENTITAS
+    [ ] Nama brand "Paviliun Pagi" sudah diganti dengan nama usaha asli.
+    [ ] Semua teks "(contoh)" dan data demo sudah diganti dengan data resmi.
+    [ ] Harga kamar, deposit, dan biaya tambahan sudah sesuai ketentuan terbaru.
+    [ ] Aturan penghuni dan jam survei sudah akurat.
+    [ ] Kutipan testimoni sudah diganti dengan testimoni asli (atau dihapus).
+
+[ ] KONTAK & TAUTAN
+    [ ] Nomor WhatsApp di script.js dan index.html sudah diganti & diuji klik.
+    [ ] Formulir janji survei diuji (validasi kosong, validasi valid, link WA).
+    [ ] Tautan Instagram, TikTok, dan email sudah benar.
+    [ ] Tombol "Salin Alamat" menampilkan alamat asli.
+    [ ] Peta embed & tautan Google Maps mengarah ke titik lokasi yang tepat.
+
+[ ] FOTO & PERFORMA
+    [ ] Jumlah foto unik di assets/images/ tidak melebihi 6 file.
+    [ ] Semua foto sudah terkompresi (disarankan format WebP < 150 KB/file).
+    [ ] Semua atribut alt pada gambar sudah mendeskripsikan isi foto asli.
+
+[ ] SEO & TEKNIS
+    [ ] <title> dan <meta name="description"> sudah disesuaikan.
+    [ ] Meta Open Graph (og:title, og:description) sudah diperbarui.
+    [ ] URL placeholder contoh-domain-anda.com di index.html, robots.txt,
+        dan sitemap.xml sudah diganti domain resmi.
+    [ ] SSL/HTTPS aktif di hosting.
+
+[ ] KUALITAS TAMPILAN & BATAS PAKET
+    [ ] Dicek di desktop, tablet, dan HP (tanpa scroll horizontal).
+    [ ] Menu navigasi desktop & mobile berjalan lancar (maksimal 5 menu).
+    [ ] Tidak ada tautan rusak antar file maupun gambar yang gagal tampil.
+    [ ] Tetap 1 halaman statis tanpa fitur di luar ruang lingkup paket.

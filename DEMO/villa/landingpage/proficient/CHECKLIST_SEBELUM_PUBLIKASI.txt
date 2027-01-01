@@ -1,0 +1,21 @@
+CHECKLIST SEBELUM PUBLIKASI — UMA LAZUARDI VILLA
+==============================================
+
+KONTEN & IDENTITAS
+[ ] Ganti seluruh penanda "(Contoh)" / "(Example)" dengan data villa asli.
+[ ] Sesuaikan jumlah kamar, kapasitas, luas unit, dan tarif menginap aktual.
+[ ] Sesuaikan jarak atraksi sekitar, jam check-in/out, dan kebijakan tamu.
+[ ] Perbarui ulasan tamu dengan testimoni asli yang disetujui.
+[ ] Pastikan teks Bahasa Indonesia (ID) dan Inggris (EN) sudah akurat.
+
+KONTAK & FITUR
+[ ] Ganti nomor WhatsApp di assets/js/script.js (`whatsappNumber`).
+[ ] Uji filter tipe unit (panel kiri & tab katalog) serta filter galeri + Lightbox.
+[ ] Uji pengiriman formulir pertanyaan hingga terbuka di WhatsApp.
+[ ] Perbarui tautan Google Maps, iframe peta, video embed, dan media sosial.
+
+MEDIA & SEO
+[ ] Pastikan file foto unik di assets/images/ tetap <= 8 file (format WebP ringan).
+[ ] Ganti `DOMAIN_ANDA.com` di index.html, robots.txt, dan sitemap.xml.
+[ ] Ganti emblem SVG dan favicon.svg bila memiliki logo resmi.
+[ ] Uji tampilan responsif di HP (~390px), tablet (~768px), dan desktop (>=1280px).

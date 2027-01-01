@@ -1,0 +1,12 @@
+CHECKLIST SEBELUM PUBLIKASI — KOSTARA LIVING
+========================================================================
+
+[ ] 1. Identitas pengelola, alamat resmi, dan jenis kos (putra/putri/campur) sudah diperbarui.
+[ ] 2. Seluruh tarif, deposit, biaya tambahan, dan status unit sudah diganti data asli.
+[ ] 3. Nomor WhatsApp, email, tautan medsos, dan embed Google Maps sudah akurat.
+[ ] 4. ID video YouTube resmi sudah diisi (atau hapus blok `.video-blueprint` bila tidak dipakai).
+[ ] 5. Foto di `assets/images/` <= 8 file WebP dengan alt text sesuai ruangan asli.
+[ ] 6. Placeholder `https://DOMAIN-ANDA.COM` sudah diganti di `index.html`, `robots.txt`, dan `sitemap.xml`.
+[ ] 7. Cek pergantian bahasa ID/EN, filter kamar, modal detail, filter galeri, Lightbox, slider ulasan,
+       FAQ accordion, menu mobile (scroll), dan pengiriman formulir survei ke WhatsApp.
+[ ] 8. Uji responsivitas di HP, tablet, dan desktop tanpa scroll horizontal.

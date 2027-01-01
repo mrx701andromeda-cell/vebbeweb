@@ -75,6 +75,6 @@
   <script src="../assets/js/config.example.js"></script>
   <script src="../assets/js/data.js"></script>
   <script src="../assets/js/script.js"></script>
-  <script>document.addEventListener('DOMContentLoaded', function(){ document.getElementById('bro-list').innerHTML = window.TE_DATA.brochures.map(function(b){ return '<div class="py-3 flex flex-wrap justify-between gap-2"><div><strong class="text-primary">'+TE.esc(b.title)+'</strong><div class="text-xs font-mono-tabular text-muted">'+b.size+' · Diperbarui '+b.updated+'</div></div><button type="button" class="text-xs underline text-accent font-semibold bg-transparent border-0 cursor-pointer" onclick="TE.showToast('Ganti tautan brosur PDF asli melalui Panel Admin.')">Unduh (Contoh)</button></div>'; }).join(''); });</script>
+  <script>document.addEventListener('DOMContentLoaded', function(){ document.getElementById('bro-list').innerHTML = window.TE_DATA.brochures.map(function(b){ return '<div class="py-3 flex flex-wrap justify-between gap-2"><div><strong class="text-primary">'+TE.esc(b.title)+'</strong><div class="text-xs font-mono-tabular text-muted">'+b.size+' · Diperbarui '+b.updated+'</div></div><button type="button" class="text-xs underline text-accent font-semibold bg-transparent border-0 cursor-pointer" onclick="TE.showToast(\'Ganti tautan brosur PDF asli melalui Panel Admin.\')">Unduh (Contoh)</button></div>'; }).join(''); });</script>
 </body>
 </html>

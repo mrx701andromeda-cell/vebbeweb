@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Logo Aksara Nusa">
+  <!-- Swiss Stepped Notch outer drafting rule (warm ivory) -->
+  <path d="M4 12V4H36V10H44V36V44H12V38H4V12Z" stroke="#F5F1E8" stroke-width="2"/>
+  <!-- Architectural baseline datum (burnished brass) -->
+  <path d="M10 34H38" stroke="#C4A165" stroke-width="1.4"/>
+  <!-- Geometric line-art A/N structural monogram -->
+  <path d="M13 34L20.5 14L28 34" stroke="#F5F1E8" stroke-width="2" stroke-linejoin="miter"/>
+  <path d="M16.2 26.5H24.8" stroke="#C4A165" stroke-width="1.8"/>
+  <path d="M28 34V14L35.5 34V14" stroke="#F5F1E8" stroke-width="2" stroke-linejoin="miter"/>
+  <!-- Precision corner registration ticks -->
+  <path d="M36 4V10H44" stroke="#C4A165" stroke-width="1.4"/>
+  <path d="M4 38H12V44" stroke="#C4A165" stroke-width="1.4"/>
+</svg>

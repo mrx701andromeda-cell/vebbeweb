@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Svara Sanctuary">
+  <path d="M12 2H52A10 10 0 0 0 62 12V52A10 10 0 0 0 52 62H12A10 10 0 0 0 2 52V12A10 10 0 0 0 12 2Z" fill="#1D3C85"/>
+  <path d="M14.5 6H49.5A12 12 0 0 0 58 14.5V49.5A12 12 0 0 0 49.5 58H14.5A12 12 0 0 0 6 49.5V14.5A12 12 0 0 0 14.5 6Z" fill="none" stroke="#F5F7FB" stroke-opacity="0.48" stroke-width="1"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic" letter-spacing="1" fill="#F5F7FB">S</text>
+</svg>

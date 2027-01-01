@@ -185,6 +185,18 @@
   }
 
   function bindShellEvents() {
+    // Salin tombol cari, favorit, bahasa & tema ke dalam menu (di HP disembunyikan dari header)
+    const panel = document.querySelector('#mobile-drawer .mobile-drawer-panel');
+    if (panel && !panel.querySelector('.drawer-tools')) {
+      const tools = document.createElement('div');
+      tools.className = 'drawer-tools';
+      document.querySelectorAll('.header-actions [data-search-open], .header-actions [data-fav-open], .header-actions [data-lang-toggle], .header-actions [data-theme-toggle]').forEach(function (b) {
+        const copy = b.cloneNode(true);
+        if (!copy.hasAttribute('data-lang-toggle') && !copy.hasAttribute('data-theme-toggle')) copy.setAttribute('data-drawer-close', '');
+        tools.appendChild(copy);
+      });
+      panel.insertBefore(tools, panel.children[1] || null);
+    }
     document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
       b.addEventListener('click', function () {
         setTheme(getTheme() === 'dark' ? 'light' : 'dark');

@@ -1,0 +1,12 @@
+CHECKLIST SEBELUM PUBLIKASI — SEREIN HOTEL
+==========================================
+
+[ ] Ganti nomor WhatsApp contoh dengan nomor reservasi aktif.
+[ ] Ganti alamat, email, tautan Google Maps, dan media sosial.
+[ ] Perbarui seluruh tarif contoh, paket, fasilitas, dan ulasan tamu.
+[ ] Perbarui tautan `https://contoh-domain-serein.com/` di index.html,
+    public/robots.txt, dan public/sitemap.xml dengan domain resmi.
+[ ] Periksa kembali seluruh teks Bahasa Indonesia & Bahasa Inggris.
+[ ] Pastikan ukuran seluruh foto WebP baru tetap ringan (< 100 KB per file).
+[ ] Pastikan jumlah foto unik tidak melebihi batas paket (maks. 10 foto).
+[ ] Uji formulir reservasi di HP dan desktop sebelum mengarahkan trafik.

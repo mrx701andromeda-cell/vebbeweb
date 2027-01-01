@@ -1,0 +1,25 @@
+KONFIGURASI DAN INTEGRASI — LUMA VILLA
+======================================
+
+1. FORMULIR RESERVASI -> WHATSAPP
+   - Validasi lokal di browser: nama (min. 2 huruf), nomor WhatsApp (8–15 digit),
+     email opsional (cek format), dan jumlah tamu (min. 1).
+   - Data tervalidasi disusun otomatis sesuai bahasa aktif (ID/EN) lalu membuka
+     tautan `https://wa.me/{whatsappNumber}?text=...`.
+
+2. GOOGLE MAPS
+   - Ambil URL embed dari Google Maps ("Bagikan" -> "Sematkan peta") lalu ganti
+     atribut `src` pada `<iframe id="gmaps-embed">` di `index.html`.
+
+3. VIDEO EMBED YOUTUBE (MAKS. 2)
+   - Edit array `VIDEOS` di `assets/js/script.js`, ganti `yt` dengan ID video
+     YouTube 11 karakter Anda. Thumbnail tetap menggunakan foto WebP lokal.
+
+4. SEO & SCHEMA.ORG
+   - Perbarui `canonical`, `og:url`, `og:image`, dan Schema.org `LodgingBusiness`
+     serta `FAQPage` di `<head>` file `index.html`.
+   - Daftarkan `https://domainanda.com/sitemap.xml` di Google Search Console.
+
+5. DEPLOYMENT
+   - Ekstrak isi folder `landing-page-professional-villa/` ke direktori root
+     web (`public_html/` pada cPanel) dan aktifkan SSL/HTTPS.

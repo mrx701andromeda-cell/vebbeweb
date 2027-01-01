@@ -1,0 +1,34 @@
+KONFIGURASI DAN INTEGRASI — RUANG ARUNIKA
+=========================================
+
+1. Nomor WhatsApp
+   Ubah nomor contoh "6281234567890" (format internasional tanpa tanda +
+   dan tanpa spasi) di dua tempat:
+   - assets/js/script.js  -> konstanta WHATSAPP_NUMBER
+                             (template pesan ID & EN ada di objek I18N)
+   - index.html           -> semua tautan href="https://wa.me/6281234567890..."
+                             dan teks tampilan "+62 812-3456-7890"
+
+2. Peta Google Maps
+   Di index.html bagian #kontak, cari tag <iframe> di dalam .map-frame.
+   Untuk menampilkan titik kantor pemasaran asli:
+   - Buka Google Maps dan cari lokasi kantor Anda.
+   - Klik Bagikan -> Sematkan peta -> Salin URL src dari iframe.
+   - Ganti atribut src="..." pada <iframe> di index.html.
+
+3. Tautan Media Sosial & Email
+   Perbarui href pada bagian .social-links dan footer di index.html:
+   - Instagram, Facebook, YouTube
+   - Alamat email (mailto:...)
+
+4. Domain SEO (Canonical, Open Graph, Robots, Sitemap)
+   Ganti semua placeholder "https://domain-anda.com" dengan domain aktif Anda di:
+   - index.html (canonical & og:image)
+   - robots.txt
+   - sitemap.xml
+
+5. Pengunggahan ke Hosting
+   - Unggah seluruh isi folder landing-page-basic-properti/ ke dalam
+     folder public_html (cPanel) atau direktori root hosting statis Anda.
+   - Pastikan SSL/HTTPS aktif pada domain.
+   - Pastikan file index.html berada langsung di root domain.

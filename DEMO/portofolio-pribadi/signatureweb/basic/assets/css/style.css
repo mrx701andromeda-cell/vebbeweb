@@ -2006,3 +2006,13 @@ textarea.form-control {
   .filter-bar { gap: 18px; }
   .filter-btn::after { bottom: -1px; }
 }
+
+/* Perbaikan: menu HP/tablet bisa digeser saat isinya lebih tinggi dari layar */
+.mobile-drawer {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  justify-content: flex-start;
+}
+.mobile-drawer > * { flex-shrink: 0; }
+.mobile-drawer-foot { margin-top: auto; }

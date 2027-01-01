@@ -1890,3 +1890,13 @@ h1, h2, h3, h4 {
 .mt-4 { margin-top: 2rem; }
 .mb-0 { margin-bottom: 0; }
 .is-hidden { display: none !important; }
+
+/* Perbaikan: menu HP/tablet bisa digeser saat isinya lebih tinggi dari layar */
+.mobile-drawer {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  justify-content: flex-start;
+}
+.mobile-drawer > * { flex-shrink: 0; }
+.mobile-drawer > :last-child { margin-top: auto; }

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti domain contoh dengan domain asli sebelum publikasi
+Sitemap: https://formagoods-contoh.com/sitemap.xml

@@ -1,0 +1,28 @@
+KONFIGURASI DAN INTEGRASI
+===========================
+
+1. NOMOR WHATSAPP
+   - Di assets/js/script.js ubah nilai WA_NUMBER = "6281234567890" menjadi
+     nomor bisnis aktif (format kode negara tanpa tanda + atau spasi).
+   - Di index.html perbarui tautan wa.me pada CTA band dan tombol floating WA.
+
+2. DOMAIN & SEO
+   - Ganti https://contoh-domain-nawasena.com/ dengan domain asli Anda pada:
+     * index.html (<link rel="canonical">, og:url, JSON-LD)
+     * robots.txt
+     * sitemap.xml
+   - Pastikan og:image mengarah ke URL absolut gambar WebP setelah domain aktif.
+
+3. GOOGLE MAPS
+   - Perbarui tautan Maps di bagian #lokasi-akses pada index.html menuju titik
+     lokasi kantor/marketing gallery klien.
+
+4. SLOT VIDEO EMBED (MAKSIMAL 2 SLOT)
+   - Di index.html cari #vid-modal. Ganti kotak placeholder dengan elemen
+     <iframe> embed resmi YouTube/Vimeo hanya saat modal dibuka melalui
+     handler btn-vid-1 / btn-vid-2 di assets/js/script.js.
+
+5. PENGIRIMAN FORM KE EMAIL / CRM (OPSIONAL)
+   - Secara default form diarahkan ke WhatsApp sesuai lingkup paket statis.
+   - Bila klien memakai layanan form pihak ketiga (mis. Formspree), tambahkan
+     atribut action dan method="POST" secara terpisah sesuai kebutuhan.

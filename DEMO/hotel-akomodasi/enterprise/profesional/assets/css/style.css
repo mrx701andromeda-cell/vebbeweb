@@ -245,3 +245,25 @@ h1, h2, h3, .font-display {
   }
   .kh-reveal { opacity: 1; transform: none; }
 }
+
+
+/* Mobile header: keep the text "Menu" control clear of utility actions.
+   Tablet and desktop layouts are intentionally unchanged. */
+@media (max-width: 767px) {
+  .kh-header [data-lang-toggle],
+  .kh-header [data-theme-toggle],
+  .kh-header a[href$="admin/login.html"],
+  .kh-header a[data-i18n-id="Reservasi"] {
+    display: none !important;
+  }
+}
+
+
+/* Reset stale mobile/desktop navigation states after viewport changes. */
+@media (min-width: 1024px) {
+  .kh-header [data-mobile-drawer] { display: none !important; }
+  html.kh-nav-breakpoint-reset .kh-nav-group:hover .kh-nav-dropdown,
+  html.kh-nav-breakpoint-reset .kh-nav-group.open .kh-nav-dropdown {
+    display: none !important;
+  }
+}

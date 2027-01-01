@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="32" ry="32" fill="#FAF5EC"/>
+  <path d="M32 6 L58 32 L32 58 L6 32 Z" fill="#B4552D" transform="rotate(0 32 32)" opacity="0.14"/>
+  <text x="32" y="41" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#4A5240" text-anchor="middle">LN</text>
+</svg>

@@ -1,0 +1,21 @@
+KONFIGURASI & INTEGRASI — CERAH LAUNDRY
+========================================
+
+1. WHATSAPP BUSINESS HANDOFF
+   Edit `var WA_BUSINESS = '6281234567890';` di baris atas assets/js/script.js.
+   Juga perbarui tautan `https://wa.me/6281234567890` pada index.html (header,
+   drawer mobile, dan tombol mengambang WA).
+
+2. GOOGLE MAPS
+   Ganti URL `https://maps.google.com/?q=Bandung+Riau` pada bagian
+   `#area-layanan-kontak` di index.html dengan tautan pin lokasi asli gerai Anda.
+
+3. SEO & DOMAIN
+   Perbarui domain `https://cerahlaundry.example/` pada:
+   - robots.txt
+   - sitemap.xml
+   - Meta OpenGraph (og:image) di index.html bila ingin URL absolut
+
+4. PENGGUNAAN TANPA BACKEND
+   Paket ini sengaja tidak memakai database, CMS, login, atau payment gateway
+   agar hemat biaya hosting dan aman dari kerentanan server.

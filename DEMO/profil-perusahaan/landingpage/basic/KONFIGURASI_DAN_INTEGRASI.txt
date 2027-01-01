@@ -1,0 +1,25 @@
+KONFIGURASI DAN INTEGRASI
+================================================================
+
+1. WHATSAPP
+   - Format nomor wajib: kode negara tanpa +, spasi, atau strip (contoh: 6281234567890).
+   - Ubah `WHATSAPP_NUMBER` di "assets/js/script.js" dan seluruh tautan `https://wa.me/6281234567890`
+     di "index.html".
+   - Formulir tidak menyimpan data ke server/database; pesan yang sudah tervalidasi otomatis
+     disiapkan untuk dibuka lewat WhatsApp (beserta tautan manual bila popup diblokir).
+
+2. GOOGLE MAPS
+   - Cari elemen `<iframe title="Peta lokasi contoh Aksara Nusa..."` pada bagian #kontak di index.html.
+   - Salin URL src="..." dari menu Google Maps -> Bagikan -> Sematkan Peta, lalu tempel menggantikan src lama.
+   - Perbarui pula tautan "Buka di Google Maps" tepat di atas peta.
+
+3. DOMAIN & SEO DASAR
+   Ganti domain placeholder "https://contoh-aksaranusa.co.id/" dengan domain asli Anda pada:
+   - index.html  -> `<link rel="canonical">` dan `<meta property="og:url">`
+   - robots.txt  -> baris `Sitemap:`
+   - sitemap.xml -> tag `<loc>` dan `<lastmod>`
+
+4. HOSTING & SSL
+   - Unggah seluruh isi folder ke public_html (cPanel) atau layanan hosting statis seperti
+     Netlify / Cloudflare Pages / Vercel tanpa konfigurasi build.
+   - Pastikan SSL/HTTPS aktif dari penyedia hosting Anda.

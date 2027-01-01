@@ -1,15 +1,19 @@
-KARSA OTO — WEBSITE STATIS RESMI
-Paket: VEBBEWEB Landing Page Professional (Single-Page Website)
-Kategori: 04 — Rental Mobil Eksekutif & Keluarga (Jakarta & Bali)
-Bahasa: Indonesia (Default) & English (Switcher Interaktif)
+SAGARA DRIVE — LANDING PAGE PROFESSIONAL (RENTAL MOBIL)
+======================================================
 
-STRUKTUR BERKAS STATIS:
-- index.html               : Halaman utama 12 bagian terstruktur + SEO JSON-LD
-- css/styles.css           : Stylesheet CSS3 (Obsidian, Ivory Limestone & Champagne Gold)
-- js/main.js               : Vanilla JavaScript (Tab vertikal, Filter, Slider, FAQ, Lightbox 14 foto, Video Embed, Validasi Form)
-- assets/images/           : 14 foto armada & layanan WebP (seluruh pelat nomor disensor) + og-cover.jpg
-- favicon.svg              : Ikon monogram arsitektural KO
-- robots.txt & sitemap.xml : Konfigurasi indeks mesin pencari
+Website statis satu halaman (HTML5, CSS3, Vanilla JS) khusus layanan rental
+mobil penumpang (tanpa motor) dalam 2 bahasa: Indonesia (default) & Inggris.
+Paket lengkap tanpa build step, siap dibuka langsung lewat index.html atau
+diunggah ke hosting apa pun.
 
-CARA DEPLOY:
-Unggah seluruh isi direktori ini ke penyedia static hosting (Cloudflare Pages, Netlify, Vercel, GitHub Pages, atau cPanel public_html) tanpa memerlukan proses build Node.js.
+FITUR INTERAKTIF UTAMA:
+- Filter kategori armada mobil (Semua, City Car, MPV Keluarga, SUV & Eksekutif)
+- Panel Detail Kendaraan dinamis sesuai unit yang diklik
+- Tab paket sewa (Harian / Mingguan / Bulanan)
+- Galeri interaktif dengan Lightbox layar penuh + keyboard arrow/ESC
+- 2 slot tautan video embed ringan
+- Slider Testimoni (contoh)
+- FAQ Accordion
+- Formulir pemesanan tervalidasi di browser -> WhatsApp
+- Tombol WhatsApp mengambang & Kembali ke Atas
+- Schema.org AutoRental JSON-LD, robots.txt, sitemap.xml
