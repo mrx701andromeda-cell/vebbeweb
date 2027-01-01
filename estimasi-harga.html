@@ -875,6 +875,53 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 <meta property="og:url" content="https://vebbeweb.pages.dev/estimasi-harga">
 <meta property="og:image" content="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png">
 <meta name="twitter:card" content="summary">
+<style id="vbw-estimate-rapi">
+body .vbw-estimate{padding:18px 14px;line-height:1.5;font-size:15px;text-align:left}
+.vbw-estimate h3{margin:0 0 14px;font-size:19px;color:inherit}
+.vbw-estimate h4{margin:0 0 4px;font-size:15px;color:#795c27}
+.vbw-estimate .est-box{margin:0 0 12px;padding:12px;border:1px solid #e3d8bd;border-radius:12px;background:#fff;color:#29251e}
+.vbw-estimate .est-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px dashed #e3d8bd}
+.vbw-estimate .est-row:last-child{border-bottom:0}
+.vbw-estimate .est-row span{flex:1 1 50%}
+.vbw-estimate .est-row strong{max-width:55%;text-align:right;color:#29251e}
+.vbw-estimate .est-row.minus strong{color:#1c7c3c}
+.vbw-estimate .est-row.sum{border-top:2px solid #795c27;font-weight:700;font-size:16px}
+.vbw-estimate .est-total{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:0 0 12px;padding:16px 14px;border-radius:12px;background:#29251e;color:#fff}
+.vbw-estimate .est-total strong{font-size:26px;color:#f0d99b}
+.vbw-estimate .est-note{margin:0;font-size:13px;color:inherit;opacity:.85}
+</style>
+<style id="ux-refresh">
+.estimator-page .vbw-order,.estimator-page .vbw-order *{box-sizing:border-box}
+.estimator-page .vbw-form-grid>*{min-width:0;max-width:100%}
+body.estimator-page{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+body.estimator-page{background:#f6f4ef;color:#25221c}
+body.estimator-page .pagehero{padding:32px 16px 20px;text-align:center}
+body.estimator-page .pagehero h1{font-size:clamp(26px,4vw,38px);margin:0 0 8px}
+body.estimator-page .pagehero p{margin:0;font-size:16px}
+body.estimator-page .vbw-order{padding:0 16px 70px}
+body.estimator-page .vbw-form{max-width:1120px;display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:22px;align-items:start;background:none;border:0;padding:0;color:#25221c}
+.estimator-page .vbw-form>.vbw-form-grid{background:#fff;border:1px solid #e5dfd1;border-radius:16px;padding:24px;align-content:start}
+.estimator-page .ux-step{display:flex;align-items:center;gap:10px;margin-top:14px;padding-top:18px;border-top:1px solid #eee8da}
+.estimator-page .ux-step:first-child{margin:0;padding:0;border:0}
+.estimator-page .ux-step b{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:50%;background:#29251e;color:#f0d99b}
+.estimator-page .ux-step h3{margin:0;font-size:19px;color:#25221c}
+.estimator-page .ux-hint{margin:0;font-size:13px;line-height:1.6;color:#6c665a}
+.estimator-page .vbw-form label{font-size:14px}
+.estimator-page .vbw-form :is(input:not([type=checkbox]),select,textarea){font-size:16px}
+.estimator-page .vbw-form :is(input,select,textarea,summary):focus-visible{outline:3px solid #b8913f;outline-offset:2px}
+.estimator-page .vbw-provision legend{position:absolute;width:1px;height:1px;overflow:hidden}
+.estimator-page .ux-side{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+.estimator-page .ux-side .vbw-estimate{margin:0 0 12px}
+.estimator-page .vbw-submit{min-height:52px;font-size:16px;background:#1f7a4d;color:#fff;border:0;border-radius:12px}
+.estimator-page .ux-bar{display:none}
+@media(max-width:900px){
+body.estimator-page .vbw-form{grid-template-columns:minmax(0,1fr)}
+.estimator-page .ux-side{position:static;max-height:none;scroll-margin-top:12px}
+.estimator-page .ux-bar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:12px;background:#29251e;color:#f0d99b;text-decoration:none;font-weight:700}
+.estimator-page .ux-bar.hide{display:none}
+}
+@media(max-width:600px){.estimator-page .vbw-form>.vbw-form-grid{padding:16px}}
+</style>
 </head>
 <body class="estimator-page">
 <header class="topbar">
@@ -921,14 +968,11 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 </div>
 </header>
 <main>
-<section class="pagehero"><div class="wrap"><div class="eyebrow">ESTIMASI BIAYA WEBSITE</div><h1>Hitung perkiraan biaya website Anda.</h1><p class="muted">Pilih paket, penyedia domain dan hosting, serta fitur tambahan. Ringkasan harga, potongan, DP, dan pelunasan akan dihitung otomatis.</p></div></section><section class="vbw-order" id="vbwOrder">
-<div class="section-head">
-<div class="eyebrow">CONSULTATION &amp; ORDER</div>
-<h2>Estimasi Harga</h2>
-<p>Pilih jenis website, level paket, kategori bisnis, penyedia domain dan hosting, serta add-on yang diperlukan. Total, potongan, DP (Basic 30%, Proficient 40%, Professional 50%), dan pelunasan akan dihitung otomatis. Web Custom tidak dihitung otomatis; harga dan DP dibahas lewat WhatsApp.</p>
-</div>
+<section class="pagehero"><div class="wrap"><h1 data-vbw-id="Hitung biaya website Anda" data-vbw-en="Estimate your website cost">Hitung biaya website Anda</h1><p data-vbw-id="Isi 4 langkah di bawah. Harga langsung berubah sesuai pilihan Anda." data-vbw-en="Complete 4 steps. The price updates as you choose.">Isi 4 langkah di bawah. Harga langsung berubah sesuai pilihan Anda.</p></div></section>
+<section class="vbw-order" id="vbwOrder">
 <form class="vbw-form" id="vbwOrderForm">
 <div class="vbw-form-grid">
+<div class="vbw-full ux-step"><b>1</b><h3 data-vbw-id="Data Anda" data-vbw-en="Your details">Data Anda</h3></div>
 <label>
                 Nama lengkap
                 <input name="name" placeholder="Nama kamu" required=""/>
@@ -937,8 +981,9 @@ body.estimator-page .vbw-estimate b{color:#795c27}
                 Nama bisnis / usaha
                 <input name="business" placeholder="Nama bisnis" required=""/>
 </label>
-<label>
-                Kategori website
+<div class="vbw-full ux-step"><b>2</b><h3 data-vbw-id="Pilih website" data-vbw-en="Choose your website">Pilih website</h3></div>
+<label class="vbw-full">
+                Jenis usaha Anda
                 <select id="vbwCategory" name="category" required="">
 <option value="Company Profile">Profil Perusahaan</option>
 <option value="Restaurant &amp; Cafe">Restoran &amp; Kafe</option>
@@ -974,8 +1019,11 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 <option value="custom">Custom</option>
 </select>
 </label>
+<p class="vbw-full ux-hint" data-vbw-id="Level: Basic (fitur dasar), Proficient (lebih lengkap), Professional (paling lengkap). Bingung? Mulai dari Basic." data-vbw-en="Levels: Basic (essentials), Proficient (more complete), Professional (most complete). Unsure? Start with Basic.">Level: Basic (fitur dasar), Proficient (lebih lengkap), Professional (paling lengkap). Bingung? Mulai dari Basic.</p>
+<div class="vbw-full ux-step"><b>3</b><h3 data-vbw-id="Domain & hosting" data-vbw-en="Domain & hosting">Domain & hosting</h3></div>
 <fieldset class="vbw-full vbw-provision" id="vbwProvision">
 <legend>Penyedia domain &amp; hosting</legend>
+<p class="vbw-provision-note" data-vbw-id="Domain = alamat website. Hosting = tempat website disimpan." data-vbw-en="Domain = web address. Hosting = where the site is stored.">Domain = alamat website. Hosting = tempat website disimpan.</p>
 <p class="vbw-provision-note">Pilih satu untuk domain dan satu untuk hosting. Potongan harga otomatis masuk ke estimasi.</p>
 <div class="vbw-provision-grid">
 <label class="vbw-prov-option"><input checked="" data-group="domain" data-value="VEBBEWEB" type="checkbox"/><span><b>Domain disediakan VEBBEWEB</b><small>Gratis 1 tahun pertama</small></span></label>
@@ -986,7 +1034,8 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 <select aria-hidden="true" id="vbwDomain" name="domain" style="display:none" tabindex="-1"><option value="VEBBEWEB">VEBBEWEB</option><option value="Customer">Customer</option></select>
 <select aria-hidden="true" id="vbwHosting" name="hosting" style="display:none" tabindex="-1"><option value="Managed">Managed</option><option value="Self-Hosted">Self-Hosted</option></select>
 </fieldset>
-<label>
+<div class="vbw-full ux-step"><b>4</b><h3 data-vbw-id="Tambahan (boleh dilewati)" data-vbw-en="Extras (optional)">Tambahan (boleh dilewati)</h3></div>
+<label class="vbw-full">
                 Add-on Pengelolaan hosting &amp; Maintenance ringan
                 <select id="vbwMaintenance" name="maintenance" required="">
 <option value="Tidak">Tidak menggunakan add-on</option>
@@ -994,7 +1043,7 @@ body.estimator-page .vbw-estimate b{color:#795c27}
 </select>
 </label>
 <div class="vbw-full vbw-addon-inline">
-<details class="vbw-addon-dropdown">
+<details class="vbw-addon-dropdown" open="">
 <summary><span>Add-on fitur <span class="vbw-addon-summary-note">(opsional)</span></span></summary>
 <div class="vbw-addon-dropdown-panel">
 <p>Pilih dan centang fitur tambahan yang dibutuhkan. Biaya akan otomatis ditambahkan ke estimasi harga.</p>
@@ -1020,9 +1069,12 @@ body.estimator-page .vbw-estimate b{color:#795c27}
                 <textarea name="notes" placeholder="Contoh: ingin website untuk usaha villa, warna dominan hitam dan gold..." rows="4"></textarea>
 </label>
 </div>
-<div class="vbw-estimate" id="vbwEstimate"></div>
+<aside class="ux-side" id="uxSummary">
+<div class="vbw-estimate" id="vbwEstimate" aria-live="polite"></div>
 <button class="btn vbw-submit" type="submit">Kirim Konsultasi ke WhatsApp ↗</button>
-<p class="vbw-form-note">Pengiriman akan membuka WhatsApp dengan ringkasan pilihan. Ganti nomor WhatsApp tujuan VEBBEWEB di kode sebelum website dipublikasikan.</p>
+<p class="vbw-form-note" data-vbw-id="Tombol ini membuka WhatsApp berisi ringkasan pilihan Anda." data-vbw-en="This button opens WhatsApp with a summary of your choices.">Tombol ini membuka WhatsApp berisi ringkasan pilihan Anda.</p>
+</aside>
+<a class="ux-bar" href="#uxSummary"><span id="uxBarTotal"></span><b data-vbw-id="Lihat rincian" data-vbw-en="See details">Lihat rincian</b></a>
 </form>
 </section>
 <section class="section vbw-package-section">
@@ -1802,25 +1854,27 @@ body.estimator-page .vbw-estimate b{color:#795c27}
         const customerDomainText = en ? "Provided by the customer" : "Disediakan oleh pelanggan";
         const customerHostingText = en ? "Provided by the customer" : "Disediakan oleh pelanggan";
 
+        const t = (id, english) => en ? english : id;
+        const row = (label, value, cls) => `<div class="est-row ${cls || ""}"><span>${label}</span><strong>${value}</strong></div>`;
+        const box = (title, body) => `<section class="est-box"><h4>${title}</h4>${body}</section>`;
+        const maintenance = maintenanceSelect.value === "Ya";
+        const addonName = item => en ? (addonEnglishNames[item.name] || item.name) : item.name;
+        const included = box(t("Domain & hosting", "Domain & hosting"),
+            row(t("Domain (alamat website)", "Domain (web address)"), customerDomain ? t("Anda yang sediakan", "You provide it") : t("Dari VEBBEWEB, gratis 1 tahun", "From VEBBEWEB, free for 1 year"))
+            + row(t("Hosting (tempat website)", "Hosting"), customerHosting ? t("Anda yang sediakan", "You provide it") : t("Dari VEBBEWEB, gratis 1 bulan", "From VEBBEWEB, free for 1 month")));
+
         if (family === "custom") {
-            const customAddonNames = selectedAddons.length
-                ? selectedAddons.map(item => en ? (addonEnglishNames[item.name] || item.name) : item.name).join(", ")
-                : (en ? "None selected" : "Belum ada yang dipilih");
-            estimate.innerHTML = `
-                <b>${en ? "Custom Website Estimate" : "Estimasi Harga Web Custom"}</b><br>
-                ${en ? "Website type" : "Jenis website"}: ${en ? "Custom-coded website" : "Website Custom Coding"}<br>
-                ${en ? "Domain option" : "Pilihan domain"}: ${customerDomain ? customerDomainText : domainProvidedText}<br>
-                ${en ? "Hosting option" : "Pilihan hosting"}: ${customerHosting ? customerHostingText : hostingProvidedText}<br>
-                ${en ? "Maintenance add-on" : "Add-on Pengelolaan hosting & Maintenance ringan"}: ${maintenanceSelect.value === "Ya" ? (en ? "Optional, Rp50,000/month" : "Opsional, Rp50.000/bulan") : (en ? "Not selected" : "Tidak dipilih")}<br>
-                ${en ? "Selected feature add-ons" : "Add-on fitur dipilih"}: ${customAddonNames}<hr>
-                <b>${en ? "Custom website prices are not fixed, so no total or deposit is calculated here. The final price and the deposit (DP) will be discussed directly via WhatsApp after consultation." : "Harga Web Custom tidak tetap, sehingga total dan DP tidak dihitung di sini. Harga akhir dan DP dibahas langsung lewat WhatsApp setelah konsultasi."}</b>
-            `;
+            estimate.innerHTML = `<h3>${t("Perkiraan Web Custom", "Custom Website Estimate")}</h3>`
+                + included
+                + box(t("Tambahan yang dipilih", "Selected extras"),
+                    (selectedAddons.length ? selectedAddons.map(item => row(addonName(item), "✓")).join("") : row(t("Fitur tambahan", "Extra features"), t("Tidak ada", "None")))
+                    + row(t("Perawatan website", "Website care"), maintenance ? t("Rp50.000 / bulan", "Rp50,000 / month") : t("Tidak dipakai", "Not selected")))
+                + `<p class="est-note">${t("Harga Web Custom belum bisa dihitung otomatis. Total dan DP dibahas lewat WhatsApp setelah konsultasi.", "Custom prices are not fixed. The total and deposit are discussed on WhatsApp after consultation.")}</p>`;
             return;
         }
 
         const listedPrice = prices[packageKey] || prices["landing-basic"];
         const base = Math.max(0, listedPrice - totalDiscount);
-        const maintenance = maintenanceSelect.value === "Ya";
         const maintenanceFee = maintenance ? 50000 : 0;
         const total = base + maintenanceFee + featureAddonTotal;
         const depositRate = depositRates[tier] ?? 0.3;
@@ -1828,25 +1882,26 @@ body.estimator-page .vbw-estimate b{color:#795c27}
         const deposit = Math.round(base * depositRate);
         const remaining = Math.max(0, total - deposit);
 
-        estimate.innerHTML = `
-            <b>${en ? "Price Estimate" : "Estimasi Harga"}</b><br>
-            ${en ? "Package price before discounts" : "Harga paket sebelum potongan"}: ${rupiah(listedPrice)}<br>
-            ${en ? "Domain option" : "Pilihan domain"}: ${customerDomain ? customerDomainText : domainProvidedText}<br>
-            ${en ? "Domain discount" : "Potongan domain"}: ${domainDiscount ? "-" + rupiah(domainDiscount) : rupiah(0)}<br>
-            ${en ? "Hosting option" : "Pilihan hosting"}: ${customerHosting ? customerHostingText : hostingProvidedText}<br>
-            ${en ? "Hosting discount" : "Potongan hosting"}: ${hostingDiscount ? "-" + rupiah(hostingDiscount) : rupiah(0)}<br>
-            ${en ? "Total package discount" : "Total potongan paket"}: -${rupiah(totalDiscount)}<br>
-            <b>${en ? "Total package price" : "Total harga paket"}: ${rupiah(base)}</b><br>
-            ${en ? "Hosting management & light maintenance add-on" : "Add-on Pengelolaan hosting & Maintenance ringan"}: ${maintenance ? rupiah(maintenanceFee) : (en ? "Not selected" : "Tidak dipilih")}<br>
-            ${en ? "Selected feature add-ons" : "Add-on fitur dipilih"}: ${featureAddonText}<br>
-            ${en ? "Feature add-on subtotal" : "Subtotal add-on fitur"}: ${rupiah(featureAddonTotal)}
-            <hr>
-            <b>${en ? "Estimated total" : "Total estimasi"}: ${rupiah(total)}</b><br>
-            ${en ? depositPct + "% deposit" : "DP " + depositPct + "%"}: ${rupiah(deposit)}<br>
-            ${en ? "Remaining balance" : "Pelunasan"}: ${rupiah(remaining)}<br>
-            ${en ? "Website handover" : "Serah terima website"}: ${en ? "Domain/hosting access and website documents/files are handed over after full payment. Renewal fees after any complimentary period are the customer's responsibility." : "Akses domain/hosting serta dokumen dan file website diserahkan setelah pelunasan penuh. Biaya perpanjangan menjadi tanggung jawab pelanggan."}
-            ${maintenance ? (en ? "<br><small>The first-month add-on fee of Rp50,000 is added to the remaining balance. Subsequent add-on billing is Rp50,000/month.</small>" : "<br><small>Biaya add-on bulan pertama Rp50.000 ditambahkan ke pelunasan. Periode berikutnya Rp50.000/bulan.</small>") : ""}
-        `;
+        let price = row(t("Harga paket", "Package price"), rupiah(listedPrice));
+        if (domainDiscount) price += row(t("Potongan: domain sendiri", "Discount: own domain"), "− " + rupiah(domainDiscount), "minus");
+        if (hostingDiscount) price += row(t("Potongan: hosting sendiri", "Discount: own hosting"), "− " + rupiah(hostingDiscount), "minus");
+        price += row(t("Harga paket Anda", "Your package price"), rupiah(base), "sum");
+
+        let extra = selectedAddons.map(item => row(addonName(item), "+ " + rupiah(item.price))).join("");
+        if (maintenance) extra += row(t("Perawatan website (bulan pertama)", "Website care (first month)"), "+ " + rupiah(maintenanceFee));
+        extra = extra
+            ? extra + row(t("Jumlah tambahan", "Extras total"), rupiah(featureAddonTotal + maintenanceFee), "sum")
+            : row(t("Belum ada tambahan", "No extras"), rupiah(0));
+
+        estimate.innerHTML = `<h3>${t("Perkiraan Biaya Website Anda", "Your Website Cost Estimate")}</h3>`
+            + box(t("1. Harga paket", "1. Package price"), price)
+            + box(t("2. Tambahan", "2. Extras"), extra)
+            + `<div class="est-total"><span>${t("TOTAL BIAYA", "TOTAL COST")}</span><strong>${rupiah(total)}</strong></div>`
+            + box(t("3. Cara bayar (2 kali)", "3. Payment (2 steps)"),
+                row(t("Bayar pertama / DP (" + depositPct + "% dari harga paket)", "First payment / deposit (" + depositPct + "% of package price)"), rupiah(deposit))
+                + row(t("Bayar kedua / pelunasan", "Second payment / balance"), rupiah(remaining)))
+            + included
+            + `<p class="est-note">${t("File website dan akses domain/hosting diserahkan setelah lunas. Biaya perpanjangan setelah masa gratis ditanggung pelanggan.", "Website files and domain/hosting access are handed over after full payment. Renewal fees after the free period are paid by the customer.")}${maintenance ? t(" Perawatan bulan berikutnya Rp50.000/bulan.", " Website care is Rp50,000/month afterwards.") : ""}</p>`;
     }
 
     const catalogOverlay = document.getElementById("vbwCatalogs");
@@ -3071,5 +3126,9 @@ put($('vbwCategory'),q.get('category'));put(fam,q.get('family'));put(tier,q.get(
 const t=el=>el.options[el.selectedIndex].text,n=document.createElement('p');n.style.cssText='grid-column:1/-1;padding:12px;border:2px solid #c9a24a;border-radius:10px;font-weight:700';
 n.textContent='Pilihan Anda: '+t($('vbwCategory'))+' · '+t(fam)+' · '+t(tier)+'. Harga sudah dihitung otomatis, silakan lengkapi formulir.';
 $('vbwOrderForm').prepend(n);setTimeout(()=>n.scrollIntoView({behavior:'smooth',block:'start'}),300);});</script>
+<script>(()=>{const e=document.getElementById('vbwEstimate'),o=document.getElementById('uxBarTotal'),bar=document.querySelector('.ux-bar');
+const up=()=>{const t=e.querySelector('.est-total strong');o.textContent=t?'Total '+t.textContent:'Web Custom'};
+new MutationObserver(up).observe(e,{childList:true,subtree:true});up();
+if('IntersectionObserver'in window)new IntersectionObserver(x=>bar.classList.toggle('hide',x[0].isIntersecting)).observe(document.getElementById('uxSummary'));})();</script>
 </body>
 </html>
