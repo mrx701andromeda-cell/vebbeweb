@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vebbeweb.pages.dev/sitemap.xml
