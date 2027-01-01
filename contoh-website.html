@@ -4,9 +4,9 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Jelajahi contoh website VEBBEWEB berdasarkan kategori, jenis paket, dan level." name="description"/>
+<meta name="description" content="Jelajahi contoh website VEBBEWEB berdasarkan kategori bisnis, jenis paket, dan level.">
 <meta content="#090909" name="theme-color"/>
-<title>Contoh Website | VEBBEWEB</title>
+<title>Contoh Website Bisnis | VEBBEWEB</title>
 <link href="assets/style.css" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -519,6 +519,15 @@
 #vbwToTop{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:90;padding:10px 14px;border:1px solid rgba(211,174,102,.6);border-radius:999px;background:#141414;color:#e2c583;font:600 13px/1 'DM Sans',sans-serif;cursor:pointer;display:none}
 #vbwToTop.is-visible{display:block}
 </style>
+<link rel="canonical" href="https://vebbeweb.pages.dev/contoh-website">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VEBBEWEB">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Contoh Website Bisnis | VEBBEWEB">
+<meta property="og:description" content="Jelajahi contoh website VEBBEWEB berdasarkan kategori bisnis, jenis paket, dan level.">
+<meta property="og:url" content="https://vebbeweb.pages.dev/contoh-website">
+<meta property="og:image" content="https://res.cloudinary.com/dttafpq3j/image/upload/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png">
+<meta name="twitter:card" content="summary">
 </head>
 <body>
 <!-- HEADER -->
@@ -1060,5 +1069,10 @@
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
 </script>
+<style>.vbw-want{display:block;margin:10px 0;padding:11px 14px;border-radius:10px;background:#c9a24a;color:#111!important;font-weight:700;font-size:13px;line-height:1.4;text-align:center;text-decoration:none}</style><a class="vbw-want" id="vbwWant" href="estimasi-harga.html">Mau web seperti ini? Konsultasikan website Anda →</a><script>(()=>{const b=document.getElementById('vbwWant'),p=document.querySelector('.vbw-generator-preview'),$=i=>document.getElementById(i);p.after(b);
+const C={'profil-perusahaan':'Company Profile','restoran-kafe':'Restaurant & Cafe','hotel-akomodasi':'Hotel & Accommodation','rental-motor-mobil':'Motorcycle / Car Rental','travel-wisata':'Travel & Tour','villa':'Villa','properti':'Property Sale','rumah-kos':'Boarding House / Kos','katalog-produk':'Product Catalog','portofolio-pribadi':'Personal Portfolio','laundry-perawatan-pakaian':'Laundry & Perawatan Pakaian','spa-relaksasi':'Spa & Relaksasi'};
+const F={landingpage:'landing',bisnisweb:'business',signatureweb:'signature',enterprise:'enterprise'};
+const set=()=>{const m=($('vbwGeneratorFrame').getAttribute('src')||'').match(/^DEMO\/([^/]+)\/([^/]+)\/([^/]+)/),c=m?m[1]:$('vbwSiteCategory').value,t=m?m[2]:$('vbwSiteType').value,l=m?m[3]:$('vbwSiteLevel').value;b.href='estimasi-harga.html?'+new URLSearchParams({family:F[t]||'landing',tier:l==='profesional'?'professional':l,category:C[c]||'Lainnya / Custom'});};
+['pointerdown','focus','click'].forEach(e=>b.addEventListener(e,set));set();})();</script>
 </body>
 </html>
