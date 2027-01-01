@@ -2842,3 +2842,5 @@ html body .vbw-package-card:is(.silver, .gold, .platinum) .vbw-package-actions :
 .vbw-floating-contact{font-size:0!important}
 .vbw-floating-contact i{display:none!important}
 .vbw-floating-contact::before{content:"\f232";font-family:"VBW WA";font-size:34px;line-height:1}
+.vbw-contact-choice[data-contact-action="whatsapp"]>span:first-child{font-size:0}
+.vbw-contact-choice[data-contact-action="whatsapp"]>span:first-child::before{content:"\f232";font-family:"VBW WA";font-size:24px;line-height:1;color:#e4bd67}
