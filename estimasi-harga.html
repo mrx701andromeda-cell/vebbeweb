@@ -2,7 +2,7 @@
 
 <html lang="id">
 <head>
-<meta charset="utf-8"/><link rel="icon" type="image/png" href="https://res.cloudinary.com/dttafpq3j/image/upload/c_fill,w_192,h_192/v1796116355/Logo_Metalik_VEBBEWEB_di_Latar_Hijau_1_zimmma.png">
+<meta charset="utf-8"/><link rel="icon" type="image/png" href="/favicon.png">
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta name="description" content="Hitung perkiraan biaya website Anda berdasarkan jenis bisnis, paket, dan fitur yang dibutuhkan.">
 <title>Estimasi Harga Pembuatan Website | VEBBEWEB</title>
@@ -2369,18 +2369,23 @@ body.estimator-page .vbw-form{grid-template-columns:minmax(0,1fr)}
 
         if (family === "custom") {
             const customLines = [
-                "Halo VEBBEWEB, saya ingin konsultasi Paket Custom.", "",
+                "*KONSULTASI PAKET CUSTOM*",
+                "",
+                "*DATA PEMESAN*",
                 "Nama: " + data.get("name"),
-                "Nama bisnis: " + data.get("business"),
-                "Kategori website: " + data.get("category"),
-                "Jenis paket: Web Custom (pengembangan dengan coding dari nol, bukan template dan bukan WordPress)",
-                "Domain: " + (customerDomain ? "Disediakan oleh pelanggan" : "Disediakan oleh VEBBEWEB (gratis 1 tahun pertama)"),
-                "Hosting: " + (customerHosting ? "Disediakan oleh pelanggan" : "Disediakan oleh VEBBEWEB (gratis 1 bulan pertama)"),
-                "Serah terima: Akses domain/hosting yang disediakan untuk proyek serta dokumen dan file website diberikan setelah seluruh pembayaran dilunasi. Jika menggunakan hosting sendiri, akses akun tetap berada di bawah kendali pelanggan.",
-                "Add-on hosting & maintenance ringan: " + (maintenance ? "Ya, Rp50.000/bulan" : "Tidak dipilih"),
-                "Add-on fitur: " + (getFeatureAddons().length ? getFeatureAddons().map(item => item.name).join(", ") : "Tidak ada"),
-                "Kebutuhan website: " + (data.get("notes") || "Akan dibahas saat konsultasi"),
-                "Harga Web Custom tidak tetap. Harga akhir dan DP ingin saya diskusikan lewat WhatsApp sesuai ruang lingkup proyek."
+                "Bisnis: " + data.get("business"),
+                "Kategori: " + data.get("category"),
+                "",
+                "*PILIHAN*",
+                "• Domain: " + (customerDomain ? "Milik sendiri" : "VEBBEWEB (gratis 1 tahun)"),
+                "• Hosting: " + (customerHosting ? "Milik sendiri" : "VEBBEWEB (gratis 1 bulan)"),
+                "• Maintenance: " + (maintenance ? "Ya (Rp50.000/bulan)" : "Tidak"),
+                "• Fitur tambahan: " + (getFeatureAddons().length ? getFeatureAddons().map(item => item.name).join(", ") : "Tidak ada"),
+                "",
+                "*KEBUTUHAN*",
+                (data.get("notes") || "Akan dibahas saat konsultasi"),
+                "",
+                "_Harga dan DP dibahas sesuai ruang lingkup proyek._"
             ];
             window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(customLines.join("\n")), "_blank", "noopener");
             return;
@@ -2399,32 +2404,34 @@ body.estimator-page .vbw-form{grid-template-columns:minmax(0,1fr)}
         const remaining = Math.max(0, total - deposit);
 
         const lines = [
-            "Halo VEBBEWEB, saya ingin konsultasi/pemesanan website.",
+            "*PESANAN WEBSITE BARU*",
             "",
+            "*DATA PEMESAN*",
             "Nama: " + data.get("name"),
-            "Nama bisnis: " + data.get("business"),
+            "Bisnis: " + data.get("business"),
             "Kategori: " + data.get("category"),
-            "Jenis website: " + packageNames[family],
-            "Level paket: " + levelNames[tier],
-            "Harga paket sebelum potongan: " + rupiah(listedPrice),
-            "Pilihan domain: " + (customerDomain ? "Disediakan oleh pelanggan" : "Disediakan oleh VEBBEWEB (gratis 1 tahun pertama)"),
-            "Potongan domain: " + (domainDiscount ? "-" + rupiah(domainDiscount) : rupiah(0)),
-            "Pilihan hosting: " + (customerHosting ? "Disediakan oleh pelanggan" : "Disediakan oleh VEBBEWEB (gratis 1 bulan pertama)"),
-            "Potongan hosting: " + (hostingDiscount ? "-" + rupiah(hostingDiscount) : rupiah(0)),
-            "Total potongan: -" + rupiah(totalDiscount),
-            "Total harga paket: " + rupiah(base),
-            "Add-on hosting & maintenance ringan: " + (maintenance ? "Ya, Rp50.000/bulan" : "Tidak"),
-            "Add-on bulan pertama: " + (maintenance ? rupiah(50000) : "Tidak dipilih"),
-            "Add-on fitur: " + (selectedFeatureAddons.length ? selectedFeatureAddons.map(item => item.name + " (" + rupiah(item.price) + ")").join(", ") : "Tidak ada"),
-            "Subtotal add-on fitur: " + rupiah(featureAddonTotal),
-            "Total estimasi: " + rupiah(total),
+            "",
+            "*PAKET*",
+            packageNames[family] + " - " + levelNames[tier],
+            "• Domain: " + (customerDomain ? "Milik sendiri" : "VEBBEWEB (gratis 1 tahun)"),
+            "• Hosting: " + (customerHosting ? "Milik sendiri" : "VEBBEWEB (gratis 1 bulan)"),
+            "• Maintenance: " + (maintenance ? "Ya" : "Tidak"),
+            "",
+            "*RINCIAN BIAYA*",
+            "Harga paket: " + rupiah(listedPrice),
+            ...(totalDiscount ? ["Potongan: -" + rupiah(totalDiscount)] : []),
+            ...(maintenance ? ["Maintenance bulan pertama: " + rupiah(50000)] : []),
+            ...selectedFeatureAddons.map(item => item.name + ": " + rupiah(item.price)),
+            "*TOTAL: " + rupiah(total) + "*",
+            "",
+            "*PEMBAYARAN*",
             "DP " + depositPct + "%: " + rupiah(deposit),
             "Pelunasan: " + rupiah(remaining),
-            "Pelunasan dilakukan setelah website selesai dan diperiksa, sebelum publikasi/serah terima.",
-            "Serah terima: Akses domain dan hosting yang disediakan untuk proyek, beserta dokumen dan file website, diserahkan setelah seluruh pembayaran dilunasi. Jika menggunakan hosting milik sendiri, akses akun tetap berada di bawah kendali pelanggan.",
-            "Catatan kebutuhan: " + (data.get("notes") || "-"),
             "",
-            "Saya ingin membahas detail desain dan kebutuhan website."
+            "*CATATAN*",
+            (data.get("notes") || "-"),
+            "",
+            "_Pelunasan setelah website selesai diperiksa. Akses dan file diserahkan setelah lunas._"
         ];
 
         const message = encodeURIComponent(lines.join("\n"));
@@ -3130,5 +3137,8 @@ $('vbwOrderForm').prepend(n);setTimeout(()=>n.scrollIntoView({behavior:'smooth',
 const up=()=>{const t=e.querySelector('.est-total strong');o.textContent=t?'Total '+t.textContent:'Web Custom'};
 new MutationObserver(up).observe(e,{childList:true,subtree:true});up();
 if('IntersectionObserver'in window)new IntersectionObserver(x=>bar.classList.toggle('hide',x[0].isIntersecting)).observe(document.getElementById('uxSummary'));})();</script>
+<style>
+.btn.vbw-submit,.btn.vbw-custom-package{background:linear-gradient(145deg,#fbe9a6,#d4af37 55%,#a67c1c)!important;color:#15110a!important;border:1px solid #fff1c4!important}
+</style>
 </body>
 </html>

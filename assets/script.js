@@ -500,23 +500,25 @@ document.addEventListener('DOMContentLoaded', () => {
 ===================================== */
 document.addEventListener('DOMContentLoaded', () => {
     const kontak = {
-        WhatsApp: 'https://wa.me/6281217586905',
-        Email: '#',
-        Instagram: '#',
-        Facebook: '#',
-        TikTok: '#'
+        Email: ['fa-solid fa-envelope', '#'],
+        Instagram: ['fa-brands fa-instagram', '#'],
+        Facebook: ['fa-brands fa-facebook', '#'],
+        TikTok: ['fa-brands fa-tiktok', '#']
     };
 
     const footer = document.querySelector('footer');
     if (!footer) return;
 
     const baris = document.createElement('div');
-    baris.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;width:100%;flex-basis:100%;grid-column:1/-1;padding:16px';
+    baris.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 20px;width:100%;flex-basis:100%;grid-column:1/-1;padding:16px';
 
-    Object.entries(kontak).forEach(([nama, url]) => {
+    Object.entries(kontak).forEach(([nama, [ikon, url]]) => {
         const a = document.createElement('a');
-        a.textContent = nama;
         a.href = url;
+        a.title = nama;
+        a.setAttribute('aria-label', nama);
+        a.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid #d4af37;border-radius:50%;color:#d4af37;font-size:20px';
+        a.innerHTML = '<i class="' + ikon + '" aria-hidden="true"></i>';
         if (url.startsWith('https://')) {
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
