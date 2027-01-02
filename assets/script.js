@@ -492,3 +492,47 @@ document.addEventListener('DOMContentLoaded', () => {
     if (trigger) { event.preventDefault(); open(); }
   });
 });
+
+/* =====================================
+   KONTAK & SOSMED DI FOOTER
+   Ganti tanda '#' dengan link asli Anda.
+   Contoh: 'mailto:emailanda@gmail.com'
+===================================== */
+document.addEventListener('DOMContentLoaded', () => {
+    const kontak = {
+        WhatsApp: 'https://wa.me/6281217586905',
+        Email: '#',
+        Instagram: '#',
+        Facebook: '#',
+        TikTok: '#'
+    };
+
+    const footer = document.querySelector('footer');
+    if (!footer) return;
+
+    const baris = document.createElement('div');
+    baris.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;width:100%;flex-basis:100%;grid-column:1/-1;padding:16px';
+
+    Object.entries(kontak).forEach(([nama, url]) => {
+        const a = document.createElement('a');
+        a.textContent = nama;
+        a.href = url;
+        if (url.startsWith('https://')) {
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+        }
+        if (url === '#') {
+            a.addEventListener('click', event => event.preventDefault());
+        }
+        baris.appendChild(a);
+    });
+
+    [['Kebijakan Privasi', 'layanan.html#privasi'], ['Syarat & Ketentuan', 'layanan.html#ketentuan']].forEach(([nama, url]) => {
+        const a = document.createElement('a');
+        a.textContent = nama;
+        a.href = url;
+        baris.appendChild(a);
+    });
+
+    footer.appendChild(baris);
+});
