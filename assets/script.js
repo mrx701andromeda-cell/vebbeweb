@@ -479,7 +479,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('keydown', (event) => { if(event.key === 'Escape' && overlay.classList.contains('open')) shut(); });
   holder.querySelector('[data-contact-action="whatsapp"]').addEventListener('click', () => {
     const number = String(window.VBW_WA_NUMBER || '6281217586905').replace(/\D/g,'');
-    if (!number || number === '6281217586905' || number.length < 9) {
+    if (!number || number === '628XXXXXXXXXX' || number.length < 9) {
       alert('Nomor WhatsApp VEBBEWEB belum diatur. Ganti VBW_WA_NUMBER di assets/script.js dengan nomor WhatsApp bisnis.');
       return;
     }
