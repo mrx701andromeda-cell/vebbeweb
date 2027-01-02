@@ -392,7 +392,7 @@ Kebutuhan: ${data.get('kebutuhan') || '-'}`;
 
             /* GANTI DENGAN NOMOR WHATSAPP ASLI */
 
-            const whatsappNumber = '6282268222108';
+            const whatsappNumber = '6281217586905';
 
             const whatsappURL =
                 'https://wa.me/' +
@@ -417,7 +417,7 @@ Kebutuhan: ${data.get('kebutuhan') || '-'}`;
    VEBBEWEB GLOBAL CONTACT CHOICES
    Ganti nomor satu kali di bawah sebelum website dipublikasikan.
 ===================================== */
-window.VBW_WA_NUMBER = window.VBW_WA_NUMBER || '6282268222108';
+window.VBW_WA_NUMBER = window.VBW_WA_NUMBER || '6281217586905';
 document.addEventListener('DOMContentLoaded', () => {
   const navDropdown = document.querySelector('.nav-dropdown');
   const dropToggle = document.querySelector('.nav-drop-toggle');
